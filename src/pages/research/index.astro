@@ -1,4 +1,5 @@
 ---
+import DoorHeading from '../../components/DoorHeading.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import programme from '../../data/research-programme.json';
 import kidQuestions from '../../data/research-kid-edition.json';
@@ -27,16 +28,16 @@ const schema={'@context':'https://schema.org','@type':'CollectionPage',name:'Res
 ])};
 ---
 <BaseLayout title="Research — Robin Xie" {path} {description} {schema}>
-  <main class="shell research-programme">
-    <header class="research-heading">
-      <p class="eyebrow">04 / 08 · Research <span>The connected questions</span></p>
-      <h1>What allows intelligent systems to act reliably?</h1>
+  <main class="shell research-programme door-page">
+    <DoorHeading slug="research" subtitle="Questions about agency under constraints." />
+    <section class="research-heading" aria-labelledby="research-question">
+      <h2 class="research-question" id="research-question">What allows intelligent systems to act reliably?</h2>
       <blockquote class="research-oneliner">
         <p>I study AI agents that <a href="/research/honestagent/">disown work they actually did</a>, <a href="/research/honestagent/">confess to crimes they never committed</a>, and <a href="/research/portable-self/">confidently remember a world that no longer exists</a>.</p>
       </blockquote>
       <p class="research-oneliner-note">Participating models: Claude-Opus-5.5, GPT-6-Astra, GPT-6-Sol, GPT-6.1-Sol, Llama 3.1 8B, Qwen 2.5 1.5B and 7B</p>
       <p><a class="quiet-link" href="/research/kid-edition/">New here? Try the Kid edition →</a></p>
-    </header>
+    </section>
     <section class="featured-study" aria-labelledby="featured-title">
       <div><p class="eyebrow">Featured research · Empirical study</p><h2 id="featured-title">The Honest Agent</h2></div>
       <p>Should a monitor read an agent’s report, or what it actually did? Follow the experiment, the evidence, and the questions it opened.</p>

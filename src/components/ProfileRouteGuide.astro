@@ -1,0 +1,15 @@
+---
+interface Props { page: 'identity' | 'about'; locale?: string; }
+const { page, locale = 'en' } = Astro.props;
+const copy = ({
+  en: { label: 'About · The full biography', text: 'The complete story, in Robin’s own words.', link: 'See the visual introduction →', intro: 'Four illustrated chapters introduce Robin Xie. Each chapter leads into the full story.', full: 'Read the full biography →' },
+  'zh-Hans': { label: '关于 · 完整自述', text: '以 Robin 自己的文字，讲述完整的人生故事。', link: '先看图像序章 →' },
+  'zh-Hant': { label: '關於 · 完整自述', text: '以 Robin 自己的文字，講述完整的人生故事。', link: '先看圖像序章 →' },
+  ja: { label: 'About · 詳しいプロフィール', text: 'Robin 自身の言葉で綴る、これまでの歩み。', link: 'ビジュアルで紹介を見る →' },
+} as Record<string, {label:string; text:string; link:string; intro?:string; full?:string}>)[locale];
+---
+<aside class="profile-route-guide" aria-label={page === 'identity' ? 'Visual introduction and full biography' : copy.label}>
+  {page === 'identity'
+    ? <><p>{copy.intro}</p><a href="/about/">{copy.full}</a></>
+    : <><p class="profile-route-guide__label">{copy.label}</p><p>{copy.text}</p><a href="/identity/">{copy.link}</a></>}
+</aside>

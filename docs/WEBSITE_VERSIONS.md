@@ -72,6 +72,25 @@ history and the original README sections; this tracker preserves both.
   exact live-source checks. The verified release event is recorded separately.
 
 
+## 2026-11-27.3 — Eight doors and editorial calendars (private preview)
+
+- Status: **PREVIEW — production deployment held for Robin's review**.
+- Branch: `codex/navigation-calendar-20261127`.
+- Baseline: `71473e79e884f097eaf2acc5e8a3ba069b83f596` (homepage .2).
+- Primary navigation becomes Home · I A M R O B I N, with accessible full door names.
+- Meaning gains 03 Books and 04 Portfolio using the original components, copy,
+  images and interactions; original `/books/` and `/portfolio/` routes remain.
+- Official TideiSun and iSunTV profile links are limited to About and Identity.
+- All four homepage editions link consciousness to Intelligence and include the
+  media, news, dive and mall destinations; regular typography is preserved.
+- Binary and Ouroboros use a shared, dependency-free month calendar with category
+  filters, a selected-day reading list and a complete static archive. Future
+  Binary pipeline items remain separate and folded. Binary closes with 04 Play.
+- Existing publication sources, article routes, weekly workflows and approvals
+  are unchanged. New editions populate the calendars from existing collections.
+- Historical source remains recoverable from the baseline and earlier commits.
+- Production approval, protected merge, Workers Build and live verification:
+  **pending; no deployment performed for this preview**.
 ## 2026-11-28 — BTC Cycle Hypothesis
 
 - Owner approved the revised private preview for publication on November 28.
@@ -80,3 +99,37 @@ history and the original README sections; this tracker preserves both.
 - Preserves the approved article, original reproduced figures, calculator and
   published references. Private working documents are not included.
 - Production release follows the protected merge and Workers Builds pipeline.
+
+
+## 2026-11-30.1 — One door heading, clearer rooms (private preview)
+
+- Status: **PRIVATE PREVIEW — awaiting review of these refinements**.
+- Robin approved the November 27 preview's visual direction, then requested
+  uniform headings, clearer Identity/About roles and a revised room arrangement.
+- All eight door landing pages share `DoorHeading`: the same serif face, title
+  size/weight/spacing, top offset, numbered marker and faded door letter.
+- Identity remains the illustrated introduction; About retains the full biography.
+  Reciprocal reading links, separate canonicals and shared Person schema identity
+  clarify the relationship. All existing biography editions remain intact.
+- Ouroboros unifies the daily publications and Build/Invest/Joy stories in one
+  calendar; The Second Hand closes this editorial room. Existing article URLs,
+  source collections, generation logic, approvals and weekly workflows remain.
+- Binary houses the original Books and Portfolio components. Meaning retains
+  Diary and Bran Lab. The original `/books/` and `/portfolio/` rooms remain.
+- Legacy editorial fragment links and previous Meaning collection links continue
+  to reach their intended content. The machine-readable site guide follows the
+  same room map.
+- Current published content through `e3d39deb19b2445fd95b81f9cdf7f7242629735c`
+  is integrated. Prior preview revisions remain recoverable in Git and in the
+  private review archive. Production deployment remains held.
+
+
+### Owner approval — 30 November 2026
+
+Robin reviewed and approved version 2026-11-30.1 for publication, including the
+shared eight-door headings and revised room arrangement. Reviewed source:
+`0cc5b7ed6518931ad6b00e9d6aef0096c5edea75`. The release preserves all content,
+article URLs and publishing workflows. Final checks include typical iPhone
+navigation widths, protected GitHub verify, Workers Builds and live page/link
+readback. This approval authorizes the release; actual deployment evidence is
+recorded separately after verification.

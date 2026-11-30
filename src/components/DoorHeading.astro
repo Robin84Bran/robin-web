@@ -1,0 +1,20 @@
+---
+import { identityWords } from '../data/site';
+interface Props {
+  slug: (typeof identityWords)[number]['slug'];
+  subtitle?: string;
+  title?: string;
+  id?: string;
+  homePath?: string;
+}
+const { slug, subtitle, title, id, homePath = '/' } = Astro.props;
+const index = identityWords.findIndex(door => door.slug === slug);
+const door = identityWords[index];
+---
+<header class="door-heading" data-door-heading={slug}>
+  <a class="door-heading__back" href={homePath}>← I AM ROBIN</a>
+  <span class="door-heading__letter" aria-hidden="true">{door.letter}</span>
+  <p class="door-heading__index">{String(index + 1).padStart(2, '0')} / 08 · I AM ROBIN</p>
+  <h1 class="door-heading__title" id={id}>{title ?? door.word}</h1>
+  {subtitle && <p class="door-heading__subtitle">{subtitle}</p>}
+</header>
