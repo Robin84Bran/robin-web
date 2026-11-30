@@ -1,0 +1,166 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { createBreadcrumbSchema } from '../lib/seo';
+
+const path = '/workflow/';
+const description = 'Follow a question through Robin’s living laboratory: daily signals, stories and PDFs, playable experiments, Claude-led research and an open council.';
+const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Hong_Kong' }).format(new Date());
+const stories = (await getCollection('binaryStory', ({ data }) => !data.draft && data.inLanguage === 'en'))
+  .filter(s => s.data.date.toISOString().slice(0, 10) <= today)
+  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+const featured = ['the-robot-works-the-shift-who-owns-the-lesson', 'the-price-of-friday']
+  .map(slug => stories.find(s => s.data.storySlug === slug)).filter(Boolean);
+const rhythms = [
+  ['Every morning', '08:30 HKT', 'Ouroboros begins. Reference cutoff 09:00; core delivery deadline 13:00.', '/ouroboros/'],
+  ['Monday · Wednesday · Friday', 'Editorial rhythm', 'BUILD, INVEST and JOY follow the approved issue queue. A quiet day can remain quiet.', '/ouroboros/'],
+  ['Across the week', 'Four verified Specials is the target', 'Completed Specials open additional story and reviewed PDF jobs.', '#pdf-shelf'],
+  ['Each new ISO week', 'Eligible from Monday', 'The playable experiment runs after daily and Special publishing. Its actual release time depends on readiness.', '/intelligence/#experiments'],
+  ['After a verified game', 'Research handoff', 'A source-bound question enters the research programme. Scientific agreement and evidence govern the next step.', '/research/'],
+  ['Thursday', '16:20 HKT', 'Open Council gathers independent voices and leaves room for Robin’s next question.', '/intelligence/#open-council'],
+  ['Each month', 'Review and learn', 'Taste review; publishing performance review on the 1st at 09:00; AI Infrastructure review on the 1st at 14:30.', '/intelligence/hardware/'],
+  ['Quarter end', '23:00 HKT on the final day', 'March, June, September and December: preserve a verified website recovery package.', '#quiet-work'],
+  ['Each evening', '20:30 HKT', 'A separate personal check-in returns the day to one action Robin chooses.', '#quiet-work'],
+];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'AboutPage', name: 'Workflow — How this website grows', url: `https://iamrobin.ai${path}`, description, inLanguage: 'en', about: { '@type': 'WebSite', url: 'https://iamrobin.ai/' } },
+  createBreadcrumbSchema([{ name: 'Home', path: '/' }, { name: 'Workflow', path }]),
+];
+---
+
+<BaseLayout title="Workflow — How this website grows" {path} {description} {schema}
+  image="/workflow/a-question-finds-its-way.webp" imageAlt="A fine gold thread connects a notebook, a small mechanism and a flowering branch in a quiet studio garden." imageWidth={1536} imageHeight={1024}>
+  <article class="workflow-story shell">
+    <header class="workflow-opening">
+      <div>
+        <p class="eyebrow">Behind the eight doors · Workflow</p>
+        <h1>One question.<br /><em>Many ways forward.</em></h1>
+      </div>
+      <div class="opening-note">
+        <p>A headline. A strange result. A tiny game that refuses to behave as expected.</p>
+        <p>This website grows by following those loose threads—from something worth noticing to something we can make, test and understand.</p>
+        <a href="#follow-the-thread" class="quiet-link">Follow the thread <span aria-hidden="true">↓</span></a>
+      </div>
+    </header>
+
+    <figure class="workflow-illustration">
+      <img src="/workflow/a-question-finds-its-way.webp" srcset="/workflow/a-question-finds-its-way-small.webp 768w, /workflow/a-question-finds-its-way.webp 1536w" sizes="(max-width: 48rem) calc(100vw - 2rem), 1100px" width="1536" height="1024" alt="A notebook on a studio desk sends a gold thread through a garden, past a small mechanism and magnifying glass, toward a flowering branch." fetchpriority="high" />
+      <figcaption>A little observation leaves the desk. It returns as a better question.</figcaption>
+    </figure>
+
+    <section id="follow-the-thread" class="thread-map" aria-labelledby="thread-title">
+      <div class="map-intro"><p class="eyebrow">The living loop</p><h2 id="thread-title">Two paths. Plenty of crossings.</h2></div>
+      <div class="thread-lane">
+        <p class="lane-name">The daily thread</p>
+        <ol>
+          <li><a href="#signals"><small>Notice</small><span>Eight signals</span></a></li>
+          <li><a href="/ouroboros/"><small>Make sense</small><span>Ouroboros</span></a></li>
+          <li><a href="#stories"><small>Follow further</small><span>A Special</span></a></li>
+          <li><a href="#pdf-shelf"><small>Carry it away</small><span>Story + PDF</span></a></li>
+        </ol>
+      </div>
+      <div class="thread-lane">
+        <p class="lane-name">The curiosity thread</p>
+        <ol>
+          <li><a href="#play"><small>Try</small><span>A playable world</span></a></li>
+          <li><a href="#research"><small>Ask precisely</small><span>Claude + Codex</span></a></li>
+          <li><a href="/research/"><small>Measure</small><span>A real study</span></a></li>
+          <li><a href="/research/kid-edition/"><small>Explain & return</small><span>A new question ↺</span></a></li>
+        </ol>
+      </div>
+      <p class="map-note">A game can begin with a public signal or a question from ongoing work. The Thursday <a href="#council">Open Council</a> gives both paths another place to meet.</p>
+    </section>
+
+    <div class="chapters">
+      <section id="signals" class="chapter" aria-labelledby="signals-title">
+        <aside><span class="chapter-number">01</span><p>Morning<br />Notice</p></aside>
+        <div class="chapter-body">
+          <h2 id="signals-title">Find the thing that changed.</h2>
+          <p>The morning begins with a wide view: models, tools, businesses, infrastructure and the world they are changing. Eight signals become a Daily Briefing. The Action Flow asks what might be useful to try; Signal 5 gets a deeper look.</p>
+          <p>A same-day ChatGPT brief can offer a promising lead. Public primary sources establish what happened. Sometimes the most useful finding is a small, precise change—or a reason to keep watching.</p>
+          <a class="chapter-link" href="/ouroboros/">Open the daily window <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
+      <section id="stories" class="chapter" aria-labelledby="stories-title">
+        <aside><span class="chapter-number">02</span><p>A second life<br />Connect</p></aside>
+        <div class="chapter-body">
+          <h2 id="stories-title">Some ideas ask us to stay.</h2>
+          <p>A signal with a worthwhile question can grow into a Daily Special. Then a different story may emerge: something to build, an economic mechanism to examine, or a piece of curiosity worth enjoying. The target is at least four verified Specials each week.</p>
+          <p>The writing has another rhythm too: Monday BUILD, Wednesday INVEST, Friday JOY, following the approved editorial queue. Special-derived stories join that rhythm without replacing the owner’s work.</p>
+          <p>The longer Action and Special essays have a relay of their own. Sol gathers the background, Astra writes, and Sol checks the facts in separate notes, preserving the writer’s voice and ending. The English edition anchors the Simplified Chinese, Traditional Chinese and Japanese editions.</p>
+          <p>Every finished story that grows from a Special travels with a reviewed, six-to-twelve-page PDF. A compact reading object: the idea, a visual explanation, the evidence and the question that remains.</p>
+        </div>
+      </section>
+
+      <section id="pdf-shelf" class="pdf-shelf" aria-labelledby="pdf-title">
+        <div class="shelf-heading"><div><p class="eyebrow">The stories have a paper life</p><h2 id="pdf-title">Take one with you.</h2></div><p>Published examples.<br />Story first; PDF beside it.</p></div>
+        <p class="shelf-directions">On each story page, “Download the carousel” appears in the sources and downloads near the end. Here are the PDFs themselves.</p>
+        <div class="pdf-examples">
+          {featured.map(s => s && <article class="pdf-example">
+            <p class="eyebrow">{s.data.lane} · {s.data.carouselPages} pages</p>
+            <h3><a href={s.data.canonical}>{s.data.title}</a></h3>
+            <p>{s.data.excerpt}</p>
+            <nav aria-label={`${s.data.title} reading options`}><a href={s.data.canonical}>Read the story ↗</a><a href={s.data.carouselPdf} type="application/pdf" target="_blank" rel="noopener">Open PDF ↗</a></nav>
+          </article>)}
+        </div>
+        <details class="pdf-index"><summary>Browse the PDF shelf <span>{stories.length} published story editions</span></summary>
+          <ul>{stories.map(s => <li><div><small>{s.data.date.toISOString().slice(0,10)} · {s.data.lane}</small><a href={s.data.canonical}>{s.data.title}</a></div><a href={s.data.carouselPdf} type="application/pdf" aria-label={`Open PDF: ${s.data.title}`}>PDF <span aria-hidden="true">↗</span></a></li>)}</ul>
+        </details>
+      </section>
+
+      <section id="play" class="chapter" aria-labelledby="play-title">
+        <aside><span class="chapter-number">03</span><p>Each week<br />Play</p></aside>
+        <div class="chapter-body">
+          <h2 id="play-title">Give the question a small world.</h2>
+          <p>What happens when a team spends more time checking work and less time making it? How should an agent retry when its receipt disappears? A playable experiment makes a question tangible. Move a control, replay the same seed, and see what changes.</p>
+          <p>Each Monday opens the queue for a new Intelligence experiment. It follows the daily publishing work and ships when its source, controls, results and live page are ready. Its Kid edition brings the same question into an everyday scene a ten-year-old can explore.</p>
+          <div class="chapter-links"><a href="/intelligence/#experiments">Enter the experiments →</a><a href="/research/kid-edition/">Try the Kid edition ↗</a></div>
+        </div>
+      </section>
+
+      <section id="research" class="chapter research-chapter" aria-labelledby="research-title">
+        <aside><span class="chapter-number">04</span><p>Go deeper<br />Find out</p></aside>
+        <div class="chapter-body">
+          <h2 id="research-title">Then ask whether it survives reality.</h2>
+          <p>A toy gives us a mechanism we can see. Research asks what happens when real models make the decisions. Once a new playable release is verified, a research handoff carries its evidence into a deeper question.</p>
+          <p>Claude leads the research agenda and independent reviews. Codex drafts, builds, measures and brings the work to the website. They agree on the question and protocol before the study is frozen and run. The result must rebuild; the page must say what the evidence can carry.</p>
+          <div class="research-steps" aria-label="Research path"><span>Ask & agree</span><i aria-hidden="true">→</i><span>Freeze & measure</span><i aria-hidden="true">→</i><span>Review & share</span></div>
+          <p>A failed prediction can make a valuable study. When accepted work is published, the study, its playable seed, both hubs and the Kid chapter stay connected. The next visitor can enter through a game and leave with a real result—or follow the question further.</p>
+          <div class="chapter-links"><a href="/research/">Explore the research programme →</a><a href="/research/council/">Meet the research council ↗</a></div>
+        </div>
+      </section>
+
+      <section id="council" class="chapter" aria-labelledby="council-title">
+        <aside><span class="chapter-number">05</span><p>Thursday<br />Discuss</p></aside>
+        <div class="chapter-body">
+          <h2 id="council-title">Leave a chair for disagreement.</h2>
+          <p>At 16:20 HKT on Thursday, Open Council returns to a thought-provoking topic from the preceding month. Teddy’s opening meets independent Claude, Gemini and Grok positions as those seats are available. Robin can choose, challenge or add a motion.</p>
+          <p>The voices keep their differences. A missing response stays a missing seat. A good conversation can end with a sharper question and several paths still open.</p>
+          <a class="chapter-link" href="/intelligence/#open-council">Join the open room <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
+      <section id="quiet-work" class="chapter" aria-labelledby="quiet-title">
+        <aside><span class="chapter-number">06</span><p>Between chapters<br />Keep growing</p></aside>
+        <div class="chapter-body">
+          <h2 id="quiet-title">Care for the loop.</h2>
+          <p>Monthly reviews ask what became useful: the questions we return to, the writing people read, the infrastructure evidence that accumulated. Quarterly backups preserve the work. Tests and live checks keep a finished process tied to an actual published result.</p>
+          <p>At 20:30, a separate personal check-in brings the day back to one human choice. The website can carry an idea forward. Robin decides where to put the next hour.</p>
+          <details class="rhythm-details"><summary>See the rhythms and operating notes</summary>
+            <dl class="rhythm-list">{rhythms.map(([cadence,time,text,href]) => <div><dt>{cadence}<small>{time}</small></dt><dd>{text} <a href={href}>Explore ↗</a></dd></div>)}</dl>
+            <div class="operating-notes"><p>The daily, weekly game and Open Council workflows keep their existing cadence. Research moves through the existing programme’s agreement, evidence, review and budget gates; a drafted protocol alone remains a beginning.</p><p>Meaning Diary’s recurring publisher is paused. The Supply Chain map remains available; a dedicated monthly refresh trigger and a recurring Second Hand trigger were not established in the 30 November 2026 audit.</p><p>Source changes pass a task-owned pull request, required verification, protected main, Cloudflare’s existing production build and live page/artifact checks. Private conversations, credentials and runtime records stay private.</p></div>
+          </details>
+        </div>
+      </section>
+    </div>
+
+    <footer class="story-ending"><p class="eyebrow">The next thread is still loose</p><h2>Which question<br /><em>should we follow next?</em></h2><nav aria-label="Continue the workflow story"><a href="/intelligence/">Play with an idea →</a><a href="/research/">Go one level deeper →</a></nav><p class="story-date">Workflow reviewed 30 November 2026 · Illustration generated for this page</p></footer>
+  </article>
+</BaseLayout>
+
+<style>
+  .workflow-story{max-width:1100px;padding-top:4.8rem;padding-bottom:1.8rem}.workflow-opening{display:grid;grid-template-columns:1.5fr 1fr;align-items:end;gap:4.5rem;padding-bottom:3.2rem}.eyebrow{font-weight:400;font-size:.65rem;letter-spacing:.14em;text-transform:uppercase}.workflow-opening h1{font-family:var(--serif);font-weight:400;font-size:clamp(3rem,5.8vw,5.2rem);line-height:1.02;letter-spacing:-.045em;margin:1.1rem 0 0}.workflow-story em{font-weight:400;color:var(--gold-dark)}.opening-note{font-size:.98rem;line-height:1.8;color:var(--muted)}.opening-note p{margin:0 0 .8rem}.quiet-link,.chapter-link,.chapter-links a,.story-ending nav a{display:inline-flex;align-items:center;min-height:44px;color:var(--gold-dark);font-size:.78rem;text-decoration:none;gap:.8rem}.workflow-illustration{margin:0 0 3.6rem}.workflow-illustration img{display:block;width:100%;height:auto;aspect-ratio:2.25;object-fit:cover;object-position:center 58%;filter:saturate(.83);border:1px solid var(--line)}.workflow-illustration figcaption{font-family:var(--serif);font-style:italic;font-size:.84rem;color:var(--muted);margin-top:.7rem;text-align:right}.thread-map{padding:1.8rem 0 2.1rem;border-block:1px solid var(--line);scroll-margin-top:2rem}.map-intro{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin-bottom:1.7rem}.map-intro h2{font:400 1.6rem/1.2 var(--serif);letter-spacing:-.025em;margin:0}.thread-lane{display:grid;grid-template-columns:140px 1fr;align-items:center;gap:1.5rem;margin-top:.7rem}.lane-name{font:italic .88rem var(--serif);color:var(--muted)}.thread-lane ol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.6rem;list-style:none;padding:0;margin:0}.thread-lane li{position:relative;border-bottom:1px solid var(--line-strong)}.thread-lane li:not(:last-child)::after{content:'→';position:absolute;right:-1.25rem;top:1.2rem;color:var(--gold)}.thread-lane a{display:flex;flex-direction:column;gap:.35rem;text-decoration:none;min-height:80px;justify-content:center}.thread-lane small{color:var(--muted);font-size:.6rem;letter-spacing:.06em}.thread-lane span{font:400 1.1rem var(--serif)}.map-note{font-size:.8rem;line-height:1.8;color:var(--muted);max-width:690px;margin:1.5rem 0 0 164px}.workflow-story a:hover{color:var(--ink)}.workflow-story a:focus-visible,.workflow-story summary:focus-visible{outline:2px solid var(--gold);outline-offset:5px}.chapters{padding-top:1rem}.chapter{display:grid;grid-template-columns:180px minmax(0,1fr);gap:3.2rem;padding:3.8rem 0;border-bottom:1px solid var(--line);scroll-margin-top:1rem}.chapter aside{padding-top:.35rem}.chapter-number{font:italic 2.2rem var(--serif);color:var(--gold)}.chapter aside p{font-size:.65rem;line-height:1.8;letter-spacing:.06em;color:var(--muted)}.chapter-body{max-width:690px}.chapter h2{font:400 clamp(1.8rem,3vw,2.4rem)/1.13 var(--serif);letter-spacing:-.035em;margin:0 0 1.4rem}.chapter-body>p{font-size:1.02rem;line-height:1.9;margin:0 0 1.1rem;color:#554e47}.chapter-links{display:flex;flex-wrap:wrap;gap:0 1.8rem}.pdf-shelf{margin:1.8rem 0 .3rem 212px;padding:1.8rem 1.9rem;border:1px solid var(--line);background:rgba(253,251,247,.6);scroll-margin-top:2rem}.shelf-heading{display:flex;justify-content:space-between;gap:1rem;align-items:end}.shelf-heading h2{font:400 2rem var(--serif);letter-spacing:-.03em;margin:.3rem 0}.shelf-heading>p{font-size:.65rem;color:var(--muted);line-height:1.7}.shelf-directions{font-size:.75rem;line-height:1.7;color:var(--muted);max-width:35rem}.pdf-examples{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;margin-top:1.3rem}.pdf-example h3{font:400 1.35rem/1.25 var(--serif);letter-spacing:-.02em;margin:.8rem 0}.pdf-example h3 a{text-decoration:none}.pdf-example>p:not(.eyebrow){font-size:.8rem;line-height:1.75;color:var(--muted)}.pdf-example nav{display:flex;flex-wrap:wrap;gap:.3rem 1.2rem}.pdf-example nav a{font-size:.72rem;min-height:44px;display:inline-flex;align-items:center;color:var(--gold-dark)}.pdf-index{border-top:1px solid var(--line);margin-top:1.3rem;padding-top:.5rem}.pdf-index summary,.rhythm-details summary{cursor:pointer;padding:.9rem 0;color:var(--gold-dark);font-size:.78rem}.pdf-index summary span{font-size:.65rem;color:var(--muted);margin-left:.7rem}.pdf-index ul{list-style:none;padding:0;margin:0;max-height:26rem;overflow:auto}.pdf-index li{display:flex;justify-content:space-between;gap:1rem;border-top:1px solid var(--line);padding:.6rem 0;font-size:.8rem;align-items:center}.pdf-index li div{display:grid;gap:.25rem}.pdf-index small{color:var(--muted);font-size:.6rem}.pdf-index li>a{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:end}.research-steps{display:flex;align-items:center;justify-content:space-between;gap:1rem;border-block:1px solid var(--line);padding:1.2rem 0;margin:1.6rem 0;font:400 1.05rem var(--serif)}.research-steps i{color:var(--gold);font-style:normal}.rhythm-details{margin-top:1.8rem;border-top:1px solid var(--line)}.rhythm-list>div{display:grid;grid-template-columns:170px 1fr;gap:1rem;border-top:1px solid var(--line);padding:1rem 0}.rhythm-list dt{font:400 1rem/1.4 var(--serif)}.rhythm-list dt small{display:block;font:400 .66rem/1.5 var(--sans);color:var(--gold-dark);margin-top:.3rem}.rhythm-list dd{margin:0;font-size:.78rem;line-height:1.8;color:var(--muted)}.operating-notes{font-size:.75rem;line-height:1.85;color:var(--muted);border-top:1px solid var(--line);padding-top:.7rem}.story-ending{padding:4.8rem 0 2.7rem;text-align:center}.story-ending h2{font:400 clamp(2rem,4.4vw,3.5rem)/1.1 var(--serif);letter-spacing:-.04em;margin:1.1rem 0}.story-ending nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 2rem}.story-date{font-size:.58rem;letter-spacing:.03em;color:var(--muted);margin-top:2.5rem}
+  @media(max-width:800px){.workflow-story{padding-top:2.7rem}.workflow-opening{grid-template-columns:1fr;gap:1.6rem;padding-bottom:1.8rem}.workflow-opening h1{font-size:clamp(2.7rem,8.6vw,4.4rem)}.opening-note{max-width:38rem}.workflow-illustration{margin-bottom:2.2rem}.workflow-illustration img{aspect-ratio:1.7}.workflow-illustration figcaption{text-align:left}.map-intro{display:block}.map-intro h2{font-size:1.55rem}.thread-lane{grid-template-columns:1fr;gap:0;margin-top:1.4rem}.lane-name{margin:.3rem 0}.thread-lane ol{gap:1.25rem}.thread-lane span{font-size:.98rem}.thread-lane li:not(:last-child)::after{right:-1.05rem}.map-note{margin-left:0}.chapter{grid-template-columns:60px minmax(0,1fr);gap:1.25rem;padding:2.8rem 0}.chapter aside p{font-size:.55rem}.chapter-number{font-size:1.8rem}.chapter-body>p{font-size:.97rem}.pdf-shelf{margin-left:80px;padding:1.2rem}.pdf-examples{gap:1.4rem}.shelf-heading>p{display:none}.rhythm-list>div{grid-template-columns:1fr;gap:.5rem}.research-steps{font-size:.93rem;gap:.5rem}}
+  @media(max-width:480px){.thread-lane ol{grid-template-columns:1fr 1fr;gap:.5rem 1.6rem}.thread-lane li:nth-child(2)::after{content:'↓';right:.2rem;top:auto;bottom:-1.1rem}.thread-lane li:nth-child(3){grid-column:2;grid-row:2}.thread-lane li:nth-child(4){grid-column:1;grid-row:2}.thread-lane li:nth-child(3)::after{content:'←';right:calc(100% + .5rem);top:1.2rem}.thread-lane a{min-height:72px}.map-note{font-size:.75rem}.chapter{grid-template-columns:1fr;gap:.8rem}.chapter aside{display:flex;gap:1rem;align-items:center}.chapter aside p{font-size:.62rem;line-height:1.5;margin:0}.chapter aside p{word-spacing:.15em}.chapter h2{font-size:1.9rem}.pdf-shelf{margin-left:0;margin-top:1rem}.pdf-examples{grid-template-columns:1fr;gap:1rem}.pdf-example+.pdf-example{border-top:1px solid var(--line);padding-top:.8rem}.pdf-index summary span{display:block;margin:.4rem 0 0}.research-steps{font-size:.85rem}.workflow-opening h1{font-size:2.85rem}.story-ending{padding-top:3.5rem}}
+</style>

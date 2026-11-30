@@ -252,6 +252,11 @@ Specials target at least four verified issues per ISO week; their story/PDF
 jobs are additional to the approved M/W/F editorial queue. Monthly taste and
 weekly game/research jobs reuse the existing private resumable ledger.
 
+The reader-facing [Workflow story](https://iamrobin.ai/workflow/) connects those
+rhythms to their actual pages and gathers the reviewed story PDFs in one shelf.
+Its small footer link appears on all four homepage editions. New design changes
+remain private until Robin approves the preview.
+
 See [operating and verification contract](scripts/autonomy/README.md).
 The [September 25 release evidence](docs/AUTONOMY_RELEASE_20260925.md) links the
 first autonomous Special, its distinct INVEST story, the reviewed seven-page

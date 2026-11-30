@@ -1,5 +1,27 @@
 # iamrobin.ai — current website checkpoint
 
+## Workflow story — private preview, 30 November 2026
+
+Robin requested a story-mode Workflow webpage, one or two illustrations, links
+to the automated areas, direct PDF discovery and a tiny homepage footer link.
+The local branch `codex/workflow-story-20261130` starts at current protected
+main `c316415efd47937170fc89967ee5ca7916debff0`. The preview is held for owner
+review; do not push, merge or publish this design before approval.
+
+One original illustration and a static linked map introduce six chapters.
+The PDF shelf derives from existing English Special/story records; no PDF,
+article, experiment or scheduler is changed. Workflow appears beside GitHub
+and LinkedIn on all four home editions. The new route is registered in the
+existing sitemap, SEO count/indexing and machine-readable guide.
+
+Native Claude connectivity is verified: the owner completed sign-in, preflight
+passed, and an actual text-only response returned `claude-opus-5-5`. The original
+limited outline review is private. This does not certify a completed research
+job or replace scientific protocol/results/page review.
+
+Next: Robin reviews the private page and footer; then the existing protected
+release procedure applies. Preserve current main additions and unrelated files.
+
 ## Automation map and Research handoff — 30 November 2026
 
 Owner requested a full website automation map and a backend Claude Opus 5.5
@@ -12,9 +34,9 @@ New source-bound research jobs use the existing worker and a subscription-only,
 text-only Claude review adapter. Protocol agreement, frozen evidence, the
 programme's USD 40 stop line, genuine model-bound reviews, connected learning
 paths and protected public release proof are completion gates. No solo fallback
-can impersonate Claude. Backend provider generation and an end-to-end live
-Research run remain UNKNOWN until native subscription preflight and real
-generation pass. Account/session diagnostics remain private. Offline tests cover
+can impersonate Claude. Native provider connectivity has since passed the
+text-only Opus 5.5 check; an end-to-end new Research job remains UNKNOWN until
+its real scientific and publication gates pass. Account/session diagnostics remain private. Offline tests cover
 failure/retry/receipt boundaries; they do not certify model participation.
 
 The approved 2026-11-30.1 layout is already live through merged PR #366,
