@@ -44,6 +44,7 @@ const { currentPath } = Astro.props;
 
 <style>
   .nav-list { gap: clamp(.7rem, 2vw, 1.5rem); }
+  .nav-list > li > a { min-height: 44px; display: inline-flex; align-items: center; }
   .nav-list .door-letter { min-width: 1.5rem; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
   .header-inner { grid-template-columns: auto minmax(0, 1fr) auto; }
   .header-inner > nav { justify-self: center; }
