@@ -26,3 +26,24 @@ entry. Legacy room/category links and interactive controls pass browser checks.
 The full local release suite and production dependency audit passed; the final
 article return-navigation adjustment is checked by build and SEO readback. Follow exact-head verify, protected PR/main,
 Workers Builds and committed live-byte checks. Preserve unrelated ingress work.
+
+
+## Proposed SEO metadata revision — 2026-11-30
+
+Branch `codex/seo-daily-descriptions` derives daily briefing/action descriptions
+from each edition's date and first two headlines at build time, shares them
+across meta/social/Article JSON-LD, disambiguates Chinese metadata titles and
+uses the flow date for action-flow metadata titles. Legacy diary language is
+inferred from visible text; published source files remain untouched.
+
+Local sitemap audit: 1,764 URLs; excess duplicate descriptions 388 → 0,
+duplicate titles 10 → 0, diary `lang="und"` 8 → 0. All 824 briefing/action
+editions meet language-specific description limits and meta/OG/schema parity.
+The same duplicate reductions hold on the 1,756 URLs in Claude's live baseline.
+Required install/build/SEO/privacy/robots checks pass; build includes metadata
+regressions. Evidence: ignored `output/seo/` in this task clone; reproducible
+with `python3 scripts/audit-seo-metadata.py --output output/seo/audit.json --check`.
+
+Review handoff only: Robin's delegated task explicitly prohibits merge and
+deploy. Claude owns independent review and the later authorized release path.
+No production, Cloudflare, DNS, search-console or external distribution changes.
