@@ -34,7 +34,7 @@ const schemas = createArticleSchemas({
 const displayDate = entry.data.date.toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', day: 'numeric', year: 'numeric' });
 ---
 
-<OuroborosPublication
+<OuroborosPublication relatedTopics={[entry.data.title, ...entry.data.tags, ...entry.data.keywords]}
   kind="blog" {title} description={entry.data.excerpt} {path}
   image={entry.data.ogImage} imageAlt={`Binary ${entry.data.lane} essay for ${displayDate}`}
   hero={entry.data.hero} heroAlt={`Editorial image for ${title}`}

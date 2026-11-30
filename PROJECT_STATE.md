@@ -69,3 +69,28 @@ with `python3 scripts/audit-seo-metadata.py --output output/seo/audit.json --che
 Review handoff only: Robin's delegated task explicitly prohibits merge and
 deploy. Claude owns independent review and the later authorized release path.
 No production, Cloudflare, DNS, search-console or external distribution changes.
+
+## Proposed flagship SEO revision — 2026-11-30
+
+Branch `codex/seo-flagship-links` adds question-led flagship links on Intelligence
+and conditional Related work navigation outside Ouroboros article bodies. Only
+explicit infrastructure/data-center or multi-agent/swarm topics match; broad AI
+labels do not. Both flagships now link to About; the existing shared footer
+already supplies LinkedIn/GitHub contact routes. Homepage skipped because no
+existing slot fits without changing approved copy/layout; built HTML is identical.
+
+Local dist audit (1,764 sitemap pages): AIDC 101 inbound pages 3 → 541;
+Swarm Lab 25 → 51. Sitemap dates reuse the rendered collection updated/date
+metadata (action flows use their source updated/date); three reviewed static
+hub dates are fixed at 2026-11-30. Lastmod present on 1,697 URLs, 103 distinct
+dates; remaining URLs omit it. No build-time stamping. llms.txt flagship questions
+are generated from robot-welcome.json. Reproduce counts with
+`python3 scripts/audit-flagship-links.py output/seo-flagship/audit.json` after build.
+
+Full `release:check` passed locally. New topic/date regression tests pass;
+desktop 1440px and phone 390px render checks show no horizontal overflow.
+Visible additions are the quiet hub links, contextual post-article links and
+About links. No article sources changed. Local evidence is in ignored
+`output/seo-flagship/` in this clone. Merge/deploy expressly held by delegation;
+Claude owns independent exact-head review and release. No accounts, Cloudflare,
+DNS, IndexNow, or external distribution actions.

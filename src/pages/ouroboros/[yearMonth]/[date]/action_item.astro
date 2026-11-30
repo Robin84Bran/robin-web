@@ -33,7 +33,7 @@ const schemas = createArticleSchemas({
 const displayDate = entry.data.date.toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', day: 'numeric', year: 'numeric' });
 ---
 
-<OuroborosPublication
+<OuroborosPublication relatedTopics={[entry.data.title, ...entry.data.tags, ...entry.data.keywords]}
   kind="action" title={entry.data.title} description={entry.data.excerpt} {path}
   image={entry.data.ogImage} imageAlt={`Ouroboros action-item relationship map for ${entry.data.title}`}
   hero={entry.data.hero} heroAlt={`Relationship map for ${entry.data.title}`}
