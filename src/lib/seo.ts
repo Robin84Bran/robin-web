@@ -31,7 +31,19 @@ export function createPersonSchema(language: IdentityLocale = 'en'): SchemaNode 
     url: absoluteUrl('/about/'),
     subjectOf: [{ '@id': absoluteUrl('/about/#profile') }, { '@id': absoluteUrl('/identity/#profile') }],
     image: absoluteUrl(DEFAULT_IMAGE),
-    sameAs: [socialLinks.official, socialLinks.officialIsun, socialLinks.linkedin, socialLinks.github],
+    mainEntityOfPage: absoluteUrl('/about/'),
+    alumniOf: {
+      '@type': 'CollegeOrUniversity',
+      name: 'University of Science and Technology of China',
+      alternateName: ['USTC', '中国科学技术大学'],
+      sameAs: 'https://en.wikipedia.org/wiki/University_of_Science_and_Technology_of_China',
+    },
+    sameAs: [
+      socialLinks.official,
+      socialLinks.officialIsun,
+      socialLinks.linkedin,
+      socialLinks.github,
+    ],
   };
 }
 

@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { editionDescription } from '../lib/editionMetadata';
 import { createArticleSchemas } from '../lib/seo';
 import { actionOutcome } from '../lib/actionOutcome';
 import {
@@ -44,9 +45,11 @@ const statusLabel = (status: string) => status === 'COMPLETE'
     : status === 'SUPERSEDED'
       ? localized.superseded
       : localized.watching;
+const description = editionDescription({ date: flow.date, language: edition.inLanguage, kind: 'actions', headlines: edition.actions.map((action) => action.title), fallback: edition.description });
+const metadataTitle = `${localized.kicker.split(' / ')[1]} — ${displayDate}`;
 const schemas = createArticleSchemas({
-  title: edition.title,
-  description: edition.description,
+  title: metadataTitle,
+  description,
   path,
   image: flow.ogImage,
   datePublished: flow.date,
@@ -57,8 +60,8 @@ const schemas = createArticleSchemas({
 ---
 
 <BaseLayout
-  title={`${edition.title} | Robin Xie`}
-  description={edition.description}
+  title={`${metadataTitle} | Robin Xie`}
+  description={description}
   {path}
   image={flow.ogImage}
   imageAlt={`Ouroboros Daily Action Flow for ${displayDate}`}
