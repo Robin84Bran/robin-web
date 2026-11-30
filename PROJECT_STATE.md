@@ -2,6 +2,11 @@
 
 ## Workflow story — private preview, 30 November 2026
 
+Latest refinement: Robin requested an actual flowchart in place of the two text
+rows. The local preview now uses a linked, responsive SVG with process boxes,
+arrows, the research return loop and an Open Council meeting point. No new
+script dependency or change to content/workflows. Publication remains held.
+
 Robin requested a story-mode Workflow webpage, one or two illustrations, links
 to the automated areas, direct PDF discovery and a tiny homepage footer link.
 The local branch `codex/workflow-story-20261130` starts at current protected

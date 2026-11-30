@@ -174,3 +174,10 @@ Actual runtime authentication, generation and final receipts remain separate.
   scientific research loop remains a separate evidence milestone.
 - Preview and test receipts remain in the private review workspace. Publication
   still requires owner approval, protected verify/main, Workers Builds and live checks.
+
+### Flowchart refinement — 30 November 2026, private
+
+At Robin's request, replace the two text rows with an actual linked SVG flowchart:
+process boxes, connecting arrows, a research feedback loop and dotted idea
+connections into Open Council. Desktop and phone layouts preserve the same
+relationships. The story, links, PDFs, footer and workflows remain unchanged.
