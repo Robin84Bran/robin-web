@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">The robot works the shift. Who owns the lesson?</title>
+  <desc id="desc">Two timecards for robot work and human teaching feed a notebook, followed by a rights and transfer gate.</desc>
+  <rect width="1600" height="900" fill="#0B1228"/>
+  <circle cx="1440" cy="40" r="310" fill="#14213D"/>
+  <circle cx="1540" cy="850" r="360" fill="#101B34"/>
+  <text x="104" y="100" fill="#61D4D7" font-family="Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="4">BINARY / BUILD</text>
+  <text x="104" y="185" fill="#F4F1E9" font-family="Georgia, serif" font-size="68" font-weight="700">The robot works the shift.</text>
+  <text x="104" y="265" fill="#F4F1E9" font-family="Georgia, serif" font-size="68" font-weight="700">Who owns the lesson?</text>
+  <text x="106" y="326" fill="#B7C2D9" font-family="Arial, sans-serif" font-size="25">Two timecards. One notebook. Three different assets.</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="104" y="408" width="360" height="178" rx="22" fill="#182641" stroke="#61D4D7" stroke-width="5"/>
+    <text x="140" y="463" fill="#61D4D7" font-size="20" font-weight="700" letter-spacing="2">ROBOT TIMECARD</text>
+    <text x="140" y="510" fill="#F4F1E9" font-size="29" font-weight="700">Accepted work</text>
+    <text x="140" y="550" fill="#B7C2D9" font-size="21">every scheduled attempt</text>
+    <rect x="104" y="622" width="360" height="178" rx="22" fill="#182641" stroke="#61D4D7" stroke-width="5"/>
+    <text x="140" y="677" fill="#61D4D7" font-size="20" font-weight="700" letter-spacing="2">HUMAN TIMECARD</text>
+    <text x="140" y="724" fill="#F4F1E9" font-size="29" font-weight="700">Teaching work</text>
+    <text x="140" y="764" fill="#B7C2D9" font-size="21">demonstrate · supervise · recover</text>
+    <path d="M464 497 H560" stroke="#61D4D7" stroke-width="7"/>
+    <path d="M540 479 L565 497 L540 515" fill="none" stroke="#61D4D7" stroke-width="7"/>
+    <path d="M464 711 H520 Q560 711 560 671 V590" fill="none" stroke="#61D4D7" stroke-width="7"/>
+    <path d="M542 612 L560 586 L578 612" fill="none" stroke="#61D4D7" stroke-width="7"/>
+    <rect x="584" y="408" width="390" height="392" rx="26" fill="#F4F1E9"/>
+    <text x="626" y="470" fill="#516078" font-size="20" font-weight="700" letter-spacing="2">THE NOTEBOOK</text>
+    <text x="626" y="528" fill="#0B1228" font-size="31" font-weight="700">Task versions</text>
+    <text x="626" y="577" fill="#0B1228" font-size="31" font-weight="700">Failure examples</text>
+    <text x="626" y="626" fill="#0B1228" font-size="31" font-weight="700">Recovery procedures</text>
+    <text x="626" y="675" fill="#0B1228" font-size="31" font-weight="700">Transfer result</text>
+    <rect x="626" y="720" width="300" height="47" rx="23" fill="#D8B86B"/>
+    <text x="776" y="751" text-anchor="middle" fill="#0B1228" font-size="18" font-weight="700">OWNER + REUSE RIGHTS</text>
+    <path d="M974 603 H1057" stroke="#D8B86B" stroke-width="7"/>
+    <path d="M1037 585 L1062 603 L1037 621" fill="none" stroke="#D8B86B" stroke-width="7"/>
+    <rect x="1080" y="447" width="416" height="312" rx="28" fill="#182641" stroke="#D8B86B" stroke-width="6"/>
+    <text x="1122" y="505" fill="#D8B86B" font-size="20" font-weight="700" letter-spacing="2">TRANSFER GATE</text>
+    <text x="1122" y="571" fill="#F4F1E9" font-size="34" font-weight="700">Another shift?</text>
+    <text x="1122" y="622" fill="#F4F1E9" font-size="34" font-weight="700">Another task?</text>
+    <text x="1122" y="673" fill="#F4F1E9" font-size="34" font-weight="700">Another site?</text>
+    <text x="1122" y="722" fill="#B7C2D9" font-size="21">Motion is visible. Transfer tests reuse.</text>
+  </g>
+  <text x="1252" y="836" fill="#F4F1E9" font-family="Arial, sans-serif" font-size="24" font-weight="700">IAmRobin.ai</text>
+</svg>
