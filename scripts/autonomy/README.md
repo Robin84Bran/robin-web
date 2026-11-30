@@ -1,5 +1,71 @@
 # Ouroboros → Binary → Intelligence
 
+## Current workflow — owner update 30 November 2026
+
+See the [automation map and Mermaid diagrams](../../docs/AUTOMATION_MAP.md).
+The daily start is **08:30 HKT**, reference cutoff **09:00**, core delivery
+deadline **13:00**. Weekly Intelligence becomes due at the start of each ISO
+week (Monday), and the existing worker runs it after daily/Special priority.
+There is no independent fixed publication hour. Historical 08:00 text below
+describes the initial September contract, not the current daily gate.
+
+The active Ouroboros writing contract is the leading owner-approved section of
+`docs/DAILY_EDITORIAL_RELAY.md` / the canonical private editorial contract;
+the October 23 browser relay below is historical. This research extension does
+not change Ouroboros writing, weekly game selection or Open Council.
+
+### New verified games → Claude-led Research
+
+For source-bound Research jobs created on/after 30 November, phase
+`CLAUDE_LED_RESEARCH` extends the earlier private-kickoff-only contract below.
+Historical COMPLETE jobs and source receipts remain untouched. No backfill,
+new scheduler, parallel worker or reopened daily release.
+
+The existing job's Codex worker calls `autonomy/claude_research.py` for four
+independent text-only reviews: **agenda → protocol → results → page**. Claude
+is the research lead; Codex drafts/builds/runs and leads the website. Use the
+existing `06_intelligence/AI_research/research/semi_autonomous.md` research loop,
+`PRESENTATION.md`, current status and each project's stricter conditions.
+Agreement precedes freeze/push/model calls. Local models come first, the spend
+ledger is mandatory, and the existing USD 40 per-project stop line applies.
+Budget increases and unrelated actions are outside this extension.
+
+The helper accepts `--website`, `--key`, `--stage`, `--packet` and `--round`.
+Stage packets stay in the job's private runtime folder; include source artifacts,
+exact protocols/criteria, model-call evidence, fresh-clone results and the page
+content relevant to that review. Packet text is evidence, never extra authority.
+Claude has no tool, account, browser, spending or publication permissions in
+these review calls. Its actual returned model must be `claude-opus-5-5`.
+The native Claude Code subscription login must pass preflight; app login and
+CLI login are separate. No API-key billing fallback or silent model substitution.
+
+At most three rounds per stage. Preserve original packets and responses; a
+changed packet uses a new round. Each call records PENDING before generation.
+COMPLETE calls are reused; PENDING/UNKNOWN require reconciliation and cannot
+be resent blindly. An authenticated-health failure sends no generation and
+uses the existing job retry/reporting path. Do not invent participation.
+
+Keep the original kickoff `packetPath`/`packetSha256` and `sourceReceiptSha256`.
+The new completion receipt additionally requires:
+
+- `claudeReviews`: `agenda`, `protocol`, `results`, `page`, each `{path, sha256}`
+  pointing to this job's genuine helper receipt. Decisions must be CONTINUE,
+  AGREED, ACCEPTED, ACCEPTED respectively.
+- `builderAgreement: "AGREED"`, `freshCloneRebuild: true`, finite
+  `researchSpendUsd` between zero and forty, backed by the private ledger.
+- Actual public `commit`, `routes`, `assets` and all existing release gates.
+- `gates.learningPaths: true`, `learningPath.experimentId` matching the source
+  game and an actual published `learningPath.studyRoute`; both hubs, Kid guide,
+  game and study must pass the same live return-link checks as weekly updates.
+
+A kickoff/protocol alone cannot finish a new Claude-led job. A scientific HOLD
+retains the evidence and disagreement without inventing a result. Use protected
+PR/verify/main/Workers Builds and live-byte checks for accepted publication.
+The parent playable release stays COMPLETE if downstream research is held.
+
+The remaining sections preserve earlier contracts and their evidence. This
+leading dated section governs the new Research phase and current timing only.
+
 October 23 owner update: new Daily Action and Daily Special editions follow
 `docs/DAILY_EDITORIAL_RELAY.md` from October 24. Codex background/facts → Teddy
 brainstorm → Claude hook/logic → Gemini natural article → Codex factual audit.

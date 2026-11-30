@@ -6,7 +6,7 @@ from datetime import datetime
 from pathlib import Path
 from unittest.mock import patch
 
-from workflow import Workflow, HKT, atomic, read
+from workflow import Workflow, HKT, atomic, read, validate_learning_path
 
 
 class WorkflowTest(unittest.TestCase):
@@ -64,6 +64,40 @@ class WorkflowTest(unittest.TestCase):
         with patch("workflow.alive", return_value=False):
             self.flow.tick(self.now)
         self.assertTrue(all(j["status"] == "BLOCKED" for j in read(self.flow.path, {})["jobs"].values()))
+
+
+
+class LearningPathTest(unittest.TestCase):
+    def setUp(self):
+        self.job = {"kind": "intelligence", "status": "RUNNING", "date": "2026-11-16"}
+        self.game = "/intelligence/new-question/"
+        self.kid = "/research/kid-edition/#new-question"
+        self.receipt = {"gates": {"learningPaths": True}, "learningPath": {"experimentId": "new-question", "studyRoute": None}}
+        links = f'<a href="{self.game}">Play</a><a href="{self.kid}">Kid edition</a>'
+        self.pages = {"/intelligence/": links, "/research/": links, self.game: f'<nav data-learning-path="new-question">{links}</nav>',
+                      "/research/kid-edition/": f'<article id="new-question">{links}</article>'}
+    def test_pending_study_can_complete_with_real_game_and_kid_links(self):
+        validate_learning_path(self.job, self.receipt, self.pages)
+    def test_missing_guide_cannot_complete(self):
+        del self.pages["/research/kid-edition/"]
+        with self.assertRaisesRegex(ValueError, "both hubs"):
+            validate_learning_path(self.job, self.receipt, self.pages)
+    def test_ready_study_needs_both_directions(self):
+        study = "/research/new-question/"
+        self.receipt["learningPath"]["studyRoute"] = study
+        for route in self.pages:
+            self.pages[route] = self.pages[route].replace("</nav>", f'<a href="{study}">Study</a></nav>') if route == self.game else self.pages[route] + f'<a href="{study}">Study</a>'
+        self.pages[study] = "Measured study"
+        with self.assertRaisesRegex(ValueError, "return link"):
+            validate_learning_path(self.job, self.receipt, self.pages)
+        self.pages[study] += f'<a href="{self.game}">Play</a>'
+        validate_learning_path(self.job, self.receipt, self.pages)
+    def test_ready_study_cannot_be_reported_as_pending(self):
+        self.pages[self.game] = self.pages[self.game].replace("</nav>", '<a href="/research/new-question/">Study</a></nav>')
+        with self.assertRaisesRegex(ValueError, "readiness differs"):
+            validate_learning_path(self.job, self.receipt, self.pages)
+    def test_completed_receipts_are_not_reopened(self):
+        validate_learning_path({**self.job, "status": "COMPLETE"}, {}, {})
 
 
 if __name__ == "__main__":

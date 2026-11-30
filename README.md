@@ -226,12 +226,31 @@ The existing Person `@id` is preserved. Regenerate `llms.txt` with
 
 ## Autonomous publishing
 
-The September 25 operating contract promotes primary-source research to the
-08:00 HKT daily run. Ouroboros retains eight signals, the Action Flow and Signal
-5 deep dive. Specials are selected autonomously, targeting at least four
-verified issues per ISO week; completed Specials feed BUILD/INVEST/JOY stories
-and 6–12-page carousel downloads. Monthly taste reviews and weekly Intelligence
-simulations share the existing private bot's resumable job ledger.
+The daily Ouroboros run starts at **08:30 HKT**, with a 09:00 reference cutoff
+and a 13:00 core delivery deadline. Weekly Intelligence becomes due on Monday,
+then runs behind daily/Special priority; it has no separate fixed publication
+hour. The existing source-bound handoff now connects each newly verified game
+to Claude-led Research, while preserving historical completed jobs.
+
+```mermaid
+flowchart LR
+    Daily[Daily signals] --> Ouroboros[Briefing · Action · Signal 5]
+    Ouroboros --> Special[Special]
+    Special --> Story[BUILD / INVEST / JOY + PDF]
+    Weekly[Weekly Intelligence] --> Game[Playable experiment + Kid edition]
+    Game --> Verified{Live verified}
+    Verified --> Claude[Claude: question and reviews]
+    Claude --> Codex[Codex: frozen study and website]
+    Codex --> Research[Research + connected learning paths]
+    Research -. next question .-> Weekly
+    Council[Thursday Open Council] --> Library[Intelligence discussion library]
+```
+
+The [complete automation map](docs/AUTOMATION_MAP.md) lists daily, M/W/F,
+weekly, monthly and quarterly work, actual timing, paused workflows and gaps.
+Specials target at least four verified issues per ISO week; their story/PDF
+jobs are additional to the approved M/W/F editorial queue. Monthly taste and
+weekly game/research jobs reuse the existing private resumable ledger.
 
 See [operating and verification contract](scripts/autonomy/README.md).
 The [September 25 release evidence](docs/AUTONOMY_RELEASE_20260925.md) links the
