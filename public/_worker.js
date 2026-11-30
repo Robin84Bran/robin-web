@@ -134,6 +134,10 @@ export default {
       ? embeddedMapSecurityHeaders
       : securityHeaders;
     for (const [name, value] of Object.entries(responseSecurityHeaders)) headers.set(name, value);
+    // IndexNow ownership files must stay plain text, including under edge headers.
+    if (response.status === 200 && /^\/[a-f0-9]{32}\.txt$/.test(url.pathname)) {
+      headers.set('Content-Type', 'text/plain; charset=utf-8');
+    }
     const contentType = headers.get('Content-Type') ?? '';
     if (/^(?:text\/html|text\/markdown|text\/plain)/i.test(contentType)) {
       for (const [name, value] of Object.entries(robotWelcomeHeaders)) headers.set(name, value);

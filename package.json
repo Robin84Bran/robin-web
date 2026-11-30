@@ -19,6 +19,7 @@
     "privacy:check": "node scripts/verify-public-privacy.mjs",
     "observability:check": "node scripts/verify-observability.mjs",
     "actions:check": "node scripts/verify-action-backlog.mjs",
+    "preverify:seo": "node --test scripts/tests/indexnow.test.mjs",
     "verify:seo": "node scripts/verify-seo.mjs",
     "postbuild": "node --test scripts/tests/language-menu.test.mjs scripts/tests/open-council.test.mjs scripts/tests/edition-metadata.test.mjs",
     "test:ai-berkshire": "node --test scripts/tests/ai-berkshire.test.mjs",

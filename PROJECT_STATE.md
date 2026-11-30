@@ -69,3 +69,24 @@ with `python3 scripts/audit-seo-metadata.py --output output/seo/audit.json --che
 Review handoff only: Robin's delegated task explicitly prohibits merge and
 deploy. Claude owns independent review and the later authorized release path.
 No production, Cloudflare, DNS, search-console or external distribution changes.
+
+## Proposed IndexNow notification support — 2026-11-30
+
+Branch `codex/seo-indexnow` adds a public 32-hex ownership key, plain-text Worker
+serving, built-key SEO verification, and a dependency-free opt-in submission CLI.
+See [INDEXNOW.md](docs/INDEXNOW.md) for the post-release routine. Eight offline
+tests cover sitemap selection, explicit submission gates, key verification,
+10,000-URL batching, 200/202 acceptance, bounded retries and receipt preservation.
+The initial live `--all --dry-run` selected 1,764 canonical URLs; the undeployed
+key returned HTTP 404 as expected. `--since 2026-11-30 --dry-run` selected
+zero URLs with qualifying live lastmod values; this does not establish that no
+pages changed. No notification was sent. Missing lastmod
+values remain excluded from date selection. Operational receipts are ignored
+under `output/indexnow/` in the task clone.
+
+Full local `npx -y pnpm@11.19.0 run release:check` passed on 30 November,
+including the new offline tests and built-key Worker checks.
+
+Robin's delegated scope ends at a pushed PR and results report: do not merge,
+deploy or submit. Claude owns independent review and subsequent release closure.
+Preserve the parallel flagship-link, sitemap-lastmod and llms.txt work.

@@ -1,3 +1,4 @@
+import { key, keyLocation } from './indexnow-submit.mjs';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 
@@ -413,6 +414,21 @@ if (existsSync(dist)) {
 
   for (const required of ['_headers', '_worker.js', 'favicon.svg']) {
     check(existsSync(join(dist, required)), `dist/${required} is missing.`);
+  }
+
+  const keyFile = join(dist, `${key}.txt`);
+  check(/^[a-f0-9]{32}$/.test(key), 'IndexNow: expected a 32-hex public key.');
+  check(existsSync(keyFile), 'IndexNow: built key file is missing.');
+  if (existsSync(keyFile)) {
+    const keyBody = readFileSync(keyFile, 'utf8');
+    check(keyBody === key, 'IndexNow: built file must contain only the key.');
+    const { default: edge } = await import('../dist/_worker.js');
+    const response = await edge.fetch(new Request(keyLocation), {
+      ASSETS: { fetch: async () => new Response(keyBody, {headers: {'Content-Type': 'application/octet-stream'}}) },
+    });
+    check(response.status === 200, 'IndexNow: Worker must serve key with HTTP 200.');
+    check(/^text\/plain(?:;|$)/i.test(response.headers.get('Content-Type') ?? ''), 'IndexNow: Worker key must be text/plain.');
+    check(await response.text() === key, 'IndexNow: Worker altered key body.');
   }
 
   const worker = readFileSync(join(dist, '_worker.js'), 'utf8');
