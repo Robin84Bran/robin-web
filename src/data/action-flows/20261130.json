@@ -1,0 +1,540 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "updated": "2026-11-30",
+  "signalCount": 8,
+  "briefingPath": "/ouroboros/202611/20261130/",
+  "actionItemPath": "/ouroboros/202611/20261130/action_item/",
+  "hero": "/daily-briefing/20261130/hero.webp",
+  "ogImage": "/daily-briefing/20261130/og.webp",
+  "actionHero": "/action-item/20261130/hero.webp",
+  "actions": [
+    {
+      "signal": 1,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "2026-11-30",
+      "visualLabel": "The schedule identifies affected OpenAI surfaces and recommended replacements; it does not prove any RobinOS workflow failed or that migration succeeds without a replay.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://developers.openai.com/api/docs/deprecations"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://developers.openai.com/cookbook/examples/evaluation/moving-from-openai-evals-to-promptfoo"
+        }
+      ]
+    },
+    {
+      "signal": 2,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-11-24",
+      "visualLabel": "The buyer confirms two planned deliveries and an initial learning period; vendor identity, accepted tasks, human correction time and deployment economics remain undisclosed.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.bleckmann.com/uploads/press-downloads/Press-release-EN-Bleckmann-introduces-humanoids-into-operations-26.pdf"
+        }
+      ]
+    },
+    {
+      "signal": 3,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-11-27",
+      "visualLabel": "The tables describe two US exchange-traded product channels and do not establish total crypto capital flows, stablecoin use or onchain application demand.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://farside.co.uk/bitcoin-etf-flow-all-data/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://farside.co.uk/ethereum-etf-flow-all-data/"
+        }
+      ]
+    },
+    {
+      "signal": 4,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "2026-11-23",
+      "visualLabel": "The operator describes eligibility, backing and market structure; weekend executable depth, price quality and large-order liquidation capacity were not disclosed.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.okx.com/en-ae/learn/okxice-tsv-launch-going-live"
+        }
+      ]
+    },
+    {
+      "signal": 5,
+      "deepDiveAvailable": true,
+      "priority": "NOW",
+      "status": "COMPLETE",
+      "visualValue": "2026-11-30",
+      "visualLabel": "The review establishes only what the checked public pages expose; it does not prove that SunTV has no internal transcript, rights record or editorial memory.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://isuntv.com/en/interviews"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://isuntv.com/en/programmes"
+        },
+        {
+          "label": "Source 3",
+          "url": "https://iamrobin.ai/ouroboros/202609/20260923/action_item/"
+        }
+      ]
+    },
+    {
+      "signal": 6,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "2026-11-23",
+      "visualLabel": "The filing supports the lease terms and financing plan; power delivery, approvals, project debt, construction and rent commencement remain execution risks.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001493152-26-054002/0001493152-26-054002.pdf"
+        }
+      ]
+    },
+    {
+      "signal": 7,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-11-24",
+      "visualLabel": "Funding and evaluation-kit shipments are confirmed by the company; valuation, terms, revenue, yields and named production design wins remain unavailable.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://avicena.tech/forward/avicena-raises-100-million-series-c-to-accelerate-commercialization-of-microled-optical-interconnects-for-ai-infrastructure/"
+        }
+      ]
+    },
+    {
+      "signal": 8,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-11-25",
+      "visualLabel": "The retrospective two-site study reports anonymized algorithms and screening accuracy; it does not establish prospective patient outcomes, net clinician hours saved or a public-equity winner.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://link.springer.com/article/10.1007/s00330-026-12997-4"
+        }
+      ]
+    }
+  ],
+  "editions": {
+    "en": {
+      "title": "Daily Action Flow, November 30, 2026",
+      "description": "Eight bounded actions separate reported events from verified outcomes and permissions.",
+      "centralJudgment": "Preserve the evidence boundary, then make each next step produce a dated, inspectable result.",
+      "fieldLine": "Eight signals. Signal 5 tests whether a newsroom can recover the reason behind a published choice.",
+      "reopen": "Reopen the cited public sources and preserve the stated limitation before acting.",
+      "done": "A dated artifact records the evidence, denominator, result and unresolved gap; otherwise keep this item WATCHING.",
+      "inLanguage": "en",
+      "languageSlug": "",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "Frontier agents",
+          "title": "Frontier agents: OpenAI’s shutdown date gives RobinOS a recovery test",
+          "why": "A company that owns its instructions and acceptance tests can switch tools. If the standard for good work lives only in a vendor dashboard, the founder has to reconstruct it. Recovery without Robin is the useful autonomy measure here.",
+          "steps": [
+            "Reopen the cited public sources and preserve the stated limitation before acting.",
+            "Rerun one previously accepted brief in a clean environment without the old dashboard. Score it against the original criteria and record recovery time and human interventions."
+          ],
+          "done": "A dated artifact records the evidence, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI: A warehouse customer buys two humanoids and budgets for learning first",
+          "why": "The Chinese site shows fleet scale, the US customer shows cumulative commercial work, and the European buyer identifies who pays to learn. Without comparable tasks, support hours and costs, none establishes which deployment has better economics.",
+          "steps": [
+            "Reopen the cited public sources and preserve the stated limitation before acting.",
+            "Watch Bleckmann’s first full-shift disclosure for accepted tasks per labor-hour after charging human correction time."
+          ],
+          "done": "A dated artifact records the evidence, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto capital",
+          "title": "Crypto capital: Less money left over the holiday week, but it left faster",
+          "why": "Capital is leaving these two observable investment channels. The figures do not show that people are abandoning stablecoin settlement or onchain applications. The next durable growth layer is more likely to show up in services people still pay to use as market enthusiasm fades.",
+          "steps": [
+            "Reopen the cited public sources and preserve the stated limitation before acting.",
+            "Watch whether both BTC and ETH ETFs return to net creations over the next full five-session window."
+          ],
+          "done": "A dated artifact records the evidence, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 4,
+          "domain": "Programmable markets",
+          "title": "Programmable markets: A Saturday stock price exists. Could you lend against it?",
+          "why": "Your earlier concern was a loan that stays awake while its collateral price sleeps. Here is a third possibility: **the price is awake, but only for a small order.** A weekend pool might incorporate news before Monday, or merely reveal how shallow it is. Those interpretations lead to opposite risk decisions.",
+          "steps": [
+            "Reopen the cited public sources and preserve the stated limitation before acting.",
+            "Follow one COIN weekend: compare simultaneous executable sell quotes for $1,000 and $100,000 with Monday’s open. Record an unavailable large quote as a result."
+          ],
+          "done": "A dated artifact records the evidence, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai",
+          "title": "iamrobin.ai: Give SunTV’s learning-newsroom thesis a test it can fail",
+          "why": "If the system cannot explain why a quote was used once the founder steps away, it has retained the finished article but lost the editorial memory. The point where reconstruction fails is itself worth publishing.",
+          "steps": [
+            "Reopen the cited public sources and preserve the stated limitation before acting.",
+            "Create “Can a Newsroom Remember Why It Published a Story?”. Thesis: A one-person newsroom has institutional memory when a fresh session can reconstruct an editorial decision from original material. Intended canonical: [today’s iamrobin.ai Action Item](https://iamrobin.ai/ouroboros/202611/20261130/action_item/). Four-part spine: timestamp a rights-cleared SunTV interview → document why one quote was kept and another cut → give a fresh session only the archive and report what it recovered or missed → publish one archiving rule supported by the result. Sources: original footage, transcript, redacted editorial decision, replay log and the September 23 essay; leave missing evidence visible. First derivative: one LinkedIn card showing *source clip / editorial choice / reconstruction*, inviting editors’ counterexamples and preserving sourced replies in the article’s update log."
+          ],
+          "done": "A dated artifact records the evidence, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 6,
+          "domain": "AI infrastructure",
+          "title": "AI infrastructure: Applied Digital leased 150 MW. Who carries the risk until power arrives?",
+          "why": "Tenant credit reduces demand risk; it cannot energize a site. Rent commencement may be the sensitive date in a Token Factory investment model. Connecting power delivery, debt drawdown and customer acceptance in one capital plan is also a concrete career advantage for Robin.",
+          "steps": [
+            "Reopen the cited public sources and preserve the stated limitation before acting.",
+            "Stress-test the equity cash flows for a 12-month energization delay, putting additional interest and deferred rent on the same line."
+          ],
+          "done": "A dated artifact records the evidence, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 7,
+          "domain": "Late-stage private markets",
+          "title": "Late-stage private markets: Avicena raises over $100 million; a production order is the real threshold",
+          "why": "Using microLEDs to connect chips is a bet on the cost of moving data. Packaging, manufacturing yield and customer qualification consume capital. Acquisition by a connectivity-chip or optics supplier is a plausible exit if the design reaches production; there is no evidence of a transaction.",
+          "steps": [
+            "Reopen the cited public sources and preserve the stated limitation before acting.",
+            "WATCH. The upgrade threshold is a named customer confirming a production design win. Another evaluation-kit shipment does not clear it."
+          ],
+          "done": "A dated artifact records the evidence, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 8,
+          "domain": "Public-market life sciences",
+          "title": "Public-market life sciences: The value of breast-screening AI depends on who reads second",
+          "why": "The better procurement question is how much clinician time a department actually saves after disagreements go to arbitration. That gets closer to platform economics than comparing model accuracy alone.",
+          "steps": [
+            "Reopen the cited public sources and preserve the stated limitation before acting.",
+            "Look for one endpoint in the next prospective screening study: net clinician hours saved per 1,000 people screened, including arbitration."
+          ],
+          "done": "A dated artifact records the evidence, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "每日行动流，2026年11月30日",
+      "description": "八项有边界的行动，把已报道事件与已验证结果、权限分开。",
+      "centralJudgment": "先守住证据边界，再让每一步都产出带日期、可核验的结果。",
+      "fieldLine": "八个信号。信号5检验编辑部能否找回一项刊发决定背后的理由。",
+      "reopen": "行动前重新打开所引公开来源，并保留已说明的证据限制。",
+      "done": "带日期的产物记录证据、分母、结果与未解缺口；否则保持 WATCHING。",
+      "inLanguage": "zh-Hans",
+      "languageSlug": "zh-hans",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型与一人公司",
+          "title": "前沿模型与一人公司：OpenAI 的下线日，给 RobinOS 出了一道恢复题",
+          "why": "手握代码和验收样例的团队可以换工具；把判断标准只留在供应商后台的一人公司，则要由创始人亲自重建记忆。能否在不找 Robin 的情况下恢复交付，比换到哪款模型更有意义。",
+          "steps": [
+            "行动前重新打开所引公开来源，并保留已说明的证据限制。",
+            "用一个不依赖旧后台的干净环境，重跑一份已验收的旧简报；按原标准打分，记录恢复耗时和人工介入次数。"
+          ],
+          "done": "带日期的产物记录证据、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "实体 AI",
+          "title": "实体 AI：仓库客户买了两台人形机器人，第一笔回报预期竟是学费",
+          "why": "中国案例给出单场地规模，美国案例给出商业合同下的累计工作量，欧洲买家则说清了谁先承担学习成本。缺少相同任务下的人工支援和成本数据，还不能给三者排经济性名次。",
+          "steps": [
+            "行动前重新打开所引公开来源，并保留已说明的证据限制。",
+            "等 Bleckmann 披露首个完整班次，盯住一个数：扣除人工纠错时间后，每个工时完成多少合格任务。"
+          ],
+          "done": "带日期的产物记录证据、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "加密资金",
+          "title": "加密资金：假期周少流出了钱，每个交易日却流得更快",
+          "why": "资金正在离开这两条可观测的投资渠道；这组数据不能证明钱也在离开稳定币结算或链上应用。下一层值得寻找的增长，是市场跌温后仍有人愿意付费使用的服务。",
+          "steps": [
+            "行动前重新打开所引公开来源，并保留已说明的证据限制。",
+            "观察下一个完整五日窗口：BTC 和 ETH ETF 能否同时恢复周度净申购。"
+          ],
+          "done": "带日期的产物记录证据、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "金融想象力",
+          "title": "金融想象力：周六真的有人接盘，这个价格就能拿去放贷吗？",
+          "why": "你上次指出的是「贷款醒着，抵押品价格睡着」。这里多了第三种可能：**价格醒着，但只对小单有效。** 周末池价可能比周五收盘更早反映消息，也可能只反映池子太浅。两种解释对支付风控的意义恰好相反。",
+          "steps": [
+            "行动前重新打开所引公开来源，并保留已说明的证据限制。",
+            "跟一轮 COIN 周末交易：同一时刻比较 1,000 与 100,000 美元卖单的可执行报价，再对照周一开盘；若大单无报价，把它也记为结果。"
+          ],
+          "done": "带日期的产物记录证据、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai",
+          "title": "iamrobin.ai：把 SunTV 的“编辑部会学习”写成一次可以失败的实验",
+          "why": "如果创始人一离场，系统就无法解释为什么采用某段引文，那么留下来的是成稿，尚不是编辑记忆。失败的位置本身就值得发表。",
+          "steps": [
+            "行动前重新打开所引公开来源，并保留已说明的证据限制。",
+            "创建 “Can a Newsroom Remember Why It Published a Story?”／《编辑部还记得，自己为什么发了这篇报道吗？》。论点： 一人编辑部是否拥有记忆，要看新会话能否从原始材料重建一次编辑决定。拟定正文页： [iamrobin.ai 当日 Action Item](https://iamrobin.ai/ouroboros/202611/20261130/action_item/)。四段证据链： 选一段有使用权的 SunTV 原访谈并标时间码 → 写下采用一句引文、舍弃另一句的理由 → 让空白会话仅凭档案重建决定，列出命中与遗漏 → 发表一条由结果支持的归档规则。来源： 原片、逐字稿、脱敏编辑记录、此次重跑日志及 9 月 23 日原文；没有证据处保留空白。首发衍生： 一张 LinkedIn「原始片段／编辑决定／重建结果」卡，邀请编辑提交反例，把有出处的回应写入正文更新记录。"
+          ],
+          "done": "带日期的产物记录证据、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基建",
+          "title": "AI 基建：150 MW 租出去了，谁承担通电之前的风险？",
+          "why": "租户信用缓解的是需求风险，不能替项目接上电。对 Token Factory 投资模型，最敏感的可能是首次计租日期；对 Robin 的职业路径，能把供电、放款和客户验收放进同一份资本计划，是具体优势。",
+          "steps": [
+            "行动前重新打开所引公开来源，并保留已说明的证据限制。",
+            "给这笔租约做一次推迟通电 12 个月的权益现金流压力测试，把新增利息和推迟收租列在同一行。"
+          ],
+          "done": "带日期的产物记录证据、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "后期私募",
+          "title": "后期私募：Avicena 拿到逾 1 亿美元，真正要跨过的是从评估套件到量产订单",
+          "why": "用微型 LED 在芯片间传数据，押注的是搬运数据的成本。封装、良率和客户验证都耗资；若进入量产设计，被连接芯片或光器件厂商收购是可能出口，尚无交易证据。",
+          "steps": [
+            "行动前重新打开所引公开来源，并保留已说明的证据限制。",
+            "WATCH。 下一次上调判断的门槛是具名客户确认量产设计采用；再发一批评估套件不算。"
+          ],
+          "done": "带日期的产物记录证据、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "上市公司与生命科学",
+          "title": "上市公司与生命科学：乳腺筛查 AI 的价值，取决于谁来读第二遍",
+          "why": "对医疗 AI，更好的采购问题是：算上意见不一致后需要的复核，科室究竟省下多少医生时间？这比单独比较模型准确率，更接近平台的经济价值。",
+          "steps": [
+            "行动前重新打开所引公开来源，并保留已说明的证据限制。",
+            "把下一项前瞻性筛查研究的验收指标定为：计入分歧复核后，每筛查 1,000 人实际节省的医生工时。"
+          ],
+          "done": "带日期的产物记录证据、分母、结果与未解缺口；否则保持 WATCHING。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "每日行動流，2026年11月30日",
+      "description": "八項有邊界的行動，把已報導事件與已驗證結果、權限分開。",
+      "centralJudgment": "先守住證據邊界，再讓每一步都產出帶日期、可核驗的結果。",
+      "fieldLine": "八個訊號。訊號5檢驗編輯部能否找回一項刊發決定背後的理由。",
+      "reopen": "行動前重新開啟所引公開來源，並保留已說明的證據限制。",
+      "done": "帶日期的產物記錄證據、分母、結果與未解缺口；否則保持 WATCHING。",
+      "inLanguage": "zh-Hant",
+      "languageSlug": "zh-hant",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型與一人公司",
+          "title": "前沿模型與一人公司：OpenAI 的下線日，給 RobinOS 出了一道恢復題",
+          "why": "手握程式碼和驗收樣例的團隊可以換工具；把判斷標準只留在供應商後臺的一人公司，則要由創始人親自重建記憶。能否在不找 Robin 的情況下恢復交付，比換到哪款模型更有意義。",
+          "steps": [
+            "行動前重新開啟所引公開來源，並保留已說明的證據限制。",
+            "用一個不依賴舊後臺的乾淨環境，重跑一份已驗收的舊簡報；按原標準打分，記錄恢復耗時和人工介入次數。"
+          ],
+          "done": "帶日期的產物記錄證據、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "實體 AI",
+          "title": "實體 AI：倉庫客戶買了兩臺人形機器人，第一筆回報預期竟是學費",
+          "why": "中國案例給出單場地規模，美國案例給出商業合同下的累計工作量，歐洲買家則說清了誰先承擔學習成本。缺少相同任務下的人工支援和成本資料，還不能給三者排經濟性名次。",
+          "steps": [
+            "行動前重新開啟所引公開來源，並保留已說明的證據限制。",
+            "等 Bleckmann 披露首個完整班次，盯住一個數：扣除人工糾錯時間後，每個工時完成多少合格任務。"
+          ],
+          "done": "帶日期的產物記錄證據、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "加密資金",
+          "title": "加密資金：假期周少流出了錢，每個交易日卻流得更快",
+          "why": "資金正在離開這兩條可觀測的投資渠道；這組資料不能證明錢也在離開穩定幣結算或鏈上應用。下一層值得尋找的增長，是市場跌溫後仍有人願意付費使用的服務。",
+          "steps": [
+            "行動前重新開啟所引公開來源，並保留已說明的證據限制。",
+            "觀察下一個完整五日視窗：BTC 和 ETH ETF 能否同時恢復周度淨申購。"
+          ],
+          "done": "帶日期的產物記錄證據、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "金融想象力",
+          "title": "金融想象力：週六真的有人接盤，這個價格就能拿去放貸嗎？",
+          "why": "你上次指出的是「貸款醒著，抵押品價格睡著」。這裡多了第三種可能：**價格醒著，但只對小單有效。** 週末池價可能比周五收盤更早反映訊息，也可能只反映池子太淺。兩種解釋對支付風控的意義恰好相反。",
+          "steps": [
+            "行動前重新開啟所引公開來源，並保留已說明的證據限制。",
+            "跟一輪 COIN 週末交易：同一時刻比較 1,000 與 100,000 美元賣單的可執行報價，再對照週一開盤；若大單無報價，把它也記為結果。"
+          ],
+          "done": "帶日期的產物記錄證據、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai",
+          "title": "iamrobin.ai：把 SunTV 的“編輯部會學習”寫成一次可以失敗的實驗",
+          "why": "如果創始人一離場，系統就無法解釋為什麼採用某段引文，那麼留下來的是成稿，尚不是編輯記憶。失敗的位置本身就值得發表。",
+          "steps": [
+            "行動前重新開啟所引公開來源，並保留已說明的證據限制。",
+            "建立 “Can a Newsroom Remember Why It Published a Story?”／《編輯部還記得，自己為什麼發了這篇報道嗎？》。論點： 一人編輯部是否擁有記憶，要看新會話能否從原始材料重建一次編輯決定。擬定正文頁： [iamrobin.ai 當日 Action Item](https://iamrobin.ai/ouroboros/202611/20261130/action_item/)。四段證據鏈： 選一段有使用權的 SunTV 原訪談並標時間碼 → 寫下采用一句引文、捨棄另一句的理由 → 讓空白會話僅憑檔案重建決定，列出命中與遺漏 → 發表一條由結果支援的歸檔規則。來源： 原片、逐字稿、脫敏編輯記錄、此次重跑日誌及 9 月 23 日原文；沒有證據處保留空白。首發衍生： 一張 LinkedIn「原始片段／編輯決定／重建結果」卡，邀請編輯提交反例，把有出處的回應寫入正文更新記錄。"
+          ],
+          "done": "帶日期的產物記錄證據、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基建",
+          "title": "AI 基建：150 MW 租出去了，誰承擔通電之前的風險？",
+          "why": "租戶信用緩解的是需求風險，不能替專案接上電。對 Token Factory 投資模型，最敏感的可能是首次計租日期；對 Robin 的職業路徑，能把供電、放款和客戶驗收放進同一份資本計劃，是具體優勢。",
+          "steps": [
+            "行動前重新開啟所引公開來源，並保留已說明的證據限制。",
+            "給這筆租約做一次推遲通電 12 個月的權益現金流壓力測試，把新增利息和推遲收租列在同一行。"
+          ],
+          "done": "帶日期的產物記錄證據、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "後期私募",
+          "title": "後期私募：Avicena 拿到逾 1 億美元，真正要跨過的是從評估套件到量產訂單",
+          "why": "用微型 LED 在晶片間傳資料，押注的是搬運資料的成本。封裝、良率和客戶驗證都耗資；若進入量產設計，被連線晶片或光器件廠商收購是可能出口，尚無交易證據。",
+          "steps": [
+            "行動前重新開啟所引公開來源，並保留已說明的證據限制。",
+            "WATCH。 下一次上調判斷的門檻是具名客戶確認量產設計採用；再發一批評估套件不算。"
+          ],
+          "done": "帶日期的產物記錄證據、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "上市公司與生命科學",
+          "title": "上市公司與生命科學：乳腺篩查 AI 的價值，取決於誰來讀第二遍",
+          "why": "對醫療 AI，更好的採購問題是：算上意見不一致後需要的複核，科室究竟省下多少醫生時間？這比單獨比較模型準確率，更接近平臺的經濟價值。",
+          "steps": [
+            "行動前重新開啟所引公開來源，並保留已說明的證據限制。",
+            "把下一項前瞻性篩查研究的驗收指標定為：計入分歧複核後，每篩查 1,000 人實際節省的醫生工時。"
+          ],
+          "done": "帶日期的產物記錄證據、分母、結果與未解缺口；否則保持 WATCHING。"
+        }
+      ]
+    },
+    "ja": {
+      "title": "デイリー・アクション・フロー、2026年11月30日",
+      "description": "八つの限定行動で、公表された出来事と検証済みの成果・権限を分ける。",
+      "centralJudgment": "証拠の境界を守り、次の一手から日付付きで検証可能な結果を生む。",
+      "fieldLine": "八つのシグナル。シグナル5は、公開判断の理由を編集部が再現できるかを試す。",
+      "reopen": "行動前に引用元の公開資料を開き直し、明示された限界を保つ。",
+      "done": "日付入り成果物に証拠、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。",
+      "inLanguage": "ja",
+      "languageSlug": "ja",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "最先端エージェント",
+          "title": "最先端エージェント：OpenAIの提供終了日が、RobinOSの復旧力を試す",
+          "why": "指示と受け入れテストを自ら保有していれば、企業は道具を替えられる。仕事の合格基準がベンダーの管理画面にしか残っていなければ、創業者がそれを再構築しなければならない。ここで測るべき自律性は、Robinの手を借りずに復旧できるかどうかだ。",
+          "steps": [
+            "行動前に引用元の公開資料を開き直し、明示された限界を保つ。",
+            "過去に合格した簡報を一つ選び、旧管理画面に依存しないクリーンな環境で再実行する。当時の基準で採点し、復旧時間と人の介入を記録する。"
+          ],
+          "done": "日付入り成果物に証拠、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 2,
+          "domain": "フィジカルAI",
+          "title": "フィジカルAI：倉庫の買い手がヒューマノイド2台に投資、最初に見込むのは学習費用",
+          "why": "中国の拠点は配備規模、米国の顧客は商業契約下での累積作業量、欧州の買い手は学習費用を誰が負担するかを示している。比較可能な作業内容、人による支援時間、費用がなければ、どの導入事例の採算が優れているかは判断できない。",
+          "steps": [
+            "行動前に引用元の公開資料を開き直し、明示された限界を保つ。",
+            "Bleckmannが最初のフルシフトの実績を開示したら、人による修正時間も算入したうえで、労働1時間当たりに合格した作業件数を確認する。"
+          ],
+          "done": "日付入り成果物に証拠、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 3,
+          "domain": "暗号資産への資金フロー",
+          "title": "暗号資産への資金フロー：祝日週の流出総額は減ったが、1日当たりでは加速",
+          "why": "この二つの観測可能な投資経路から、資金が退出している。ただし、その数字はステーブルコイン決済やオンチェーンアプリケーションまで利用者が離れていることを示してはいない。次の持続的な成長の芽は、市場の熱気が冷めても人々がお金を払って使い続けるサービスに現れる可能性が高い。",
+          "steps": [
+            "行動前に引用元の公開資料を開き直し、明示された限界を保つ。",
+            "次の丸5営業日の期間に、BTCとETHのETFがそろって純設定に戻るかを確認する。"
+          ],
+          "done": "日付入り成果物に証拠、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 4,
+          "domain": "プログラマブル市場",
+          "title": "プログラマブル市場：土曜日の株価は生まれた。その価格を担保評価に使えるか",
+          "why": "以前の懸念は「融資は眠らないのに、担保価格は眠っている」というものだった。ここには第三の可能性がある。**価格は起きている。ただし、小口注文に対してだけだ。** 週末のプール価格は月曜日を待たずにニュースを織り込んでいるのかもしれないし、単に流動性の薄さを映しているだけかもしれない。この二つの解釈から導かれるリスク判断は、正反対になる。",
+          "steps": [
+            "行動前に引用元の公開資料を開き直し、明示された限界を保つ。",
+            "COINの週末取引を一度追跡する。同時刻の1,000ドルと100,000ドルの売却について、実際に約定可能な見積価格を比較し、月曜日の寄り付きと照合する。大口の見積価格が得られなければ、それも結果として記録する。"
+          ],
+          "done": "日付入り成果物に証拠、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai",
+          "title": "iamrobin.ai：SunTVの「学ぶ編集部」という構想を、失敗も判定できる実験にする",
+          "why": "創業者が離れた途端、なぜその引用を採用したか説明できなくなるなら、システムに残っているのは完成原稿であり、編集の記憶は失われている。復元がどこで行き詰まったかも、それ自体が公開する価値のある結果だ。",
+          "steps": [
+            "行動前に引用元の公開資料を開き直し、明示された限界を保つ。",
+            "「Can a Newsroom Remember Why It Published a Story?」／《编辑部还记得，自己为什么发了这篇报道吗？》（編集部は、なぜその記事を出したのか覚えているか）を制作する。主張は、一人編集部に組織としての記憶があると言えるのは、新しいセッションが原資料から編集判断を再構築できるときだ、というもの。正規掲載先の予定は[本日のiamrobin.ai Action Item](https://iamrobin.ai/ouroboros/202611/20261130/action_item/)。構成は四段階とする。利用権を確認したSunTVインタビューにタイムコードを付ける → ある引用を残し、別の引用を削った理由を記録する → 新しいセッションにはアーカイブだけを渡し、復元できた点と見落とした点を報告する → 結果に裏付けられた保存ルールを一つ公開する。資料は元映像、逐語録、機微情報を伏せた編集判断記録、再実行ログ、9月23日の論考。欠けた証拠は欠けたまま明示する。最初の派生コンテンツは「元の映像／編集判断／復元結果」を並べたLinkedInカード1枚とし、編集者に反例を募る。出典のある返信は、記事の更新履歴に保存する。"
+          ],
+          "done": "日付入り成果物に証拠、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 6,
+          "domain": "AIインフラ",
+          "title": "AIインフラ：Applied Digitalが150 MWを賃貸契約。通電までのリスクは誰が負うのか",
+          "why": "テナントの信用力は需要リスクを軽減するが、それだけで施設に電気が通るわけではない。Token Factoryの投資モデルでは、賃料の発生開始日が重要な感応点になり得る。電力供給、融資の実行、顧客の検収を一つの資金計画に落とし込めることは、Robinのキャリアにとっても具体的な強みになる。",
+          "steps": [
+            "行動前に引用元の公開資料を開き直し、明示された限界を保つ。",
+            "通電が12カ月遅れるケースで、エクイティのキャッシュフローをストレステストする。追加利息と賃料収入の後ずれを同じ行に並べる。"
+          ],
+          "done": "日付入り成果物に証拠、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 7,
+          "domain": "レイターステージの未公開市場",
+          "title": "レイターステージの未公開市場：Avicenaが1億ドル超を調達。真の関門は量産受注",
+          "why": "microLEDでチップ間を接続する技術は、データを移動させるコストに賭けるものだ。パッケージング、製造歩留まり、顧客による認定には資金がかかる。量産に進めば、接続用半導体や光部品の供給企業による買収は出口の一つとして考えられる。ただし、取引を示す証拠はない。",
+          "steps": [
+            "行動前に引用元の公開資料を開き直し、明示された限界を保つ。",
+            "WATCH。判断を引き上げる条件は、名前を明かした顧客が量産製品への設計採用を確認すること。評価キットをもう一便出荷しただけでは、その条件を満たさない。"
+          ],
+          "done": "日付入り成果物に証拠、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 8,
+          "domain": "上場市場と生命科学",
+          "title": "上場市場と生命科学：乳がん検診AIの価値は、二人目の読影を誰が担うかで変わる",
+          "why": "調達で問うべきなのは、読影結果が一致せず裁定のための追加読影が必要になる場合まで含めて、診療部門が医師の時間を実際にどれだけ節約できるかだ。モデルの精度だけを比べるよりも、プラットフォームの経済性に近づける。",
+          "steps": [
+            "行動前に引用元の公開資料を開き直し、明示された限界を保つ。",
+            "次の前向き検診研究では、判定不一致の裁定に要する時間も含め、受診者1,000人当たりで医師の労働時間が正味何時間節約されたか、という評価項目を確認する。"
+          ],
+          "done": "日付入り成果物に証拠、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        }
+      ]
+    }
+  }
+}
