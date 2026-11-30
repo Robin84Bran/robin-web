@@ -1,17 +1,19 @@
 # iamrobin.ai — current website checkpoint
 
-## Workflow story — private preview, 30 November 2026
+## Workflow story — approved publication, 30 November 2026
 
 Latest refinement: Robin requested an actual flowchart in place of the two text
 rows. The local preview now uses a linked, responsive SVG with process boxes,
 arrows, the research return loop and an Open Council meeting point. No new
-script dependency or change to content/workflows. Publication remains held.
+script dependency or change to content/workflows. Robin reviewed the refined
+flowchart and explicitly approved the page and homepage footer for publication.
 
 Robin requested a story-mode Workflow webpage, one or two illustrations, links
 to the automated areas, direct PDF discovery and a tiny homepage footer link.
 The local branch `codex/workflow-story-20261130` starts at current protected
-main `c316415efd47937170fc89967ee5ca7916debff0`. The preview is held for owner
-review; do not push, merge or publish this design before approval.
+main `c316415efd47937170fc89967ee5ca7916debff0`. Approved preview source is
+`ef4ff356ad0972d54ce86810ea121ca4e4d8ce36`; release uses the existing protected
+PR/verify/main/Workers Builds gates and live page/link verification.
 
 One original illustration and a static linked map introduce six chapters.
 The PDF shelf derives from existing English Special/story records; no PDF,
@@ -24,8 +26,9 @@ passed, and an actual text-only response returned `claude-opus-5-5`. The origina
 limited outline review is private. This does not certify a completed research
 job or replace scientific protocol/results/page review.
 
-Next: Robin reviews the private page and footer; then the existing protected
-release procedure applies. Preserve current main additions and unrelated files.
+Next: complete the approved protected release and verify exact live bytes,
+diagram links, all four homepage footers and published PDFs. Preserve existing
+content, automations, current main additions, unrelated files and private previews.
 
 ## Automation map and Research handoff — 30 November 2026
 

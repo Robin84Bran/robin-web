@@ -160,7 +160,7 @@ Actual runtime authentication, generation and final receipts remain separate.
 
 ## 2026-11-30.3 — The Workflow story (private preview)
 
-- Status: **PRIVATE PREVIEW — awaiting Robin's review. No push, merge or deployment.**
+- Status: **OWNER APPROVED — protected publication in progress.**
 - Source baseline: `c316415efd47937170fc89967ee5ca7916debff0`.
 - New `/workflow/` story: one original watercolor illustration, two linked
   workflow paths, six chapters, the operating rhythms and a source-driven PDF
@@ -181,3 +181,11 @@ At Robin's request, replace the two text rows with an actual linked SVG flowchar
 process boxes, connecting arrows, a research feedback loop and dotted idea
 connections into Open Council. Desktop and phone layouts preserve the same
 relationships. The story, links, PDFs, footer and workflows remain unchanged.
+
+### Publication approval — 30 November 2026
+
+Robin reviewed the actual flowchart and approved publishing the Workflow page
+and homepage footer link. Approved source: `ef4ff356ad0972d54ce86810ea121ca4e4d8ce36`.
+Release must preserve all existing content and automations, pass protected
+verification, and verify live pages, links, PDFs and phone layouts. Actual
+postdeployment evidence is recorded in the merged PR and private release receipt.
