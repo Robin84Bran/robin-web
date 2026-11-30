@@ -8,6 +8,7 @@ import shutil
 import subprocess
 from datetime import datetime
 from pathlib import Path
+from claude_research import PHASE, EFFECTIVE as CLAUDE_EFFECTIVE
 
 EFFECTIVE = "2026-11-11"
 REQUIRED_SECTIONS = ("Seed and evidence", "Rival explanations", "Falsifiable question", "Study design", "Robin joins")
@@ -37,7 +38,8 @@ def due_research(jobs, now):
         result.append({"id": key, "kind": "research", "date": now.date().isoformat(),
             "status": "QUEUED", "attempts": 0, "sourceJobId": parent_id,
             "sourceReceiptSha256": digest, "sourceCommit": receipt["commit"],
-            "playableRoute": routes[0], "phase": "PRIVATE_RESEARCH_KICKOFF"})
+            "playableRoute": routes[0], "phase": PHASE if now.date().isoformat() >= CLAUDE_EFFECTIVE
+            else "PRIVATE_RESEARCH_KICKOFF"})
     return result
 
 

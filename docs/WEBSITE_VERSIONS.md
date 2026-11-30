@@ -133,3 +133,27 @@ article URLs and publishing workflows. Final checks include typical iPhone
 navigation widths, protected GitHub verify, Workers Builds and live page/link
 readback. This approval authorizes the release; actual deployment evidence is
 recorded separately after verification.
+
+### Verified publication — 30 November 2026
+
+PR #366 merged as `0c37113a6b2f8828d2cd2df003f2ac6d0a8b5da0`.
+Required verify and Workers Build `98a89310-6177-4e96-921e-753e8d5dbfab`
+passed. Live verification matched 531 pages/linked files and 61 fragments;
+39 mobile page/viewport checks at 375/390/430 px and 52 live functional
+assertions passed. All 400 earlier archive entries remain in the combined
+413-entry calendar. The private receipt and merged PR retain exact evidence.
+
+## 2026-11-30.2 — Automation map and Claude-led Research handoff
+
+Owner requested a complete workflow drawing and a backend Claude Opus 5.5
+handoff after each newly verified weekly experiment. README now links the
+dated schedule inventory, Mermaid map and explicit paused/missing triggers.
+The existing research job gains genuine agenda/protocol/results/page reviews,
+subscription preflight, model pinning, bounded rounds, ambiguity protection,
+the existing USD 40 study stop line and verified learning-path/public-release
+completion gates. Historical COMPLETE jobs, source evidence and all existing
+cadences remain unchanged. No new scheduler or public page design.
+
+Offline tests and protected checks verify the implementation; they do not
+establish live Claude participation or completion of an empirical study.
+Actual runtime authentication, generation and final receipts remain separate.
