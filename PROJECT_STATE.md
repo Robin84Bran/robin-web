@@ -50,6 +50,56 @@ article return-navigation adjustment is checked by build and SEO readback. Follo
 Workers Builds and committed live-byte checks. Preserve unrelated ingress work.
 
 
+## Proposed flagship SEO revision — 2026-11-30
+
+Branch `codex/seo-flagship-links` adds question-led flagship links on Intelligence
+and conditional Related work navigation outside Ouroboros article bodies. Only
+explicit infrastructure/data-center or multi-agent/swarm topics match; broad AI
+labels do not. Both flagships now link to About; the existing shared footer
+already supplies LinkedIn/GitHub contact routes. Homepage skipped because no
+existing slot fits without changing approved copy/layout; built HTML is identical.
+
+Local dist audit (1,764 sitemap pages): AIDC 101 inbound pages 3 → 541;
+Swarm Lab 25 → 51. Sitemap dates reuse the rendered collection updated/date
+metadata (action flows use their source updated/date); three reviewed static
+hub dates are fixed at 2026-11-30. Lastmod present on 1,697 URLs, 103 distinct
+dates; remaining URLs omit it. No build-time stamping. llms.txt flagship questions
+are generated from robot-welcome.json. Reproduce counts with
+`python3 scripts/audit-flagship-links.py output/seo-flagship/audit.json` after build.
+
+Full `release:check` passed locally. New topic/date regression tests pass;
+desktop 1440px and phone 390px render checks show no horizontal overflow.
+Visible additions are the quiet hub links, contextual post-article links and
+About links. No article sources changed. Local evidence is in ignored
+`output/seo-flagship/` in this clone. Merge/deploy expressly held by delegation;
+Claude owns independent exact-head review and release. No accounts, Cloudflare,
+DNS, IndexNow, or external distribution actions.
+
+
+## Flagship SEO review follow-up — 2026-11-30
+
+Claude's findings 1 and 2 on PR #381 are addressed on the same branch.
+Related-work matching now accepts only the edition's title and section headlines
+(or structured action titles), excluding all tags, keywords and central-judgment
+prose. Numbered signal categories are stripped and bare AI-infrastructure terms
+no longer match. Heading and both link labels are authored in en/zh-Hans/zh-Hant/ja;
+the component receives the publication's language.
+
+Revised local audit: 1,764 sitemap pages, AIDC 101 inbound 66 (was 541),
+Swarm Lab inbound 50 (was 51). The November 28 briefing and action flow no
+longer receive contextual links. The audit now reports every English contextual
+source URL and its matching rendered headline using the production matcher:
+`python3 scripts/audit-flagship-links.py output/seo-flagship/review-audit-final.json`.
+There are 16 English AIDC contextual source pages and 11 English Swarm pages.
+Other existing editorial/hub links remain outside this conditional matcher.
+
+Topic, boilerplate-exclusion and four-language regressions pass. Full release
+validation and hosted exact-head verify are recorded in the external task results
+handoff. No content sources, sitemap-date logic, homepage, llms entries, hub links
+or styling changed in this follow-up. Merge/deploy remain expressly held;
+Claude owns independent review and subsequent release authority.
+
+
 ## Proposed SEO metadata revision — 2026-11-30
 
 Branch `codex/seo-daily-descriptions` derives daily briefing/action descriptions

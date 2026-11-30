@@ -1,4 +1,5 @@
 ---
+import FlagshipRelatedWork from './FlagshipRelatedWork.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import type { SchemaNode } from '../lib/seo';
 
@@ -35,6 +36,7 @@ interface Props {
   footerLink?: string;
   footerLinkLabel?: string;
   contentHasH1?: boolean;
+  relatedTopics?: string[];
 }
 
 const {
@@ -59,6 +61,7 @@ const {
   footerLink,
   footerLinkLabel,
   contentHasH1 = false,
+  relatedTopics = [],
 } = Astro.props;
 ---
 
@@ -100,6 +103,8 @@ const {
     <div class="publication-body">
       <slot />
     </div>
+
+    <FlagshipRelatedWork topics={relatedTopics} {language} />
 
     <footer class="publication-end" aria-label="End of publication">
       <span>∞</span>

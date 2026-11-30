@@ -1,4 +1,5 @@
 ---
+import FlagshipRelatedWork from './FlagshipRelatedWork.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { editionDescription } from '../lib/editionMetadata';
 import { createArticleSchemas } from '../lib/seo';
@@ -169,6 +170,8 @@ const schemas = createArticleSchemas({
         );
       })}
     </div>
+
+    <FlagshipRelatedWork topics={edition.actions.map(action => action.title)} language={edition.inLanguage} />
 
     <footer class="action-flow__ledger">
       <p>{localized.ledger}</p>

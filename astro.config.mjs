@@ -3,6 +3,8 @@ import { readFileSync } from 'node:fs';
 import sitemap from '@astrojs/sitemap';
 import { sites } from '@openai/sites-vite-plugin';
 import languagePages from './scripts/language-pages.mjs';
+import sitemapDates from './scripts/sitemap-dates.mjs';
+const dates = sitemapDates();
 
 const isSitesBuild = process.env.SITES_BUILD === '1';
 const modelOlympics = JSON.parse(readFileSync(new URL('./src/data/model-olympics.json', import.meta.url), 'utf8'));
@@ -13,7 +15,9 @@ export default defineConfig({
   output: 'static',
   integrations: [
     languagePages(),
+    dates.integration,
     sitemap({
+      serialize: dates.serialize,
       customPages: ["https://iamrobin.ai/asymmetry/btc-cycle-hypothesis/", "https://iamrobin.ai/asymmetry/black-friday-selloff/", "https://iamrobin.ai/intelligence/supply-chain-map/", "https://iamrobin.ai/meaning/Bran_lab/", "https://iamrobin.ai/meaning/Bran_lab/SuperRun/", "https://iamrobin.ai/meaning/Bran_lab/GeoDash/", "https://iamrobin.ai/meaning/Bran_lab/PacMan/", "https://iamrobin.ai/meaning/Bran_lab/BlockLab/", "https://iamrobin.ai/meaning/Bran_lab/WonderTrail/", "https://iamrobin.ai/meaning/Bran_lab/KartLab/", "https://iamrobin.ai/meaning/Bran_lab/CloudMunch/", "https://iamrobin.ai/meaning/Bran_lab/BounceTrials/", "https://iamrobin.ai/meaning/Bran_lab/StarboundMath/"],
       filter: (page) => {
         const path = new URL(page).pathname;

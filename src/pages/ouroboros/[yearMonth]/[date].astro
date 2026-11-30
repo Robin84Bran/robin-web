@@ -1,4 +1,5 @@
 ---
+import { flagshipHeadlines } from '../../../lib/flagshipLinks';
 import { getCollection, render, type CollectionEntry } from 'astro:content';
 import OuroborosPublication from '../../../components/OuroborosPublication.astro';
 import { briefingHeadlines, editionDescription } from '../../../lib/editionMetadata';
@@ -39,7 +40,7 @@ const schemas = createArticleSchemas({
 const displayDate = entry.data.date.toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', day: 'numeric', year: 'numeric' });
 ---
 
-<OuroborosPublication
+<OuroborosPublication relatedTopics={flagshipHeadlines(entry.data.title, entry.body ?? '')}
   kind="briefing" title={entry.data.title} description={description} {path}
   image={entry.data.ogImage} imageAlt={`Ouroboros signal field for ${displayDate}`}
   hero={entry.data.hero} heroAlt={`Abstract orbital field for ${displayDate}`}
