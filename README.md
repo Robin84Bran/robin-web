@@ -246,6 +246,8 @@ flowchart LR
     Council[Thursday Open Council] --> Library[Intelligence discussion library]
 ```
 
+Search and AI discoverability: [SEO/GEO summary](docs/SEO_GEO.md).
+
 The [complete automation map](docs/AUTOMATION_MAP.md) lists daily, M/W/F,
 weekly, monthly and quarterly work, actual timing, paused workflows and gaps.
 Specials target at least four verified issues per ISO week; their story/PDF

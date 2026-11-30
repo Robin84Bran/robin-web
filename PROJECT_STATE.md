@@ -80,93 +80,19 @@ article return-navigation adjustment is checked by build and SEO readback. Follo
 Workers Builds and committed live-byte checks. Preserve unrelated ingress work.
 
 
-## Proposed flagship SEO revision — 2026-11-30
+## SEO / GEO programme — closed checkpoint 2026-11-30
 
-Branch `codex/seo-flagship-links` adds question-led flagship links on Intelligence
-and conditional Related work navigation outside Ouroboros article bodies. Only
-explicit infrastructure/data-center or multi-agent/swarm topics match; broad AI
-labels do not. Both flagships now link to About; the existing shared footer
-already supplies LinkedIn/GitHub contact routes. Homepage skipped because no
-existing slot fits without changing approved copy/layout; built HTML is identical.
+Robin directly asked Claude and Codex to run SEO/GEO with a measured
+baseline. PRs #378 (Claude: entity schema, llms.txt disambiguation), #379
+(Codex: unique per-edition descriptions and titles, diary language), #381
+(Codex: on-topic flagship links, truthful sitemap lastmod, llms.txt flagship
+entries) and #382 (Codex: IndexNow) are merged, deployed and verified live.
 
-Local dist audit (1,764 sitemap pages): AIDC 101 inbound pages 3 → 541;
-Swarm Lab 25 → 51. Sitemap dates reuse the rendered collection updated/date
-metadata (action flows use their source updated/date); three reviewed static
-hub dates are fixed at 2026-11-30. Lastmod present on 1,697 URLs, 103 distinct
-dates; remaining URLs omit it. No build-time stamping. llms.txt flagship questions
-are generated from robot-welcome.json. Reproduce counts with
-`python3 scripts/audit-flagship-links.py output/seo-flagship/audit.json` after build.
+Live results: excess duplicate descriptions 388 → 0, duplicate titles 10 → 0,
+`lang="und"` 8 → 0; AIDC 101 inbound pages 3 → 66, Swarm Lab 25 → 50;
+lastmod on 1,697 URLs; IndexNow accepted 1,764 + 23 URLs. Search-probe
+baseline 0/5; outcomes are re-measured at the monthly review, not claimed yet.
 
-Full `release:check` passed locally. New topic/date regression tests pass;
-desktop 1440px and phone 390px render checks show no horizontal overflow.
-Visible additions are the quiet hub links, contextual post-article links and
-About links. No article sources changed. Local evidence is in ignored
-`output/seo-flagship/` in this clone. Merge/deploy expressly held by delegation;
-Claude owns independent exact-head review and release. No accounts, Cloudflare,
-DNS, IndexNow, or external distribution actions.
-
-
-## Flagship SEO review follow-up — 2026-11-30
-
-Claude's findings 1 and 2 on PR #381 are addressed on the same branch.
-Related-work matching now accepts only the edition's title and section headlines
-(or structured action titles), excluding all tags, keywords and central-judgment
-prose. Numbered signal categories are stripped and bare AI-infrastructure terms
-no longer match. Heading and both link labels are authored in en/zh-Hans/zh-Hant/ja;
-the component receives the publication's language.
-
-Revised local audit: 1,764 sitemap pages, AIDC 101 inbound 66 (was 541),
-Swarm Lab inbound 50 (was 51). The November 28 briefing and action flow no
-longer receive contextual links. The audit now reports every English contextual
-source URL and its matching rendered headline using the production matcher:
-`python3 scripts/audit-flagship-links.py output/seo-flagship/review-audit-final.json`.
-There are 16 English AIDC contextual source pages and 11 English Swarm pages.
-Other existing editorial/hub links remain outside this conditional matcher.
-
-Topic, boilerplate-exclusion and four-language regressions pass. Full release
-validation and hosted exact-head verify are recorded in the external task results
-handoff. No content sources, sitemap-date logic, homepage, llms entries, hub links
-or styling changed in this follow-up. Merge/deploy remain expressly held;
-Claude owns independent review and subsequent release authority.
-
-
-## Proposed SEO metadata revision — 2026-11-30
-
-Branch `codex/seo-daily-descriptions` derives daily briefing/action descriptions
-from each edition's date and first two headlines at build time, shares them
-across meta/social/Article JSON-LD, disambiguates Chinese metadata titles and
-uses the flow date for action-flow metadata titles. Legacy diary language is
-inferred from visible text; published source files remain untouched.
-
-Local sitemap audit: 1,764 URLs; excess duplicate descriptions 388 → 0,
-duplicate titles 10 → 0, diary `lang="und"` 8 → 0. All 824 briefing/action
-editions meet language-specific description limits and meta/OG/schema parity.
-The same duplicate reductions hold on the 1,756 URLs in Claude's live baseline.
-Required install/build/SEO/privacy/robots checks pass; build includes metadata
-regressions. Evidence: ignored `output/seo/` in this task clone; reproducible
-with `python3 scripts/audit-seo-metadata.py --output output/seo/audit.json --check`.
-
-Review handoff only: Robin's delegated task explicitly prohibits merge and
-deploy. Claude owns independent review and the later authorized release path.
-No production, Cloudflare, DNS, search-console or external distribution changes.
-
-## Proposed IndexNow notification support — 2026-11-30
-
-Branch `codex/seo-indexnow` adds a public 32-hex ownership key, plain-text Worker
-serving, built-key SEO verification, and a dependency-free opt-in submission CLI.
-See [INDEXNOW.md](docs/INDEXNOW.md) for the post-release routine. Eight offline
-tests cover sitemap selection, explicit submission gates, key verification,
-10,000-URL batching, 200/202 acceptance, bounded retries and receipt preservation.
-The initial live `--all --dry-run` selected 1,764 canonical URLs; the undeployed
-key returned HTTP 404 as expected. `--since 2026-11-30 --dry-run` selected
-zero URLs with qualifying live lastmod values; this does not establish that no
-pages changed. No notification was sent. Missing lastmod
-values remain excluded from date selection. Operational receipts are ignored
-under `output/indexnow/` in the task clone.
-
-Full local `npx -y pnpm@11.19.0 run release:check` passed on 30 November,
-including the new offline tests and built-key Worker checks.
-
-Robin's delegated scope ends at a pushed PR and results report: do not merge,
-deploy or submit. Claude owns independent review and subsequent release closure.
-Preserve the parallel flagship-link, sitemap-lastmod and llms.txt work.
+Executive summary, measurement and owner steps: [SEO_GEO.md](docs/SEO_GEO.md).
+After each verified release run the [IndexNow routine](docs/INDEXNOW.md).
+Open human step: Bing Webmaster sign-in and Search Console import.
