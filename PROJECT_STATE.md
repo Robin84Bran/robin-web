@@ -26,9 +26,19 @@ passed, and an actual text-only response returned `claude-opus-5-5`. The origina
 limited outline review is private. This does not certify a completed research
 job or replace scientific protocol/results/page review.
 
-Next: complete the approved protected release and verify exact live bytes,
-diagram links, all four homepage footers and published PDFs. Preserve existing
-content, automations, current main additions, unrelated files and private previews.
+Publication checkpoint: PR #384 merged as
+`2f4fbafddfc045737b1eef22bbba234ab33f6f26`; required `verify` passed on both
+the tested source and protected main. Cloudflare build
+`ea1909d2-ebe3-47c9-879b-46d1be69ddf1` subsequently reported failure. Its
+GitHub receipt contains no cause; supported build-log access is unavailable.
+The new route is not yet verified live, so this is not a completed publication.
+
+Recovery is one bounded retry through a documentation-only task branch, required
+verify, protected main and the existing Workers Builds integration. All approved
+client files remain identical. Next: verify a successful production build, exact
+live bytes, diagram links, all four homepage footers and published PDFs. Preserve
+existing content, automations, current main additions, unrelated files and private
+previews. Do not use direct deployment or change account/build settings.
 
 ## Automation map and Research handoff — 30 November 2026
 
