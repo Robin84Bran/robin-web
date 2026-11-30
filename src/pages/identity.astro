@@ -1,15 +1,19 @@
 ---
+import DoorHeading from '../components/DoorHeading.astro';
+import ProfileRouteGuide from '../components/ProfileRouteGuide.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { identityCore } from '../data/identityCore';
 import { createPersonSchema, createWebsiteSchema, createBreadcrumbSchema, absoluteUrl } from '../lib/seo';
 const person=createPersonSchema();
-const description='I AM ROBIN. Four illustrated phases: subsea engineering, FinTech, entrepreneurship, and transformation. Enter my story.';
-const schema=[person,createWebsiteSchema(),{'@context':'https://schema.org','@type':'ProfilePage','@id':absoluteUrl('/identity/#profile'),url:absoluteUrl('/identity/'),name:'I AM ROBIN — Identity',description,mainEntity:{'@id':person['@id']},author:{'@id':person['@id']},inLanguage:'en',relatedLink:[absoluteUrl('/about/')]},createBreadcrumbSchema([{name:'Home',path:'/'},{name:'Identity',path:'/identity/'}])];
+const description='A visual introduction to Robin Xie through four illustrated phases: subsea engineering, FinTech, entrepreneurship and transformation. Read the full biography in About.';
+const schema=[person,createWebsiteSchema(),{'@context':'https://schema.org','@type':'ProfilePage','@id':absoluteUrl('/identity/#profile'),url:absoluteUrl('/identity/'),name:'I AM ROBIN — Identity',description,mainEntity:{'@id':person['@id']},author:{'@id':person['@id']},inLanguage:'en',isPartOf:{'@id':absoluteUrl('/#website')},relatedLink:[absoluteUrl('/about/')]},createBreadcrumbSchema([{name:'Home',path:'/'},{name:'Identity',path:'/identity/'}])];
 const phases=identityCore.chapters;
 ---
-<BaseLayout title="I AM ROBIN — Identity" {description} path="/identity/" {schema}>
- <article class="identity-motion" aria-labelledby="identity-title">
-  <header><p class="motion-eyebrow">I · Identity</p><h1 id="identity-title">I AM ROBIN.</h1><p class="motion-name">Robin Xie · 谢玢 · 謝玢</p></header>
+<BaseLayout title="Identity — Robin Xie’s visual introduction" {description} path="/identity/" {schema}>
+ <article class="identity-motion door-page" aria-labelledby="identity-title">
+  <DoorHeading slug="identity" id="identity-title" subtitle="A visual introduction to Robin Xie." />
+  <ProfileRouteGuide page="identity" />
+  <h2 class="identity-visual-title">I AM ROBIN.</h2><p class="motion-name">Robin Xie · 谢玢 · 謝玢</p>
   <div class="phase-layout">
    <div class="phase-side"><p>Entrepreneur<br/>Investor<br/>Engineer</p><a href="/about/#roots-story">13½ · My story ↗</a></div>
    <div class="phase-art" aria-hidden="true">

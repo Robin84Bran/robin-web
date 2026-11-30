@@ -1,4 +1,5 @@
 ---
+import ProfileRouteGuide from './ProfileRouteGuide.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import IdentityLanguageNav from '../components/IdentityLanguageNav.astro';
 import { identityCore as story } from '../data/identityCore';
@@ -29,6 +30,7 @@ const companies = [
   <img class="core-thread" src="/identity/core/living-thread.webp" width="1024" height="1536" alt="" aria-hidden="true" />
   <div class="core-shell">
    <IdentityLanguageNav currentLocale={locale} page="about" />
+   <ProfileRouteGuide page="about" {locale} />
    <header class="core-opening" id="roots">
     <p class="core-eyebrow" {...a('roles', story.roles)}>{t('roles', story.roles)}</p>
     <h1 {...a('title', story.title)}>{t('title', story.title)}</h1>

@@ -61,7 +61,7 @@ test('About uses one structure, all approved paragraphs and intact public links'
   const pages = ['about','zh-hans/about','zh-hant/about'].map(read);
   const links = html => [...html.matchAll(/href="([^"]+)"/g)].map(m=>m[1]);
   const destinations = ['/network/#engineering-record','/network/#payments-record','/network/#tidebit-record',
-    '/network/#02--hkex-public-company','/binary/#binary-lane-invest','/ouroboros/','/projects/','/intelligence/',
+    '/network/#02--hkex-public-company','/ouroboros/#binary-lane-invest','/ouroboros/','/projects/','/intelligence/',
     'https://www.isuntv.com','https://isun1.com','https://isunmedia.com','https://isuntvmall.com','https://isun1.news',
     '/meaning/diary/202609/2026-09-07-american-in-hong-kong/'];
   for (const [index, html] of pages.entries()) {

@@ -57,7 +57,7 @@ export function identityConnections(locale: IdentityLocale) {
       { label: labels.exchange, href: `${network}#tidebit-record` },
     ],
     [locale === 'en' ? 2 : 3]: [
-      { label: labels.capital, href: '/binary/#binary-lane-invest' },
+      { label: labels.capital, href: '/ouroboros/#binary-lane-invest' },
       { label: labels.ouroboros, href: '/ouroboros/' },
     ],
     [locale === 'en' ? 3 : 5]: [

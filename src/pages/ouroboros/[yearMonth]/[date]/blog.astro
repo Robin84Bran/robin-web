@@ -40,10 +40,10 @@ const displayDate = entry.data.date.toLocaleDateString('en-US', { timeZone: 'UTC
   hero={entry.data.hero} heroAlt={`Editorial image for ${title}`}
   {publicationDate} {displayDate} schema={schemas} language="en" alternates={languages}
   languageLinks={languages.filter((item) => item.hreflang !== 'en')}
-  crumbs={[{ label: 'Binary', href: '/binary/' }, { label: 'Blog' }, { label: entry.data.lane }]}
+  crumbs={[{ label: 'Ouroboros', href: '/ouroboros/' }, { label: 'Blog' }, { label: entry.data.lane }]}
   indexLabel={`${entry.data.lane} · M / W / F`} intro="One idea worth returning to."
   footerText="Written at decision altitude. Sources remain attached."
-  footerLink="/binary/" footerLinkLabel="Return to Binary →"
+  footerLink="/ouroboros/" footerLinkLabel="Return to Ouroboros →"
 >
   <Content />
   <aside class="distribution-links" aria-label="Article distribution">

@@ -1,4 +1,5 @@
 ---
+import ProfileRouteGuide from './ProfileRouteGuide.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import IdentityLanguageNav from './IdentityLanguageNav.astro';
 import SakuraDrift from './SakuraDrift.astro';
@@ -26,6 +27,7 @@ const connections = identityConnections(locale);
 >
   <article class="identity-about shell" data-locale={locale}>
     <IdentityLanguageNav currentLocale={profile.locale} page="about" />
+    <ProfileRouteGuide page="about" {locale} />
     <header class="identity-about__header">
       <SakuraDrift variant="corner" />
       <p class="eyebrow">{profile.eyebrow}</p>

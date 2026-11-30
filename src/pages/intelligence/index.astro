@@ -1,4 +1,5 @@
 ---
+import DoorHeading from '../../components/DoorHeading.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import programme from '../../data/research-programme.json';
 import discovery from '../../data/intelligence-discovery.json';
@@ -13,13 +14,8 @@ const description = 'A playable window into our research. Explore weekly experim
 const schema = {'@context':'https://schema.org','@type':'CollectionPage',name:'Intelligence — Robin Xie',url:`https://iamrobin.ai${path}`,description,inLanguage:'en',hasPart:experiments.map(e=>({'@type':'LearningResource',name:e.title,url:`https://iamrobin.ai/intelligence/${e.id}/`}))};
 ---
 <BaseLayout title="Intelligence — Robin Xie" {path} {description} {schema}>
-  <main class="shell library">
-    <header class="library-heading">
-      <p class="eyebrow">07 / 08 · The playable library</p>
-      <h1>Intelligence</h1>
-      <p class="subtitle">A playable window into our research.</p>
-      <span class="watermark" aria-hidden="true">I</span>
-    </header>
+  <main class="shell library door-page">
+    <DoorHeading slug="intelligence" subtitle="A playable window into our research." />
     <div class="library-grid">
       <aside class="library-index">
         <p class="eyebrow">Find your way</p>

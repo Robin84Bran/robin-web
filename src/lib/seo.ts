@@ -29,6 +29,7 @@ export function createPersonSchema(language: IdentityLocale = 'en'): SchemaNode 
     jobTitle: ['Entrepreneur', 'Investor'],
     knowsAbout: identityKnowledge,
     url: absoluteUrl('/about/'),
+    subjectOf: [{ '@id': absoluteUrl('/about/#profile') }, { '@id': absoluteUrl('/identity/#profile') }],
     image: absoluteUrl(DEFAULT_IMAGE),
     sameAs: [socialLinks.official, socialLinks.officialIsun, socialLinks.linkedin, socialLinks.github],
   };
@@ -79,6 +80,7 @@ export function createIdentityPageSchemas(
       url,
       mainEntity: { '@id': personId },
       isPartOf: { '@id': websiteId },
+      ...(path === identity.aboutPath ? { relatedLink: [absoluteUrl('/identity/')] } : {}),
       inLanguage: language,
     },
     createBreadcrumbSchema(breadcrumbItems),

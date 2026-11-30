@@ -7,8 +7,8 @@ export const identityWords = [
   { letter: 'A', word: 'Asymmetry', slug: 'asymmetry', tone: 'sakura', projects: ['Quant Lab', 'Capital systems', 'Model Olympics'] },
   { letter: 'M', word: 'Meaning', slug: 'meaning', tone: 'gold', projects: ['Diary', 'Bran_lab'] },
   { letter: 'R', word: 'Research', slug: 'research', tone: 'silver', projects: ['Evidence and oversight', 'Coordination and delegation', 'Memory, adaptation and resilience'] },
-  { letter: 'O', word: 'Ouroboros', slug: 'ouroboros', tone: 'sakura', projects: ['RobinOS journey', 'Time loops'] },
-  { letter: 'B', word: 'Binary', slug: 'binary', tone: 'ink', projects: ['Blog'] },
+  { letter: 'O', word: 'Ouroboros', slug: 'ouroboros', tone: 'sakura', projects: ['Daily signals', 'Build · Invest · Joy', 'The Second Hand'] },
+  { letter: 'B', word: 'Binary', slug: 'binary', tone: 'ink', projects: ['Books', 'Portfolio'] },
   { letter: 'I', word: 'Intelligence', slug: 'intelligence', tone: 'sakura', projects: ['AI collaborators', 'Quant research'] },
   { letter: 'N', word: 'Network', slug: 'network', tone: 'silver', projects: ['Press'] },
 ] as const;

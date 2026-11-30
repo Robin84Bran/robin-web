@@ -3,7 +3,7 @@ export function initPublicationCalendars() {
   document.querySelectorAll<HTMLElement>('[data-publication-calendar]').forEach(root=>{
     if(root.dataset.ready) return;
     const entries:Entry[]=JSON.parse(root.querySelector('[data-calendar-entries]')!.textContent!);
-    const lanes:{key:string;name:string}[]=JSON.parse(root.querySelector('[data-calendar-lanes]')!.textContent!);
+    const lanes:{key:string;name:string;id:string}[]=JSON.parse(root.querySelector('[data-calendar-lanes]')!.textContent!);
     const select=root.querySelector<HTMLSelectElement>('[data-month]')!;
     if(!entries.length) return;
     let lane='all'; let selected='';
@@ -36,6 +36,15 @@ export function initPublicationCalendars() {
     }
     select.addEventListener('change',()=>render());prev.addEventListener('click',()=>{select.selectedIndex++;render();});next.addEventListener('click',()=>{select.selectedIndex--;render();});
     root.querySelectorAll<HTMLButtonElement>('[data-lane]').forEach(button=>button.addEventListener('click',()=>{lane=button.dataset.lane!;root.querySelectorAll('[data-lane]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));render();}));
-    render();root.querySelector<HTMLElement>('.calendar-interactive')!.hidden=false;root.dataset.ready='true';
+    const applyFragment = () => {
+      const target = lanes.find(item => '#' + item.id === location.hash);
+      if (target) {
+        lane = target.key;
+        root.querySelectorAll<HTMLButtonElement>('[data-lane]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.lane === lane)));
+        render();
+      }
+    };
+    render();applyFragment();window.addEventListener('hashchange', applyFragment);
+    root.querySelector<HTMLElement>('.calendar-interactive')!.hidden=false;root.dataset.ready='true';
   });
 }

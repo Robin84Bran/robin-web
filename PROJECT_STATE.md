@@ -2,27 +2,27 @@
 
 ## Latest proposed revision
 
-2026-11-27.3, `codex/navigation-calendar-20261127`: homepage link updates,
-Home + IAMROBIN navigation, Books and Portfolio inside Meaning, and month
-calendars for Binary and Ouroboros. See [version history](docs/WEBSITE_VERSIONS.md).
+2026-11-30.1, `codex/navigation-calendar-20261127`: shared headings for all eight
+doors, clearer Identity/About roles, editorial calendars together in Ouroboros,
+and the original Books/Portfolio interfaces in Binary. Meaning retains Diary
+and Bran Lab. See [version history](docs/WEBSITE_VERSIONS.md).
 
 ## Authority and status
 
-Private preview prepared for owner review. Production deployment is held until
-Robin approves this design. No publishing workflow, financial authority, account
-setting or scheduler is changed. The original Books and Portfolio URLs remain.
-The preceding production baseline is `71473e79e884f097eaf2acc5e8a3ba069b83f596`.
+The November 27 preview's visual direction was approved. These subsequent
+refinements remain a private preview awaiting review. Production deployment is
+held. Article sources, canonical routes and weekly publishing workflows remain
+unchanged. Original Books and Portfolio routes remain available.
 
-## Verification
+Current published content is integrated from
+`e3d39deb19b2445fd95b81f9cdf7f7242629735c`. Earlier previews remain in Git history.
 
-The full local release suite and production dependency audit passed. The final
-calendar sizing adjustment passed build, SEO and responsive browser readback.
-Desktop, tablet and phone checks cover nine navigation links, every archived
-publication, month/day/category controls, all homepage editions, official profile
-placement, and unchanged Books/Portfolio component content and interactions.
+## Verification and continuation
 
-## Next step
-
-Collect owner design approval. Then follow the existing protected PR, exact-head
-verify, main merge, Workers Builds and live-byte readback gates. Do not deploy
-from a draft PR or reinterpret preview approval as broader publishing authority.
+All eight headings match in font, size, spacing, weight and exact position at
+desktop/tablet/phone sizes. The original biography editions and Books/Portfolio
+interfaces are preserved. The unified calendar retains every previous archive
+entry. Legacy room/category links and interactive controls pass browser checks.
+The full local release suite and production dependency audit passed; the final
+article return-navigation adjustment is checked by build and SEO readback. After review, follow the exact-head verify, protected PR/main,
+Workers Builds and committed live-byte checks. Preserve unrelated ingress work.
