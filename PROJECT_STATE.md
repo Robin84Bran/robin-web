@@ -9,9 +9,9 @@ and Bran Lab. See [version history](docs/WEBSITE_VERSIONS.md).
 
 ## Authority and status
 
-The November 27 preview's visual direction was approved. These subsequent
-refinements remain a private preview awaiting review. Production deployment is
-held. Article sources, canonical routes and weekly publishing workflows remain
+Robin reviewed and explicitly approved the refined 2026-11-30.1 version for
+publication on 30 November. Release now proceeds through the existing protected
+gates, including iPhone navigation, live pages and link verification. Article sources, canonical routes and weekly publishing workflows remain
 unchanged. Original Books and Portfolio routes remain available.
 
 Current published content is integrated from
@@ -24,5 +24,5 @@ desktop/tablet/phone sizes. The original biography editions and Books/Portfolio
 interfaces are preserved. The unified calendar retains every previous archive
 entry. Legacy room/category links and interactive controls pass browser checks.
 The full local release suite and production dependency audit passed; the final
-article return-navigation adjustment is checked by build and SEO readback. After review, follow the exact-head verify, protected PR/main,
+article return-navigation adjustment is checked by build and SEO readback. Follow exact-head verify, protected PR/main,
 Workers Builds and committed live-byte checks. Preserve unrelated ingress work.

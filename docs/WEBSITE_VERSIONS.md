@@ -122,3 +122,14 @@ history and the original README sections; this tracker preserves both.
 - Current published content through `e3d39deb19b2445fd95b81f9cdf7f7242629735c`
   is integrated. Prior preview revisions remain recoverable in Git and in the
   private review archive. Production deployment remains held.
+
+
+### Owner approval — 30 November 2026
+
+Robin reviewed and approved version 2026-11-30.1 for publication, including the
+shared eight-door headings and revised room arrangement. Reviewed source:
+`0cc5b7ed6518931ad6b00e9d6aef0096c5edea75`. The release preserves all content,
+article URLs and publishing workflows. Final checks include typical iPhone
+navigation widths, protected GitHub verify, Workers Builds and live page/link
+readback. This approval authorizes the release; actual deployment evidence is
+recorded separately after verification.
