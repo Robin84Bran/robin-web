@@ -1,10 +1,12 @@
 ---
-import { flagshipLinks } from '../lib/flagshipLinks';
-interface Props { topics: string[] }
-const links = flagshipLinks(Astro.props.topics);
+import { flagshipLinks, flagshipLabels, flagshipLocale } from '../lib/flagshipLinks';
+interface Props { topics: string[]; language: string }
+const language = flagshipLocale(Astro.props.language);
+const labels = flagshipLabels[language];
+const links = flagshipLinks(Astro.props.topics, language);
 ---
-{links.length > 0 && <nav class="flagship-related" aria-label="Related work" lang="en">
-  <p>Related work</p>
+{links.length > 0 && <nav class="flagship-related" aria-label={labels.heading} lang={language}>
+  <p>{labels.heading}</p>
   {links.map(link => <a href={link.path}>{link.label}</a>)}
 </nav>}
 <style>

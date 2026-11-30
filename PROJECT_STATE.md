@@ -94,3 +94,27 @@ About links. No article sources changed. Local evidence is in ignored
 `output/seo-flagship/` in this clone. Merge/deploy expressly held by delegation;
 Claude owns independent exact-head review and release. No accounts, Cloudflare,
 DNS, IndexNow, or external distribution actions.
+
+
+## Flagship SEO review follow-up — 2026-11-30
+
+Claude's findings 1 and 2 on PR #381 are addressed on the same branch.
+Related-work matching now accepts only the edition's title and section headlines
+(or structured action titles), excluding all tags, keywords and central-judgment
+prose. Numbered signal categories are stripped and bare AI-infrastructure terms
+no longer match. Heading and both link labels are authored in en/zh-Hans/zh-Hant/ja;
+the component receives the publication's language.
+
+Revised local audit: 1,764 sitemap pages, AIDC 101 inbound 66 (was 541),
+Swarm Lab inbound 50 (was 51). The November 28 briefing and action flow no
+longer receive contextual links. The audit now reports every English contextual
+source URL and its matching rendered headline using the production matcher:
+`python3 scripts/audit-flagship-links.py output/seo-flagship/review-audit-final.json`.
+There are 16 English AIDC contextual source pages and 11 English Swarm pages.
+Other existing editorial/hub links remain outside this conditional matcher.
+
+Topic, boilerplate-exclusion and four-language regressions pass. Full release
+validation and hosted exact-head verify are recorded in the external task results
+handoff. No content sources, sitemap-date logic, homepage, llms entries, hub links
+or styling changed in this follow-up. Merge/deploy remain expressly held;
+Claude owns independent review and subsequent release authority.

@@ -171,7 +171,7 @@ const schemas = createArticleSchemas({
       })}
     </div>
 
-    <FlagshipRelatedWork topics={[edition.centralJudgment, ...edition.actions.map(action => action.title)]} />
+    <FlagshipRelatedWork topics={edition.actions.map(action => action.title)} language={edition.inLanguage} />
 
     <footer class="action-flow__ledger">
       <p>{localized.ledger}</p>
