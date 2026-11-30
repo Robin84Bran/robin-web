@@ -1,14 +1,21 @@
 ---
 import { socialLinks } from '../data/site';
 const corePage = ['/about/', '/identity/'].includes(Astro.url.pathname);
+const homePage = ['/', '/zh-hans/', '/zh-hant/', '/ja/'].includes(Astro.url.pathname);
 ---
 
 <footer class="site-footer">
   <div class="footer-inner">
     <p class="footer-mantra">{corePage ? 'I AM ROBIN.' : 'I seek. I become. I AM.'}</p>
-    <nav class="footer-social" aria-label="Robin elsewhere">
+    <nav class="footer-social" aria-label={homePage ? 'Links and workflow' : 'Robin elsewhere'}>
       <a href={socialLinks.github} rel="noreferrer" target="_blank">GitHub ↗</a>
       <a href={socialLinks.linkedin} rel="noreferrer" target="_blank">LinkedIn ↗</a>
+      {homePage && <a id="home-workflow-link" class="footer-workflow" href="/workflow/">Workflow</a>}
     </nav>
   </div>
 </footer>
+
+<style>
+  .footer-workflow { display:inline-flex; align-items:center; min-height:44px; }
+  .footer-social:has(.footer-workflow) { align-items:center; }
+</style>

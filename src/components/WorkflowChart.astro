@@ -1,0 +1,89 @@
+---
+const daily = [
+  { href: '#signals', cue: 'NOTICE', title: 'Eight signals' },
+  { href: '/ouroboros/', cue: 'MAKE SENSE', title: 'Ouroboros' },
+  { href: '#stories', cue: 'FOLLOW FURTHER', title: 'A Special' },
+  { href: '#pdf-shelf', cue: 'CARRY IT AWAY', title: 'Story + PDF' },
+];
+const curiosity = [
+  { href: '#play', cue: 'TRY', title: 'A playable world' },
+  { href: '#research', cue: 'ASK PRECISELY', title: 'Claude + Codex' },
+  { href: '/research/', cue: 'MEASURE', title: 'A real study' },
+  { href: '/research/kid-edition/', cue: 'EXPLAIN & RETURN', title: 'A new question' },
+];
+---
+
+<div class="workflow-chart">
+  <svg class="chart-wide" viewBox="0 0 1100 474" role="group" aria-labelledby="chart-wide-title chart-wide-desc">
+    <title id="chart-wide-title">Two connected paths through the website</title>
+    <desc id="chart-wide-desc">Daily signals lead to Ouroboros, a Special and a story with a PDF. Playable experiments lead through Claude and Codex to research and new questions, which return to play. Dotted connections carry ideas through Open Council. Every box is a link.</desc>
+    <defs><marker id="wide-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1 L8 5 L1 9" /></marker></defs>
+    <text class="lane-label" x="6" y="28">The daily thread</text>
+    <text class="lane-label" x="6" y="270">The curiosity thread</text>
+    <g class="connectors" marker-end="url(#wide-arrow)">
+      {[0,1,2].map(i => <path d={`M ${225+i*282} 103 H ${282+i*282}`} />)}
+      {[0,1,2].map(i => <path d={`M ${225+i*282} 337 H ${282+i*282}`} />)}
+      <path class="return-path" d="M 958 378 V 433 Q 958 443 948 443 H 122 Q 112 443 112 433 V 378" />
+    </g>
+    <g class="idea-paths" marker-end="url(#wide-arrow)">
+      <path d="M 961 144 V 212 Q 961 222 951 222 H 670" />
+      <path d="M 961 296 V 274 Q 961 264 951 264 H 560 Q 550 264 550 254 V 250" />
+    </g>
+    {daily.map((n,i) => <a href={n.href} aria-label={`${n.cue}: ${n.title}`} class="chart-node">
+      <rect x={i*282+6} y="62" width="218" height="82" rx={i===0?38:5} />
+      <text class="node-cue" x={i*282+115} y="91" text-anchor="middle">{n.cue}</text>
+      <text class="node-title" x={i*282+115} y="119" text-anchor="middle">{n.title}</text>
+    </a>)}
+    {curiosity.map((n,i) => <a href={n.href} aria-label={`${n.cue}: ${n.title}`} class="chart-node">
+      <rect x={i*282+6} y="296" width="218" height="82" rx={i===0||i===3?38:5} />
+      <text class="node-cue" x={i*282+115} y="325" text-anchor="middle">{n.cue}</text>
+      <text class="node-title" x={i*282+115} y="353" text-anchor="middle">{n.title}</text>
+    </a>)}
+    <a href="#council" class="chart-node council-node" aria-label="Thursday Open Council: a meeting place for ideas">
+      <rect x="430" y="194" width="240" height="56" rx="28" />
+      <text class="node-cue" x="550" y="214" text-anchor="middle">THURSDAY · DISCUSS</text>
+      <text class="council-title" x="550" y="236" text-anchor="middle">Open Council</text>
+    </a>
+    <rect class="label-ground" x="360" y="430" width="380" height="26" />
+    <text class="loop-label" x="550" y="447" text-anchor="middle">A BETTER QUESTION RETURNS TO PLAY</text>
+  </svg>
+
+  <svg class="chart-narrow" viewBox="0 0 384 824" role="group" aria-labelledby="chart-narrow-title chart-narrow-desc">
+    <title id="chart-narrow-title">The daily thread and the curiosity thread</title>
+    <desc id="chart-narrow-desc">Read each column downward. Signals become Ouroboros, a Special and a story with PDF. A playable world leads through Claude and Codex to a study and a new question. The outer arrow returns the question to play. Dotted lines bring both paths into Thursday Open Council. Tap a box to explore.</desc>
+    <defs><marker id="narrow-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1 L8 5 L1 9" /></marker></defs>
+    <text class="lane-label" x="84" y="24" text-anchor="middle">The daily thread</text>
+    <text class="lane-label" x="284" y="24" text-anchor="middle">The curiosity thread</text>
+    <g class="connectors" marker-end="url(#narrow-arrow)">
+      {[0,1,2].map(i => <path d={`M 84 ${142+i*162} V ${222+i*162}`} />)}
+      {[0,1,2].map(i => <path d={`M 284 ${142+i*162} V ${222+i*162}`} />)}
+      <path class="return-path" d="M 362 587 H 367 Q 376 587 376 578 V 48 Q 376 40 368 40 H 292 Q 284 40 284 48 V 60" />
+    </g>
+    <g class="idea-paths" marker-end="url(#narrow-arrow)">
+      <path d="M 84 628 V 680 Q 84 690 94 690 H 140 V 725" />
+      <path d="M 284 628 V 680 Q 284 690 274 690 H 244 V 725" />
+    </g>
+    {daily.map((n,i) => <a href={n.href} aria-label={`${n.cue}: ${n.title}`} class="chart-node">
+      <rect x="6" y={60+i*162} width="156" height="82" rx={i===0?38:5} />
+      <text class="node-cue" x="84" y={89+i*162} text-anchor="middle">{n.cue}</text>
+      <text class="node-title" x="84" y={117+i*162} text-anchor="middle">{n.title}</text>
+    </a>)}
+    {curiosity.map((n,i) => <a href={n.href} aria-label={`${n.cue}: ${n.title}`} class="chart-node">
+      <rect x="206" y={60+i*162} width="156" height="82" rx={i===0||i===3?38:5} />
+      <text class="node-cue" x="284" y={89+i*162} text-anchor="middle">{n.cue}</text>
+      <text class="node-title" x="284" y={117+i*162} text-anchor="middle">{n.title}</text>
+    </a>)}
+    <a href="#council" class="chart-node council-node" aria-label="Thursday Open Council: a meeting place for ideas">
+      <rect x="82" y="725" width="220" height="68" rx="34" />
+      <text class="node-cue" x="192" y="750" text-anchor="middle">THURSDAY · DISCUSS</text>
+      <text class="council-title" x="192" y="776" text-anchor="middle">Open Council</text>
+    </a>
+  </svg>
+  <p class="chart-legend"><span class="legend-line" aria-hidden="true"></span> Follow the steps <span class="legend-line dotted" aria-hidden="true"></span> Ideas meet and travel <span class="legend-tip">Select a box to explore ↗</span></p>
+</div>
+
+<style>
+  svg{display:block;width:100%;height:auto;overflow:visible}.chart-narrow{display:none}.chart-node{outline:none}.chart-node rect{fill:var(--moon-bright);stroke:var(--line-strong);stroke-width:1.2;transition:stroke .15s,fill .15s}.chart-node:hover rect,.chart-node:focus-visible rect{stroke:var(--gold-dark);stroke-width:2;fill:#fffaf0}.chart-node:focus-visible{outline:none}.node-cue{font:400 10px var(--sans);letter-spacing:1.1px;fill:var(--muted)}.node-title{font:400 23px var(--serif);fill:var(--ink)}.council-title{font:400 20px var(--serif);fill:var(--gold-dark)}.council-node rect{fill:var(--moon);stroke:var(--gold);stroke-dasharray:3 4}.lane-label{font:italic 18px var(--serif);fill:var(--muted)}.connectors path,.idea-paths path{stroke:var(--gold);stroke-width:1.4;fill:none}.idea-paths path{stroke:var(--silver);stroke-dasharray:4 5}.return-path{stroke:var(--gold-dark)!important}marker path{fill:none;stroke:var(--gold);stroke-width:1.3}.label-ground{fill:var(--moon)}.loop-label{font:400 10px var(--sans);letter-spacing:1.25px;fill:var(--gold-dark)}.chart-legend{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem;font-size:.65rem;line-height:1.8;color:var(--muted);margin:.7rem 0 0}.legend-line{display:inline-block;width:25px;border-top:1px solid var(--gold);margin-left:.8rem}.legend-line:first-child{margin-left:0}.legend-line.dotted{border-color:var(--silver);border-top-style:dashed}.legend-tip{margin-left:auto;color:var(--gold-dark)}
+  @media(max-width:650px){.chart-wide{display:none}.chart-narrow{display:block;max-width:440px;margin-inline:auto}.chart-narrow .node-title{font-size:18px}.chart-narrow .node-cue{font-size:8px;letter-spacing:.7px}.chart-narrow .lane-label{font-size:15px}.chart-legend{margin-top:.4rem;font-size:.62rem}.legend-tip{display:block;flex-basis:100%;margin-left:0}}
+  @media(prefers-reduced-motion:reduce){.chart-node rect{transition:none}}
+</style>

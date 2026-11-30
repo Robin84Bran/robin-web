@@ -157,3 +157,35 @@ cadences remain unchanged. No new scheduler or public page design.
 Offline tests and protected checks verify the implementation; they do not
 establish live Claude participation or completion of an empirical study.
 Actual runtime authentication, generation and final receipts remain separate.
+
+## 2026-11-30.3 — The Workflow story (private preview)
+
+- Status: **OWNER APPROVED — protected publication in progress.**
+- Source baseline: `c316415efd47937170fc89967ee5ca7916debff0`.
+- New `/workflow/` story: one original watercolor illustration, two linked
+  workflow paths, six chapters, the operating rhythms and a source-driven PDF
+  shelf. Existing published PDF assets and article bodies remain intact.
+- A quiet Workflow footer link joins GitHub and LinkedIn on all four homepage
+  editions; the eight-door navigation and existing footer links are preserved.
+- Register the single new route in the existing sitemap, SEO and machine-readable
+  site guide. Preserve the exact route-count and indexing checks.
+- Native Claude Code sign-in and an actual `claude-opus-5-5` text-only connection
+  review were verified. This establishes model connectivity; a completed new
+  scientific research loop remains a separate evidence milestone.
+- Preview and test receipts remain in the private review workspace. Publication
+  still requires owner approval, protected verify/main, Workers Builds and live checks.
+
+### Flowchart refinement — 30 November 2026, private
+
+At Robin's request, replace the two text rows with an actual linked SVG flowchart:
+process boxes, connecting arrows, a research feedback loop and dotted idea
+connections into Open Council. Desktop and phone layouts preserve the same
+relationships. The story, links, PDFs, footer and workflows remain unchanged.
+
+### Publication approval — 30 November 2026
+
+Robin reviewed the actual flowchart and approved publishing the Workflow page
+and homepage footer link. Approved source: `ef4ff356ad0972d54ce86810ea121ca4e4d8ce36`.
+Release must preserve all existing content and automations, pass protected
+verification, and verify live pages, links, PDFs and phone layouts. Actual
+postdeployment evidence is recorded in the merged PR and private release receipt.

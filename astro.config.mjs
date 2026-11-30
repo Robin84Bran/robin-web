@@ -22,6 +22,7 @@ export default defineConfig({
       filter: (page) => {
         const path = new URL(page).pathname;
         return [
+          '/workflow/',
           '/research/constitutional-history/',
           '/research/frontier-replication/',
           '/research/council/',
