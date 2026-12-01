@@ -1,5 +1,19 @@
 # iamrobin.ai — current website checkpoint
 
+## Study 12 page — local build, 1 December 2026
+
+Task branch `claude/research-checkpoint-or-restart`: new static study page,
+sanitized analysis data, seven accessible figures, W47 empirical card and
+reciprocal toy/Kid links. Frozen research evidence remains read-only. The
+joint result is no pass; original GLM is UNKNOWN and think-off stays post hoc.
+`PAGE_NOTES.md` maps numerical fields to sources and records verification.
+
+The required offline `npx --yes pnpm@11.19.0 run release:check` passed (exit 0).
+Verification details are in PAGE_NOTES. Oracle action shares are absent
+from the permitted analysis exports and displayed UNKNOWN. One test-written ledger
+stop (seq 6243) is the disclosed incident. Claude checked the page at phone width in dark
+mode (no horizontal overflow, 7 figures) and opened the PR; the owner merges after `verify`.
+
 ## Workflow story — approved publication, 30 November 2026
 
 Latest refinement: Robin requested an actual flowchart in place of the two text

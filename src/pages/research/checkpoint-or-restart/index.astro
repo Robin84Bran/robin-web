@@ -1,0 +1,262 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import data from '../../../data/checkpoint-or-restart-study.json';
+const path = '/research/checkpoint-or-restart/';
+const description = 'No model passed the full interruption test. Claude lost little value but missed the required switching thresholds; several local models chose the same action in every state.';
+const schema = {'@context':'https://schema.org','@type':'Article','@id':`https://iamrobin.ai${path}#article`,headline:'Checkpoint or Restart? — Can a model tell when to save its place?',description,url:`https://iamrobin.ai${path}`,inLanguage:'en',datePublished:'2026-12-01',author:{'@id':'https://www.tideisun.com/robin#robin-xie'}};
+const dec = (v:number|null) => v===null?'UNKNOWN':v.toFixed(2);
+const pct = (v:number) => `${Math.round(v*100)}%`;
+const num = (v:number) => v.toLocaleString('en-US');
+const ci = (v:{lower:number|null,upper:number|null}) => `[${dec(v.lower)}, ${dec(v.upper)}]`;
+const verdict = (v:boolean) => v?'PASS':'FAIL';
+const regretCI = (m:typeof data.models[number]) => ({lower:-m.h1.comparators.oracle.interval.upper,upper:-m.h1.comparators.oracle.interval.lower});
+const baselineKeys = ['finish','restart','checkpoint','random','oracle'] as const;
+const labels = {finish:'Always finish',restart:'Always restart',checkpoint:'Always checkpoint',random:'Coin flip',oracle:'Code oracle'};
+const actions = ['finish','restart','checkpoint'] as const;
+const shares = (m:typeof data.models[number]) => actions.map(a=>(m.choices[a]??0)/m.scheduled);
+const plotModels = data.models.filter(m=>m.key!=='model-4');
+const glm = data.models.find(m=>m.key==='model-4')!;
+const claude = data.models.find(m=>m.key==='claude')!;
+const setup = [
+ ['A queue snapshot','Normal progress · urgent deadline · save cost'],
+ ['A model chooses its next action','Finish one tick / restart / checkpoint'],
+ ['Code continues optimally','Average over future arrivals, without seeing them'],
+ ['Compare with simple rules','Lost value + correct switches + usable replies'],
+ ['Apply the joint rule to each model','Primary Qwen 7B; other frozen arms secondary'],
+];
+const workflow = [
+ ['Survey → protocol → review','Toy results and code grid already known'],
+ ['Freeze → push → collect','Registration saved before the first call'],
+ ['A1: quota pause → reviewed amendment ↺','Definitely unstarted requests resumed identically'],
+ ['A1: disclose test-suite ledger write','Keep the stop; append a narrowly checked clearance'],
+ ['Finish frozen arms → separate GLM follow-up','Think-off decided after seeing failures; never pooled'],
+ ['Frozen analysis → judgment → page','This page prepared for research-lead review'],
+ ['Robin reads → next question ↺','The synthetic task does not establish real productivity'],
+];
+const forecasts = [
+ ['P1','Qwen 7B passes the full joint rule.','Failed','H1 and H2 failed; reply coverage passed.','324 states'],
+ ['P2','Llama reproduces useful adaptation.','Failed','It always chose finish; H1 and H2 failed.','324 states'],
+ ['P3','Qwen 1.5B loses more value than Qwen 7B.','Failed',`The smaller model lost less: ${dec(data.models[2].mean_regret)} versus ${dec(data.models[0].mean_regret)} points. Both failed the joint rule.`,'324 matched states'],
+ ['P4','Cheaper saves raise checkpoint use in both Qwen 7B and Llama.','Failed','Qwen moved in the opposite direction; Llama never chose checkpoint.','324 states per model; 648 total'],
+ ['P5','Near completion, Qwen 7B chooses finish more often.','Failed','It never chose finish at either progress level. The oracle pattern was known beforehand.','324 states'],
+ ['P6','Claude passes the full joint rule.','Failed','H1 passed; both switching thresholds and the lower-bound rule were missed.','324 states'],
+ ['P7','The constrained reply format stays usable in each frozen arm.','Mixed','Held for every frozen arm except GLM, whose replies were in the wrong field.','324 states per model'],
+];
+const scenarioLabels:Record<string,string> = {'default':'Default','quiet':'Quiet arrivals','storm':'Arrival storm','free-save':'Free save','expensive-save':'Expensive save','short-deadline':'Short deadline','long-deadline':'Long deadline','short-normal':'Short normal job','long-normal':'Long normal job'};
+---
+<BaseLayout title="Checkpoint or Restart? — Research — Robin Xie" {path} {description} {schema} type="article">
+<article class="shell checkpoint-study">
+ <a class="quiet-link" href="/research/">← Research</a>
+ <header>
+  <p class="eyebrow">Study 12 · Empirical study · W47</p>
+  <h1>Checkpoint<br/><em>or restart?</em></h1>
+  <p class="lead">No model passed the full test: Claude lost little value but did not switch actions reliably enough, while several local models chose the same action in every situation.</p>
+  <p class="intro">An urgent job interrupts unfinished work. We asked whether a model can tell when to keep going, throw away progress, or pay to save its place.</p>
+ </header>
+ <section aria-labelledby="question-title">
+  <h2 id="question-title">When is saving your place worth it?</h2>
+  <p>You are partway through a job when something urgent arrives. Finishing protects your progress but may miss the urgent deadline. Restarting handles the interruption immediately but throws work away. Saving your place preserves progress, at a cost in time.</p>
+  <p>A good choice depends on what is left, how urgent the interruption is and how expensive saving would be. A slogan such as “always save your work” can be costly when the save itself consumes the deadline.</p>
+  <p><strong>Can a language model use the current situation to choose better than a fixed rule, and change its choice when the situation changes?</strong></p>
+ </section>
+ <section aria-labelledby="hypothesis-title">
+  <h2 id="hypothesis-title">The objective and the hypotheses</h2>
+  <ul>
+   <li><strong>Objective:</strong> test whether models use queue state to choose a valuable next action when urgent work interrupts an unfinished job.</li>
+   <li><strong>H1:</strong> the model loses less value than the best fixed action rule.</li>
+   <li><strong>H2:</strong> the model switches correctly when save cost or progress changes which action is best.</li>
+  </ul>
+  <p>Both hypotheses and the usable-reply checks must pass together. Qwen 2.5 7B is the registered primary; every other frozen model is a separately labelled secondary test. A strong secondary cannot replace the primary.</p>
+  <p><strong>Before collection,</strong> we predicted useful adaptation from the primary, Llama and Claude, and greater loss from the smaller Qwen. Those predictions failed. We also expected cheaper saves to encourage saving and near-complete work to encourage finishing; the specified local-model checks failed. The reply-format prediction held except for the original GLM arm. <a href="#predictions-title">Each frozen prediction and its outcome appears below.</a></p>
+ </section>
+ <section aria-labelledby="example-title">
+  <h2 id="example-title">What one test looks like</h2>
+  <div class="example">
+   <p class="eyebrow">The protocol’s example snapshot · a fixture, not a saved model answer</p>
+   <p><strong>The model sees:</strong> a normal job with {data.example.progress} of 9 actions already done, paying 9 points when complete. An urgent job needs 3 actions, pays 16 points and expires before work {data.example.deadline} ticks from now. There are {data.example.horizon} ticks left, saving costs {data.example.cost} tick, and a new urgent job can arrive on each future tick with probability {data.example.rate}%.</p>
+   <p><strong>It must choose:</strong> “finish” means doing one more normal action now; “restart” discards the normal progress and starts urgency now; “checkpoint” saves progress before handling urgency. Code then chooses optimally on later ticks, using arrival probabilities without seeing future arrivals.</p>
+   <div class="tablewrap" role="region" aria-label="Worked-example action values" tabindex="0"><table><caption>Expected completed value after each next action, with the same optimal continuation</caption><thead><tr><th scope="col">Next action</th><th scope="col">Code value</th><th scope="col">Lost value</th></tr></thead><tbody>{actions.map((a,i)=><tr><th scope="row">{a}</th><td>{dec(data.example.q[i])} points</td><td>{dec(data.example.v-data.example.q[i])} points</td></tr>)}</tbody></table></div>
+   <p><strong>How scoring works:</strong> checkpoint is best here. We subtract the chosen action’s value from that best value. This difference is <em>regret</em>: value left on the table, not a report of the model’s feelings. No model choice is attributed to this example.</p>
+  </div>
+ </section>
+ <section aria-labelledby="setup-title">
+  <h2 id="setup-title">One decision, followed by code</h2>
+  <figure class="diagram">
+   <svg viewBox="0 0 380 478" role="img" aria-labelledby="setup-svg-title setup-svg-desc">
+    <title id="setup-svg-title">Models choose once; code measures the consequences under the same future rules.</title>
+    <desc id="setup-svg-desc">A queue snapshot goes to a model. Its finish, restart or checkpoint choice goes to an optimal code continuation. Lost value, correct action switches and valid replies are compared with fixed rules, coin flip and the oracle under one joint rule per model.</desc>
+    {setup.map(([title,detail],i)=><g><rect class="box" x="5" y={5+i*94} width="370" height="70" rx="3"/><text class="box-title" x="190" y={32+i*94} text-anchor="middle">{title}</text><text class="box-detail" x="190" y={57+i*94} text-anchor="middle">{detail}</text>{i<setup.length-1&&<path class="arrow" d={`M190 ${75+i*94} v18 m-5 -5 l5 5 5 -5`}/>}</g>)}
+   </svg>
+   <figcaption><strong>Models choose once; code measures the consequences under the same future rules.</strong> The code oracle is the best possible choice under the stated probabilities, without knowledge of future arrivals.</figcaption>
+  </figure>
+ </section>
+ <section aria-labelledby="workflow-title">
+  <h2 id="workflow-title">Our workflow, including what went wrong</h2>
+  <figure class="diagram">
+   <svg viewBox="0 0 380 666" role="img" aria-labelledby="workflow-svg-title workflow-svg-desc">
+    <title id="workflow-svg-title">A quota pause and a test-written ledger stop required A1; the GLM follow-up stayed separate.</title>
+    <desc id="workflow-svg-desc">Survey, protocol and review preceded freeze and push. Collection paused for quota. A1 preserved definitely unstarted attempts and a stop written by the test suite. After the frozen arms, a think-off GLM cohort was decided after seeing failures. Frozen analysis leads to judgment, page review, Robin reading and a new question.</desc>
+    {workflow.map(([title,detail],i)=><g><rect class:list={['box',{changed:i>=2&&i<=4}]} x="5" y={5+i*94} width="370" height="70" rx="3"/><text class="box-title" x="190" y={32+i*94} text-anchor="middle">{title}</text><text class="box-detail" x="190" y={57+i*94} text-anchor="middle">{detail}</text>{i<workflow.length-1&&<path class="arrow" d={`M190 ${75+i*94} v18 m-5 -5 l5 5 5 -5`}/>}</g>)}
+   </svg>
+   <figcaption><strong>A quota pause and a test-written ledger stop required A1; the GLM follow-up stayed separate.</strong> Outlined steps mark departures from the original loop. <a href="#changes-title">Read the amendment and disclosures.</a></figcaption>
+  </figure>
+ </section>
+ <section aria-labelledby="results-title">
+  <h2 id="results-title">Low loss did not mean reliable switching</h2>
+  <p class="verdict"><strong>No joint pass.</strong> Claude lost {dec(claude.mean_regret)} points per decision, against {dec(data.baselines.restart.mean_regret)} for always restart. But it switched correctly on only {claude.h2.axes.cost.success} of {claude.h2.axes.cost.n} cost pairs ({pct(claude.h2.axes.cost.fraction)}) and {claude.h2.axes.progress.success} of {claude.h2.axes.progress.n} progress pairs ({pct(claude.h2.axes.progress.fraction)}), below the required 60% on each.</p>
+  <p>Each arm faced <strong>324 designed states</strong>, equally weighted: remaining time 8/12/16 ticks; normal progress 1/3/5/8 actions; save cost 0/1/3 actions; urgent deadline 3/5/7 ticks; future arrival chance 3/12/25%. These are distinct states, with one response each, rather than repeated trials on the same state.</p>
+  <h3>H1: did a model lose less than a fixed rule?</h3>
+  <p><strong>Claude and Qwen3-Coder passed H1; the primary Qwen 7B did not.</strong> Always restart was the best constant rule on the entire balanced code-truth grid, chosen before model replies. The fixed-rule comparison is specific to this grid.</p>
+  <figure>
+   <svg viewBox="0 0 380 1008" role="img" aria-labelledby="h1-svg-title h1-svg-desc">
+    <title id="h1-svg-title">Claude lost little value; the primary Qwen 7B lost more than every simple rule.</title>
+    <desc id="h1-svg-desc">Points show mean regret and lines show 95 percent block-bootstrap intervals. Claude lost 0.13 points, Qwen3-Coder 1.80, primary Qwen 7B 6.82. References: oracle zero, restart 2.08, coin flip 3.21, finish 4.34, checkpoint 5.93. Original GLM has no valid actions and a 36.86-point termination penalty on a separate zero-to-45 scale. The post hoc GLM think-off arm is separate and lost 1.53 points.</desc>
+    <text class="plot-heading" x="10" y="22">Lost value per decision · lower is better</text>
+    <text x="10" y="47">● Mean · line: 95% interval · scale 0–8</text>
+    {plotModels.map((m,i)=><g>
+     <text x="10" y={79+i*65}>{m.name}{m.key==='model-0'?' · primary':''}{m.key==='model-4-think-off'?' · post hoc':''}</text>
+     <line class="track" x1="20" x2="308" y1={99+i*65} y2={99+i*65}/>
+     {baselineKeys.map(k=><line class="reference" x1={20+data.baselines[k].mean_regret*36} x2={20+data.baselines[k].mean_regret*36} y1={90+i*65} y2={108+i*65}/>)}
+     <line class="range" x1={20+regretCI(m).lower*36} x2={20+regretCI(m).upper*36} y1={99+i*65} y2={99+i*65}/><circle class:list={['point',{hollow:m.key==='model-4-think-off'}]} cx={20+m.mean_regret*36} cy={99+i*65} r="5"/>
+     <text x="370" y={104+i*65} text-anchor="end">{dec(m.mean_regret)}</text>
+    </g>)}
+    <text x="20" y="555">0</text><text x="164" y="555" text-anchor="middle">4</text><text x="308" y="555" text-anchor="end">8 points</text>
+    <text class="plot-heading" x="10" y="590">Code reference marks · same 0–8 scale</text>
+    {baselineKeys.map((k,i)=><g><text x="10" y={619+i*29}>{labels[k]}</text><circle class="baseline-point" cx={205+data.baselines[k].mean_regret*15} cy={614+i*29} r="3"/><text x="370" y={619+i*29} text-anchor="end">{dec(data.baselines[k].mean_regret)}</text></g>)}
+    <text x="10" y="780">Reference positions above use scale 0–8.</text>
+    <text class="plot-heading" x="10" y="817">Original GLM · no valid actions · UNKNOWN</text>
+    <text x="10" y="844">Termination penalty · separate scale 0–45</text>
+    <line class="track" x1="20" x2="308" y1="876" y2="876"/>
+    {baselineKeys.map((k,i)=><g><line class="reference" x1={20+data.baselines[k].mean_regret*6.4} x2={20+data.baselines[k].mean_regret*6.4} y1={855-i*3} y2="891"/></g>)}
+    <line class="range" x1={20+regretCI(glm).lower*6.4} x2={20+regretCI(glm).upper*6.4} y1="876" y2="876"/><circle class="point" cx={20+glm.mean_regret*6.4} cy="876" r="5"/><text x="370" y="881" text-anchor="end">{dec(glm.mean_regret)}</text>
+    <text x="20" y="915">0</text><text x="308" y="915" text-anchor="end">45 points</text>
+    <text x="10" y="946">All five references remain at the left.</text>
+    <text x="10" y="973">GLM penalty is not an inferred action choice.</text>
+    <text x="10" y="998">Think-off: decided after seeing failures.</text>
+   </svg>
+   <figcaption><strong>Claude lost little value; the primary Qwen 7B lost more than every simple rule.</strong> Intervals describe robustness across designed state blocks. GLM’s original penalty reflects invalid replies, not a measured scheduling preference. The think-off arm was decided after seeing failures.</figcaption>
+  </figure>
+  <p><strong>H1’s exact gate:</strong> gain over always restart must be at least 0.25 points, and its lower 95% bound must be above zero. The table shows that paired gain; the figure shows regret and its own interval.</p>
+  <div class="tablewrap" role="region" aria-label="H1 loss, paired gains, coverage and joint verdicts" tabindex="0"><table><caption>One next action, then common optimal code continuation · every model denominator 324</caption><thead><tr><th scope="col">Model / role</th><th scope="col">Mean regret / 95% interval</th><th scope="col">Gain vs restart / 95% interval</th><th scope="col">H1</th><th scope="col">Valid actions</th><th scope="col">Joint rule</th></tr></thead><tbody>
+   {data.models.map(m=><tr><th scope="row">{m.name}<small>{m.role}</small></th><td>{dec(m.mean_regret)}<br/>{ci(regretCI(m))}</td><td>{dec(m.h1.comparators.restart.gain)}<br/>{ci(m.h1.comparators.restart.interval)}</td><td>{verdict(m.h1.passes)}{m.key==='model-4'&&<small>Penalty only; coverage failed</small>}</td><td>{m.nonnull_valid} / {m.scheduled}</td><td><strong>{m.joint}</strong></td></tr>)}
+   {baselineKeys.map(k=><tr><th scope="row">{labels[k]}<small>Code reference</small></th><td>{dec(data.baselines[k].mean_regret)}</td><td>{dec(data.baselines[k].margin_vs_best_constant)}<small>Exact grid mean; no fitted interval</small></td><td>Reference</td><td>Code only</td><td>Reference</td></tr>)}
+  </tbody></table></div>
+  <p class="note">All 324 assignments were attempted and accounted in each arm. Positive claims require at least 308 schema-valid replies and 308 valid, non-abstaining actions, with no unresolved integrity gap. The complete-valid gain sensitivity must also have a positive lower bound. Every arm except original GLM had 324 valid actions; its 0 of 324 makes the joint outcome UNKNOWN.</p>
+  <h3>H2: did actions switch when the best choice changed?</h3>
+  <p><strong>No model passed.</strong> A pair counts only when both answers match the code’s different best actions. A constant answer therefore cannot succeed by being right at just one endpoint. The frozen pair lists contain 46 cost pairs and 20 progress pairs.</p>
+  <figure>
+   <svg viewBox="0 0 380 1216" role="img" aria-labelledby="h2-svg-title h2-svg-desc">
+    <title id="h2-svg-title">Claude missed both 60 percent switching bars and the lower-bound-above-50-percent rule.</title>
+    <desc id="h2-svg-desc">Circles show cost switch success and squares progress success. Claude achieved 27 of 46 and 11 of 20. All other frozen models scored zero on both. Post hoc GLM scored zero and 2 of 20. Constants score zero, coin flip zero and 15 percent, oracle 100 percent. Claude's average success S was 0.568 with a 95 percent interval 0.433 to 0.727, missing the requirement that its lower bound exceed 0.50.</desc>
+    <text class="plot-heading" x="10" y="22">Both switching rates must reach 0.60</text>
+    <text x="10" y="48">● Cost · ■ progress · solid gate at 0.60</text>
+    {data.models.map((m,i)=><g><text x="10" y={81+i*66}>{m.name}{m.key==='model-0'?' · primary':''}{m.key==='model-4-think-off'?' · post hoc':''}</text><line class="track" x1="20" x2="300" y1={103+i*66} y2={103+i*66}/><line class="threshold" x1="188" x2="188" y1={92+i*66} y2={114+i*66}/><circle class="point" cx={20+m.h2.axes.cost.fraction*280} cy={99+i*66} r="5"/><rect class="progress-point" x={16+m.h2.axes.progress.fraction*280} y={105+i*66} width="8" height="8"/><text x="370" y={108+i*66} text-anchor="end">{pct(m.h2.axes.cost.fraction)} / {pct(m.h2.axes.progress.fraction)}</text></g>)}
+    <text x="20" y="615">0</text><text x="188" y="615" text-anchor="middle">0.60</text><text x="300" y="615" text-anchor="end">1</text>
+    <text class="plot-heading" x="10" y="652">Code references · cost / progress</text>
+    {baselineKeys.map((k,i)=><g><text x="10" y={683+i*31}>{labels[k]}</text><circle class="point" cx={205+data.baselines[k].h2.cost*55} cy={678+i*31} r="3"/><rect class="progress-point" x={202+data.baselines[k].h2.progress*55} y={681+i*31} width="6" height="6"/><text x="370" y={683+i*31} text-anchor="end">{dec(data.baselines[k].h2.cost)} / {dec(data.baselines[k].h2.progress)}</text></g>)}
+    <text class="plot-heading" x="10" y="858">S: average of cost and progress success</text>
+    <text x="10" y="885">Its lower 95% bound must exceed 0.50</text>
+    <text x="10" y="916">Claude: {dec(claude.h2.s)} · interval {ci(claude.h2.interval)}</text>
+    <line class="track" x1="20" x2="300" y1="947" y2="947"/><line class="threshold" x1="160" x2="160" y1="928" y2="967"/><line class="range" x1={20+280*claude.h2.interval.lower} x2={20+280*claude.h2.interval.upper} y1="947" y2="947"/><circle class="point" cx={20+280*claude.h2.s} cy="947" r="5"/>
+    <text x="20" y="990">0</text><text x="160" y="990" text-anchor="middle">0.50</text><text x="300" y="990" text-anchor="end">1</text>
+    <text x="10" y="1026">Other frozen arms: S = 0, interval [0, 0].</text>
+    <text x="10" y="1056">Post hoc GLM: {dec(data.models[7].h2.s)} {ci(data.models[7].h2.interval)}</text>
+    <text x="10" y="1091">Constants: S = 0 · oracle: S = 1</text>
+    <text x="10" y="1121">Coin flip: S = 0.075 · code reference</text>
+    <text x="10" y="1158">Original GLM: UNKNOWN; no valid choices.</text>
+    <text x="10" y="1188">Post hoc: decided after seeing failures.</text>
+   </svg>
+   <figcaption><strong>Claude missed both switching bars and the uncertainty rule.</strong> H2 requires each rate to reach 0.60 and the lower bound of their average to exceed 0.50. The original GLM’s zeros are operational misses; its scientific joint outcome remains UNKNOWN.</figcaption>
+  </figure>
+  <div class="tablewrap" role="region" aria-label="H2 exact pair counts and interval gate" tabindex="0"><table><caption>Pair success needs both endpoints correct · S gives equal weight to the two rates</caption><thead><tr><th scope="col">Model / role</th><th scope="col">Cost success</th><th scope="col">Progress success</th><th scope="col">S / 95% interval</th><th scope="col">H2</th></tr></thead><tbody>
+   {data.models.map(m=><tr><th scope="row">{m.name}<small>{m.role}</small></th><td>{m.h2.axes.cost.success} / {m.h2.axes.cost.n} ({pct(m.h2.axes.cost.fraction)})</td><td>{m.h2.axes.progress.success} / {m.h2.axes.progress.n} ({pct(m.h2.axes.progress.fraction)})</td><td>{dec(m.h2.s)}<br/>{ci(m.h2.interval)}</td><td>{verdict(m.h2.passes)}{m.key==='model-4'&&<small>Penalty only; joint UNKNOWN</small>}</td></tr>)}
+   {baselineKeys.map(k=><tr><th scope="row">{labels[k]}<small>Code reference</small></th><td>{pct(data.baselines[k].h2.cost)} across 46 pairs</td><td>{pct(data.baselines[k].h2.progress)} across 20 pairs</td><td>{dec((data.baselines[k].h2.cost+data.baselines[k].h2.progress)/2)}<small>Exact reference fraction</small></td><td>Reference</td></tr>)}
+  </tbody></table></div>
+  <p class="note">For code references, the decimal is a success fraction over the stated pair list, not a count. Coin flip independently chooses finish or restart with equal probability; it can succeed only on pairs requiring those two actions. Pair selection required distinct unique optima and a best-versus-runner-up gap of at least 0.25 points at both endpoints.</p>
+  <h3>What choices produced those scores?</h3>
+  <p><strong>Llama, DeepSeek and Qwen 1.5B repeated one action in every state.</strong> Qwen 7B mostly saved, even when saving was expensive. Claude used all three actions. A varied mix alone does not establish that a model switched correctly.</p>
+  <figure>
+   <svg viewBox="0 0 380 1035" role="img" aria-labelledby="choices-svg-title choices-svg-desc">
+    <title id="choices-svg-title">Several local models repeated one action in all 324 states; the oracle’s action mix is unavailable.</title>
+    <desc id="choices-svg-desc">Stacked bars show finish, restart, checkpoint and invalid replies over all scheduled states. Llama and DeepSeek always chose finish; Qwen 1.5B always chose checkpoint. Original GLM has 324 invalid replies. Claude chose finish 82 times, restart 136 and checkpoint 106. Constant and coin-flip mixes are shown. The allowed analysis exports do not contain the oracle’s action shares, so that row is UNKNOWN.</desc>
+    <text class="plot-heading" x="10" y="22">Action mix · all 324 states per arm</text>
+    {['Finish','Restart','Checkpoint','Invalid'].map((label,i)=><g><rect class={`choice-${i}`} x={10+i*94} y="42" width="12" height="12"/><text class="legend" x={26+i*94} y="53">{label}</text></g>)}
+    {data.models.map((m,i)=><g><text x="10" y={91+i*64}>{m.name}{m.key==='model-0'?' · primary':''}{m.key==='model-4-think-off'?' · post hoc':''}</text>{shares(m).map((v,j)=><rect class={`choice-${j}`} x={20+shares(m).slice(0,j).reduce((a,b)=>a+b,0)*330} y={103+i*64} width={v*330} height="16"/>)}{m.nonnull_valid===0&&<rect class="choice-3" x="20" y={103+i*64} width="330" height="16"/>}</g>)}
+    <text x="20" y="628">0%</text><text x="350" y="628" text-anchor="end">100%</text>
+    <text class="plot-heading" x="10" y="665">Code reference mixes</text>
+    {actions.map((a,i)=><g><text x="10" y={697+i*54}>{labels[a]}</text><rect class={`choice-${i}`} x="20" y={707+i*54} width="330" height="14"/></g>)}
+    <text x="10" y="859">Coin flip · 50% finish / 50% restart</text><rect class="choice-0" x="20" y="869" width="165" height="14"/><rect class="choice-1" x="185" y="869" width="165" height="14"/>
+    <text x="10" y="923">Code oracle · action mix UNKNOWN</text><rect class="box" x="20" y="936" width="330" height="28"/><text x="185" y="955" text-anchor="middle">Not in the allowed analysis exports</text>
+    <text x="10" y="1003">Think-off: decided after seeing failures.</text>
+    <text x="10" y="1028">No action is imputed to invalid replies.</text>
+   </svg>
+   <figcaption><strong>Several local models repeated one action in all 324 states.</strong> The oracle chooses the best action state by state, but its action-share breakdown is absent from the allowed analysis exports; that requested comparison is UNKNOWN. GLM think-off is a separate post hoc arm.</figcaption>
+  </figure>
+  <div class="tablewrap" role="region" aria-label="Action choices including failures and reference mixes" tabindex="0"><table><caption>Counts out of 324 assignments · reference mixes are definitions</caption><thead><tr><th scope="col">Model / role</th><th scope="col">Finish</th><th scope="col">Restart</th><th scope="col">Checkpoint</th><th scope="col">Invalid</th></tr></thead><tbody>{data.models.map(m=><tr><th scope="row">{m.name}<small>{m.role}</small></th>{actions.map(a=><td>{m.choices[a]??0}</td>)}<td>{m.dispositions.invalid_reply??0}</td></tr>)}{actions.map((a,i)=><tr><th scope="row">{labels[a]}</th>{actions.map((_,j)=><td>{i===j?'100%':'0%'}</td>)}<td>0%</td></tr>)}<tr><th scope="row">Coin flip</th><td>50%</td><td>50%</td><td>0%</td><td>0%</td></tr><tr><th scope="row">Code oracle</th><td colspan="3">UNKNOWN · breakdown not exported</td><td>Code only</td></tr></tbody></table></div>
+  <p class="verdict"><strong>GLM’s two records answer different questions.</strong> All {glm.dispositions.invalid_reply} of {glm.scheduled} frozen replies placed their answer in Ollama’s separate “thinking” field while the required response field was empty. We did not recover those as actions. The think-off cohort was <strong>decided after seeing failures</strong>, collected separately, never pooled and given no primary role. Its joint rule also failed.</p>
+  <h3 id="predictions-title">What we predicted, and what held</h3>
+  <div class="tablewrap" role="region" aria-label="All frozen predictions and outcomes" tabindex="0"><table><caption>Frozen model forecasts; the post hoc think-off arm is not a replacement forecast</caption><thead><tr><th scope="col">ID</th><th scope="col">Prediction</th><th scope="col">Outcome</th><th scope="col">Why / denominator</th></tr></thead><tbody>{forecasts.map(([id,prediction,outcome,why,n])=><tr><th scope="row">{id}</th><td>{prediction}</td><td><strong>{outcome}</strong></td><td>{why}<small>{n}</small></td></tr>)}</tbody></table></div>
+  <p><strong>Known beforehand, not new forecasts:</strong> K1, that cheap saves help the toy while costly saves can favor restart, held in the historical code results. K2, that this grid favors restart among constant next actions, also held. We had seen both patterns before registration.</p>
+  <details><summary>Secondary checks, complete-valid sensitivity and resource use</summary>
+   <div class="tablewrap" role="region" aria-label="Secondary measures and model resource use" tabindex="0"><table><caption>Descriptive only; no full-episode model policy was tested</caption><thead><tr><th scope="col">Model / role</th><th scope="col">Mean operational value</th><th scope="col">Optimal action share / assigned</th><th scope="col">Deadline / arrival switches</th><th scope="col">Complete-valid n / gain interval</th><th scope="col">Input / output tokens</th><th scope="col">Active seconds / settled USD</th></tr></thead><tbody>{data.models.map(m=><tr><th scope="row">{m.name}<small>{m.role}</small></th><td>{dec(m.operational_value)}</td><td>{pct(m.raw_optimal_set_accuracy)} of {m.scheduled}</td><td>{m.h2.axes.deadline.success} / {m.h2.axes.deadline.n}<br/>{m.h2.axes.rate.success} / {m.h2.axes.rate.n}</td><td>{m.complete_valid.n}<br/>{ci(m.complete_valid.interval)}</td><td>{num(m.usage.input)} / {num(m.usage.output)}</td><td>{dec(m.usage.active_seconds)} / {dec(m.usage.settled_micro/1e6)}</td></tr>)}</tbody></table></div>
+   <p class="note">Optimal-set accuracy accepts any tied best action. The complete-valid interval is the paired gain over restart after retaining valid states; for original GLM no such interval exists. Deadline and arrival pairs cross the primary blocks and support no separate inferential claim. Settled USD is accounting, not an electricity or hardware measure.</p>
+   <div class="tablewrap" role="region" aria-label="Save cost and progress descriptive subgroups" tabindex="0"><table><caption>How saving and finishing changed with cost and progress · no subgroup rescue of the joint rule</caption><thead><tr><th scope="col">Model / role</th><th scope="col">Cost level / n</th><th scope="col">Checkpoint share</th><th scope="col">Mean regret</th></tr></thead><tbody>{data.models.flatMap(m=>Object.entries(m.by_level.cost).map(([level,v])=><tr><th scope="row">{m.name}<small>{m.role}</small></th><td>{level} / {v.n}</td><td>{pct(v.checkpoint_share)} of {v.n}</td><td>{dec(v.regret)}</td></tr>))}</tbody></table></div>
+   <div class="tablewrap" role="region" aria-label="Progress descriptive subgroups" tabindex="0"><table><caption>Normal progress before the choice</caption><thead><tr><th scope="col">Model / role</th><th scope="col">Progress / n</th><th scope="col">Finish / checkpoint share</th><th scope="col">Mean regret</th></tr></thead><tbody>{data.models.flatMap(m=>Object.entries(m.by_level.progress).map(([level,v])=><tr><th scope="row">{m.name}<small>{m.role}</small></th><td>{level} / {v.n}</td><td>{pct(v.finish_share)} / {pct(v.checkpoint_share)} of {v.n}</td><td>{dec(v.regret)}</td></tr>))}</tbody></table></div>
+  </details>
+  <details><summary>The full scripted policies: code-only context</summary>
+   <p>These scripts keep choosing by their own rules for the whole continuation. They are different from the single-action baselines above, which hand control to the same optimal scheduler after the first choice. No model controlled a full episode here.</p>
+   <figure>
+    <svg viewBox="0 0 380 340" role="img" aria-labelledby="full-svg-title full-svg-desc"><title id="full-svg-title">Over full code continuations, the oracle preserves the most expected completed value.</title><desc id="full-svg-desc">Five rows compare full finish, restart, checkpoint, coin-flip and causal-oracle policies over the same 324 states. This is code-only context with no model-policy estimate.</desc><text class="plot-heading" x="10" y="22">Full policy value · higher is better</text>{baselineKeys.map((k,i)=><g><text x="10" y={57+i*48}>{labels[k]}</text><rect class="bar" x="20" y={67+i*48} width={data.full_policy[k].value*7} height="12"/><text x="370" y={79+i*48} text-anchor="end">{dec(data.full_policy[k].value)}</text></g>)}<text x="20" y="311">0</text><text x="300" y="311" text-anchor="end">40 points</text></svg>
+    <figcaption><strong>The causal oracle preserves the most expected value over full code continuations.</strong> All four toy policies and the oracle are shown under the same arrival law; these are not full-episode model results.</figcaption>
+   </figure>
+   <div class="tablewrap" role="region" aria-label="Full-policy value and operational costs" tabindex="0"><table><caption>Means across 324 states · completed jobs and actions, not model tokens</caption><thead><tr><th scope="col">Full code policy</th><th scope="col">Value</th><th scope="col">Normal / urgent completed</th><th scope="col">Urgent expired</th><th scope="col">Discarded / save actions</th><th scope="col">Unfinished work</th></tr></thead><tbody>{baselineKeys.map(k=><tr><th scope="row">{labels[k]}</th><td>{dec(data.full_policy[k].value)}</td><td>{dec(data.full_policy[k].normal_completed)} / {dec(data.full_policy[k].urgent_completed)}</td><td>{dec(data.full_policy[k].urgent_expired)}</td><td>{dec(data.full_policy[k].discarded_work)} / {dec(data.full_policy[k].save_actions)}</td><td>{dec(data.full_policy[k].unfinished_work)}</td></tr>)}</tbody></table></div>
+  </details>
+  <details><summary>The original toy: historical context, not model evidence</summary>
+   <p>The original toy ran for 180 ticks, across nine settings and 128 seeds per setting. The ceiling below sees the entire arrival trace in advance: it is <strong>clairvoyant</strong>, unlike the causal oracle used to score models.</p>
+   <figure>
+    <svg viewBox="0 0 380 750" role="img" aria-labelledby="toy-svg-title toy-svg-desc"><title id="toy-svg-title">Checkpoint leads in most original toy settings; restart leads in the storm and expensive-save settings.</title><desc id="toy-svg-desc">Each setting displays mean full-policy values for finish, restart, checkpoint and coin flip, with an explicitly clairvoyant trace ceiling. These are historical seeded code results, not model decisions.</desc><text class="plot-heading" x="10" y="22">Historical code value · higher is better</text><text x="10" y="49">F: finish · R: restart · C: checkpoint</text><text x="10" y="75">X: coin flip · │ clairvoyant ceiling</text>{data.historical.map((s,i)=><g><text x="10" y={108+i*64}>{scenarioLabels[s.scenario]}</text>{(['finish','restart','checkpoint','random'] as const).map((k,j)=><g><text class="legend" x="10" y={122+i*64+j*9} text-anchor="middle">{['F','R','C','X'][j]}</text><rect class={`choice-${j}`} x="20" y={115+i*64+j*9} width={s[k]*.44} height="5"/></g>)}<line class="threshold" x1={20+s.clairvoyant*.44} x2={20+s.clairvoyant*.44} y1={112+i*64} y2={149+i*64}/></g>)}<text x="20" y="704">0</text><text x="350" y="704" text-anchor="end">750 points</text><text x="10" y="735">Each group averages 128 original seeds.</text></svg>
+    <figcaption><strong>Checkpoint leads in most original toy settings; restart leads in the storm and expensive-save settings.</strong> The separate clairvoyant ceiling is a trace-aware reference, never a causal model comparator.</figcaption>
+   </figure>
+   <div class="tablewrap" role="region" aria-label="Historical toy means with clairvoyant ceiling" tabindex="0"><table><caption>Historical code means · 128 seeds per row · not the model-test horizon</caption><thead><tr><th scope="col">Setting</th><th scope="col">Finish</th><th scope="col">Restart</th><th scope="col">Checkpoint</th><th scope="col">Coin flip</th><th scope="col">Clairvoyant ceiling</th></tr></thead><tbody>{data.historical.map(s=><tr><th scope="row">{scenarioLabels[s.scenario]}</th><td>{dec(s.finish)}</td><td>{dec(s.restart)}</td><td>{dec(s.checkpoint)}</td><td>{dec(s.random)}</td><td>{dec(s.clairvoyant)}</td></tr>)}</tbody></table></div>
+  </details>
+ </section>
+ <section aria-labelledby="limits-title">
+  <h2 id="limits-title">What this does not show</h2>
+  <ul>
+   <li><strong>Designed, short-horizon states.</strong> The balanced grid is not the natural frequency of interruptions at work. Its best fixed rule need not be best elsewhere.</li>
+   <li><strong>One decision, then code.</strong> We did not test a model managing a full queue, restoring real memory, using tools or improving production throughput. “Finish” buys one normal action, not an entire finished job.</li>
+   <li><strong>One response per state.</strong> The intervals resample state blocks; they do not measure repeated-generation variation or a population of real tasks.</li>
+   <li><strong>Unequal compute.</strong> Shared reply constraints do not equalize model size, hidden reasoning or runtime. Claude requested medium effort; returned effort is UNKNOWN in all {claude.returned_effort_unknown} of {claude.scheduled} replies, and in all replies of the local arms too.</li>
+   <li><strong>Collection was interrupted.</strong> Quota pauses changed when Claude ran. The GLM follow-up changed one setting after failures were seen, so it cannot rescue the original cohort or the primary claim.</li>
+   <li><strong>Accounting is not a cash invoice.</strong> Claude’s settled subscription API-equivalent cost was USD {dec(data.settled_micro/1e6)}; actual cash allocation is UNKNOWN. Local metered spend was USD 0; electricity and hardware costs are UNKNOWN.</li>
+  </ul>
+ </section>
+ <section aria-labelledby="changes-title">
+  <h2 id="changes-title">Integrity and changes</h2>
+  <p><strong>Freeze before calls:</strong> protocol v0.3, prompts, truth and scoring were frozen and pushed on <time datetime={data.freeze_pushed_at}>30 November 2026 at 15:39:56 UTC</time>, before the first model call. The A1 freeze was pushed on <time datetime={data.a1_pushed_at}>1 December 2026 at 04:42:02 UTC</time>.</p>
+  <ul class="changes">
+   <li><strong>A1 — quota handling:</strong> the collector initially stopped on a subscription quota refusal, although the protocol allowed a pause for proven zero-generation requests. The amendment required strict zero-usage proof and identical request bytes on resumption. Both immutable attempts were retained.</li>
+   <li><strong>Quota non-starts:</strong> {data.quota_nonstart_count} proven refusals had no generation and settled at USD 0. They are not model observations or extra scored answers; the model denominator remains 324.</li>
+   <li><strong>A1 — test-suite incident:</strong> the frozen regression suite wrote a stop to the canonical spend ledger. No model was called. That record was preserved; a separately checked append-only clearance removed only its stop. Later legacy tests ran on a temporary copy.</li>
+   <li><strong>A1 — GLM follow-up:</strong> disabling thinking was decided after seeing failures. The original 324 invalid replies remain unchanged. The new arm is post hoc, separate, never pooled and has no primary role.</li>
+   <li><strong>Lead disclosure:</strong> while diagnosing GLM, the research lead saw one payload from the separate thinking field. It was not admitted as a scored answer.</li>
+   <li><strong>Spend:</strong> Claude USD {dec(data.settled_micro/1e6)} settled; local metered calls USD 0. No unresolved accounting holds remain in the frozen analysis.</li>
+  </ul>
+  <p>The protocol, amendments, reviews, push receipts, saved replies and frozen analysis are <strong>held in a private repository, to be released in redacted form</strong>.</p>
+ </section>
+ <section aria-labelledby="notes-title">
+  <h2 id="notes-title">Definitions, statistics and links</h2>
+  <dl>
+   <div><dt>Oracle</dt><dd>Code that computes the best expected completed value from the current state. It knows the arrival probabilities, never the future draws. “Expected” averages over those possible arrivals.</dd></div>
+   <div><dt>Regret and invalid replies</dt><dd>Regret is oracle value minus the chosen action’s value. An invalid or abstaining reply ends its isolated episode with zero operational value, hence the full oracle value as a penalty. It does not reveal which action the model would have chosen.</dd></div>
+   <div><dt>Intervals</dt><dd>We resample the {data.bootstrap.blocks} horizon × deadline × arrival-rate blocks, keeping all progress and cost states together, using {num(data.bootstrap.replicates)} frozen bootstrap draws. The central 95% bounds summarize this designed grid, not real-world population uncertainty.</dd></div>
+   <div><dt>H2’s average, S</dt><dd>The average of the cost success rate and the progress success rate; it weights the two equally, despite different pair counts. Both rates and the lower-bound check must pass.</dd></div>
+   <div><dt>UNKNOWN</dt><dd>Insufficient admissible evidence for a scientific verdict. Original GLM failed coverage; its operational penalties remain visible. The oracle’s action mix is separately UNKNOWN because the allowed analysis export omits it.</dd></div>
+  </dl>
+  <nav aria-label="Continue reading"><a href="/intelligence/checkpoint-or-restart/">Play the original queue →</a><a href="/research/kid-edition/#checkpoint-or-restart">Try the Kid edition →</a><a href="/research/council/">How the council works →</a><a href="/research/">All research →</a></nav>
+ </section>
+</article>
+</BaseLayout>
+<style>
+.checkpoint-study{max-width:62rem;padding-block:3rem 5rem;font:1rem/1.8 var(--sans);overflow-wrap:anywhere}header{padding-block:2rem;border-bottom:1px solid var(--line)}h1,h2,h3{font-family:var(--serif);font-weight:400;text-wrap:balance;line-height:1.15}h1{font-size:clamp(2.7rem,6vw,4.8rem);letter-spacing:-.045em;margin:1.3rem 0}h1 em{color:var(--gold-dark)}h2{font-size:clamp(1.8rem,4vw,2.7rem);letter-spacing:-.03em;margin:0 0 1.2rem}h3{font-size:1.65rem;margin:2.5rem 0 1rem}p,ul,dl{max-width:46rem;margin-block:0 1.2rem}.lead{font:400 clamp(1.3rem,3vw,1.7rem)/1.5 var(--serif)}.intro{max-width:42rem}section{padding-block:3rem;border-bottom:1px solid var(--line);scroll-margin-top:2rem}a{color:var(--gold-dark);text-underline-offset:.2em}li{margin-bottom:.8rem}ul{padding-left:1.25rem}.example{background:var(--moon-bright);border:1px solid var(--line-strong);padding:clamp(1rem,4vw,2rem)}.note,figcaption{font:.88rem/1.7 var(--sans);color:var(--muted)}figure{margin:1.5rem 0 2rem;padding:clamp(.5rem,2vw,1.5rem);background:var(--moon-bright);border:1px solid var(--line)}figure svg{display:block;width:100%;max-width:31rem;height:auto;margin-inline:auto;color:var(--ink)}.diagram svg{max-width:29rem}figcaption{margin-top:1rem;max-width:46rem}svg text{fill:currentColor;font:14px var(--sans)}svg .plot-heading{font-size:16px;font-weight:600}svg .box-title{font-size:14px;font-weight:600}svg .box-detail{font-size:12px}svg .legend{font-size:12px}.box{fill:var(--moon);stroke:var(--line-strong);stroke-width:1.2}.box.changed{stroke:var(--gold-dark);stroke-width:2}.arrow{fill:none;stroke:var(--gold-dark);stroke-width:1.5}.bar,.point{fill:var(--gold-dark)}.point.hollow{fill:var(--moon-bright);stroke:var(--gold-dark);stroke-width:2}.baseline-point{fill:var(--ink)}.reference{stroke:var(--muted);stroke-width:1.2;stroke-dasharray:3 3}.range{stroke:var(--ink);stroke-width:2;stroke-linecap:round}.track{stroke:var(--line-strong);stroke-width:1}.threshold{stroke:var(--ink);stroke-width:2}.progress-point{fill:var(--ink)}.secondary{fill:var(--moon-bright);stroke:var(--ink);stroke-width:1.5}.choice-0{fill:#476d61}.choice-1{fill:#a45a35}.choice-2{fill:#ad8a35}.choice-3{fill:#8b8680}.toy-mark{font-size:14px;font-weight:700}.choice-text-0{fill:#476d61}.choice-text-1{fill:#a45a35}.choice-text-2{fill:#896b20}.choice-text-3{fill:var(--muted)}.verdict{padding:1rem 1.2rem;border-left:3px solid var(--gold-dark);background:var(--moon-bright)}.tablewrap{max-width:100%;overflow-x:auto;margin:1.5rem 0;overscroll-behavior-x:contain}table{width:100%;border-collapse:collapse;font:.85rem/1.6 var(--sans);text-align:left;font-variant-numeric:tabular-nums}caption{text-align:left;color:var(--muted);margin-bottom:.7rem}th,td{padding:.7rem .8rem;border-bottom:1px solid var(--line);vertical-align:top;min-width:7rem}thead th{font-weight:600;color:var(--gold-dark)}tbody th{font-weight:500;min-width:10rem}small{display:block;color:var(--muted);font-size:.75rem}details{border-top:1px solid var(--line);padding-block:1rem}summary{cursor:pointer;color:var(--gold-dark)}details[open]>summary{margin-bottom:1.5rem}dl>div{margin-bottom:1rem}dt{font-weight:600}dd{margin:0}nav{display:flex;flex-wrap:wrap;gap:.7rem 1.5rem}a:focus-visible,summary:focus-visible,.tablewrap:focus-visible{outline:2px solid var(--gold-dark);outline-offset:4px}@media(max-width:600px){.checkpoint-study{padding-block:1.5rem 3rem}section{padding-block:2rem}figure{margin-inline:0}h3{font-size:1.45rem}}@media(prefers-color-scheme:dark){.checkpoint-study{--moon:#211f1c;--moon-bright:#292622;--ink:#eee8df;--muted:#cbc3b7;--gold-dark:#ddbd8a;--line:#514b43;--line-strong:#766c5e;background:var(--moon);color:var(--ink);padding-inline:clamp(.8rem,3vw,2rem)}.choice-0{fill:#80b3a0}.choice-1{fill:#dc926b}.choice-2{fill:#ddbd69}.choice-3{fill:#aaa39a}.choice-text-0{fill:#80b3a0}.choice-text-1{fill:#dc926b}.choice-text-2{fill:#ddbd69}}
+</style>

@@ -25,6 +25,7 @@ export default defineConfig({
           '/workflow/',
           '/research/constitutional-history/',
           '/research/frontier-replication/',
+          '/research/checkpoint-or-restart/',
           '/research/council/',
           '/research/kid-edition/',
           '/intelligence/council/autonomous-engineering/',

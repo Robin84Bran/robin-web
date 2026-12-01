@@ -17,7 +17,7 @@ const topics = [
   ...experiments.map(e=>({
     id:e.id, title:e.title, direction:e.direction, seedId:e.id,
     seedHref:`/intelligence/${e.id}/`, seedLabel:'Playable seed',
-    studyNumber:undefined, studyHref:e.href??studies.find(s=>s.title===e.title)?.href, week:e.week,
+    studyNumber:'studyNumber' in e?e.studyNumber:undefined, studyHref:e.href??studies.find(s=>s.title===e.title)?.href, week:e.week,
   })),
 ];
 const path='/research/';

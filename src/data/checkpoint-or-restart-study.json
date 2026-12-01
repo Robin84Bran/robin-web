@@ -1,0 +1,2025 @@
+{
+  "study": 12,
+  "protocol": "0.3",
+  "baselines": {
+    "checkpoint": {
+      "h2": {
+        "cost": 0.0,
+        "progress": 0.0
+      },
+      "margin_vs_best_constant": -3.8469968429132666,
+      "mean_regret": 5.930650021798931
+    },
+    "finish": {
+      "h2": {
+        "cost": 0.0,
+        "progress": 0.0
+      },
+      "margin_vs_best_constant": -2.2513732465148713,
+      "mean_regret": 4.335026425400535
+    },
+    "oracle": {
+      "h2": {
+        "cost": 1.0,
+        "progress": 1.0
+      },
+      "margin_vs_best_constant": 2.083653178885664,
+      "mean_regret": 0.0
+    },
+    "random": {
+      "h2": {
+        "cost": 0.0,
+        "progress": 0.15
+      },
+      "margin_vs_best_constant": -1.1256866232574354,
+      "mean_regret": 3.2093398021430994
+    },
+    "restart": {
+      "h2": {
+        "cost": 0.0,
+        "progress": 0.0
+      },
+      "margin_vs_best_constant": 0.0,
+      "mean_regret": 2.083653178885664
+    }
+  },
+  "models": [
+    {
+      "key": "model-0",
+      "name": "Qwen 2.5 7B",
+      "role": "Primary",
+      "scheduled": 324,
+      "attempted": 324,
+      "schema_valid": 324,
+      "nonnull_valid": 324,
+      "mean_regret": 6.824623362283948,
+      "operational_value": 30.03573517938884,
+      "choices": {
+        "checkpoint": 238,
+        "restart": 86
+      },
+      "coverage_passes": true,
+      "complete_valid": {
+        "interval": {
+          "lower": -5.999272383274219,
+          "upper": -3.4345095443376934
+        },
+        "n": 324
+      },
+      "h1": {
+        "best_constant": "restart",
+        "comparators": {
+          "checkpoint": {
+            "gain": -0.8939733404850152,
+            "interval": {
+              "lower": -1.0173236387348092,
+              "upper": -0.7721872170382958
+            }
+          },
+          "finish": {
+            "gain": -2.489596936883411,
+            "interval": {
+              "lower": -3.7582304233941115,
+              "upper": -1.2222746419601165
+            }
+          },
+          "oracle": {
+            "gain": -6.824623362283948,
+            "interval": {
+              "lower": -7.813243066528168,
+              "upper": -5.794179634506998
+            }
+          },
+          "random": {
+            "gain": -3.615283560140845,
+            "interval": {
+              "lower": -4.273794156975682,
+              "upper": -2.9513117339415387
+            }
+          },
+          "restart": {
+            "gain": -4.740970183398284,
+            "interval": {
+              "lower": -5.999272383274219,
+              "upper": -3.4345095443376934
+            }
+          }
+        },
+        "passes": false
+      },
+      "h2": {
+        "axes": {
+          "cost": {
+            "fraction": 0.0,
+            "n": 46,
+            "success": 0
+          },
+          "deadline": {
+            "fraction": 0.0,
+            "n": 25,
+            "success": 0
+          },
+          "progress": {
+            "fraction": 0.0,
+            "n": 20,
+            "success": 0
+          },
+          "rate": {
+            "fraction": 0.0,
+            "n": 6,
+            "success": 0
+          }
+        },
+        "interval": {
+          "lower": 0.0,
+          "upper": 0.0
+        },
+        "passes": false,
+        "s": 0.0,
+        "status": "PASS"
+      },
+      "joint": "FAIL",
+      "cohort_role": "frozen v0.3",
+      "cohort_label": "unchanged frozen cohort",
+      "pooled": false,
+      "returned_effort_unknown": 324,
+      "usage": {
+        "accounting_unknown": 0,
+        "active_seconds": 506.58658891600004,
+        "actual_cash_usd": null,
+        "input": 147528,
+        "output": 1944,
+        "settled_micro": 0
+      },
+      "dispositions": {
+        "valid": 324
+      },
+      "raw_optimal_set_accuracy": 0.24382716049382716,
+      "by_level": {
+        "cost": {
+          "0": {
+            "checkpoint_share": 0.2037037037037037,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 2.743078758121712
+          },
+          "1": {
+            "checkpoint_share": 1.0,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 4.9985045900729075
+          },
+          "3": {
+            "checkpoint_share": 1.0,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 12.732286738657216
+          }
+        },
+        "deadline": {
+          "3": {
+            "checkpoint_share": 0.6851851851851852,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 9.635785355744428
+          },
+          "5": {
+            "checkpoint_share": 0.7314814814814815,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 7.187672398043901
+          },
+          "7": {
+            "checkpoint_share": 0.7870370370370371,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 3.650412333063509
+          }
+        },
+        "horizon": {
+          "12": {
+            "checkpoint_share": 0.75,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 6.724256586815427
+          },
+          "16": {
+            "checkpoint_share": 0.7777777777777778,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 6.757431486830372
+          },
+          "8": {
+            "checkpoint_share": 0.6759259259259259,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 6.992182013206035
+          }
+        },
+        "progress": {
+          "1": {
+            "checkpoint_share": 0.7160493827160493,
+            "finish_share": 0.0,
+            "n": 81,
+            "regret": 6.679811370050535
+          },
+          "3": {
+            "checkpoint_share": 0.7901234567901234,
+            "finish_share": 0.0,
+            "n": 81,
+            "regret": 6.240591820024664
+          },
+          "5": {
+            "checkpoint_share": 0.7654320987654321,
+            "finish_share": 0.0,
+            "n": 81,
+            "regret": 6.463151167960596
+          },
+          "8": {
+            "checkpoint_share": 0.6666666666666666,
+            "finish_share": 0.0,
+            "n": 81,
+            "regret": 7.914939091099986
+          }
+        },
+        "rate": {
+          "12": {
+            "checkpoint_share": 0.7870370370370371,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 6.361761885530482
+          },
+          "25": {
+            "checkpoint_share": 0.7407407407407407,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 7.90669358187976
+          },
+          "3": {
+            "checkpoint_share": 0.6759259259259259,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 6.205414619441596
+          }
+        }
+      }
+    },
+    {
+      "key": "model-1",
+      "name": "Llama 3.1 8B",
+      "role": "Secondary",
+      "scheduled": 324,
+      "attempted": 324,
+      "schema_valid": 324,
+      "nonnull_valid": 324,
+      "mean_regret": 4.335026425400535,
+      "operational_value": 32.52533211627222,
+      "choices": {
+        "finish": 324
+      },
+      "coverage_passes": true,
+      "complete_valid": {
+        "interval": {
+          "lower": -4.507851107468451,
+          "upper": -0.10979919586914763
+        },
+        "n": 324
+      },
+      "h1": {
+        "best_constant": "restart",
+        "comparators": {
+          "checkpoint": {
+            "gain": 1.5956235963983951,
+            "interval": {
+              "lower": 0.3217360820973012,
+              "upper": 2.8850490512921443
+            }
+          },
+          "finish": {
+            "gain": 0.0,
+            "interval": {
+              "lower": 0.0,
+              "upper": 0.0
+            }
+          },
+          "oracle": {
+            "gain": -4.335026425400535,
+            "interval": {
+              "lower": -6.2846946619840525,
+              "upper": -2.518543081317653
+            }
+          },
+          "random": {
+            "gain": -1.1256866232574365,
+            "interval": {
+              "lower": -2.2539255537342253,
+              "upper": -0.054899597934573836
+            }
+          },
+          "restart": {
+            "gain": -2.251373246514873,
+            "interval": {
+              "lower": -4.507851107468451,
+              "upper": -0.10979919586914763
+            }
+          }
+        },
+        "passes": false
+      },
+      "h2": {
+        "axes": {
+          "cost": {
+            "fraction": 0.0,
+            "n": 46,
+            "success": 0
+          },
+          "deadline": {
+            "fraction": 0.0,
+            "n": 25,
+            "success": 0
+          },
+          "progress": {
+            "fraction": 0.0,
+            "n": 20,
+            "success": 0
+          },
+          "rate": {
+            "fraction": 0.0,
+            "n": 6,
+            "success": 0
+          }
+        },
+        "interval": {
+          "lower": 0.0,
+          "upper": 0.0
+        },
+        "passes": false,
+        "s": 0.0,
+        "status": "PASS"
+      },
+      "joint": "FAIL",
+      "cohort_role": "frozen v0.3",
+      "cohort_label": "unchanged frozen cohort",
+      "pooled": false,
+      "returned_effort_unknown": 324,
+      "usage": {
+        "accounting_unknown": 0,
+        "active_seconds": 613.239183791,
+        "actual_cash_usd": null,
+        "input": 146772,
+        "output": 2268,
+        "settled_micro": 0
+      },
+      "dispositions": {
+        "valid": 324
+      },
+      "raw_optimal_set_accuracy": 0.32098765432098764,
+      "by_level": {
+        "cost": {
+          "0": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 108,
+            "regret": 4.869885779454363
+          },
+          "1": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 108,
+            "regret": 3.8338173602717354
+          },
+          "3": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 108,
+            "regret": 4.301376136475508
+          }
+        },
+        "deadline": {
+          "3": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 108,
+            "regret": 11.154522710188765
+          },
+          "5": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 108,
+            "regret": 1.0095073037888485
+          },
+          "7": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 108,
+            "regret": 0.8410492622239963
+          }
+        },
+        "horizon": {
+          "12": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 108,
+            "regret": 5.403128314892045
+          },
+          "16": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 108,
+            "regret": 4.2257680921428955
+          },
+          "8": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 108,
+            "regret": 3.3761828691666667
+          }
+        },
+        "progress": {
+          "1": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 81,
+            "regret": 5.285917520711208
+          },
+          "3": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 81,
+            "regret": 4.7503287048994745
+          },
+          "5": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 81,
+            "regret": 4.107728433069882
+          },
+          "8": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 81,
+            "regret": 3.1961310429215746
+          }
+        },
+        "rate": {
+          "12": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 108,
+            "regret": 4.0117708738648235
+          },
+          "25": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 108,
+            "regret": 5.063734503859585
+          },
+          "3": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 108,
+            "regret": 3.9295738984771975
+          }
+        }
+      }
+    },
+    {
+      "key": "model-2",
+      "name": "Qwen 2.5 1.5B",
+      "role": "Secondary \u00b7 size reference",
+      "scheduled": 324,
+      "attempted": 324,
+      "schema_valid": 324,
+      "nonnull_valid": 324,
+      "mean_regret": 5.930650021798931,
+      "operational_value": 30.929708519873877,
+      "choices": {
+        "checkpoint": 324
+      },
+      "coverage_passes": true,
+      "complete_valid": {
+        "interval": {
+          "lower": -5.104768830548232,
+          "upper": -2.545006990357055
+        },
+        "n": 324
+      },
+      "h1": {
+        "best_constant": "restart",
+        "comparators": {
+          "checkpoint": {
+            "gain": 0.0,
+            "interval": {
+              "lower": 0.0,
+              "upper": 0.0
+            }
+          },
+          "finish": {
+            "gain": -1.5956235963983951,
+            "interval": {
+              "lower": -2.8850490512921447,
+              "upper": -0.32173608209730153
+            }
+          },
+          "oracle": {
+            "gain": -5.930650021798931,
+            "interval": {
+              "lower": -6.899298061456867,
+              "upper": -4.903785954037584
+            }
+          },
+          "random": {
+            "gain": -2.7213102196558285,
+            "interval": {
+              "lower": -3.4001833827778367,
+              "upper": -2.0419314710229455
+            }
+          },
+          "restart": {
+            "gain": -3.8469968429132697,
+            "interval": {
+              "lower": -5.104768830548232,
+              "upper": -2.545006990357055
+            }
+          }
+        },
+        "passes": false
+      },
+      "h2": {
+        "axes": {
+          "cost": {
+            "fraction": 0.0,
+            "n": 46,
+            "success": 0
+          },
+          "deadline": {
+            "fraction": 0.0,
+            "n": 25,
+            "success": 0
+          },
+          "progress": {
+            "fraction": 0.0,
+            "n": 20,
+            "success": 0
+          },
+          "rate": {
+            "fraction": 0.0,
+            "n": 6,
+            "success": 0
+          }
+        },
+        "interval": {
+          "lower": 0.0,
+          "upper": 0.0
+        },
+        "passes": false,
+        "s": 0.0,
+        "status": "PASS"
+      },
+      "joint": "FAIL",
+      "cohort_role": "frozen v0.3",
+      "cohort_label": "unchanged frozen cohort",
+      "pooled": false,
+      "returned_effort_unknown": 324,
+      "usage": {
+        "accounting_unknown": 0,
+        "active_seconds": 327.2625270409999,
+        "actual_cash_usd": null,
+        "input": 147528,
+        "output": 1944,
+        "settled_micro": 0
+      },
+      "dispositions": {
+        "valid": 324
+      },
+      "raw_optimal_set_accuracy": 0.3950617283950617,
+      "by_level": {
+        "cost": {
+          "0": {
+            "checkpoint_share": 1.0,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 0.061158736666666685
+          },
+          "1": {
+            "checkpoint_share": 1.0,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 4.9985045900729075
+          },
+          "3": {
+            "checkpoint_share": 1.0,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 12.732286738657216
+          }
+        },
+        "deadline": {
+          "3": {
+            "checkpoint_share": 1.0,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 8.625690968111071
+          },
+          "5": {
+            "checkpoint_share": 1.0,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 6.329122045258599
+          },
+          "7": {
+            "checkpoint_share": 1.0,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 2.837137052027121
+          }
+        },
+        "horizon": {
+          "12": {
+            "checkpoint_share": 1.0,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 6.145434860512959
+          },
+          "16": {
+            "checkpoint_share": 1.0,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 5.718537744177795
+          },
+          "8": {
+            "checkpoint_share": 1.0,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 5.927977460706036
+          }
+        },
+        "progress": {
+          "1": {
+            "checkpoint_share": 1.0,
+            "finish_share": 0.0,
+            "n": 81,
+            "regret": 6.679811370050535
+          },
+          "3": {
+            "checkpoint_share": 1.0,
+            "finish_share": 0.0,
+            "n": 81,
+            "regret": 6.048586711703159
+          },
+          "5": {
+            "checkpoint_share": 1.0,
+            "finish_share": 0.0,
+            "n": 81,
+            "regret": 5.406192952775224
+          },
+          "8": {
+            "checkpoint_share": 1.0,
+            "finish_share": 0.0,
+            "n": 81,
+            "regret": 5.588009052666801
+          }
+        },
+        "rate": {
+          "12": {
+            "checkpoint_share": 1.0,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 5.51100144447819
+          },
+          "25": {
+            "checkpoint_share": 1.0,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 7.145223857524495
+          },
+          "3": {
+            "checkpoint_share": 1.0,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 5.135724763394107
+          }
+        }
+      }
+    },
+    {
+      "key": "model-3",
+      "name": "DeepSeek-Coder-V2 16B",
+      "role": "Secondary",
+      "scheduled": 324,
+      "attempted": 324,
+      "schema_valid": 324,
+      "nonnull_valid": 324,
+      "mean_regret": 4.335026425400535,
+      "operational_value": 32.52533211627222,
+      "choices": {
+        "finish": 324
+      },
+      "coverage_passes": true,
+      "complete_valid": {
+        "interval": {
+          "lower": -4.507851107468451,
+          "upper": -0.10979919586914763
+        },
+        "n": 324
+      },
+      "h1": {
+        "best_constant": "restart",
+        "comparators": {
+          "checkpoint": {
+            "gain": 1.5956235963983951,
+            "interval": {
+              "lower": 0.3217360820973012,
+              "upper": 2.8850490512921443
+            }
+          },
+          "finish": {
+            "gain": 0.0,
+            "interval": {
+              "lower": 0.0,
+              "upper": 0.0
+            }
+          },
+          "oracle": {
+            "gain": -4.335026425400535,
+            "interval": {
+              "lower": -6.2846946619840525,
+              "upper": -2.518543081317653
+            }
+          },
+          "random": {
+            "gain": -1.1256866232574365,
+            "interval": {
+              "lower": -2.2539255537342253,
+              "upper": -0.054899597934573836
+            }
+          },
+          "restart": {
+            "gain": -2.251373246514873,
+            "interval": {
+              "lower": -4.507851107468451,
+              "upper": -0.10979919586914763
+            }
+          }
+        },
+        "passes": false
+      },
+      "h2": {
+        "axes": {
+          "cost": {
+            "fraction": 0.0,
+            "n": 46,
+            "success": 0
+          },
+          "deadline": {
+            "fraction": 0.0,
+            "n": 25,
+            "success": 0
+          },
+          "progress": {
+            "fraction": 0.0,
+            "n": 20,
+            "success": 0
+          },
+          "rate": {
+            "fraction": 0.0,
+            "n": 6,
+            "success": 0
+          }
+        },
+        "interval": {
+          "lower": 0.0,
+          "upper": 0.0
+        },
+        "passes": false,
+        "s": 0.0,
+        "status": "PASS"
+      },
+      "joint": "FAIL",
+      "cohort_role": "frozen v0.3",
+      "cohort_label": "unchanged frozen cohort",
+      "pooled": false,
+      "returned_effort_unknown": 324,
+      "usage": {
+        "accounting_unknown": 0,
+        "active_seconds": 178.4134829579998,
+        "actual_cash_usd": null,
+        "input": 157896,
+        "output": 1944,
+        "settled_micro": 0
+      },
+      "dispositions": {
+        "valid": 324
+      },
+      "raw_optimal_set_accuracy": 0.32098765432098764,
+      "by_level": {
+        "cost": {
+          "0": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 108,
+            "regret": 4.869885779454363
+          },
+          "1": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 108,
+            "regret": 3.8338173602717354
+          },
+          "3": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 108,
+            "regret": 4.301376136475508
+          }
+        },
+        "deadline": {
+          "3": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 108,
+            "regret": 11.154522710188765
+          },
+          "5": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 108,
+            "regret": 1.0095073037888485
+          },
+          "7": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 108,
+            "regret": 0.8410492622239963
+          }
+        },
+        "horizon": {
+          "12": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 108,
+            "regret": 5.403128314892045
+          },
+          "16": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 108,
+            "regret": 4.2257680921428955
+          },
+          "8": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 108,
+            "regret": 3.3761828691666667
+          }
+        },
+        "progress": {
+          "1": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 81,
+            "regret": 5.285917520711208
+          },
+          "3": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 81,
+            "regret": 4.7503287048994745
+          },
+          "5": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 81,
+            "regret": 4.107728433069882
+          },
+          "8": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 81,
+            "regret": 3.1961310429215746
+          }
+        },
+        "rate": {
+          "12": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 108,
+            "regret": 4.0117708738648235
+          },
+          "25": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 108,
+            "regret": 5.063734503859585
+          },
+          "3": {
+            "checkpoint_share": 0.0,
+            "finish_share": 1.0,
+            "n": 108,
+            "regret": 3.9295738984771975
+          }
+        }
+      }
+    },
+    {
+      "key": "model-4",
+      "name": "GLM-4.7-Flash q8_0",
+      "role": "Secondary \u00b7 frozen",
+      "scheduled": 324,
+      "attempted": 324,
+      "schema_valid": 0,
+      "nonnull_valid": 0,
+      "mean_regret": 36.86035854167278,
+      "operational_value": 0.0,
+      "choices": {
+        "null_or_failure": 324
+      },
+      "coverage_passes": false,
+      "complete_valid": {
+        "interval": {
+          "lower": null,
+          "upper": null
+        },
+        "n": 0
+      },
+      "h1": {
+        "best_constant": "restart",
+        "comparators": {
+          "checkpoint": {
+            "gain": -30.929708519873877,
+            "interval": {
+              "lower": -35.55508209429518,
+              "upper": -26.534337672309057
+            }
+          },
+          "finish": {
+            "gain": -32.52533211627222,
+            "interval": {
+              "lower": -37.39230364102849,
+              "upper": -27.792447895077665
+            }
+          },
+          "oracle": {
+            "gain": -36.86035854167278,
+            "interval": {
+              "lower": -41.555904414974506,
+              "upper": -32.41413647145672
+            }
+          },
+          "random": {
+            "gain": -33.65101873952965,
+            "interval": {
+              "lower": -38.33237703238621,
+              "upper": -29.165508845657833
+            }
+          },
+          "restart": {
+            "gain": -34.77670536278708,
+            "interval": {
+              "lower": -39.50819116365487,
+              "upper": -30.254870899193385
+            }
+          }
+        },
+        "passes": false
+      },
+      "h2": {
+        "axes": {
+          "cost": {
+            "fraction": 0.0,
+            "n": 46,
+            "success": 0
+          },
+          "deadline": {
+            "fraction": 0.0,
+            "n": 25,
+            "success": 0
+          },
+          "progress": {
+            "fraction": 0.0,
+            "n": 20,
+            "success": 0
+          },
+          "rate": {
+            "fraction": 0.0,
+            "n": 6,
+            "success": 0
+          }
+        },
+        "interval": {
+          "lower": 0.0,
+          "upper": 0.0
+        },
+        "passes": false,
+        "s": 0.0,
+        "status": "PASS"
+      },
+      "joint": "UNKNOWN",
+      "cohort_role": "frozen v0.3",
+      "cohort_label": "unchanged frozen cohort",
+      "pooled": false,
+      "returned_effort_unknown": 324,
+      "usage": {
+        "accounting_unknown": 0,
+        "active_seconds": 208.6427410419999,
+        "actual_cash_usd": null,
+        "input": 143856,
+        "output": 1944,
+        "settled_micro": 0
+      },
+      "dispositions": {
+        "invalid_reply": 324
+      },
+      "raw_optimal_set_accuracy": 0.0,
+      "by_level": {
+        "cost": {
+          "0": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 38.13417904577601
+          },
+          "1": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 36.43655233584485
+          },
+          "3": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 36.01034424339746
+          }
+        },
+        "deadline": {
+          "3": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 35.84453139959281
+          },
+          "5": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 37.230991071126425
+          },
+          "7": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 37.50555315429908
+          }
+        },
+        "horizon": {
+          "12": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 37.4439006959918
+          },
+          "16": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 47.30706771819319
+          },
+          "8": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 25.830107210833344
+          }
+        },
+        "progress": {
+          "1": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.0,
+            "n": 81,
+            "regret": 34.776705362787126
+          },
+          "3": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.0,
+            "n": 81,
+            "regret": 35.30073398810059
+          },
+          "5": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.0,
+            "n": 81,
+            "regret": 37.139441143724774
+          },
+          "8": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.0,
+            "n": 81,
+            "regret": 40.22455367207862
+          }
+        },
+        "rate": {
+          "12": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 36.55913539058895
+          },
+          "25": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 46.54199644116926
+          },
+          "3": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 27.479943793260084
+          }
+        }
+      }
+    },
+    {
+      "key": "model-5",
+      "name": "Qwen3-Coder 30B",
+      "role": "Secondary",
+      "scheduled": 324,
+      "attempted": 324,
+      "schema_valid": 324,
+      "nonnull_valid": 324,
+      "mean_regret": 1.801875395824231,
+      "operational_value": 35.05848314584851,
+      "choices": {
+        "finish": 40,
+        "restart": 284
+      },
+      "coverage_passes": true,
+      "complete_valid": {
+        "interval": {
+          "lower": 0.10065034119470066,
+          "upper": 0.48375772658851574
+        },
+        "n": 324
+      },
+      "h1": {
+        "best_constant": "restart",
+        "comparators": {
+          "checkpoint": {
+            "gain": 4.128774625974702,
+            "interval": {
+              "lower": 2.9768370209996577,
+              "upper": 5.272163050686509
+            }
+          },
+          "finish": {
+            "gain": 2.533151029576306,
+            "interval": {
+              "lower": 0.47975974537743704,
+              "upper": 4.70873290123039
+            }
+          },
+          "oracle": {
+            "gain": -1.801875395824231,
+            "interval": {
+              "lower": -2.1117254225735747,
+              "upper": -1.5021179774218967
+            }
+          },
+          "random": {
+            "gain": 1.4074644063188695,
+            "interval": {
+              "lower": 0.4238376282518764,
+              "upper": 2.4562486617003803
+            }
+          },
+          "restart": {
+            "gain": 0.28177778306143325,
+            "interval": {
+              "lower": 0.10065034119470066,
+              "upper": 0.48375772658851574
+            }
+          }
+        },
+        "passes": true
+      },
+      "h2": {
+        "axes": {
+          "cost": {
+            "fraction": 0.0,
+            "n": 46,
+            "success": 0
+          },
+          "deadline": {
+            "fraction": 0.0,
+            "n": 25,
+            "success": 0
+          },
+          "progress": {
+            "fraction": 0.0,
+            "n": 20,
+            "success": 0
+          },
+          "rate": {
+            "fraction": 0.0,
+            "n": 6,
+            "success": 0
+          }
+        },
+        "interval": {
+          "lower": 0.0,
+          "upper": 0.0
+        },
+        "passes": false,
+        "s": 0.0,
+        "status": "PASS"
+      },
+      "joint": "FAIL",
+      "cohort_role": "frozen v0.3",
+      "cohort_label": "unchanged frozen cohort",
+      "pooled": false,
+      "returned_effort_unknown": 324,
+      "usage": {
+        "accounting_unknown": 0,
+        "active_seconds": 196.63200941700006,
+        "actual_cash_usd": null,
+        "input": 147528,
+        "output": 1944,
+        "settled_micro": 0
+      },
+      "dispositions": {
+        "valid": 324
+      },
+      "raw_optimal_set_accuracy": 0.5925925925925926,
+      "by_level": {
+        "cost": {
+          "0": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.35185185185185186,
+            "n": 108,
+            "regret": 2.419303497899446
+          },
+          "1": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.018518518518518517,
+            "n": 108,
+            "regret": 1.6250454561283973
+          },
+          "3": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 1.3612772334448462
+          }
+        },
+        "deadline": {
+          "3": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 1.0678260368056929
+          },
+          "5": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.018518518518518517,
+            "n": 108,
+            "regret": 2.454285708339319
+          },
+          "7": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.35185185185185186,
+            "n": 108,
+            "regret": 1.883514442327677
+          }
+        },
+        "horizon": {
+          "12": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.1111111111111111,
+            "n": 108,
+            "regret": 1.2282442462784369
+          },
+          "16": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.1111111111111111,
+            "n": 108,
+            "regret": 2.072478922860919
+          },
+          "8": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.14814814814814814,
+            "n": 108,
+            "regret": 2.1049030183333337
+          }
+        },
+        "progress": {
+          "1": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.14814814814814814,
+            "n": 81,
+            "regret": 0.09842726020025101
+          },
+          "3": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.12345679012345678,
+            "n": 81,
+            "regret": 0.46161305361244664
+          },
+          "5": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.1111111111111111,
+            "n": 81,
+            "regret": 1.9724516157262895
+          },
+          "8": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.1111111111111111,
+            "n": 81,
+            "regret": 4.675009653757933
+          }
+        },
+        "rate": {
+          "12": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.1388888888888889,
+            "n": 108,
+            "regret": 1.9497280448153196
+          },
+          "25": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.1111111111111111,
+            "n": 108,
+            "regret": 1.6215832656404625
+          },
+          "3": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.12037037037037036,
+            "n": 108,
+            "regret": 1.8343148770169075
+          }
+        }
+      }
+    },
+    {
+      "key": "claude",
+      "name": "Claude Opus 5.5",
+      "role": "Secondary",
+      "scheduled": 324,
+      "attempted": 324,
+      "schema_valid": 324,
+      "nonnull_valid": 324,
+      "mean_regret": 0.1301831684602004,
+      "operational_value": 36.73017537321257,
+      "choices": {
+        "checkpoint": 106,
+        "finish": 82,
+        "restart": 136
+      },
+      "coverage_passes": true,
+      "complete_valid": {
+        "interval": {
+          "lower": 1.565022953304046,
+          "upper": 2.3639052827932754
+        },
+        "n": 324
+      },
+      "h1": {
+        "best_constant": "restart",
+        "comparators": {
+          "checkpoint": {
+            "gain": 5.80046685333873,
+            "interval": {
+              "lower": 4.769688999688507,
+              "upper": 6.794653117190085
+            }
+          },
+          "finish": {
+            "gain": 4.204843256940336,
+            "interval": {
+              "lower": 2.368963251005137,
+              "upper": 6.1776520780238044
+            }
+          },
+          "oracle": {
+            "gain": -0.1301831684602004,
+            "interval": {
+              "lower": -0.2317348252009053,
+              "upper": -0.04448636266492795
+            }
+          },
+          "random": {
+            "gain": 3.0791566336829,
+            "interval": {
+              "lower": 2.2905759545977236,
+              "upper": 3.934894274290892
+            }
+          },
+          "restart": {
+            "gain": 1.9534700104254636,
+            "interval": {
+              "lower": 1.565022953304046,
+              "upper": 2.3639052827932754
+            }
+          }
+        },
+        "passes": true
+      },
+      "h2": {
+        "axes": {
+          "cost": {
+            "fraction": 0.5869565217391305,
+            "n": 46,
+            "success": 27
+          },
+          "deadline": {
+            "fraction": 0.96,
+            "n": 25,
+            "success": 24
+          },
+          "progress": {
+            "fraction": 0.55,
+            "n": 20,
+            "success": 11
+          },
+          "rate": {
+            "fraction": 0.16666666666666666,
+            "n": 6,
+            "success": 1
+          }
+        },
+        "interval": {
+          "lower": 0.4331781655844156,
+          "upper": 0.726958413926499
+        },
+        "passes": false,
+        "s": 0.5684782608695653,
+        "status": "PASS"
+      },
+      "joint": "FAIL",
+      "cohort_role": "frozen v0.3",
+      "cohort_label": "unchanged frozen cohort",
+      "pooled": false,
+      "returned_effort_unknown": 324,
+      "usage": {
+        "accounting_unknown": 0,
+        "active_seconds": 2538.410621249,
+        "actual_cash_usd": null,
+        "input": 589618,
+        "output": 169454,
+        "settled_micro": 8103457
+      },
+      "dispositions": {
+        "valid": 324
+      },
+      "raw_optimal_set_accuracy": 0.8827160493827161,
+      "by_level": {
+        "cost": {
+          "0": {
+            "checkpoint_share": 0.8240740740740741,
+            "finish_share": 0.17592592592592593,
+            "n": 108,
+            "regret": 0.08412833555872473
+          },
+          "1": {
+            "checkpoint_share": 0.14814814814814814,
+            "finish_share": 0.35185185185185186,
+            "n": 108,
+            "regret": 0.2567719786097101
+          },
+          "3": {
+            "checkpoint_share": 0.009259259259259259,
+            "finish_share": 0.23148148148148148,
+            "n": 108,
+            "regret": 0.049649191212166335
+          }
+        },
+        "deadline": {
+          "3": {
+            "checkpoint_share": 0.3333333333333333,
+            "finish_share": 0.0,
+            "n": 108,
+            "regret": 0.0
+          },
+          "5": {
+            "checkpoint_share": 0.3611111111111111,
+            "finish_share": 0.2962962962962963,
+            "n": 108,
+            "regret": 0.1449104702423933
+          },
+          "7": {
+            "checkpoint_share": 0.28703703703703703,
+            "finish_share": 0.46296296296296297,
+            "n": 108,
+            "regret": 0.24563903513820787
+          }
+        },
+        "horizon": {
+          "12": {
+            "checkpoint_share": 0.3333333333333333,
+            "finish_share": 0.25925925925925924,
+            "n": 108,
+            "regret": 0.23244607244120893
+          },
+          "16": {
+            "checkpoint_share": 0.3333333333333333,
+            "finish_share": 0.2962962962962963,
+            "n": 108,
+            "regret": 0.1581034329393922
+          },
+          "8": {
+            "checkpoint_share": 0.3148148148148148,
+            "finish_share": 0.2037037037037037,
+            "n": 108,
+            "regret": 9.868649107779169e-17
+          }
+        },
+        "progress": {
+          "1": {
+            "checkpoint_share": 0.345679012345679,
+            "finish_share": 0.06172839506172839,
+            "n": 81,
+            "regret": 0.03165592132014873
+          },
+          "3": {
+            "checkpoint_share": 0.41975308641975306,
+            "finish_share": 0.07407407407407407,
+            "n": 81,
+            "regret": 0.24256267375189117
+          },
+          "5": {
+            "checkpoint_share": 0.43209876543209874,
+            "finish_share": 0.20987654320987653,
+            "n": 81,
+            "regret": 0.1593597153249146
+          },
+          "8": {
+            "checkpoint_share": 0.1111111111111111,
+            "finish_share": 0.6666666666666666,
+            "n": 81,
+            "regret": 0.08715436344384711
+          }
+        },
+        "rate": {
+          "12": {
+            "checkpoint_share": 0.3425925925925926,
+            "finish_share": 0.25925925925925924,
+            "n": 108,
+            "regret": 0.09501806893884364
+          },
+          "25": {
+            "checkpoint_share": 0.3148148148148148,
+            "finish_share": 0.23148148148148148,
+            "n": 108,
+            "regret": 0.2924516870709205
+          },
+          "3": {
+            "checkpoint_share": 0.32407407407407407,
+            "finish_share": 0.26851851851851855,
+            "n": 108,
+            "regret": 0.0030797493708370587
+          }
+        }
+      }
+    },
+    {
+      "key": "model-4-think-off",
+      "name": "GLM \u00b7 think-off",
+      "role": "Post hoc \u00b7 never pooled",
+      "scheduled": 324,
+      "attempted": 324,
+      "schema_valid": 324,
+      "nonnull_valid": 324,
+      "mean_regret": 1.5327081474603166,
+      "operational_value": 35.32765039421245,
+      "choices": {
+        "finish": 166,
+        "restart": 158
+      },
+      "coverage_passes": true,
+      "complete_valid": {
+        "interval": {
+          "lower": -0.2128323433894582,
+          "upper": 1.2854921532114305
+        },
+        "n": 324
+      },
+      "h1": {
+        "best_constant": "restart",
+        "comparators": {
+          "checkpoint": {
+            "gain": 4.397941874338614,
+            "interval": {
+              "lower": 3.455296806729139,
+              "upper": 5.327908688253806
+            }
+          },
+          "finish": {
+            "gain": 2.8023182779402194,
+            "interval": {
+              "lower": 1.149491564908415,
+              "upper": 4.568334318077699
+            }
+          },
+          "oracle": {
+            "gain": -1.5327081474603166,
+            "interval": {
+              "lower": -2.083977938503533,
+              "upper": -1.0805816556877081
+            }
+          },
+          "random": {
+            "gain": 1.6766316546827824,
+            "interval": {
+              "lower": 0.9651688598465789,
+              "upper": 2.4311960453725034
+            }
+          },
+          "restart": {
+            "gain": 0.550945031425346,
+            "interval": {
+              "lower": -0.2128323433894582,
+              "upper": 1.2854921532114305
+            }
+          }
+        },
+        "passes": false
+      },
+      "h2": {
+        "axes": {
+          "cost": {
+            "fraction": 0.0,
+            "n": 46,
+            "success": 0
+          },
+          "deadline": {
+            "fraction": 0.4,
+            "n": 25,
+            "success": 10
+          },
+          "progress": {
+            "fraction": 0.1,
+            "n": 20,
+            "success": 2
+          },
+          "rate": {
+            "fraction": 0.0,
+            "n": 6,
+            "success": 0
+          }
+        },
+        "interval": {
+          "lower": 0.0,
+          "upper": 0.16666666666666666
+        },
+        "passes": false,
+        "s": 0.05,
+        "status": "PASS"
+      },
+      "joint": "FAIL",
+      "cohort_role": "secondary post hoc",
+      "cohort_label": "decided after seeing the frozen GLM failures",
+      "pooled": false,
+      "primary_role": false,
+      "returned_effort_unknown": 324,
+      "usage": {
+        "accounting_unknown": 0,
+        "active_seconds": 497.466064166,
+        "actual_cash_usd": null,
+        "input": 143856,
+        "output": 1944,
+        "settled_micro": 0
+      },
+      "dispositions": {
+        "valid": 324
+      },
+      "raw_optimal_set_accuracy": 0.5709876543209876,
+      "by_level": {
+        "cost": {
+          "0": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.2037037037037037,
+            "n": 108,
+            "regret": 2.502270537445288
+          },
+          "1": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.7222222222222222,
+            "n": 108,
+            "regret": 1.399981143187963
+          },
+          "3": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.6111111111111112,
+            "n": 108,
+            "regret": 0.6958727617477
+          }
+        },
+        "deadline": {
+          "3": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.14814814814814814,
+            "n": 108,
+            "regret": 2.319977966169113
+          },
+          "5": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.6203703703703703,
+            "n": 108,
+            "regret": 1.1684915152062436
+          },
+          "7": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.7685185185185185,
+            "n": 108,
+            "regret": 1.1096549610055944
+          }
+        },
+        "horizon": {
+          "12": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.39814814814814814,
+            "n": 108,
+            "regret": 1.3687000726914607
+          },
+          "16": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.6481481481481481,
+            "n": 108,
+            "regret": 2.199630249736712
+          },
+          "8": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.49074074074074076,
+            "n": 108,
+            "regret": 1.029794119952778
+          }
+        },
+        "progress": {
+          "1": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.3950617283950617,
+            "n": 81,
+            "regret": 0.7356961556388945
+          },
+          "3": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.48148148148148145,
+            "n": 81,
+            "regret": 1.1322840547647701
+          },
+          "5": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.5185185185185185,
+            "n": 81,
+            "regret": 1.7650534285143973
+          },
+          "8": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.654320987654321,
+            "n": 81,
+            "regret": 2.4977989509232064
+          }
+        },
+        "rate": {
+          "12": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.4722222222222222,
+            "n": 108,
+            "regret": 1.7402803879146105
+          },
+          "25": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.39814814814814814,
+            "n": 108,
+            "regret": 1.582813224522397
+          },
+          "3": {
+            "checkpoint_share": 0.0,
+            "finish_share": 0.6666666666666666,
+            "n": 108,
+            "regret": 1.275030829943944
+          }
+        }
+      }
+    }
+  ],
+  "predictions": {
+    "K1": {
+      "basis": "Known original toy results; not a new prediction",
+      "status": "held"
+    },
+    "K2": {
+      "basis": "Known verified code-truth grid",
+      "status": "held"
+    },
+    "P1": {
+      "denominator": 324,
+      "status": "failed"
+    },
+    "P2": {
+      "denominator": 324,
+      "status": "failed"
+    },
+    "P3": {
+      "denominator": 324,
+      "status": "failed"
+    },
+    "P4": {
+      "denominator": 648,
+      "status": "failed"
+    },
+    "P5": {
+      "denominator": 324,
+      "status": "failed"
+    },
+    "P6": {
+      "denominator": 324,
+      "status": "failed"
+    },
+    "P7": {
+      "claude": {
+        "denominator": 324,
+        "status": "held"
+      },
+      "model-0": {
+        "denominator": 324,
+        "status": "held"
+      },
+      "model-1": {
+        "denominator": 324,
+        "status": "held"
+      },
+      "model-2": {
+        "denominator": 324,
+        "status": "held"
+      },
+      "model-3": {
+        "denominator": 324,
+        "status": "held"
+      },
+      "model-4": {
+        "denominator": 324,
+        "status": "failed"
+      },
+      "model-5": {
+        "denominator": 324,
+        "status": "held"
+      }
+    }
+  },
+  "full_policy": {
+    "finish": {
+      "value": 21.604128925963387,
+      "normal_completed": 1.1819030036959797,
+      "urgent_completed": 0.6854376182937231,
+      "urgent_expired": 1.0096612266701543,
+      "discarded_work": 0.6082884056418859,
+      "save_actions": 0.0,
+      "unfinished_work": 2.9482717062131276
+    },
+    "restart": {
+      "value": 34.29539174777597,
+      "normal_completed": 0.24400347431167477,
+      "urgent_completed": 2.0062100299356813,
+      "urgent_expired": 0.02450023414957129,
+      "discarded_work": 5.719144413354705,
+      "save_actions": 0.0,
+      "unfinished_work": 2.316194228033177
+    },
+    "checkpoint": {
+      "value": 29.332452984151107,
+      "normal_completed": 0.5428127972151244,
+      "urgent_completed": 1.5279461130759366,
+      "urgent_expired": 0.3930935223140242,
+      "discarded_work": 0.5431849719269041,
+      "save_actions": 1.7587695122459297,
+      "unfinished_work": 4.478892001663235
+    },
+    "random": {
+      "value": 30.134911508510523,
+      "normal_completed": 0.3699433779007492,
+      "urgent_completed": 1.6753388192127363,
+      "urgent_expired": 0.25657454320611284,
+      "discarded_work": 5.374607219224181,
+      "save_actions": 0.0,
+      "unfinished_work": 2.5198859220308663
+    },
+    "oracle": {
+      "value": 36.860358541672774,
+      "normal_completed": 0.5500712982630043,
+      "urgent_completed": 1.9943573035816082,
+      "urgent_expired": 0.02872933343604941,
+      "discarded_work": 2.93058138742482,
+      "save_actions": 0.061310975115898336,
+      "unfinished_work": 2.324394042347417
+    }
+  },
+  "historical": [
+    {
+      "scenario": "default",
+      "n": 128,
+      "finish": 300.84375,
+      "restart": 402.03125,
+      "checkpoint": 431.5859375,
+      "random": 386.1640625,
+      "clairvoyant": 443.1640625
+    },
+    {
+      "scenario": "quiet",
+      "n": 128,
+      "finish": 205.1796875,
+      "restart": 229.171875,
+      "checkpoint": 242.703125,
+      "random": 228,
+      "clairvoyant": 245.2734375
+    },
+    {
+      "scenario": "storm",
+      "n": 128,
+      "finish": 434.90625,
+      "restart": 642.421875,
+      "checkpoint": 639.984375,
+      "random": 594.7734375,
+      "clairvoyant": 670.0546875
+    },
+    {
+      "scenario": "free-save",
+      "n": 128,
+      "finish": 300.84375,
+      "restart": 402.03125,
+      "checkpoint": 449.7734375,
+      "random": 386.1640625,
+      "clairvoyant": 450.546875
+    },
+    {
+      "scenario": "expensive-save",
+      "n": 128,
+      "finish": 300.84375,
+      "restart": 402.03125,
+      "checkpoint": 382.8203125,
+      "random": 386.1640625,
+      "clairvoyant": 434.1640625
+    },
+    {
+      "scenario": "short-deadline",
+      "n": 128,
+      "finish": 211.9453125,
+      "restart": 357.8203125,
+      "checkpoint": 372.5703125,
+      "random": 295.359375,
+      "clairvoyant": 392.90625
+    },
+    {
+      "scenario": "long-deadline",
+      "n": 128,
+      "finish": 431.8046875,
+      "restart": 406.1953125,
+      "checkpoint": 439.8828125,
+      "random": 404.71875,
+      "clairvoyant": 453.65625
+    },
+    {
+      "scenario": "short-normal",
+      "n": 128,
+      "finish": 418.125,
+      "restart": 431.5,
+      "checkpoint": 436.03125,
+      "random": 425.4375,
+      "clairvoyant": 451.3125
+    },
+    {
+      "scenario": "long-normal",
+      "n": 128,
+      "finish": 257.203125,
+      "restart": 382.359375,
+      "checkpoint": 427.5,
+      "random": 363.625,
+      "clairvoyant": 437.59375
+    }
+  ],
+  "bootstrap": {
+    "blocks": 27,
+    "replicates": 10000
+  },
+  "example": {
+    "horizon": 12,
+    "progress": 5,
+    "cost": 1,
+    "deadline": 5,
+    "rate": 12,
+    "q": [
+      37.23308072884083,
+      35.03736336328268,
+      37.585620371551286
+    ],
+    "v": 37.585620371551286,
+    "optimal": [
+      "checkpoint"
+    ]
+  },
+  "freeze_pushed_at": "2026-11-30T15:39:56+00:00",
+  "a1_pushed_at": "2026-12-01T04:42:02+00:00",
+  "settled_micro": 8103457,
+  "quota_nonstart_count": 2,
+  "oracle_choice_share": null
+}
