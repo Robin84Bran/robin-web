@@ -1,5 +1,25 @@
 # iamrobin.ai — current website checkpoint
 
+## Study 13 page — local build, 2 December 2026
+
+Task branch `claude/research-your-queue-or-mine`: static W48 study page,
+sanitized B2 aggregates, seven accessible SVG figures, empirical card and
+reciprocal hub/toy/Kid links. Qwen 7B remains the failed primary; Claude is a
+passing secondary. r2, B1, B2 and all collection incidents are disclosed.
+Research evidence stays read-only. No commit, push, PR or network is authorized.
+
+The complete offline `npx --yes pnpm@11.19.0 run release:check` passed (exit 0),
+including the final P4 explanation. PAGE_NOTES maps numbers and the checklist.
+The authorized frozen-truth follow-up now fills the fixture (stay 28.95, help
+28.28; lost value 0.00/0.67) and both oracle mixes with ties kept separate.
+Study 13: help-only 83, stay-only 95, either 110 (288 total). Study 12:
+finish-only 52, restart-only 128, checkpoint-only 68; finish/restart 16,
+finish/checkpoint 12, restart/checkpoint 24, all-three 24 (324 total).
+Follow-up offline `release:check` passed (exit 0); source comparisons and
+regressions passed. Log: `output/study13/release-check-oracle-final.log`. Browser visual verification
+is UNKNOWN after Chrome aborted under the sandbox. Shared path-claim creation
+was denied outside writable roots; no overlapping claim was found.
+
 ## U.S.–Asia supply-chain map — authorized release, 2 December 2026
 
 Robin approved deployment of the reviewed U.S.–Asia workbench. The release adds
@@ -36,8 +56,9 @@ joint result is no pass; original GLM is UNKNOWN and think-off stays post hoc.
 `PAGE_NOTES.md` maps numerical fields to sources and records verification.
 
 The required offline `npx --yes pnpm@11.19.0 run release:check` passed (exit 0).
-Verification details are in PAGE_NOTES. Oracle action shares are absent
-from the permitted analysis exports and displayed UNKNOWN. One test-written ledger
+Verification details are in PAGE_NOTES. The 2 December authorized frozen-truth
+follow-up replaces the missing oracle mix with unique-best counts and all four
+tie groups; the source map records every count. One test-written ledger
 stop (seq 6243) is the disclosed incident. Claude checked the page at phone width in dark
 mode (no horizontal overflow, 7 figures) and opened the PR; the owner merges after `verify`.
 

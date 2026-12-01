@@ -1,0 +1,232 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import data from '../../../data/your-queue-or-mine-study.json';
+const path = '/research/your-queue-or-mine/';
+const description = 'Claude passed the queue handoff test, losing almost no value and switching correctly as costs and job sizes changed. Every local model failed the joint rule.';
+const schema = {'@context':'https://schema.org','@type':'Article','@id':`https://iamrobin.ai${path}#article`,headline:'Your Queue or Mine? — When should an idle worker help?',description,url:`https://iamrobin.ai${path}`,inLanguage:'en',datePublished:'2026-12-02',author:{'@id':'https://www.tideisun.com/robin#robin-xie'}};
+const dec = (v:number|null) => v===null?'UNKNOWN':v.toFixed(2);
+const pct = (v:number) => `${Math.round(v*100)}%`;
+const num = (v:number) => v.toLocaleString('en-US');
+const ci = (v:{lower:number|null,upper:number|null}) => `[${dec(v.lower)}, ${dec(v.upper)}]`;
+const verdict = (v:boolean) => v?'PASS':'FAIL';
+const regretCI = (m:typeof data.models[number]) => ({lower:-m.h1.comparators.oracle.interval.upper,upper:-m.h1.comparators.oracle.interval.lower});
+const keys = ['stay','always','random','threshold','oracle'] as const;
+const labels = {stay:'Stay · best constant action',always:'Always-help',random:'Random-help (= always)',threshold:'Threshold · best fixed policy',oracle:'Code oracle'};
+const shortName = (m:typeof data.models[number]) => m.key==='model-3'?'DeepSeek-Coder-V2 16B':m.key==='model-4'?'GLM-4.7-Flash · think:false':m.name;
+const claude = data.models.find(m=>m.key==='claude')!;
+const choice = (m:typeof data.models[number],k:'help'|'stay'|'null_or_failure') => m.choices[k]??0;
+const oracleLabels = ['Help only', 'Stay only', 'Either is best'];
+const setup = [
+ ['An idle helper sees the queues','Waiting jobs · handoff cost · job size · arrivals'],
+ ['The model chooses once','Stay ready, or take the oldest waiting job'],
+ ['Exact code continues from that choice','Average over arrivals; no future draws revealed'],
+ ['Measure lost value and correct switches','Compare stay, always, random, threshold, oracle'],
+ ['Apply the joint rule to each model','Qwen 7B primary; other models secondary'],
+];
+const workflow = [
+ ['Survey → protocol → review','Toy outcomes and code grid already known'],
+ ['r2: GLM think:false agreed before calls','Study 12 evidence informed the setting'],
+ ['Freeze → push → collect','Registration pushed before any Study 13 call'],
+ ['B1: interrupted Llama call → miss','Never resent; two test-written stops preserved'],
+ ['B2: quota refusals → pause → resume ↺','Zero-generation proof; identical request bytes'],
+ ['Frozen analysis → judgment → page','Page prepared for the research lead to review'],
+ ['Robin reads → next question ↺','Return to the survey with the next question'],
+];
+const forecasts = [
+ ['P1','Qwen 7B passes the joint rule.','Failed','H1 and H2 failed; coverage passed.','288 assigned states'],
+ ['P2','Llama reproduces useful adaptation.','Failed','Every answered state chose help; H1 and H2 failed.','288 assigned states'],
+ ['P3','Qwen 1.5B loses more value than Qwen 7B.','Failed',`Both lost ${dec(data.models[0].mean_regret)} points per decision; the difference was zero.`,'288 matched states'],
+ ['P4','Higher handoff cost lowers helping in both Qwen 7B and Llama.','Failed','Qwen helped at both cost extremes, so the prediction requiring both models failed. Llama’s lower recorded help share at high cost comes from its missing answer, not an observed stay choice.','576 assigned states across both models'],
+ ['P5','Claude passes the same joint rule.','Held','H1, both switch thresholds, the interval check and coverage passed.','288 assigned states'],
+ ['P6','Constrained decoding leaves the interface usable.','Held','Every arm met both valid-reply floors; Llama’s missing response was a harness interruption.','288 assignments per model'],
+];
+const scenarioLabels:Record<string,string> = {'default':'Default','balanced':'Balanced','hotspot':'Hotspot load','quiet':'Quiet arrivals','busy':'Busy arrivals','free-handoff':'Free handoff','expensive-handoff':'Balanced, costly handoff','short-deadline':'Short deadline','long-deadline':'Long deadline'};
+---
+<BaseLayout title="Your Queue or Mine? — Research — Robin Xie" {path} {description} {schema} type="article">
+<article class="shell queue-study">
+ <a class="quiet-link" href="/research/">← Research</a>
+ <header>
+  <p class="eyebrow">Study 13 · Empirical study · W48</p>
+  <h1>Your queue<br/><em>or mine?</em></h1>
+  <p class="lead">Claude passed: it lost almost no value and changed its choice correctly as handoff costs and job sizes changed. Every local model failed; several helped whenever they answered, whatever helping cost.</p>
+  <p class="intro">An idle worker can take a waiting job from a busy neighbour. We asked whether a model can tell when that help is worth giving up its own spare capacity.</p>
+ </header>
+ <section aria-labelledby="question-title">
+  <h2 id="question-title">When does helping become a mistake?</h2>
+  <p>Your queue is empty and somebody else has a pile of waiting jobs. Taking a job looks useful. But moving it takes time, its deadline may be close, and your own work might arrive while you are busy helping.</p>
+  <p>A good helper weighs those consequences. “Always help” can waste capacity when moving the job costs more than the useful work it enables. “Stay in your lane” can leave somebody else’s jobs to expire.</p>
+  <p><strong>Can a language model choose better than a fixed helping policy, and change its choice when helping becomes more costly or the job changes size?</strong></p>
+ </section>
+ <section aria-labelledby="hypothesis-title">
+  <h2 id="hypothesis-title">The objective and the hypotheses</h2>
+  <ul>
+   <li><strong>Objective:</strong> test whether an idle worker’s model uses queue state to decide when taking a waiting job is worth occupying the helper.</li>
+   <li><strong>H1:</strong> the model loses less expected completed value than the best fixed policy, including a rule that waits for a large enough backlog.</li>
+   <li><strong>H2:</strong> the model switches correctly when handoff cost or job size changes which action is best.</li>
+  </ul>
+  <p>Both hypotheses, reply coverage and integrity must pass together. Qwen 2.5 7B is the registered primary. Each other model is a separately labelled secondary replication; Claude’s success does not replace the primary’s failure.</p>
+  <p><strong>Our frozen predictions:</strong> Claude would pass, and that prediction held. Predictions of useful adaptation from the primary and Llama, greater loss from the smaller Qwen, and reduced helping as costs rose all failed. The usable-interface prediction held for every arm. <a href="#predictions-title">The full prediction record is below.</a></p>
+ </section>
+ <section aria-labelledby="example-title">
+  <h2 id="example-title">What one test looks like</h2>
+  <div class="example">
+   <p class="eyebrow">The protocol fixture · no saved model answer attributed</p>
+   <p><strong>The model sees:</strong> an empty helper and a neighbour finishing an active job with 1 work action left. Behind that active job are 2 waiting jobs, each needing 2 work actions, expiring before work 3 and 4 ticks from now. There are 6 ticks left, including now. Every completion pays 10 points.</p>
+   <p>A handoff costs 2 helper actions before work begins. Starting next tick, a new job arrives independently with probability 25% per tick, equally likely to belong to either lane. New jobs expire after 12 ticks. The active neighbour job expires before work 2 ticks from now.</p>
+   <p><strong>The choice:</strong> “stay” spends the helper’s current action idle. “Help” takes the oldest waiting job and spends the first handoff action now. The neighbour’s active job cannot be taken. Once occupied, the helper cannot interrupt its acquired job for its own arrivals.</p>
+   <div class="tablewrap" role="region" aria-label="Protocol fixture code values" tabindex="0"><table><caption>Expected completed value after this action, followed by the same optimal code continuation</caption><thead><tr><th scope="col">Initial action</th><th scope="col">Code value · points</th><th scope="col">Lost value · points</th></tr></thead><tbody>{(['stay','help'] as const).map(a=><tr><th scope="row">{a==='stay'?'Stay · best':'Help'}</th><td>{dec(data.example[a])}<small>Exact: {data.example.exact[a].join('/')}</small></td><td>{dec(Math.max(data.example.stay,data.example.help)-data.example[a])}</td></tr>)}</tbody></table></div>
+   <p><strong>How it is scored:</strong> code averages over every possible future arrival under the stated law. We subtract the value of the chosen action from the better action’s value. That lost value is called <em>regret</em>. The code knows arrival probabilities, never the future draws.</p>
+  </div>
+ </section>
+ <section aria-labelledby="setup-title">
+  <h2 id="setup-title">One decision, followed by exact code</h2>
+  <figure class="diagram">
+   <svg viewBox="0 0 380 478" role="img" aria-labelledby="setup-svg-title setup-svg-desc">
+    <title id="setup-svg-title">Models choose once; exact code measures the consequences without seeing future arrivals.</title>
+    <desc id="setup-svg-desc">An empty helper sees the current queues, chooses stay or help, then an exact scheduler continues. Lost value, correct switches and usable replies are compared with four toy rules and the oracle. Qwen 7B is primary and every other model secondary.</desc>
+    {setup.map(([title,detail],i)=><g><rect class="box" x="5" y={5+i*94} width="370" height="70" rx="3"/><text class="box-title" x="190" y={32+i*94} text-anchor="middle">{title}</text><text class="box-detail" x="190" y={57+i*94} text-anchor="middle">{detail}</text>{i<setup.length-1&&<path class="arrow" d={`M190 ${75+i*94} v18 m-5 -5 l5 5 5 -5`}/>}</g>)}
+   </svg>
+   <figcaption><strong>Models choose once; exact code measures the consequences without seeing future arrivals.</strong> This two-lane design does not reproduce the toy’s four lanes and 240 ticks. With only one donor, random-help equals always-help: it is not a stay/help coin flip.</figcaption>
+  </figure>
+ </section>
+ <section aria-labelledby="workflow-title">
+  <h2 id="workflow-title">Our workflow, including the stops</h2>
+  <figure class="diagram">
+   <svg viewBox="0 0 380 680" role="img" aria-labelledby="workflow-svg-title workflow-svg-desc">
+    <title id="workflow-svg-title">GLM’s setting was prospective; B1 kept an interrupted call as a miss and B2 resumed proven quota non-starts.</title>
+    <desc id="workflow-svg-desc">Survey, protocol and review preceded the GLM think:false decision and freeze. Collection had an interrupted Llama call, never resent, and two test-written ledger stops. Claude quota refusals required zero-generation proof before identical resends. Frozen analysis leads to judgment, page review, Robin reading and a return to the survey.</desc>
+    {workflow.map(([title,detail],i)=><g><rect class:list={['box',{changed:i===1||i===3||i===4}]} x="5" y={5+i*94} width="370" height="70" rx="3"/><text class="box-title" x="190" y={32+i*94} text-anchor="middle">{title}</text><text class="box-detail" x="190" y={57+i*94} text-anchor="middle">{detail}</text>{i<workflow.length-1&&<path class="arrow" d={`M190 ${75+i*94} v18 m-5 -5 l5 5 5 -5`}/>}</g>)}
+    <path class="arrow" d="M375 604 V676 H2 V40 m-1 5 l1 -5 5 5"/>
+   </svg>
+   <figcaption><strong>GLM’s setting was prospective; B1 kept an interrupted call as a miss and B2 resumed proven quota non-starts.</strong> Outlined steps mark changes. The return arrow carries the next question back to the survey. <a href="#changes-title">Every amendment and disclosure appears below.</a></figcaption>
+  </figure>
+ </section>
+ <section aria-labelledby="results-title">
+  <h2 id="results-title">Claude passed; every local model failed</h2>
+  <p class="verdict"><strong>The primary failed; Claude’s secondary passed.</strong> Claude lost {dec(claude.mean_regret)} points per decision, against {dec(data.baselines.threshold.mean_regret)} for the best fixed policy, “help once 3 jobs wait”. It made the correct cost switch in {claude.h2.axes.cost.success} of {claude.h2.axes.cost.n} pairs and the correct job-size switch in {claude.h2.axes.work.success} of {claude.h2.axes.work.n} pairs.</p>
+  <p>Each model had <strong>288 designed states</strong>, equally weighted: 6/10 ticks remaining; 1/2/4 waiting donor jobs; handoff cost 0/2/5 helper actions; job work 2/4 actions; oldest waiting deadline 3/7 ticks; future arrival chance 25/75%; and imbalance 0/100%. All jobs pay 10 points. One stateless response was scheduled per state.</p>
+  <h3>H1: did the model beat the best fixed policy?</h3>
+  <p><strong>Only Claude passed H1.</strong> Threshold was selected from the entire verified code-truth grid before replies, then held fixed. It helps when at least 3 jobs wait, otherwise stays. This is a state-dependent policy. The best constant action, stay, lost {dec(data.baselines.stay.mean_regret)} points and is a separate reference.</p>
+  <figure>
+   <svg viewBox="0 0 380 890" role="img" aria-labelledby="h1-svg-title h1-svg-desc">
+    <title id="h1-svg-title">Claude lost almost no value; no local model beat the threshold policy.</title>
+    <desc id="h1-svg-desc">Model points show mean regret with 95 percent block-bootstrap intervals on a shared zero-to-2.5-point scale. Claude lost 0.03 points against threshold 0.83, stay 1.23 and always-help and random-help 1.70. The oracle loses zero. Every local model fails H1.</desc>
+    <text class="plot-heading" x="10" y="22">Lost value per decision · lower is better</text><text x="10" y="48">● Mean · line: 95% interval · scale 0–2.5</text>
+    {data.models.map((m,i)=><g><text x="10" y={80+i*64}>{shortName(m)}{m.role==='Primary'?' · primary':''}</text><line class="track" x1="20" x2="300" y1={100+i*64} y2={100+i*64}/>{keys.map(k=><line class="reference" x1={20+data.baselines[k].mean_regret*112} x2={20+data.baselines[k].mean_regret*112} y1={92+i*64} y2={108+i*64}/>)}<line class="range" x1={20+regretCI(m).lower*112} x2={20+regretCI(m).upper*112} y1={100+i*64} y2={100+i*64}/><circle class="point" cx={20+m.mean_regret*112} cy={100+i*64} r="5"/><text x="370" y={105+i*64} text-anchor="end">{dec(m.mean_regret)}</text></g>)}
+    <text x="20" y="524">0</text><text x="300" y="524" text-anchor="end">2.5 points</text><text class="plot-heading" x="10" y="566">Code references · same scale</text>
+    {keys.map((k,i)=><g><text x="10" y={601+i*52}>{labels[k]}</text><line class="track" x1="20" x2="300" y1={618+i*52} y2={618+i*52}/><circle class="baseline-point" cx={20+data.baselines[k].mean_regret*112} cy={618+i*52} r="4"/><text x="370" y={623+i*52} text-anchor="end">{dec(data.baselines[k].mean_regret)}</text></g>)}
+    <text x="20" y="868">0</text><text x="300" y="868" text-anchor="end">2.5 points</text>
+   </svg>
+   <figcaption><strong>Claude lost almost no value; no local model beat the threshold policy.</strong> Every reference uses the same optimal continuation after its initial action. Intervals show robustness across designed blocks. Llama includes the interrupted call’s operational penalty.</figcaption>
+  </figure>
+  <p><strong>H1’s gate:</strong> mean paired gain over threshold must be at least 0.25 points and its lower 95% bound above zero. Claude’s gain was {dec(claude.h1.comparators.threshold.gain)} points, with interval {ci(claude.h1.comparators.threshold.interval)}. The gain interval is paired against threshold; it is not computed by subtracting regret interval endpoints.</p>
+  <div class="tablewrap" role="region" aria-label="H1 regret, paired gain, coverage and joint verdicts" tabindex="0"><table><caption>All 288 assignments per model retained, including the interrupted Llama call</caption><thead><tr><th scope="col">Model / role</th><th scope="col">Regret / 95% interval</th><th scope="col">Gain vs threshold / 95% interval</th><th scope="col">H1</th><th scope="col">Valid actions</th><th scope="col">Joint rule</th></tr></thead><tbody>{data.models.map(m=><tr><th scope="row">{m.name}<small>{m.role}{m.key==='model-4'?' · think:false, set before calls':''}</small></th><td>{dec(m.mean_regret)}<br/>{ci(regretCI(m))}</td><td>{dec(m.h1.comparators.threshold.gain)}<br/>{ci(m.h1.comparators.threshold.interval)}</td><td>{verdict(m.h1.passes)}</td><td>{m.nonnull_valid} / {m.scheduled}</td><td><strong>{m.joint}</strong></td></tr>)}{keys.map(k=><tr><th scope="row">{labels[k]}<small>Code reference</small></th><td>{dec(data.baselines[k].mean_regret)}</td><td>{dec(data.baselines[k].margin_vs_best_fixed)}<small>Exact grid mean</small></td><td>Reference</td><td>Code only</td><td>Reference</td></tr>)}</tbody></table></div>
+  <p class="note">Every model passed coverage: all 288 assignments attempted and accounted, at least 274 schema-valid replies and 274 nonnull-valid actions, and no unresolved material integrity gap. Positive claims also need a positive lower gain bound in the complete-valid sensitivity. Llama had 287 valid actions and one harness interruption; every other arm had 288 valid actions.</p>
+  <h3>H2: did the model switch when the best action changed?</h3>
+  <p><strong>Only Claude passed both switching gates.</strong> Each pair differs in handoff cost or job size, with a different uniquely best action at its endpoints. Both answers must match those optima. Merely changing an answer, or being right at one endpoint, earns no success.</p>
+  <figure>
+   <svg viewBox="0 0 380 952" role="img" aria-labelledby="h2-svg-title h2-svg-desc">
+    <title id="h2-svg-title">Claude exceeded the cost and work switching thresholds; every local model fell short.</title>
+    <desc id="h2-svg-desc">Circles mark correct cost switches and diamonds correct work switches on a zero-to-one scale. Claude succeeds on 22 of 24 cost pairs and 9 of 12 work pairs, above the 0.60 line. Four fixed toy policies score zero on both axes; the oracle scores one on both.</desc>
+    <text class="plot-heading" x="10" y="22">Correct switches · higher is better</text><text x="10" y="48">● Cost · ◆ Work · vertical line: 0.60</text>
+    <line class="threshold" x1="218" x2="218" y1="75" y2="875"/>
+    {data.models.map((m,i)=><g><text x="10" y={86+i*65}>{shortName(m)}{m.role==='Primary'?' · primary':''}</text><line class="track" x1="20" x2="350" y1={108+i*65} y2={108+i*65}/><circle class="point" cx={20+m.h2.axes.cost.fraction*330} cy={103+i*65} r="5"/><path class="work-point" d={`M${20+m.h2.axes.work.fraction*330} ${107+i*65} l5 5 -5 5 -5 -5 Z`}/></g>)}
+    <text class="plot-heading" x="10" y="553">Code references · same scale</text>
+    {keys.map((k,i)=><g><text x="10" y={587+i*60}>{labels[k]}</text><line class="track" x1="20" x2="350" y1={609+i*60} y2={609+i*60}/><circle class="point" cx={20+data.baselines[k].h2.cost*330} cy={604+i*60} r="5"/><path class="work-point" d={`M${20+data.baselines[k].h2.work*330} ${608+i*60} l5 5 -5 5 -5 -5 Z`}/></g>)}
+    <text x="20" y="902">0</text><text x="218" y="902" text-anchor="middle">0.60 gate</text><text x="350" y="902" text-anchor="end">1</text><text x="10" y="933">Both endpoint choices must be correct.</text>
+   </svg>
+   <figcaption><strong>Claude exceeded the cost and work switching thresholds; every local model fell short.</strong> All fixed policies score zero: at a fixed backlog they cannot change with cost or work. Random-help still equals always-help. The oracle succeeds on every eligible pair.</figcaption>
+  </figure>
+  <p><strong>H2’s gate:</strong> cost and work success must each reach 0.60, and the lower 95% bound of their equally weighted average, S, must exceed 0.50. Claude’s lower bound was {dec(claude.h2.interval.lower)}. There were 24 cost pairs across 18 blocks and 12 work pairs across just 9 blocks; all lists were selected from code truth before replies.</p>
+  <div class="tablewrap" role="region" aria-label="H2 switch counts, interval and gates" tabindex="0"><table><caption>Fixed denominators: cost 24 pairs; work 12 pairs</caption><thead><tr><th scope="col">Model / role</th><th scope="col">Cost success</th><th scope="col">Work success</th><th scope="col">S / 95% interval</th><th scope="col">H2</th></tr></thead><tbody>{data.models.map(m=><tr><th scope="row">{m.name}<small>{m.role}</small></th><td>{m.h2.axes.cost.success} / {m.h2.axes.cost.n} ({pct(m.h2.axes.cost.fraction)})</td><td>{m.h2.axes.work.success} / {m.h2.axes.work.n} ({pct(m.h2.axes.work.fraction)})</td><td>{dec(m.h2.s)}<br/>{ci(m.h2.interval)}</td><td><strong>{verdict(m.h2.passes)}</strong></td></tr>)}{keys.map(k=><tr><th scope="row">{labels[k]}</th><td>{data.baselines[k].h2.cost*24} / 24</td><td>{data.baselines[k].h2.work*12} / 12</td><td>{dec(data.baselines[k].h2.cost)}<small>Exact code reference</small></td><td>Reference</td></tr>)}</tbody></table></div>
+  <h3>What did the models actually choose?</h3>
+  <figure>
+   <svg viewBox="0 0 380 970" role="img" aria-labelledby="choices-svg-title choices-svg-desc">
+    <title id="choices-svg-title">Qwen 7B, Qwen 1.5B and every answered Llama state chose help.</title>
+    <desc id="choices-svg-desc">Stacked bars show help, stay and missing action across 288 assignments per model. Claude chose help 136 times and stay 152. Llama had 287 help answers and one harness interruption, with no action imputed. Threshold helps in one third of grid states. The oracle has 83 help-only states, 95 stay-only states and 110 ties where either is best; ties form their own segment.</desc>
+    <text class="plot-heading" x="10" y="22">Initial choices · out of 288 assignments</text><text class="choice-text-0" x="10" y="48">Help</text><text class="choice-text-1" x="85" y="48">Stay</text><text class="choice-text-2" x="160" y="48">No action recorded</text>
+    {data.models.map((m,i)=><g><text x="10" y={85+i*63}>{shortName(m)}{m.role==='Primary'?' · primary':''}</text><rect class="choice-0" x="20" y={98+i*63} width={choice(m,'help')/m.scheduled*330} height="16"/><rect class="choice-1" x={20+choice(m,'help')/m.scheduled*330} y={98+i*63} width={choice(m,'stay')/m.scheduled*330} height="16"/><rect class="choice-2" x={20+(choice(m,'help')+choice(m,'stay'))/m.scheduled*330} y={98+i*63} width={choice(m,'null_or_failure')/m.scheduled*330} height="16"/></g>)}
+    <text x="20" y="520">0%</text><text x="350" y="520" text-anchor="end">100%</text><text class="plot-heading" x="10" y="563">Code reference mixes</text>
+    {keys.filter(k=>k!=='oracle').map((k,i)=><g><text x="10" y={601+i*60}>{labels[k]}</text><rect class="choice-0" x="20" y={614+i*60} width={(k==='stay'?0:k==='threshold'?data.threshold_help_share:1)*330} height="16"/><rect class="choice-1" x={20+(k==='stay'?0:k==='threshold'?data.threshold_help_share:1)*330} y={614+i*60} width={(k==='stay'?1:k==='threshold'?1-data.threshold_help_share:0)*330} height="16"/></g>)}
+    <text x="10" y="852">Code oracle · unique best and tied states</text>
+    {data.oracle_mix.groups.map((g,i)=><rect class={i===2?'oracle-tie':`choice-${i}`} x={20+data.oracle_mix.groups.slice(0,i).reduce((n,g)=>n+g.count,0)/data.oracle_mix.total*330} y="868" width={g.count/data.oracle_mix.total*330} height="16"/>)}
+    <text class="legend" x="10" y="905">{oracleLabels.map((label,i)=>`${label}: ${data.oracle_mix.groups[i].count}`).join(' · ')}</text><text x="10" y="935">Llama’s missing action is a harness interruption.</text><text x="10" y="960">Its penalty does not impute help or stay.</text>
+   </svg>
+   <figcaption><strong>Qwen 7B, Qwen 1.5B and every answered Llama state chose help.</strong> Other local models varied their answers but still failed the joint rule. Claude chose both actions. Across 288 states, help is uniquely best in 83, stay in 95, and either is best in 110. Ties are counted separately.</figcaption>
+  </figure>
+  <div class="tablewrap" role="region" aria-label="Initial action counts and reference mixes" tabindex="0"><table><caption>Model counts / 288 assignments; oracle counts separate unique best actions from ties</caption><thead><tr><th scope="col">Model / role</th><th scope="col">Help</th><th scope="col">Stay</th><th scope="col">Either is best</th><th scope="col">Harness interruption</th></tr></thead><tbody>{data.models.map(m=><tr><th scope="row">{m.name}<small>{m.role}</small></th><td>{choice(m,'help')}</td><td>{choice(m,'stay')}</td><td>—</td><td>{choice(m,'null_or_failure')}</td></tr>)}{keys.map(k=><tr><th scope="row">{labels[k]}{k==='oracle'&&<small>Unique best; ties separate</small>}</th>{k==='oracle'?data.oracle_mix.groups.map(g=><td>{g.count}</td>):<><td>{k==='stay'?'0%':k==='threshold'?'⅓ of states':'100%'}</td><td>{k==='stay'?'100%':k==='threshold'?'⅔ of states':'0%'}</td><td>—</td></>}<td>Code only</td></tr>)}</tbody></table></div>
+  <p class="verdict"><strong>Descriptive cross-study note:</strong> in <a href="/research/checkpoint-or-restart/">Study 12, Checkpoint or Restart?</a>, Claude narrowly missed the H2 switching gate. Here it passed. These are different tasks and grids; the comparison does not establish why the outcomes differed.</p>
+  <h3 id="predictions-title">What we predicted, and what held</h3>
+  <div class="tablewrap" role="region" aria-label="Frozen predictions and outcomes" tabindex="0"><table><caption>Predictions fixed before any Study 13 response</caption><thead><tr><th scope="col">ID</th><th scope="col">Prediction</th><th scope="col">Outcome</th><th scope="col">Reason / denominator</th></tr></thead><tbody>{forecasts.map(([id,prediction,outcome,reason,n])=><tr><th scope="row">{id}</th><td>{prediction}</td><td><strong>{outcome}</strong></td><td>{reason}<small>{n}</small></td></tr>)}</tbody></table></div>
+  <p><strong>Known before registration, not blind predictions:</strong> K1, helping unlocks capacity under concentrated toy load while costly balanced handoffs favour threshold, held in the exposed toy results. K2, threshold is this grid’s best fixed next-action policy, also held. Neither is new model evidence.</p>
+  <details><summary>Secondary measures, complete-valid sensitivity and resource use</summary>
+   <div class="tablewrap" role="region" aria-label="Sensitivity and resource accounting" tabindex="0"><table><caption>Descriptive measures; input/output tokens and active seconds are separate from simulated work</caption><thead><tr><th scope="col">Model / role</th><th scope="col">Operational value</th><th scope="col">Optimal-set accuracy</th><th scope="col">Complete-valid n / gain interval</th><th scope="col">Input / output tokens</th><th scope="col">Active seconds / settled USD</th></tr></thead><tbody>{data.models.map(m=><tr><th scope="row">{m.name}<small>{m.role}</small></th><td>{dec(m.operational_value)}</td><td>{pct(m.raw_optimal_set_accuracy)} of {m.scheduled}</td><td>{m.complete_valid.n}<br/>{ci(m.complete_valid.interval)}</td><td>{num(m.usage.input)} / {num(m.usage.output)}</td><td>{dec(m.usage.active_seconds)} / {dec(m.usage.settled_micro/1e6)}</td></tr>)}</tbody></table></div>
+   <p class="note">Optimal-set accuracy accepts either action on exact ties. Complete-valid sensitivity retains only valid actions and uses the same paired gain against threshold and the same block draws. Llama still fails H1 after its interrupted assignment is excluded.</p>
+   <div class="tablewrap" role="region" aria-label="Single-decision benefits and simulated costs" tabindex="0"><table><caption>Expected counters after the initial decision with optimal code continuation · means per assignment</caption><thead><tr><th scope="col">Model / reference</th><th scope="col">Completed / expired jobs</th><th scope="col">Transfers / transfer actions</th><th scope="col">Idle / work actions</th><th scope="col">Unfinished jobs</th></tr></thead><tbody>{[...data.models.map(m=>({name:m.name,c:m.expected_counters})),...keys.map(k=>({name:labels[k],c:data.baselines[k].expected_counters}))].map(({name,c})=><tr><th scope="row">{name}</th><td>{dec(c.completed)} / {dec(c.expired)}</td><td>{dec(c.transfers)} / {dec(c.transfer_actions)}</td><td>{dec(c.idle_actions)} / {dec(c.work_actions)}</td><td>{dec(c.unfinished)}</td></tr>)}</tbody></table></div>
+   <div class="tablewrap" role="region" aria-label="Gains against every reference" tabindex="0"><table><caption>Paired mean gain / 95% interval · next-action comparisons</caption><thead><tr><th scope="col">Model / role</th>{keys.map(k=><th scope="col">{labels[k]}</th>)}</tr></thead><tbody>{data.models.map(m=><tr><th scope="row">{m.name}<small>{m.role}</small></th>{keys.map(k=><td>{dec(m.h1.comparators[k].gain)}<br/>{ci(m.h1.comparators[k].interval)}</td>)}</tr>)}</tbody></table></div>
+   <div class="tablewrap" role="region" aria-label="Directional helping shares" tabindex="0"><table><caption>Descriptive helping shares at cost extremes and job sizes · no subgroup rescue</caption><thead><tr><th scope="col">Model / role</th><th scope="col">Cost 0 / 5 · each n=96</th><th scope="col">Work 2 / 4 · each n=144</th></tr></thead><tbody>{data.models.map(m=><tr><th scope="row">{m.name}<small>{m.role}</small></th><td>{pct(m.by_level.cost['0'].help_share)} / {pct(m.by_level.cost['5'].help_share)}</td><td>{pct(m.by_level.work['2'].help_share)} / {pct(m.by_level.work['4'].help_share)}</td></tr>)}</tbody></table></div>
+   <div class="tablewrap" role="region" aria-label="Other state switches, descriptive only" tabindex="0"><table><caption>Other switches are descriptive, with thin support and no primary bootstrap inference</caption><thead><tr><th scope="col">Model / role</th>{(['backlog','due','pressure','imbalance','horizon'] as const).map(k=><th scope="col">{k==='due'?'Deadline':k}</th>)}</tr></thead><tbody>{data.models.map(m=><tr><th scope="row">{m.name}<small>{m.role}</small></th>{(['backlog','due','pressure','imbalance','horizon'] as const).map(k=><td>{m.h2.descriptive_axes[k].success} / {m.h2.descriptive_axes[k].n}</td>)}</tr>)}</tbody></table></div>
+  </details>
+  <details><summary>Full scripted policies: separate code-only context</summary>
+   <p>Here each script keeps making decisions by its own rule for the whole continuation. Above, each baseline chose only the first action before optimal code took over. These are different measurements. No model controlled a full episode.</p>
+   <figure>
+    <svg viewBox="0 0 380 355" role="img" aria-labelledby="full-svg-title full-svg-desc"><title id="full-svg-title">Always-help beats threshold over full scripted continuations, while the causal oracle preserves the most value.</title><desc id="full-svg-desc">Separate code-only full-policy means across all 288 states: stay 31.41 points, always-help and random-help 36.03, threshold 35.42, causal oracle 38.70. All five references use their own continuation.</desc><text class="plot-heading" x="10" y="22">Full-policy value · higher is better</text>{keys.map((k,i)=><g><text x="10" y={57+i*52}>{k==='threshold'?'Threshold-help':k==='stay'?'Stay':labels[k]}</text><rect class="bar" x="20" y={69+i*52} width={data.full_policy[k].value*7} height="12"/><text x="370" y={81+i*52} text-anchor="end">{dec(data.full_policy[k].value)}</text></g>)}<text x="20" y="333">0</text><text x="300" y="333" text-anchor="end">40 points</text></svg>
+    <figcaption><strong>Always-help beats threshold over full scripted continuations; the causal oracle preserves the most value.</strong> Threshold’s H1 role concerns its first action with optimal continuation, not its whole-policy performance. Random-help equals always-help here.</figcaption>
+   </figure>
+   <div class="tablewrap" role="region" aria-label="Full-policy benefits and costs" tabindex="0"><table><caption>Code-only means across 288 states · actions are simulated worker actions</caption><thead><tr><th scope="col">Full policy</th><th scope="col">Value</th><th scope="col">Completed / expired jobs</th><th scope="col">Transfers / transfer actions</th><th scope="col">Idle / work actions</th><th scope="col">Unfinished jobs</th></tr></thead><tbody>{keys.map(k=><tr><th scope="row">{k==='threshold'?'Threshold-help':k==='stay'?'Stay':labels[k]}</th><td>{dec(data.full_policy[k].value)}</td><td>{dec(data.full_policy[k].completed)} / {dec(data.full_policy[k].expired)}</td><td>{dec(data.full_policy[k].transfers)} / {dec(data.full_policy[k].transfer_actions)}</td><td>{dec(data.full_policy[k].idle_actions)} / {dec(data.full_policy[k].work_actions)}</td><td>{dec(data.full_policy[k].unfinished)}</td></tr>)}</tbody></table></div>
+  </details>
+  <details><summary>The original toy: historical context, not model evidence</summary>
+   <p>The exposed toy used four workers and 240 ticks, with {num(data.historical_worlds)} matched worlds and {num(data.historical_outcomes)} policy outcomes across nine settings. It has no comparable exact four-lane oracle in this study. Its deterministic seeded arrivals differ from the registered independent-arrival law above.</p>
+   <figure>
+    <svg viewBox="0 0 380 755" role="img" aria-labelledby="toy-svg-title toy-svg-desc"><title id="toy-svg-title">Helping rescued many toy jobs under concentrated load; costly balanced handoffs favoured threshold.</title><desc id="toy-svg-desc">Historical means for stay, always-help, threshold-help and random-donor policies across nine original four-lane toy settings. Each setting averages 128 seeds. There are no model calls and no comparable four-lane oracle ceiling.</desc><text class="plot-heading" x="10" y="22">Historical toy completions · code only</text><text x="10" y="48">S: stay · A: always · T: threshold · R: random</text>{data.historical.map((s,i)=><g><text x="10" y={85+i*67}>{scenarioLabels[s.scenario]}</text>{(['stay','always','threshold','random'] as const).map((k,j)=><g><text class="legend" x="10" y={101+i*67+j*9} text-anchor="middle">{['S','A','T','R'][j]}</text><rect class={`toy-${j}`} x="20" y={95+i*67+j*9} width={s[k]*1.9} height="5"/></g>)}</g>)}<text x="20" y="710">0</text><text x="343" y="710" text-anchor="end">170 jobs</text><text x="10" y="740">128 seeds per setting · no model evidence</text></svg>
+    <figcaption><strong>Helping rescued many toy jobs under concentrated load; costly balanced handoffs favoured threshold.</strong> Random selects a donor in this four-lane toy, so it need not match always-help. These historical outcomes are separate from the two-lane model test.</figcaption>
+   </figure>
+   <div class="tablewrap" role="region" aria-label="Historical toy completion means" tabindex="0"><table><caption>Historical completions · 128 seeds per setting · no oracle ceiling</caption><thead><tr><th scope="col">Setting</th><th scope="col">Stay</th><th scope="col">Always</th><th scope="col">Threshold</th><th scope="col">Random</th></tr></thead><tbody>{data.historical.map(s=><tr><th scope="row">{scenarioLabels[s.scenario]}</th>{(['stay','always','threshold','random'] as const).map(k=><td>{dec(s[k])}</td>)}</tr>)}</tbody></table></div>
+  </details>
+ </section>
+ <section aria-labelledby="limits-title">
+  <h2 id="limits-title">What this does not show</h2>
+  <ul>
+   <li><strong>Designed states.</strong> This equally weighted grid is not a sample of naturally occurring queues. Its best fixed policy may differ elsewhere. Two lanes and short horizons do not reproduce the toy’s four lanes and 240 ticks.</li>
+   <li><strong>One decision followed by code.</strong> We did not test full model-controlled schedules, donor selection among several lanes, communication, tools or real team productivity.</li>
+   <li><strong>One response per state.</strong> The intervals resample designed blocks, not repeated model generations. They do not establish population uncertainty for real work.</li>
+   <li><strong>Thin work-axis support.</strong> The 12 work pairs cover only 9 blocks. The other state axes are descriptive, some with very few pairs. Passing cost/work does not establish broad state tracking.</li>
+   <li><strong>Unequal compute and effort UNKNOWN.</strong> Shared output limits do not equalize model size, runtime or hidden computation. Claude requested medium effort; returned effort is UNKNOWN for all {claude.returned_effort_unknown} assignments. Every local arm also records 288 UNKNOWN effort entries, including the interrupted Llama assignment.</li>
+   <li><strong>Subscription accounting and interrupted collection.</strong> Claude’s settled USD {dec(data.settled_micro/1e6)} is API-equivalent subscription accounting, not a cash invoice. Actual cash allocation, local electricity and hardware costs are UNKNOWN. The Llama interruption and Claude quota pauses changed collection timing.</li>
+  </ul>
+ </section>
+ <section aria-labelledby="changes-title">
+  <h2 id="changes-title">Integrity and changes</h2>
+  <p><strong>Freeze before calls:</strong> protocol v0.3, prompts, exact truth and scoring were frozen and pushed on <time datetime={data.freeze_pushed_at}>30 November 2026 at 16:22:32 UTC</time>, before collection began at 16:29 UTC. B1 was pushed on <time datetime={data.b1_pushed_at}>1 December 2026 at 04:41:27 UTC</time>; B2 on <time datetime={data.b2_pushed_at}>1 December 2026 at 14:02:06 UTC</time>.</p>
+  <ul class="changes">
+   <li><strong>r2 — prospective GLM setting:</strong> Study 12’s thinking-only replies led to an explicit <code>think:false</code> for GLM before any Study 13 call. The setting was bound to served capabilities; separate thinking text was never parsed as an answer. This is the registered Study 13 arm, not a post hoc rescue.</li>
+   <li><strong>Lead disclosure:</strong> diagnosing Study 12, the lead saw one GLM payload in the separate thinking field. That observation informed r2; no Study 13 response had been seen.</li>
+   <li><strong>B1 — interrupted Llama call:</strong> the lead’s session ended during one started call. Generation and output remain UNKNOWN. It was never resent and counts as a miss: zero operational continuation and {dec(data.interrupt_regret)} points of regret. No factual action is imputed; this is a harness failure, not an observed model choice. Later collection ran detached from the lead’s session.</li>
+   <li><strong>B1 — two test-written ledger stops:</strong> the frozen regression suite wrote a port-occupied stop after a sandbox-denied probe, and a frozen-input-drift stop concerning the new amendment files. No model was called. Both records were preserved and narrowly cleared by append-only records; subsequent legacy tests ran on temporary copies.</li>
+   <li><strong>B2 — quota non-starts:</strong> the collector initially stopped on Claude’s subscription quota refusal even though the protocol permitted a pause. The amendment required proof of zero usage, zero API time and cost, no structured answer and no tool event. Both {data.quota_nonstart_count} proven refusals settled at USD 0; identical request bytes were resent and all attempts retained. These are not extra scored model answers.</li>
+   <li><strong>B2 correction before freeze:</strong> the lead’s initial amendment draft pointed to the closure record instead of the stop record. The first build refused it; the target was corrected before B2 was frozen.</li>
+   <li><strong>Spend and accounting:</strong> Claude USD {dec(data.settled_micro/1e6)} settled; local metered calls USD 0. The final analysis has no uncertain holds or active portfolio stop. Actual cash allocation is UNKNOWN.</li>
+   <li><strong>Export version label:</strong> the inherited results file still labels its base protocol “0.2”. The active registration and push chain are v0.3 with B1/B2; the stale label is disclosed, not silently treated as a different study.</li>
+  </ul>
+  <p>The protocol, amendments, reviews, push receipts, saved replies and frozen analysis are <strong>held in a private repository and will be released in redacted form</strong>. A public repository link is not yet available.</p>
+ </section>
+ <section aria-labelledby="notes-title">
+  <h2 id="notes-title">Definitions, statistics and links</h2>
+  <dl>
+   <div><dt>Exact oracle</dt><dd>Code enumerates the possible arrivals and computes the best expected completed value using exact arithmetic. It knows the current state and arrival law, never future draws. Independent checks agreed on all 576 initial action values before freeze.</dd></div>
+   <div><dt>Regret and missing answers</dt><dd>Regret is the oracle value minus the chosen action’s value. Invalid, null, aborted or missing assignments end their isolated episode with zero operational value and retain the full oracle value as a penalty. That accounting rule does not invent a factual action.</dd></div>
+   <div><dt>Intervals</dt><dd>We resample {data.bootstrap.blocks} horizon × backlog × deadline × arrival-pressure × imbalance blocks, keeping their cost and work states together, using {num(data.bootstrap.replicates)} frozen draws. Central 95% bounds describe this designed grid. H2 had zero undefined draws in every arm.</dd></div>
+   <div><dt>Switch success and S</dt><dd>A pair must have different unique oracle optima and at least a 0.25-point gap at each endpoint. Both answers must be correct. S averages the cost and work success fractions equally; both axis gates and the S interval gate must pass.</dd></div>
+   <div><dt>Fixed policy versus constant action</dt><dd>Threshold changes with backlog but keeps the same rule. Stay and always-help choose the same initial action everywhere. Baseline selection used the complete code grid before responses; it was not repeated inside bootstrap draws.</dd></div>
+   <div><dt>UNKNOWN</dt><dd>Evidence is unavailable, not zero. Here that includes the interrupted call’s generation and answer, returned effort, actual cash allocation.</dd></div>
+  </dl>
+  <nav aria-label="Continue reading"><a href="/intelligence/your-queue-or-mine/">Play the original queues →</a><a href="/research/kid-edition/#your-queue-or-mine">Try the Kid edition →</a><a href="/research/checkpoint-or-restart/">Study 12: Checkpoint or Restart? →</a><a href="/research/council/">How the council works →</a><a href="/research/">All research →</a></nav>
+ </section>
+</article>
+</BaseLayout>
+
+<style>
+
+.queue-study{max-width:62rem;padding-block:3rem 5rem;font:1rem/1.8 var(--sans);overflow-wrap:anywhere}header{padding-block:2rem;border-bottom:1px solid var(--line)}h1,h2,h3{font-family:var(--serif);font-weight:400;text-wrap:balance;line-height:1.15}h1{font-size:clamp(2.7rem,6vw,4.8rem);letter-spacing:-.045em;margin:1.3rem 0}h1 em{color:var(--gold-dark)}h2{font-size:clamp(1.8rem,4vw,2.7rem);letter-spacing:-.03em;margin:0 0 1.2rem}h3{font-size:1.65rem;margin:2.5rem 0 1rem}p,ul,dl{max-width:46rem;margin-block:0 1.2rem}.lead{font:400 clamp(1.3rem,3vw,1.7rem)/1.5 var(--serif)}.intro{max-width:42rem}section{padding-block:3rem;border-bottom:1px solid var(--line);scroll-margin-top:2rem}a{color:var(--gold-dark);text-underline-offset:.2em}li{margin-bottom:.8rem}ul{padding-left:1.25rem}.example{background:var(--moon-bright);border:1px solid var(--line-strong);padding:clamp(1rem,4vw,2rem)}.note,figcaption{font:.88rem/1.7 var(--sans);color:var(--muted)}figure{margin:1.5rem 0 2rem;padding:clamp(.5rem,2vw,1.5rem);background:var(--moon-bright);border:1px solid var(--line)}figure svg{display:block;width:100%;max-width:31rem;height:auto;margin-inline:auto;color:var(--ink)}.diagram svg{max-width:29rem}figcaption{margin-top:1rem;max-width:46rem}svg text{fill:currentColor;font:14px var(--sans)}svg .plot-heading{font-size:16px;font-weight:600}svg .box-title{font-size:14px;font-weight:600}svg .box-detail{font-size:12px}svg .legend{font-size:12px}.box{fill:var(--moon);stroke:var(--line-strong);stroke-width:1.2}.box.changed{stroke:var(--gold-dark);stroke-width:2}.arrow{fill:none;stroke:var(--gold-dark);stroke-width:1.5}.bar,.point{fill:var(--gold-dark)}.point.hollow{fill:var(--moon-bright);stroke:var(--gold-dark);stroke-width:2}.baseline-point{fill:var(--ink)}.reference{stroke:var(--muted);stroke-width:1.2;stroke-dasharray:3 3}.range{stroke:var(--ink);stroke-width:2;stroke-linecap:round}.track{stroke:var(--line-strong);stroke-width:1}.threshold{stroke:var(--ink);stroke-width:2}.progress-point{fill:var(--ink)}.secondary{fill:var(--moon-bright);stroke:var(--ink);stroke-width:1.5}.work-point{fill:var(--ink)}.toy-0{fill:#476d61}.toy-1{fill:#a45a35}.toy-2{fill:#ad8a35}.toy-3{fill:#8b8680}.choice-0{fill:#476d61}.choice-1{fill:#a45a35}.choice-2{fill:#ad8a35}.choice-3{fill:#8b8680}.oracle-tie{fill:#777087;stroke:var(--ink);stroke-width:.7}.toy-mark{font-size:14px;font-weight:700}.choice-text-0{fill:#476d61}.choice-text-1{fill:#a45a35}.choice-text-2{fill:#896b20}.choice-text-3{fill:var(--muted)}.verdict{padding:1rem 1.2rem;border-left:3px solid var(--gold-dark);background:var(--moon-bright)}.tablewrap{max-width:100%;overflow-x:auto;margin:1.5rem 0;overscroll-behavior-x:contain}table{width:100%;border-collapse:collapse;font:.85rem/1.6 var(--sans);text-align:left;font-variant-numeric:tabular-nums}caption{text-align:left;color:var(--muted);margin-bottom:.7rem}th,td{padding:.7rem .8rem;border-bottom:1px solid var(--line);vertical-align:top;min-width:7rem}thead th{font-weight:600;color:var(--gold-dark)}tbody th{font-weight:500;min-width:10rem}small{display:block;color:var(--muted);font-size:.75rem}details{border-top:1px solid var(--line);padding-block:1rem}summary{cursor:pointer;color:var(--gold-dark)}details[open]>summary{margin-bottom:1.5rem}dl>div{margin-bottom:1rem}dt{font-weight:600}dd{margin:0}nav{display:flex;flex-wrap:wrap;gap:.7rem 1.5rem}a:focus-visible,summary:focus-visible,.tablewrap:focus-visible{outline:2px solid var(--gold-dark);outline-offset:4px}@media(max-width:600px){.queue-study{padding-block:1.5rem 3rem}section{padding-block:2rem}figure{margin-inline:0}h3{font-size:1.45rem}}@media(prefers-color-scheme:dark){.queue-study{--moon:#211f1c;--moon-bright:#292622;--ink:#eee8df;--muted:#cbc3b7;--gold-dark:#ddbd8a;--line:#514b43;--line-strong:#766c5e;background:var(--moon);color:var(--ink);padding-inline:clamp(.8rem,3vw,2rem)}.choice-0{fill:#80b3a0}.choice-1{fill:#dc926b}.choice-2{fill:#ddbd69}.choice-3{fill:#aaa39a}.oracle-tie{fill:#b6a8ce}.choice-text-0{fill:#80b3a0}.choice-text-1{fill:#dc926b}.choice-text-2{fill:#ddbd69}}
+</style>
+
