@@ -42,8 +42,7 @@
       button.setAttribute("aria-controls","policyReviewPanel");
       button.setAttribute("aria-selected","false");
       button.tabIndex=-1;
-      const disposition={RETAIN_BASELINE:"retained",ADD_DATED_POLICY_OVERLAY:"new overlay",NO_REFRESH_CLAIM:"coverage gap"}[review.review_disposition]||"clarified";
-      button.innerHTML=`<span>${String(review.sequence).padStart(2,"0")}</span><strong>${escapeHtml(review.label_zh)}</strong><small>${escapeHtml(review.label_en)}</small><em>${disposition}</em>`;
+      button.innerHTML=`<span>${String(review.sequence).padStart(2,"0")}</span><strong>${escapeHtml(review.label_en)}</strong><small>Policy lane</small><em>${review.review_disposition==="RETAIN_BASELINE"?"retained":"clarified"}</em>`;
       button.addEventListener("click",()=>{
         state.policyReview=review.id;
         renderPolicyWatch();
@@ -392,7 +391,7 @@
   }
 
   function reviewDispositionLabel(review) {
-    return {RETAIN_BASELINE:"Baseline retained",ADD_DATED_POLICY_OVERLAY:"Dated overlay added",NO_REFRESH_CLAIM:"Refresh held"}[review.review_disposition]||"Scope clarified";
+    return review.review_disposition==="RETAIN_BASELINE"?"Baseline retained":"Scope clarified";
   }
 
   function renderPolicyWatch() {
@@ -410,7 +409,7 @@
 
     el("policyReviewPanel").setAttribute("aria-labelledby",tab?.id||"");
     el("policyReviewMeta").innerHTML=`<span>${escapeHtml(review.jurisdiction)}</span><span class="review-confirmed">${escapeHtml(review.evidence_status)}</span><span>${escapeHtml(reviewDispositionLabel(review))}</span>`;
-    el("policyReviewTitle").textContent=`${review.label_zh} / ${review.label_en}`;
+    el("policyReviewTitle").textContent=review.label_en;
     el("policyReviewLede").textContent=review.why_it_matters;
     el("policyFrozenClaim").textContent=review.frozen_claim;
     el("policyOfficialRead").textContent=review.official_read;

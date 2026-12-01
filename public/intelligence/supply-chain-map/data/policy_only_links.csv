@@ -1,0 +1,4 @@
+id,from_id,to_id,policy_ids,label,note
+PL2,N_KLAC,H_SMIC,P_US_SEMI,Inspection/metrology licensing chokepoint,Policy-only link. Covered equipment access may require authorization; no active KLA→SMIC sale is asserted.
+PL3,N_MU,H_TENCENT,P_US_SEMI,HBM access boundary,Policy-only link. HBM controls affect PRC AI-infrastructure options; no direct Micron→Tencent sale is asserted.
+PL4,N_MU,H_ALIBABA,P_US_SEMI,HBM access boundary,Policy-only link. HBM controls affect PRC AI-infrastructure options; no direct Micron→Alibaba sale is asserted.

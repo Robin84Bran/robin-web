@@ -1,5 +1,32 @@
 # iamrobin.ai — current website checkpoint
 
+## U.S.–Asia supply-chain map — authorized release, 2 December 2026
+
+Robin approved deployment of the reviewed U.S.–Asia workbench. The release adds
+323 company/context nodes (308 listed, 15 context), 282 capability/service records
+and a separate 13-record capital/project ledger. It does not implement the
+proposed next Frontier AI Lab research pass or turn review candidates into facts.
+
+The original frozen universe, reviewed datasets and walkthrough are hash-checked.
+The prior public December policy edition is retained under
+`/intelligence/supply-chain-map/historical/20261201/`; the August archive and frozen
+tab remain available. Only built archive metadata gets route-specific canonical
+URLs and noindex; archived source bytes stay unchanged. The existing policy note
+remains on the landing page and is linked from the combined workbench.
+
+Public packaging excludes private reviews, research snapshots and local QA output.
+A new current guide replaces stale private-preview guide links. Coverage is not
+industry-wide importance; capital does not propagate as operating supply.
+Manifest: `docs/releases/supply-chain-20261202-manifest.json`.
+Required route: protected PR → verify → main → Workers Builds → live readback.
+Production status remains UNKNOWN until the deployment receipt is verified.
+
+Local release checks passed: complete website release suite, production dependency
+audit, six AIDC tests, four supply-chain release regressions, 112 browser checks,
+15 linked resources, both archives and a deliberately blocked data-file warning.
+Redacted application and staged-patch secret scans found no leaks. No production
+settings, Worker bindings, credentials, account scope or dependency versions changed.
+
 ## Study 12 page — local build, 1 December 2026
 
 Task branch `claude/research-checkpoint-or-restart`: new static study page,
