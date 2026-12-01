@@ -207,3 +207,10 @@ postdeployment evidence is recorded in the merged PR and private release receipt
 - Reviewed source validation: 2,194 checks. Public data/archive hash regression added.
 - Final PR/build/live status is recorded in the release PR and private receipt;
   this entry does not itself establish deployment.
+
+### Public mobile integration follow-up
+
+After PR #393 merged, the final phone screenshot exposed overlap between the
+site-wide language control and the map's dated eyebrow. Reserve 3rem on phones
+in the expansion-only stylesheet. No research, graph, archived assets or desktop
+layout changes. This is release integration, not another research increment.
