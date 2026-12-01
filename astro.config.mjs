@@ -28,6 +28,7 @@ export default defineConfig({
           '/research/constitutional-history/',
           '/research/frontier-replication/',
           '/research/checkpoint-or-restart/',
+          '/research/your-queue-or-mine/',
           '/research/council/',
           '/research/kid-edition/',
           '/intelligence/council/autonomous-engineering/',

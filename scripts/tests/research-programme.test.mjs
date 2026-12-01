@@ -5,6 +5,58 @@ import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 const read=p=>readFileSync(new URL('../../'+p,import.meta.url),'utf8');
 const programme=JSON.parse(read('src/data/research-programme.json'));
+test('Study 13 keeps threshold as the fixed-policy comparator and Claude as a secondary success',()=>{
+  const route='/research/your-queue-or-mine/';
+  const card=programme.experiments.find(e=>e.id==='your-queue-or-mine');
+  assert.equal(card?.maturity,'Empirical study');assert.equal(card?.href,route);assert.equal(card?.studyNumber,13);
+  const html=read(`dist${route}index.html`);
+  const article=html.match(/<article\b[^>]*class="shell queue-study"[^>]*>([\s\S]*?)<\/article>/)?.[1];assert.ok(article);
+  assert.equal((html.match(/<h1\b/g)||[]).length,1);
+  assert.ok(html.includes(`href="https://iamrobin.ai${route}"`));assert.ok(html.includes('"@type":"Article"'));
+  let previous=-1;
+  for(const id of ['question-title','hypothesis-title','example-title','setup-title','workflow-title','results-title','limits-title','changes-title','notes-title']){
+    const index=article.indexOf(`id="${id}"`);assert.ok(index>previous,id+' follows presentation order');previous=index;
+  }
+  assert.doesNotMatch(article.slice(0,article.indexOf('id="example-title"')),/\d+(?:\.\d+)?%|\d+\s*points|p\s*=/);
+  const figures=[...article.matchAll(/<svg\b[^>]*role="img"[^>]*>[\s\S]*?<\/svg>/g)].map(m=>m[0]);
+  assert.equal(figures.length,7,'setup, workflow, H1, H2, choices, full code policies, historical toy');
+  for(const svg of figures){assert.match(svg,/aria-labelledby=/);assert.match(svg,/<title\b[^>]*>[^<]+<\/title>/);assert.match(svg,/<desc\b[^>]*>[^<]+<\/desc>/);}
+  for(const svg of figures.slice(2,5))for(const label of ['Stay','Always-help','Random-help','Threshold','Code oracle'])assert.ok(svg.includes(label),label+' appears on each model-result figure');
+  const result=JSON.parse(read('src/data/your-queue-or-mine-study.json'));
+  assert.deepEqual(result.example,{stay:3705/128,help:28955/1024,exact:{stay:[3705,128],help:[28955,1024]}});
+  const example=article.slice(article.indexOf('id="example-title"'),article.indexOf('id="setup-title"'));
+  for(const value of ['28.95','28.28','3705/128','28955/1024','0.00','0.67','Stay · best'])assert.ok(example.includes(value),value);
+  assert.doesNotMatch(example,/UNKNOWN|pending.*export/i);
+  assert.deepEqual(result.oracle_mix,{total:288,groups:[{actions:['help'],count:83},{actions:['stay'],count:95},{actions:['stay','help'],count:110}]});
+  assert.equal(result.oracle_mix.groups.reduce((n,g)=>n+g.count,0),288);
+  assert.match(figures[4],/Either is best: 110/);
+  assert.match(figures[4],/class="oracle-tie[^\"]*"[^>]*width="126\.0416/,'ties occupy their own 110/288 segment');
+  assert.match(article,/<th scope="col"[^>]*>Either is best<\/th>/);
+  assert.match(article,/<td\b[^>]*>83<\/td><td\b[^>]*>95<\/td><td\b[^>]*>110<\/td>/);
+  assert.doesNotMatch(article,/oracle[^<.]*UNKNOWN|unexported oracle|unexported individual action values/i);
+  assert.equal(result.best_fixed,'threshold');assert.equal(result.best_constant,'stay');
+  assert.deepEqual(result.baselines.random,result.baselines.always);
+  assert.equal(result.models.find(m=>m.role==='Primary').joint,'FAIL');
+  const claude=result.models.find(m=>m.key==='claude');assert.equal(claude.role,'Secondary');assert.equal(claude.joint,'PASS');
+  assert.equal(claude.mean_regret,0.02737389670477973);
+  assert.deepEqual(claude.h2.axes.cost,{fraction:22/24,n:24,success:22});assert.deepEqual(claude.h2.axes.work,{fraction:9/12,n:12,success:9});
+  for(const m of result.models){
+    assert.equal(m.scheduled,288);assert.equal(m.coverage_passes,true);
+    assert.equal(m.h1.passes,m.h1.comparators.threshold.gain>=0.25&&m.h1.comparators.threshold.interval.lower>0);
+    assert.equal(m.h2.passes,m.h2.axes.cost.fraction>=0.60&&m.h2.axes.work.fraction>=0.60&&m.h2.interval.lower>0.50);
+    assert.equal(m.h2.interval.undefined,0);
+    if(m.key!=='claude')assert.equal(m.joint,'FAIL');
+  }
+  const llama=result.models.find(m=>m.key==='model-1');assert.equal(llama.nonnull_valid,287);assert.equal(llama.dispositions.harness_interrupt,1);assert.equal(llama.choices.null_or_failure,1);
+  assert.equal(result.settled_micro,9222725);assert.equal(result.quota_nonstart_count,2);assert.equal(result.test_written_stop_count,2);assert.equal(result.uncertain_holds_count,0);
+  for(const p of ['P1','P2','P3','P4'])assert.equal(result.predictions[p].status,'failed');assert.equal(result.predictions.P5.status,'held');
+  for(const phrase of ['0.03 points','0.83','22 of 24','9 of 12','0.60 gate','think:false','before any Study 13 call','never resent','two test-written ledger stops','identical request bytes','16:22:32 UTC','04:41:27 UTC','14:02:06 UTC','USD 9.22','work pairs cover only 9 blocks','effort UNKNOWN','Descriptive cross-study note','will be released in redacted form','0.2'])assert.ok(article.includes(phrase),phrase);
+  for(const href of ['/intelligence/your-queue-or-mine/','/research/kid-edition/#your-queue-or-mine','/research/checkpoint-or-restart/'])assert.ok(article.includes(`href="${href}"`));
+  const toy=read('dist/intelligence/your-queue-or-mine/index.html');assert.ok(toy.includes(`href="${route}"`));assert.doesNotMatch(toy,/empirical study is\s*(?:<[^>]+>)*upcoming|Empirical study · upcoming/i);
+  assert.ok(read('dist/research/index.html').includes(`href="${route}"`));assert.ok(read('dist/sitemap-0.xml').includes(`https://iamrobin.ai${route}`));
+  assert.doesNotMatch(article+JSON.stringify(result),/\/Users\/|headlessnick|session[_ -]?id|state_id|request_sha|[a-f0-9]{64}|NaN|Infinity|>undefined<|https:\/\/github\.com\//);
+  assert.doesNotMatch(article,/<script\b|<canvas\b/,'static accessible SVG figures');
+});
 test('Study 12 preserves the joint failure, original GLM unknown and separate post hoc arm',()=>{
   const route='/research/checkpoint-or-restart/';
   const card=programme.experiments.find(e=>e.id==='checkpoint-or-restart');
@@ -29,7 +81,12 @@ test('Study 12 preserves the joint failure, original GLM unknown and separate po
   assert.ok(model('model-2').mean_regret<model('model-0').mean_regret);assert.equal(result.predictions.P3.status,'failed');
   assert.equal(model('model-4').joint,'UNKNOWN');assert.equal(model('model-4').nonnull_valid,0);assert.equal(model('model-4').dispositions.invalid_reply,324);
   assert.equal(model('model-4-think-off').cohort_role,'secondary post hoc');assert.equal(model('model-4-think-off').primary_role,false);assert.equal(model('model-4-think-off').pooled,false);
-  assert.equal(result.oracle_choice_share,null,'missing export must remain unknown');
+  assert.deepEqual(result.oracle_mix,{total:324,groups:[{actions:['finish'],count:52},{actions:['restart'],count:128},{actions:['checkpoint'],count:68},{actions:['finish','restart'],count:16},{actions:['finish','checkpoint'],count:12},{actions:['restart','checkpoint'],count:24},{actions:['finish','restart','checkpoint'],count:24}]});
+  assert.equal(result.oracle_mix.groups.reduce((n,g)=>n+g.count,0),324);
+  for(const label of ['Finish only: 52','Restart only: 128','Checkpoint only: 68','Finish / restart tied: 16','Finish / checkpoint tied: 12','Restart / checkpoint tied: 24','All three tied: 24'])assert.ok(figures[4].includes(label),label);
+  assert.equal((figures[4].match(/class="oracle-tie-\d[^\"]*"/g)||[]).length,8,'four separate tie segments plus four legend swatches');
+  assert.match(article,/<td\b[^>]*>52<\/td><td\b[^>]*>128<\/td><td\b[^>]*>68<\/td>/);
+  assert.doesNotMatch(article,/oracle[^<.]*UNKNOWN|action mix is unavailable|breakdown not exported/i);
   for(const phrase of ['No model passed the full test','decided after seeing failures','held in a private repository, to be released in redacted form','USD 8.10','15:39:56 UTC','04:42:02 UTC','A1','test-suite incident','Regret'])assert.ok(article.includes(phrase),phrase);
   assert.ok(read('dist/intelligence/checkpoint-or-restart/index.html').includes(`href="${route}"`));
   assert.ok(article.includes('href="/intelligence/checkpoint-or-restart/"'));

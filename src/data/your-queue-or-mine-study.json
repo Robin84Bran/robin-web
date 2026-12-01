@@ -1,0 +1,2144 @@
+{
+  "study": 13,
+  "protocol": "0.3",
+  "export_protocol_label": "0.2",
+  "best_fixed": "threshold",
+  "best_constant": "stay",
+  "baselines": {
+    "always": {
+      "expected_counters": {
+        "completed": 3.6999990654488406,
+        "expired": 0.883603917227851,
+        "idle_actions": 3.6224215633184134,
+        "transfer_actions": 2.1487969292534723,
+        "transfers": 1.2984849305616484,
+        "unfinished": 2.249730350656642,
+        "value": 36.99999065448841,
+        "work_actions": 10.228781507428115
+      },
+      "h2": {
+        "cost": 0.0,
+        "work": 0.0
+      },
+      "margin_vs_best_fixed": -0.8655210915539,
+      "mean_regret": 1.6958788637485769,
+      "operational_value": 36.99999065448841
+    },
+    "oracle": {
+      "expected_counters": {
+        "completed": 3.869586951823698,
+        "expired": 0.8214989503224691,
+        "idle_actions": 5.017609737011501,
+        "transfer_actions": 0.7675979932149252,
+        "transfers": 0.8118661203318172,
+        "unfinished": 2.142247431187166,
+        "value": 38.69586951823698,
+        "work_actions": 10.214792269773575
+      },
+      "h2": {
+        "cost": 1.0,
+        "work": 1.0
+      },
+      "margin_vs_best_fixed": 0.8303577721946769,
+      "mean_regret": 0.0,
+      "operational_value": 38.69586951823698
+    },
+    "random": {
+      "expected_counters": {
+        "completed": 3.6999990654488406,
+        "expired": 0.883603917227851,
+        "idle_actions": 3.6224215633184134,
+        "transfer_actions": 2.1487969292534723,
+        "transfers": 1.2984849305616484,
+        "unfinished": 2.249730350656642,
+        "value": 36.99999065448841,
+        "work_actions": 10.228781507428115
+      },
+      "h2": {
+        "cost": 0.0,
+        "work": 0.0
+      },
+      "margin_vs_best_fixed": -0.8655210915539,
+      "mean_regret": 1.6958788637485769,
+      "operational_value": 36.99999065448841
+    },
+    "stay": {
+      "expected_counters": {
+        "completed": 3.7470287370185056,
+        "expired": 0.8456934558020698,
+        "idle_actions": 5.461080656697352,
+        "transfer_actions": 0.5606754620869955,
+        "transfers": 0.6319275597731272,
+        "unfinished": 2.240611140512758,
+        "value": 37.470287370185055,
+        "work_actions": 9.978243881215652
+      },
+      "h2": {
+        "cost": 0.0,
+        "work": 0.0
+      },
+      "margin_vs_best_fixed": -0.39522437585724735,
+      "mean_regret": 1.2255821480519242,
+      "operational_value": 37.470287370185055
+    },
+    "threshold": {
+      "expected_counters": {
+        "completed": 3.7865511746042304,
+        "expired": 0.8217549588945177,
+        "idle_actions": 4.710793796098894,
+        "transfer_actions": 1.0601672066582575,
+        "transfers": 0.8303035058908992,
+        "unfinished": 2.225027199834585,
+        "value": 37.8655117460423,
+        "work_actions": 10.229038997242847
+      },
+      "h2": {
+        "cost": 0.0,
+        "work": 0.0
+      },
+      "margin_vs_best_fixed": 0.0,
+      "mean_regret": 0.8303577721946769,
+      "operational_value": 37.8655117460423
+    }
+  },
+  "models": [
+    {
+      "key": "model-0",
+      "name": "Qwen 2.5 7B",
+      "role": "Primary",
+      "scheduled": 288,
+      "attempted": 288,
+      "schema_valid": 288,
+      "nonnull_valid": 288,
+      "coverage_passes": true,
+      "mean_regret": 1.6958788637485769,
+      "operational_value": 36.99999065448841,
+      "raw_optimal_set_accuracy": 0.6701388888888888,
+      "choices": {
+        "help": 288
+      },
+      "dispositions": {
+        "valid": 288
+      },
+      "h1": {
+        "best_constant": "stay",
+        "best_fixed": "threshold",
+        "comparators": {
+          "always": {
+            "gain": 0.0,
+            "interval": {
+              "lower": 0.0,
+              "undefined": 0,
+              "upper": 0.0
+            }
+          },
+          "oracle": {
+            "gain": -1.6958788637485769,
+            "interval": {
+              "lower": -2.165098884712077,
+              "undefined": 0,
+              "upper": -1.2357792515411146
+            }
+          },
+          "random": {
+            "gain": 0.0,
+            "interval": {
+              "lower": 0.0,
+              "undefined": 0,
+              "upper": 0.0
+            }
+          },
+          "stay": {
+            "gain": -0.4702967156966527,
+            "interval": {
+              "lower": -1.0880935959931877,
+              "undefined": 0,
+              "upper": 0.14788083349251077
+            }
+          },
+          "threshold": {
+            "gain": -0.8655210915539,
+            "interval": {
+              "lower": -1.373741905929314,
+              "undefined": 0,
+              "upper": -0.3603019291121099
+            }
+          }
+        },
+        "passes": false
+      },
+      "h2": {
+        "axes": {
+          "cost": {
+            "fraction": 0.0,
+            "n": 24,
+            "success": 0
+          },
+          "work": {
+            "fraction": 0.0,
+            "n": 12,
+            "success": 0
+          }
+        },
+        "descriptive_axes": {
+          "backlog": {
+            "fraction": 0.0,
+            "n": 4,
+            "success": 0
+          },
+          "due": {
+            "fraction": 0.0,
+            "n": 17,
+            "success": 0
+          },
+          "horizon": {
+            "fraction": 0.0,
+            "n": 6,
+            "success": 0
+          },
+          "imbalance": {
+            "fraction": 0.0,
+            "n": 3,
+            "success": 0
+          },
+          "pressure": {
+            "fraction": 0.0,
+            "n": 1,
+            "success": 0
+          }
+        },
+        "interval": {
+          "lower": 0.0,
+          "undefined": 0,
+          "upper": 0.0
+        },
+        "passes": false,
+        "s": 0.0,
+        "status": "PASS"
+      },
+      "complete_valid": {
+        "gain": -0.8655210915539,
+        "interval": {
+          "lower": -1.373741905929314,
+          "undefined": 0,
+          "upper": -0.3603019291121099
+        },
+        "n": 288
+      },
+      "usage": {
+        "accounting_unknown": 0,
+        "active_seconds": 512.814433208,
+        "actual_cash_usd": null,
+        "input": 158304,
+        "output": 1728,
+        "settled_micro": 0
+      },
+      "by_level": {
+        "backlog": {
+          "1": {
+            "help_share": 1.0,
+            "n": 96,
+            "regret": 2.93851180622975,
+            "stay_share": 0.0
+          },
+          "2": {
+            "help_share": 1.0,
+            "n": 96,
+            "regret": 1.243935227394104,
+            "stay_share": 0.0
+          },
+          "4": {
+            "help_share": 1.0,
+            "n": 96,
+            "regret": 0.9051895576218764,
+            "stay_share": 0.0
+          }
+        },
+        "cost": {
+          "0": {
+            "help_share": 1.0,
+            "n": 96,
+            "regret": 0.3173065185546875,
+            "stay_share": 0.0
+          },
+          "2": {
+            "help_share": 1.0,
+            "n": 96,
+            "regret": 1.3009492804606755,
+            "stay_share": 0.0
+          },
+          "5": {
+            "help_share": 1.0,
+            "n": 96,
+            "regret": 3.4693807922303677,
+            "stay_share": 0.0
+          }
+        },
+        "due": {
+          "3": {
+            "help_share": 1.0,
+            "n": 144,
+            "regret": 1.798987521065606,
+            "stay_share": 0.0
+          },
+          "7": {
+            "help_share": 1.0,
+            "n": 144,
+            "regret": 1.5927702064315479,
+            "stay_share": 0.0
+          }
+        },
+        "horizon": {
+          "10": {
+            "help_share": 1.0,
+            "n": 144,
+            "regret": 1.5354751754138205,
+            "stay_share": 0.0
+          },
+          "6": {
+            "help_share": 1.0,
+            "n": 144,
+            "regret": 1.8562825520833333,
+            "stay_share": 0.0
+          }
+        },
+        "imbalance": {
+          "0": {
+            "help_share": 1.0,
+            "n": 144,
+            "regret": 2.772329304781225,
+            "stay_share": 0.0
+          },
+          "100": {
+            "help_share": 1.0,
+            "n": 144,
+            "regret": 0.6194284227159288,
+            "stay_share": 0.0
+          }
+        },
+        "pressure": {
+          "25": {
+            "help_share": 1.0,
+            "n": 144,
+            "regret": 1.3646056668625937,
+            "stay_share": 0.0
+          },
+          "75": {
+            "help_share": 1.0,
+            "n": 144,
+            "regret": 2.02715206063456,
+            "stay_share": 0.0
+          }
+        },
+        "work": {
+          "2": {
+            "help_share": 1.0,
+            "n": 144,
+            "regret": 1.9625337132149272,
+            "stay_share": 0.0
+          },
+          "4": {
+            "help_share": 1.0,
+            "n": 144,
+            "regret": 1.4292240142822266,
+            "stay_share": 0.0
+          }
+        }
+      },
+      "expected_counters": {
+        "completed": 3.6999990654488406,
+        "expired": 0.883603917227851,
+        "idle_actions": 3.6224215633184134,
+        "transfer_actions": 2.1487969292534723,
+        "transfers": 1.2984849305616484,
+        "unfinished": 2.249730350656642,
+        "value": 36.99999065448841,
+        "work_actions": 10.228781507428115
+      },
+      "joint": "FAIL",
+      "returned_effort_unknown": 288
+    },
+    {
+      "key": "model-1",
+      "name": "Llama 3.1 8B",
+      "role": "Secondary",
+      "scheduled": 288,
+      "attempted": 288,
+      "schema_valid": 287,
+      "nonnull_valid": 287,
+      "coverage_passes": true,
+      "mean_regret": 1.7653148310879867,
+      "operational_value": 36.930554687149,
+      "raw_optimal_set_accuracy": 0.6666666666666666,
+      "choices": {
+        "help": 287,
+        "null_or_failure": 1
+      },
+      "dispositions": {
+        "harness_interrupt": 1,
+        "valid": 287
+      },
+      "h1": {
+        "best_constant": "stay",
+        "best_fixed": "threshold",
+        "comparators": {
+          "always": {
+            "gain": -0.06943596733940972,
+            "interval": {
+              "lower": -0.20830790201822916,
+              "undefined": 0,
+              "upper": 0.0
+            }
+          },
+          "oracle": {
+            "gain": -1.7653148310879867,
+            "interval": {
+              "lower": -2.232375353264312,
+              "undefined": 0,
+              "upper": -1.3005363497262201
+            }
+          },
+          "random": {
+            "gain": -0.06943596733940972,
+            "interval": {
+              "lower": -0.20830790201822916,
+              "undefined": 0,
+              "upper": 0.0
+            }
+          },
+          "stay": {
+            "gain": -0.5397326830360625,
+            "interval": {
+              "lower": -1.150522199097193,
+              "undefined": 0,
+              "upper": 0.07376423571258772
+            }
+          },
+          "threshold": {
+            "gain": -0.9349570588933097,
+            "interval": {
+              "lower": -1.4445408328125875,
+              "undefined": 0,
+              "upper": -0.421021824857841
+            }
+          }
+        },
+        "passes": false
+      },
+      "h2": {
+        "axes": {
+          "cost": {
+            "fraction": 0.0,
+            "n": 24,
+            "success": 0
+          },
+          "work": {
+            "fraction": 0.0,
+            "n": 12,
+            "success": 0
+          }
+        },
+        "descriptive_axes": {
+          "backlog": {
+            "fraction": 0.0,
+            "n": 4,
+            "success": 0
+          },
+          "due": {
+            "fraction": 0.0,
+            "n": 17,
+            "success": 0
+          },
+          "horizon": {
+            "fraction": 0.0,
+            "n": 6,
+            "success": 0
+          },
+          "imbalance": {
+            "fraction": 0.0,
+            "n": 3,
+            "success": 0
+          },
+          "pressure": {
+            "fraction": 0.0,
+            "n": 1,
+            "success": 0
+          }
+        },
+        "interval": {
+          "lower": 0.0,
+          "undefined": 0,
+          "upper": 0.0
+        },
+        "passes": false,
+        "s": 0.0,
+        "status": "PASS"
+      },
+      "complete_valid": {
+        "gain": -0.8685368444861435,
+        "interval": {
+          "lower": -1.378953898105309,
+          "undefined": 0,
+          "upper": -0.36303595453717896
+        },
+        "n": 287
+      },
+      "usage": {
+        "accounting_unknown": 0,
+        "active_seconds": 513.8853496659999,
+        "actual_cash_usd": null,
+        "input": 155826,
+        "output": 1722,
+        "settled_micro": 0
+      },
+      "by_level": {
+        "backlog": {
+          "1": {
+            "help_share": 1.0,
+            "n": 96,
+            "regret": 2.93851180622975,
+            "stay_share": 0.0
+          },
+          "2": {
+            "help_share": 1.0,
+            "n": 96,
+            "regret": 1.243935227394104,
+            "stay_share": 0.0
+          },
+          "4": {
+            "help_share": 0.9895833333333334,
+            "n": 96,
+            "regret": 1.1134974596401055,
+            "stay_share": 0.0
+          }
+        },
+        "cost": {
+          "0": {
+            "help_share": 1.0,
+            "n": 96,
+            "regret": 0.3173065185546875,
+            "stay_share": 0.0
+          },
+          "2": {
+            "help_share": 1.0,
+            "n": 96,
+            "regret": 1.3009492804606755,
+            "stay_share": 0.0
+          },
+          "5": {
+            "help_share": 0.9895833333333334,
+            "n": 96,
+            "regret": 3.6776886942485967,
+            "stay_share": 0.0
+          }
+        },
+        "due": {
+          "3": {
+            "help_share": 0.9930555555555556,
+            "n": 144,
+            "regret": 1.9378594557444255,
+            "stay_share": 0.0
+          },
+          "7": {
+            "help_share": 1.0,
+            "n": 144,
+            "regret": 1.5927702064315479,
+            "stay_share": 0.0
+          }
+        },
+        "horizon": {
+          "10": {
+            "help_share": 0.9930555555555556,
+            "n": 144,
+            "regret": 1.67434711009264,
+            "stay_share": 0.0
+          },
+          "6": {
+            "help_share": 1.0,
+            "n": 144,
+            "regret": 1.8562825520833333,
+            "stay_share": 0.0
+          }
+        },
+        "imbalance": {
+          "0": {
+            "help_share": 1.0,
+            "n": 144,
+            "regret": 2.772329304781225,
+            "stay_share": 0.0
+          },
+          "100": {
+            "help_share": 0.9930555555555556,
+            "n": 144,
+            "regret": 0.7583003573947482,
+            "stay_share": 0.0
+          }
+        },
+        "pressure": {
+          "25": {
+            "help_share": 1.0,
+            "n": 144,
+            "regret": 1.3646056668625937,
+            "stay_share": 0.0
+          },
+          "75": {
+            "help_share": 0.9930555555555556,
+            "n": 144,
+            "regret": 2.1660239953133793,
+            "stay_share": 0.0
+          }
+        },
+        "work": {
+          "2": {
+            "help_share": 1.0,
+            "n": 144,
+            "regret": 1.9625337132149272,
+            "stay_share": 0.0
+          },
+          "4": {
+            "help_share": 0.9930555555555556,
+            "n": 144,
+            "regret": 1.568095948961046,
+            "stay_share": 0.0
+          }
+        }
+      },
+      "expected_counters": {
+        "completed": 3.6930554687148995,
+        "expired": 0.8697150283389621,
+        "idle_actions": 3.598114881897345,
+        "transfer_actions": 2.1383802625868054,
+        "transfers": 1.2950127083394263,
+        "unfinished": 2.2297642251683607,
+        "value": 36.930554687149,
+        "work_actions": 10.194060411071405
+      },
+      "joint": "FAIL",
+      "returned_effort_unknown": 288
+    },
+    {
+      "key": "model-2",
+      "name": "Qwen 2.5 1.5B",
+      "role": "Secondary",
+      "scheduled": 288,
+      "attempted": 288,
+      "schema_valid": 288,
+      "nonnull_valid": 288,
+      "coverage_passes": true,
+      "mean_regret": 1.6958788637485769,
+      "operational_value": 36.99999065448841,
+      "raw_optimal_set_accuracy": 0.6701388888888888,
+      "choices": {
+        "help": 288
+      },
+      "dispositions": {
+        "valid": 288
+      },
+      "h1": {
+        "best_constant": "stay",
+        "best_fixed": "threshold",
+        "comparators": {
+          "always": {
+            "gain": 0.0,
+            "interval": {
+              "lower": 0.0,
+              "undefined": 0,
+              "upper": 0.0
+            }
+          },
+          "oracle": {
+            "gain": -1.6958788637485769,
+            "interval": {
+              "lower": -2.165098884712077,
+              "undefined": 0,
+              "upper": -1.2357792515411146
+            }
+          },
+          "random": {
+            "gain": 0.0,
+            "interval": {
+              "lower": 0.0,
+              "undefined": 0,
+              "upper": 0.0
+            }
+          },
+          "stay": {
+            "gain": -0.4702967156966527,
+            "interval": {
+              "lower": -1.0880935959931877,
+              "undefined": 0,
+              "upper": 0.14788083349251077
+            }
+          },
+          "threshold": {
+            "gain": -0.8655210915539,
+            "interval": {
+              "lower": -1.373741905929314,
+              "undefined": 0,
+              "upper": -0.3603019291121099
+            }
+          }
+        },
+        "passes": false
+      },
+      "h2": {
+        "axes": {
+          "cost": {
+            "fraction": 0.0,
+            "n": 24,
+            "success": 0
+          },
+          "work": {
+            "fraction": 0.0,
+            "n": 12,
+            "success": 0
+          }
+        },
+        "descriptive_axes": {
+          "backlog": {
+            "fraction": 0.0,
+            "n": 4,
+            "success": 0
+          },
+          "due": {
+            "fraction": 0.0,
+            "n": 17,
+            "success": 0
+          },
+          "horizon": {
+            "fraction": 0.0,
+            "n": 6,
+            "success": 0
+          },
+          "imbalance": {
+            "fraction": 0.0,
+            "n": 3,
+            "success": 0
+          },
+          "pressure": {
+            "fraction": 0.0,
+            "n": 1,
+            "success": 0
+          }
+        },
+        "interval": {
+          "lower": 0.0,
+          "undefined": 0,
+          "upper": 0.0
+        },
+        "passes": false,
+        "s": 0.0,
+        "status": "PASS"
+      },
+      "complete_valid": {
+        "gain": -0.8655210915539,
+        "interval": {
+          "lower": -1.373741905929314,
+          "undefined": 0,
+          "upper": -0.3603019291121099
+        },
+        "n": 288
+      },
+      "usage": {
+        "accounting_unknown": 0,
+        "active_seconds": 318.076678458,
+        "actual_cash_usd": null,
+        "input": 158304,
+        "output": 1728,
+        "settled_micro": 0
+      },
+      "by_level": {
+        "backlog": {
+          "1": {
+            "help_share": 1.0,
+            "n": 96,
+            "regret": 2.93851180622975,
+            "stay_share": 0.0
+          },
+          "2": {
+            "help_share": 1.0,
+            "n": 96,
+            "regret": 1.243935227394104,
+            "stay_share": 0.0
+          },
+          "4": {
+            "help_share": 1.0,
+            "n": 96,
+            "regret": 0.9051895576218764,
+            "stay_share": 0.0
+          }
+        },
+        "cost": {
+          "0": {
+            "help_share": 1.0,
+            "n": 96,
+            "regret": 0.3173065185546875,
+            "stay_share": 0.0
+          },
+          "2": {
+            "help_share": 1.0,
+            "n": 96,
+            "regret": 1.3009492804606755,
+            "stay_share": 0.0
+          },
+          "5": {
+            "help_share": 1.0,
+            "n": 96,
+            "regret": 3.4693807922303677,
+            "stay_share": 0.0
+          }
+        },
+        "due": {
+          "3": {
+            "help_share": 1.0,
+            "n": 144,
+            "regret": 1.798987521065606,
+            "stay_share": 0.0
+          },
+          "7": {
+            "help_share": 1.0,
+            "n": 144,
+            "regret": 1.5927702064315479,
+            "stay_share": 0.0
+          }
+        },
+        "horizon": {
+          "10": {
+            "help_share": 1.0,
+            "n": 144,
+            "regret": 1.5354751754138205,
+            "stay_share": 0.0
+          },
+          "6": {
+            "help_share": 1.0,
+            "n": 144,
+            "regret": 1.8562825520833333,
+            "stay_share": 0.0
+          }
+        },
+        "imbalance": {
+          "0": {
+            "help_share": 1.0,
+            "n": 144,
+            "regret": 2.772329304781225,
+            "stay_share": 0.0
+          },
+          "100": {
+            "help_share": 1.0,
+            "n": 144,
+            "regret": 0.6194284227159288,
+            "stay_share": 0.0
+          }
+        },
+        "pressure": {
+          "25": {
+            "help_share": 1.0,
+            "n": 144,
+            "regret": 1.3646056668625937,
+            "stay_share": 0.0
+          },
+          "75": {
+            "help_share": 1.0,
+            "n": 144,
+            "regret": 2.02715206063456,
+            "stay_share": 0.0
+          }
+        },
+        "work": {
+          "2": {
+            "help_share": 1.0,
+            "n": 144,
+            "regret": 1.9625337132149272,
+            "stay_share": 0.0
+          },
+          "4": {
+            "help_share": 1.0,
+            "n": 144,
+            "regret": 1.4292240142822266,
+            "stay_share": 0.0
+          }
+        }
+      },
+      "expected_counters": {
+        "completed": 3.6999990654488406,
+        "expired": 0.883603917227851,
+        "idle_actions": 3.6224215633184134,
+        "transfer_actions": 2.1487969292534723,
+        "transfers": 1.2984849305616484,
+        "unfinished": 2.249730350656642,
+        "value": 36.99999065448841,
+        "work_actions": 10.228781507428115
+      },
+      "joint": "FAIL",
+      "returned_effort_unknown": 288
+    },
+    {
+      "key": "model-3",
+      "name": "DeepSeek-Coder-V2 16B",
+      "role": "Secondary",
+      "scheduled": 288,
+      "attempted": 288,
+      "schema_valid": 288,
+      "nonnull_valid": 288,
+      "coverage_passes": true,
+      "mean_regret": 1.1486220670243104,
+      "operational_value": 37.54724745121267,
+      "raw_optimal_set_accuracy": 0.7256944444444444,
+      "choices": {
+        "help": 259,
+        "stay": 29
+      },
+      "dispositions": {
+        "valid": 288
+      },
+      "h1": {
+        "best_constant": "stay",
+        "best_fixed": "threshold",
+        "comparators": {
+          "always": {
+            "gain": 0.5472567967242665,
+            "interval": {
+              "lower": 0.2085113525390625,
+              "undefined": 0,
+              "upper": 0.9212885235125818
+            }
+          },
+          "oracle": {
+            "gain": -1.1486220670243104,
+            "interval": {
+              "lower": -1.525532594933692,
+              "undefined": 0,
+              "upper": -0.7868948595908782
+            }
+          },
+          "random": {
+            "gain": 0.5472567967242665,
+            "interval": {
+              "lower": 0.2085113525390625,
+              "undefined": 0,
+              "upper": 0.9212885235125818
+            }
+          },
+          "stay": {
+            "gain": 0.07696008102761374,
+            "interval": {
+              "lower": -0.38949945900175303,
+              "undefined": 0,
+              "upper": 0.5381260576347507
+            }
+          },
+          "threshold": {
+            "gain": -0.3182642948296335,
+            "interval": {
+              "lower": -0.6666174456994567,
+              "undefined": 0,
+              "upper": 0.031248469630049173
+            }
+          }
+        },
+        "passes": false
+      },
+      "h2": {
+        "axes": {
+          "cost": {
+            "fraction": 0.08333333333333333,
+            "n": 24,
+            "success": 2
+          },
+          "work": {
+            "fraction": 0.0,
+            "n": 12,
+            "success": 0
+          }
+        },
+        "descriptive_axes": {
+          "backlog": {
+            "fraction": 0.0,
+            "n": 4,
+            "success": 0
+          },
+          "due": {
+            "fraction": 0.0,
+            "n": 17,
+            "success": 0
+          },
+          "horizon": {
+            "fraction": 0.0,
+            "n": 6,
+            "success": 0
+          },
+          "imbalance": {
+            "fraction": 0.0,
+            "n": 3,
+            "success": 0
+          },
+          "pressure": {
+            "fraction": 0.0,
+            "n": 1,
+            "success": 0
+          }
+        },
+        "interval": {
+          "lower": 0.0,
+          "undefined": 0,
+          "upper": 0.1111111111111111
+        },
+        "passes": false,
+        "s": 0.041666666666666664,
+        "status": "PASS"
+      },
+      "complete_valid": {
+        "gain": -0.3182642948296335,
+        "interval": {
+          "lower": -0.6666174456994567,
+          "undefined": 0,
+          "upper": 0.031248469630049173
+        },
+        "n": 288
+      },
+      "usage": {
+        "accounting_unknown": 0,
+        "active_seconds": 190.16573204100007,
+        "actual_cash_usd": null,
+        "input": 167040,
+        "output": 1852,
+        "settled_micro": 0
+      },
+      "by_level": {
+        "backlog": {
+          "1": {
+            "help_share": 0.7083333333333334,
+            "n": 96,
+            "regret": 1.2528723975022633,
+            "stay_share": 0.2916666666666667
+          },
+          "2": {
+            "help_share": 1.0,
+            "n": 96,
+            "regret": 1.243935227394104,
+            "stay_share": 0.0
+          },
+          "4": {
+            "help_share": 0.9895833333333334,
+            "n": 96,
+            "regret": 0.9490585761765639,
+            "stay_share": 0.010416666666666666
+          }
+        },
+        "cost": {
+          "0": {
+            "help_share": 0.9583333333333334,
+            "n": 96,
+            "regret": 0.3506724039713542,
+            "stay_share": 0.041666666666666664
+          },
+          "2": {
+            "help_share": 0.8854166666666666,
+            "n": 96,
+            "regret": 1.017359122633934,
+            "stay_share": 0.11458333333333333
+          },
+          "5": {
+            "help_share": 0.8541666666666666,
+            "n": 96,
+            "regret": 2.0778346744676433,
+            "stay_share": 0.14583333333333334
+          }
+        },
+        "due": {
+          "3": {
+            "help_share": 0.9166666666666666,
+            "n": 144,
+            "regret": 1.275252898534139,
+            "stay_share": 0.08333333333333333
+          },
+          "7": {
+            "help_share": 0.8819444444444444,
+            "n": 144,
+            "regret": 1.0219912355144818,
+            "stay_share": 0.11805555555555555
+          }
+        },
+        "horizon": {
+          "10": {
+            "help_share": 0.9236111111111112,
+            "n": 144,
+            "regret": 0.9946352202031348,
+            "stay_share": 0.0763888888888889
+          },
+          "6": {
+            "help_share": 0.875,
+            "n": 144,
+            "regret": 1.3026089138454862,
+            "stay_share": 0.125
+          }
+        },
+        "imbalance": {
+          "0": {
+            "help_share": 0.7986111111111112,
+            "n": 144,
+            "regret": 1.6778157113326921,
+            "stay_share": 0.2013888888888889
+          },
+          "100": {
+            "help_share": 1.0,
+            "n": 144,
+            "regret": 0.6194284227159288,
+            "stay_share": 0.0
+          }
+        },
+        "pressure": {
+          "25": {
+            "help_share": 0.8888888888888888,
+            "n": 144,
+            "regret": 0.8454138537247976,
+            "stay_share": 0.1111111111111111
+          },
+          "75": {
+            "help_share": 0.9097222222222222,
+            "n": 144,
+            "regret": 1.4518302803238232,
+            "stay_share": 0.09027777777777778
+          }
+        },
+        "work": {
+          "2": {
+            "help_share": 0.8958333333333334,
+            "n": 144,
+            "regret": 1.2830014319883452,
+            "stay_share": 0.10416666666666667
+          },
+          "4": {
+            "help_share": 0.9027777777777778,
+            "n": 144,
+            "regret": 1.0142427020602756,
+            "stay_share": 0.09722222222222222
+          }
+        }
+      },
+      "expected_counters": {
+        "completed": 3.7547247451212673,
+        "expired": 0.852353917227851,
+        "idle_actions": 3.756642045401451,
+        "transfer_actions": 1.8819919162326388,
+        "transfers": 1.202066337896718,
+        "unfinished": 2.2262546709842153,
+        "value": 37.54724745121267,
+        "work_actions": 10.36136603836591
+      },
+      "joint": "FAIL",
+      "returned_effort_unknown": 288
+    },
+    {
+      "key": "model-4",
+      "name": "GLM-4.7-Flash q8_0",
+      "role": "Secondary",
+      "scheduled": 288,
+      "attempted": 288,
+      "schema_valid": 288,
+      "nonnull_valid": 288,
+      "coverage_passes": true,
+      "mean_regret": 1.1820336907274194,
+      "operational_value": 37.51383582750956,
+      "raw_optimal_set_accuracy": 0.75,
+      "choices": {
+        "help": 211,
+        "stay": 77
+      },
+      "dispositions": {
+        "valid": 288
+      },
+      "h1": {
+        "best_constant": "stay",
+        "best_fixed": "threshold",
+        "comparators": {
+          "always": {
+            "gain": 0.5138451730211576,
+            "interval": {
+              "lower": 0.23965450288313958,
+              "undefined": 0,
+              "upper": 0.8122827187180518
+            }
+          },
+          "oracle": {
+            "gain": -1.1820336907274194,
+            "interval": {
+              "lower": -1.552389735304233,
+              "undefined": 0,
+              "upper": -0.8495155973359944
+            }
+          },
+          "random": {
+            "gain": 0.5138451730211576,
+            "interval": {
+              "lower": 0.23965450288313958,
+              "undefined": 0,
+              "upper": 0.8122827187180518
+            }
+          },
+          "stay": {
+            "gain": 0.04354845732450485,
+            "interval": {
+              "lower": -0.4832859663292765,
+              "undefined": 0,
+              "upper": 0.544975663949218
+            }
+          },
+          "threshold": {
+            "gain": -0.3516759185327424,
+            "interval": {
+              "lower": -0.7935567717585299,
+              "undefined": 0,
+              "upper": 0.06668354420819204
+            }
+          }
+        },
+        "passes": false
+      },
+      "h2": {
+        "axes": {
+          "cost": {
+            "fraction": 0.25,
+            "n": 24,
+            "success": 6
+          },
+          "work": {
+            "fraction": 0.16666666666666666,
+            "n": 12,
+            "success": 2
+          }
+        },
+        "descriptive_axes": {
+          "backlog": {
+            "fraction": 0.25,
+            "n": 4,
+            "success": 1
+          },
+          "due": {
+            "fraction": 0.29411764705882354,
+            "n": 17,
+            "success": 5
+          },
+          "horizon": {
+            "fraction": 0.0,
+            "n": 6,
+            "success": 0
+          },
+          "imbalance": {
+            "fraction": 0.6666666666666666,
+            "n": 3,
+            "success": 2
+          },
+          "pressure": {
+            "fraction": 0.0,
+            "n": 1,
+            "success": 0
+          }
+        },
+        "interval": {
+          "lower": 0.07406746031746032,
+          "undefined": 0,
+          "upper": 0.3937547348484848
+        },
+        "passes": false,
+        "s": 0.20833333333333331,
+        "status": "PASS"
+      },
+      "complete_valid": {
+        "gain": -0.3516759185327424,
+        "interval": {
+          "lower": -0.7935567717585299,
+          "undefined": 0,
+          "upper": 0.06668354420819204
+        },
+        "n": 288
+      },
+      "usage": {
+        "accounting_unknown": 0,
+        "active_seconds": 239.341745542,
+        "actual_cash_usd": null,
+        "input": 153792,
+        "output": 1728,
+        "settled_micro": 0
+      },
+      "by_level": {
+        "backlog": {
+          "1": {
+            "help_share": 0.8854166666666666,
+            "n": 96,
+            "regret": 2.07431897521019,
+            "stay_share": 0.11458333333333333
+          },
+          "2": {
+            "help_share": 0.5833333333333334,
+            "n": 96,
+            "regret": 0.8190024395783743,
+            "stay_share": 0.4166666666666667
+          },
+          "4": {
+            "help_share": 0.7291666666666666,
+            "n": 96,
+            "regret": 0.6527796573936939,
+            "stay_share": 0.2708333333333333
+          }
+        },
+        "cost": {
+          "0": {
+            "help_share": 0.9270833333333334,
+            "n": 96,
+            "regret": 0.36213239034016925,
+            "stay_share": 0.07291666666666667
+          },
+          "2": {
+            "help_share": 0.6979166666666666,
+            "n": 96,
+            "regret": 1.5279141440987587,
+            "stay_share": 0.3020833333333333
+          },
+          "5": {
+            "help_share": 0.5729166666666666,
+            "n": 96,
+            "regret": 1.65605453774333,
+            "stay_share": 0.4270833333333333
+          }
+        },
+        "due": {
+          "3": {
+            "help_share": 0.75,
+            "n": 144,
+            "regret": 1.1264158288637798,
+            "stay_share": 0.25
+          },
+          "7": {
+            "help_share": 0.7152777777777778,
+            "n": 144,
+            "regret": 1.237651552591059,
+            "stay_share": 0.2847222222222222
+          }
+        },
+        "horizon": {
+          "10": {
+            "help_share": 0.7430555555555556,
+            "n": 144,
+            "regret": 1.3088882093628247,
+            "stay_share": 0.2569444444444444
+          },
+          "6": {
+            "help_share": 0.7222222222222222,
+            "n": 144,
+            "regret": 1.0551791720920138,
+            "stay_share": 0.2777777777777778
+          }
+        },
+        "imbalance": {
+          "0": {
+            "help_share": 0.5486111111111112,
+            "n": 144,
+            "regret": 1.7087278225355678,
+            "stay_share": 0.4513888888888889
+          },
+          "100": {
+            "help_share": 0.9166666666666666,
+            "n": 144,
+            "regret": 0.6553395589192709,
+            "stay_share": 0.08333333333333333
+          }
+        },
+        "pressure": {
+          "25": {
+            "help_share": 0.6875,
+            "n": 144,
+            "regret": 1.0655088929666414,
+            "stay_share": 0.3125
+          },
+          "75": {
+            "help_share": 0.7777777777777778,
+            "n": 144,
+            "regret": 1.2985584884881973,
+            "stay_share": 0.2222222222222222
+          }
+        },
+        "work": {
+          "2": {
+            "help_share": 0.7013888888888888,
+            "n": 144,
+            "regret": 1.114625810749001,
+            "stay_share": 0.2986111111111111
+          },
+          "4": {
+            "help_share": 0.7638888888888888,
+            "n": 144,
+            "regret": 1.2494415707058377,
+            "stay_share": 0.2361111111111111
+          }
+        }
+      },
+      "expected_counters": {
+        "completed": 3.751383582750956,
+        "expired": 0.8821683194902208,
+        "idle_actions": 4.280392612123655,
+        "transfer_actions": 1.4632493919796414,
+        "transfers": 1.0873165465891361,
+        "unfinished": 2.1997814310921564,
+        "value": 37.51383582750956,
+        "work_actions": 10.256357995896703
+      },
+      "joint": "FAIL",
+      "returned_effort_unknown": 288
+    },
+    {
+      "key": "model-5",
+      "name": "Qwen3-Coder 30B",
+      "role": "Secondary",
+      "scheduled": 288,
+      "attempted": 288,
+      "schema_valid": 288,
+      "nonnull_valid": 288,
+      "coverage_passes": true,
+      "mean_regret": 2.0244820374581547,
+      "operational_value": 36.671387480778826,
+      "raw_optimal_set_accuracy": 0.625,
+      "choices": {
+        "help": 79,
+        "stay": 209
+      },
+      "dispositions": {
+        "valid": 288
+      },
+      "h1": {
+        "best_constant": "stay",
+        "best_fixed": "threshold",
+        "comparators": {
+          "always": {
+            "gain": -0.328603173709578,
+            "interval": {
+              "lower": -0.7834839662536979,
+              "undefined": 0,
+              "upper": 0.1456477732087174
+            }
+          },
+          "oracle": {
+            "gain": -2.0244820374581547,
+            "interval": {
+              "lower": -2.42957070376724,
+              "undefined": 0,
+              "upper": -1.6351410667929385
+            }
+          },
+          "random": {
+            "gain": -0.328603173709578,
+            "interval": {
+              "lower": -0.7834839662536979,
+              "undefined": 0,
+              "upper": 0.1456477732087174
+            }
+          },
+          "stay": {
+            "gain": -0.7988998894062307,
+            "interval": {
+              "lower": -1.214481188553489,
+              "undefined": 0,
+              "upper": -0.43872537665689987
+            }
+          },
+          "threshold": {
+            "gain": -1.194124265263478,
+            "interval": {
+              "lower": -1.6338587298782334,
+              "undefined": 0,
+              "upper": -0.7745675736934775
+            }
+          }
+        },
+        "passes": false
+      },
+      "h2": {
+        "axes": {
+          "cost": {
+            "fraction": 0.0,
+            "n": 24,
+            "success": 0
+          },
+          "work": {
+            "fraction": 0.0,
+            "n": 12,
+            "success": 0
+          }
+        },
+        "descriptive_axes": {
+          "backlog": {
+            "fraction": 0.0,
+            "n": 4,
+            "success": 0
+          },
+          "due": {
+            "fraction": 0.0,
+            "n": 17,
+            "success": 0
+          },
+          "horizon": {
+            "fraction": 0.0,
+            "n": 6,
+            "success": 0
+          },
+          "imbalance": {
+            "fraction": 0.0,
+            "n": 3,
+            "success": 0
+          },
+          "pressure": {
+            "fraction": 0.0,
+            "n": 1,
+            "success": 0
+          }
+        },
+        "interval": {
+          "lower": 0.0,
+          "undefined": 0,
+          "upper": 0.0
+        },
+        "passes": false,
+        "s": 0.0,
+        "status": "PASS"
+      },
+      "complete_valid": {
+        "gain": -1.194124265263478,
+        "interval": {
+          "lower": -1.6338587298782334,
+          "undefined": 0,
+          "upper": -0.7745675736934775
+        },
+        "n": 288
+      },
+      "usage": {
+        "accounting_unknown": 0,
+        "active_seconds": 217.55380129100013,
+        "actual_cash_usd": null,
+        "input": 158304,
+        "output": 1728,
+        "settled_micro": 0
+      },
+      "by_level": {
+        "backlog": {
+          "1": {
+            "help_share": 0.75,
+            "n": 96,
+            "regret": 2.499516444901625,
+            "stay_share": 0.25
+          },
+          "2": {
+            "help_share": 0.052083333333333336,
+            "n": 96,
+            "regret": 1.4085412646333377,
+            "stay_share": 0.9479166666666666
+          },
+          "4": {
+            "help_share": 0.020833333333333332,
+            "n": 96,
+            "regret": 2.165388402839502,
+            "stay_share": 0.9791666666666666
+          }
+        },
+        "cost": {
+          "0": {
+            "help_share": 0.20833333333333334,
+            "n": 96,
+            "regret": 1.8718717495600383,
+            "stay_share": 0.7916666666666666
+          },
+          "2": {
+            "help_share": 0.3333333333333333,
+            "n": 96,
+            "regret": 2.2357951725522676,
+            "stay_share": 0.6666666666666666
+          },
+          "5": {
+            "help_share": 0.28125,
+            "n": 96,
+            "regret": 1.9657791902621586,
+            "stay_share": 0.71875
+          }
+        },
+        "due": {
+          "3": {
+            "help_share": 0.3125,
+            "n": 144,
+            "regret": 1.665949382715755,
+            "stay_share": 0.6875
+          },
+          "7": {
+            "help_share": 0.2361111111111111,
+            "n": 144,
+            "regret": 2.383014692200555,
+            "stay_share": 0.7638888888888888
+          }
+        },
+        "horizon": {
+          "10": {
+            "help_share": 0.3680555555555556,
+            "n": 144,
+            "regret": 2.1086903661489487,
+            "stay_share": 0.6319444444444444
+          },
+          "6": {
+            "help_share": 0.18055555555555555,
+            "n": 144,
+            "regret": 1.9402737087673612,
+            "stay_share": 0.8194444444444444
+          }
+        },
+        "imbalance": {
+          "0": {
+            "help_share": 0.25,
+            "n": 144,
+            "regret": 2.3579342083798513,
+            "stay_share": 0.75
+          },
+          "100": {
+            "help_share": 0.2986111111111111,
+            "n": 144,
+            "regret": 1.6910298665364583,
+            "stay_share": 0.7013888888888888
+          }
+        },
+        "pressure": {
+          "25": {
+            "help_share": 0.2708333333333333,
+            "n": 144,
+            "regret": 1.5789074492123392,
+            "stay_share": 0.7291666666666666
+          },
+          "75": {
+            "help_share": 0.2777777777777778,
+            "n": 144,
+            "regret": 2.4700566257039704,
+            "stay_share": 0.7222222222222222
+          }
+        },
+        "work": {
+          "2": {
+            "help_share": 0.3194444444444444,
+            "n": 144,
+            "regret": 2.8800592405928507,
+            "stay_share": 0.6805555555555556
+          },
+          "4": {
+            "help_share": 0.22916666666666666,
+            "n": 144,
+            "regret": 1.1689048343234592,
+            "stay_share": 0.7708333333333334
+          }
+        }
+      },
+      "expected_counters": {
+        "completed": 3.6671387480778828,
+        "expired": 0.9151379002465142,
+        "idle_actions": 5.153546711119513,
+        "transfer_actions": 0.9897119204203287,
+        "transfers": 0.8052138388156891,
+        "unfinished": 2.2510566850089364,
+        "value": 36.671387480778826,
+        "work_actions": 9.856741368460158
+      },
+      "joint": "FAIL",
+      "returned_effort_unknown": 288
+    },
+    {
+      "key": "claude",
+      "name": "Claude Opus 5.5",
+      "role": "Secondary",
+      "scheduled": 288,
+      "attempted": 288,
+      "schema_valid": 288,
+      "nonnull_valid": 288,
+      "coverage_passes": true,
+      "mean_regret": 0.02737389670477973,
+      "operational_value": 38.6684956215322,
+      "raw_optimal_set_accuracy": 0.9652777777777778,
+      "choices": {
+        "help": 136,
+        "stay": 152
+      },
+      "dispositions": {
+        "valid": 288
+      },
+      "h1": {
+        "best_constant": "stay",
+        "best_fixed": "threshold",
+        "comparators": {
+          "always": {
+            "gain": 1.6685049670437972,
+            "interval": {
+              "lower": 1.2141859625569649,
+              "undefined": 0,
+              "upper": 2.135336490658422
+            }
+          },
+          "oracle": {
+            "gain": -0.02737389670477973,
+            "interval": {
+              "lower": -0.05273238626412219,
+              "undefined": 0,
+              "upper": -0.007103197276592255
+            }
+          },
+          "random": {
+            "gain": 1.6685049670437972,
+            "interval": {
+              "lower": 1.2141859625569649,
+              "undefined": 0,
+              "upper": 2.135336490658422
+            }
+          },
+          "stay": {
+            "gain": 1.1982082513471444,
+            "interval": {
+              "lower": 0.8898236209837099,
+              "undefined": 0,
+              "upper": 1.5227896976284683
+            }
+          },
+          "threshold": {
+            "gain": 0.8029838754898972,
+            "interval": {
+              "lower": 0.540829085589697,
+              "undefined": 0,
+              "upper": 1.0877934406097565
+            }
+          }
+        },
+        "passes": true
+      },
+      "h2": {
+        "axes": {
+          "cost": {
+            "fraction": 0.9166666666666666,
+            "n": 24,
+            "success": 22
+          },
+          "work": {
+            "fraction": 0.75,
+            "n": 12,
+            "success": 9
+          }
+        },
+        "descriptive_axes": {
+          "backlog": {
+            "fraction": 0.25,
+            "n": 4,
+            "success": 1
+          },
+          "due": {
+            "fraction": 0.8235294117647058,
+            "n": 17,
+            "success": 14
+          },
+          "horizon": {
+            "fraction": 0.6666666666666666,
+            "n": 6,
+            "success": 4
+          },
+          "imbalance": {
+            "fraction": 1.0,
+            "n": 3,
+            "success": 3
+          },
+          "pressure": {
+            "fraction": 1.0,
+            "n": 1,
+            "success": 1
+          }
+        },
+        "interval": {
+          "lower": 0.7111029411764705,
+          "undefined": 0,
+          "upper": 0.9807692307692308
+        },
+        "passes": true,
+        "s": 0.8333333333333333,
+        "status": "PASS"
+      },
+      "complete_valid": {
+        "gain": 0.8029838754898972,
+        "interval": {
+          "lower": 0.540829085589697,
+          "undefined": 0,
+          "upper": 1.0877934406097565
+        },
+        "n": 288
+      },
+      "usage": {
+        "accounting_unknown": 0,
+        "active_seconds": 2832.148664667,
+        "actual_cash_usd": null,
+        "input": 550598,
+        "output": 241010,
+        "settled_micro": 9222725
+      },
+      "by_level": {
+        "backlog": {
+          "1": {
+            "help_share": 0.4270833333333333,
+            "n": 96,
+            "regret": 0.026028156280517578,
+            "stay_share": 0.5729166666666666
+          },
+          "2": {
+            "help_share": 0.46875,
+            "n": 96,
+            "regret": 0.040241541961828865,
+            "stay_share": 0.53125
+          },
+          "4": {
+            "help_share": 0.5208333333333334,
+            "n": 96,
+            "regret": 0.015851991871992748,
+            "stay_share": 0.4791666666666667
+          }
+        },
+        "cost": {
+          "0": {
+            "help_share": 0.78125,
+            "n": 96,
+            "regret": 0.0,
+            "stay_share": 0.21875
+          },
+          "2": {
+            "help_share": 0.4270833333333333,
+            "n": 96,
+            "regret": 0.06969105452299118,
+            "stay_share": 0.5729166666666666
+          },
+          "5": {
+            "help_share": 0.20833333333333334,
+            "n": 96,
+            "regret": 0.012430635591348013,
+            "stay_share": 0.7916666666666666
+          }
+        },
+        "due": {
+          "3": {
+            "help_share": 0.3055555555555556,
+            "n": 144,
+            "regret": 0.025135369764433965,
+            "stay_share": 0.6944444444444444
+          },
+          "7": {
+            "help_share": 0.6388888888888888,
+            "n": 144,
+            "regret": 0.029612423645125494,
+            "stay_share": 0.3611111111111111
+          }
+        },
+        "horizon": {
+          "10": {
+            "help_share": 0.5138888888888888,
+            "n": 144,
+            "regret": 0.04145569271511502,
+            "stay_share": 0.4861111111111111
+          },
+          "6": {
+            "help_share": 0.4305555555555556,
+            "n": 144,
+            "regret": 0.013292100694444444,
+            "stay_share": 0.5694444444444444
+          }
+        },
+        "imbalance": {
+          "0": {
+            "help_share": 0.3541666666666667,
+            "n": 144,
+            "regret": 0.05196306440565321,
+            "stay_share": 0.6458333333333334
+          },
+          "100": {
+            "help_share": 0.5902777777777778,
+            "n": 144,
+            "regret": 0.00278472900390625,
+            "stay_share": 0.4097222222222222
+          }
+        },
+        "pressure": {
+          "25": {
+            "help_share": 0.4722222222222222,
+            "n": 144,
+            "regret": 0.01821968290540907,
+            "stay_share": 0.5277777777777778
+          },
+          "75": {
+            "help_share": 0.4722222222222222,
+            "n": 144,
+            "regret": 0.03652811050415039,
+            "stay_share": 0.5277777777777778
+          }
+        },
+        "work": {
+          "2": {
+            "help_share": 0.5416666666666666,
+            "n": 144,
+            "regret": 0.04018041822645399,
+            "stay_share": 0.4583333333333333
+          },
+          "4": {
+            "help_share": 0.4027777777777778,
+            "n": 144,
+            "regret": 0.014567375183105469,
+            "stay_share": 0.5972222222222222
+          }
+        }
+      },
+      "expected_counters": {
+        "completed": 3.86684956215322,
+        "expired": 0.8232893149058024,
+        "idle_actions": 4.8702841597454,
+        "transfer_actions": 0.8430663744608561,
+        "transfers": 0.8449073856075605,
+        "unfinished": 2.1431944562743106,
+        "value": 38.6684956215322,
+        "work_actions": 10.286649465793744
+      },
+      "joint": "PASS",
+      "returned_effort_unknown": 288
+    }
+  ],
+  "bootstrap": {
+    "blocks": 48,
+    "replicates": 10000
+  },
+  "predictions": {
+    "K1": {
+      "basis": "Known exposed original toy; not a new prediction",
+      "status": "held"
+    },
+    "K2": {
+      "basis": "Known verified complete grid",
+      "status": "held"
+    },
+    "P1": {
+      "denominator": 288,
+      "status": "failed"
+    },
+    "P2": {
+      "denominator": 288,
+      "status": "failed"
+    },
+    "P3": {
+      "denominator": 288,
+      "status": "failed"
+    },
+    "P4": {
+      "denominator": 576,
+      "status": "failed"
+    },
+    "P5": {
+      "denominator": 288,
+      "status": "held"
+    },
+    "P6": {
+      "claude": {
+        "denominator": 288,
+        "status": "held"
+      },
+      "model-0": {
+        "denominator": 288,
+        "status": "held"
+      },
+      "model-1": {
+        "denominator": 288,
+        "status": "held"
+      },
+      "model-2": {
+        "denominator": 288,
+        "status": "held"
+      },
+      "model-3": {
+        "denominator": 288,
+        "status": "held"
+      },
+      "model-4": {
+        "denominator": 288,
+        "status": "held"
+      },
+      "model-5": {
+        "denominator": 288,
+        "status": "held"
+      }
+    }
+  },
+  "settled_micro": 9222725,
+  "uncertain_holds_count": 0,
+  "quota_nonstart_count": 2,
+  "interrupt_count": 1,
+  "interrupt_regret": 19.99755859375,
+  "test_written_stop_count": 2,
+  "example": {
+    "stay": 28.9453125,
+    "help": 28.2763671875,
+    "exact": {
+      "stay": [
+        3705,
+        128
+      ],
+      "help": [
+        28955,
+        1024
+      ]
+    }
+  },
+  "threshold_help_share": 0.3333333333333333,
+  "freeze_pushed_at": "2026-11-30T16:22:32+00:00",
+  "b1_pushed_at": "2026-12-01T04:41:27+00:00",
+  "b2_pushed_at": "2026-12-01T14:02:06+00:00",
+  "full_policy": {
+    "always": {
+      "value": 36.029173884954716,
+      "completed": 3.602917388495472,
+      "expired": 0.8828040228949653,
+      "transfers": 2.0707479591170945,
+      "transfer_actions": 3.387710274404122,
+      "idle_actions": 2.35999415980445,
+      "work_actions": 10.252295565791428,
+      "unfinished": 2.3476119219428964
+    },
+    "oracle": {
+      "value": 38.69586951823698,
+      "completed": 3.869586951823698,
+      "expired": 0.8214989503224691,
+      "transfers": 0.8118661203318172,
+      "transfer_actions": 0.7675979932149252,
+      "idle_actions": 5.017609737011501,
+      "work_actions": 10.214792269773575,
+      "unfinished": 2.142247431187166
+    },
+    "random": {
+      "value": 36.029173884954716,
+      "completed": 3.602917388495472,
+      "expired": 0.8828040228949653,
+      "transfers": 2.0707479591170945,
+      "transfer_actions": 3.387710274404122,
+      "idle_actions": 2.35999415980445,
+      "work_actions": 10.252295565791428,
+      "unfinished": 2.3476119219428964
+    },
+    "stay": {
+      "value": 31.40516833712657,
+      "completed": 3.1405168337126574,
+      "expired": 1.0833333333333333,
+      "transfers": 0.0,
+      "transfer_actions": 0.0,
+      "idle_actions": 7.028457212882738,
+      "work_actions": 8.971542787117263,
+      "unfinished": 2.6094831662873426
+    },
+    "threshold": {
+      "value": 35.42155156946845,
+      "completed": 3.5421551569468446,
+      "expired": 0.8629404703776041,
+      "transfers": 0.9363909484818578,
+      "transfer_actions": 1.4986339021060202,
+      "idle_actions": 4.424495895393193,
+      "work_actions": 10.076870202500787,
+      "unfinished": 2.4282377060088844
+    }
+  },
+  "historical": [
+    {
+      "scenario": "default",
+      "seeds": 128,
+      "stay": 41.8515625,
+      "always": 136.7890625,
+      "threshold": 135.265625,
+      "random": 136.765625
+    },
+    {
+      "scenario": "balanced",
+      "seeds": 128,
+      "stay": 132.4453125,
+      "always": 136.796875,
+      "threshold": 135.8203125,
+      "random": 136.8125
+    },
+    {
+      "scenario": "hotspot",
+      "seeds": 128,
+      "stay": 15.9140625,
+      "always": 136.734375,
+      "threshold": 135.1015625,
+      "random": 136.734375
+    },
+    {
+      "scenario": "quiet",
+      "seeds": 128,
+      "stay": 48.96875,
+      "always": 82.921875,
+      "threshold": 81.828125,
+      "random": 82.921875
+    },
+    {
+      "scenario": "busy",
+      "seeds": 128,
+      "stay": 44.2265625,
+      "always": 156.5,
+      "threshold": 151.90625,
+      "random": 151.640625
+    },
+    {
+      "scenario": "free-handoff",
+      "seeds": 128,
+      "stay": 41.8515625,
+      "always": 137.4140625,
+      "threshold": 135.78125,
+      "random": 137.4140625
+    },
+    {
+      "scenario": "expensive-handoff",
+      "seeds": 128,
+      "stay": 132.4453125,
+      "always": 131.3125,
+      "threshold": 134.234375,
+      "random": 129.6953125
+    },
+    {
+      "scenario": "short-deadline",
+      "seeds": 128,
+      "stay": 39.6484375,
+      "always": 136.7890625,
+      "threshold": 135.171875,
+      "random": 136.765625
+    },
+    {
+      "scenario": "long-deadline",
+      "seeds": 128,
+      "stay": 46.2578125,
+      "always": 136.7890625,
+      "threshold": 135.265625,
+      "random": 136.765625
+    }
+  ],
+  "historical_worlds": 1152,
+  "historical_outcomes": 4608,
+  "oracle_mix": {
+    "total": 288,
+    "groups": [
+      {
+        "actions": [
+          "help"
+        ],
+        "count": 83
+      },
+      {
+        "actions": [
+          "stay"
+        ],
+        "count": 95
+      },
+      {
+        "actions": [
+          "stay",
+          "help"
+        ],
+        "count": 110
+      }
+    ]
+  }
+}
