@@ -1,0 +1,53 @@
+(function(root){const rows=[
+  {
+    "id": "X_ANTHROPIC",
+    "name": "Anthropic",
+    "symbol": "ANT",
+    "asof": "2026-11-30",
+    "local_value": 1460000000000,
+    "currency": "USD",
+    "usd": 1460000000000,
+    "status": "CONFIRMED",
+    "reason": "Vendor-rounded issuer value; share-class methodology not independently reconstructed",
+    "source": "https://stockanalysis.com/stocks/ant/market-cap/",
+    "sha256": "d09c0ae789a60195e3b126e4c4cfde24f1ec744da8c2705df14c2f01594b9e84",
+    "heading": "Anthropic, PBC (ANT) Market Cap &amp; Net Worth",
+    "http_status": 200,
+    "fx": 1,
+    "fx_source": "Identity"
+  },
+  {
+    "id": "N_SPACEX",
+    "name": "SpaceX",
+    "symbol": "SPCX",
+    "asof": "2026-11-30",
+    "local_value": 1870000000000,
+    "currency": "USD",
+    "usd": 1870000000000,
+    "status": "CONFIRMED",
+    "reason": "Vendor-rounded issuer value; share-class methodology not independently reconstructed",
+    "source": "https://stockanalysis.com/stocks/spcx/market-cap/",
+    "sha256": "03b20f19b2f80522e0e407b12540746fe2568c85d464319560968fb1424f8832",
+    "heading": "Space Exploration Technologies (SPCX) Market Cap &amp; Net Worth",
+    "http_status": 200,
+    "fx": 1,
+    "fx_source": "Identity"
+  },
+  {
+    "id": "N_STM",
+    "name": "STMicroelectronics",
+    "symbol": "STM",
+    "asof": "2026-11-30",
+    "local_value": 37370000000,
+    "currency": "USD",
+    "usd": 37370000000,
+    "status": "CONFIRMED",
+    "reason": "Vendor-rounded issuer value; share-class methodology not independently reconstructed",
+    "source": "https://stockanalysis.com/stocks/stm/market-cap/",
+    "sha256": "15d32c9b4e76ce589d349bd8aa6d3b84bd182e2c0454cb9ead281ae17aa82ccf",
+    "heading": "STMicroelectronics (STM) Market Cap &amp; Net Worth",
+    "http_status": 200,
+    "fx": 1,
+    "fx_source": "Identity"
+  }
+];root.MARKET_CAPS={...root.MARKET_CAPS,rows:[...root.MARKET_CAPS.rows.filter(r=>!rows.some(n=>n.id===r.id)),...rows]};})(window);

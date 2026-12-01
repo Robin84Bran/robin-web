@@ -1,0 +1,5 @@
+#tech20Summary > .wb-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#tech20Summary .int-regions strong { font-size: 1.7rem; }
+@media (max-width: 600px) {
+  #tech20Summary > .wb-cards, #tech20Summary .int-regions { grid-template-columns: 1fr; }
+}

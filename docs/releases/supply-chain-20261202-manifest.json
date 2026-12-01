@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-02",
+  "sourceCutoff": "2026-12-01",
+  "nodes": 323,
+  "listed": 308,
+  "context": 15,
+  "capabilityRecords": 282,
+  "capitalRecords": 13,
+  "priorPublicCommit": "e930ac0c6b9144615511e91426193c9e95b44623",
+  "preservedArchive": [
+    {
+      "file": "assets/app.js",
+      "sha256": "9d879956e6529dfdb764c8f54c8bf85149c172e20e1b9fb07f2f6ba7a5f1c07c"
+    },
+    {
+      "file": "assets/styles.css",
+      "sha256": "cb2bc912f83270c2b9fd8a691e1c83beb1e23df946ba78c684d0d43c1ba23488"
+    },
+    {
+      "file": "assets/theme.js",
+      "sha256": "d150dcef7b249da7ace2a0d999d28d3170135d6c368195ef39b9fdce11a40c03"
+    },
+    {
+      "file": "data/map-data.js",
+      "sha256": "335e087e4b82654478d660613c6539e07eb9874bbffc0c1caeba4d3f9241f518"
+    },
+    {
+      "file": "data/sources.csv",
+      "sha256": "6467bdede6ac71af9e81eb5e2b2b30670af71b2206ebd8ae3c560743bb748050"
+    },
+    {
+      "file": "docs/DISCUSSION_EXPORT.md",
+      "sha256": "9680fe986669607c1e7046bba0ba33d35b1851ffcc97758929ccaec9dfa0779a"
+    },
+    {
+      "file": "docs/METHODOLOGY.md",
+      "sha256": "381c14c3470ca399777782d23ef348eae7f6bac6bf64aa3b03bc04b55762ad33"
+    },
+    {
+      "file": "docs/PHASE_2A_FINDINGS.md",
+      "sha256": "ff53aa45dffbe5adf3cb0ebc4b75b3bf8c8f115729df5b0777f1cbdeab67105f"
+    },
+    {
+      "file": "docs/PHASE_2B_FINDINGS.md",
+      "sha256": "76147da66b2770fcaa908327a809b4522e7215edbee3e4d9ed74e4c09744f48c"
+    },
+    {
+      "file": "docs/PHASE_2C_FINDINGS.md",
+      "sha256": "23d4a4fb8595f0577891550a8c7cda049cc15949b2015893f616a25ad9515ded"
+    },
+    {
+      "file": "docs/PHASE_2D_FINDINGS.md",
+      "sha256": "1d1bffabf96dc4d634dc45c855ee3dc884f7f305b545d7531827fe786992fa8d"
+    },
+    {
+      "file": "docs/RESEARCH_SEQUENCE.md",
+      "sha256": "e44d4fe535c974ec565fa3f1fabbac9d9e1e4edfabf32b66085d1fb408525696"
+    },
+    {
+      "file": "index.html",
+      "sha256": "ab7a2346ef86e2d2a1557097c15e1d10000581e8bb053c9e58db707644bf7742"
+    },
+    {
+      "file": "phase2e/reports/PHASE_2E_POLICY_SEMANTIC_REVIEW_20260817.md",
+      "sha256": "90fa5ea8ffc2fd7adb55b31aca6d73aed61fa10a5a841862ed42c325855b2526"
+    },
+    {
+      "file": "phase2e/reviews/policy-review-data-20261201.js",
+      "sha256": "ba97d86d9e4ad28938c385cdecf46683cceacbb1255e9e8868e9075e9e381e68"
+    },
+    {
+      "file": "phase2e/reviews/policy-review-data.js",
+      "sha256": "1841c380166f9531ef8acb104743be2345a163cedc68bdf45bc94500eb79eb53"
+    }
+  ],
+  "reviewedData": [
+    {
+      "file": "data/map-data.js",
+      "sha256": "335e087e4b82654478d660613c6539e07eb9874bbffc0c1caeba4d3f9241f518"
+    },
+    {
+      "file": "data/sources.csv",
+      "sha256": "6467bdede6ac71af9e81eb5e2b2b30670af71b2206ebd8ae3c560743bb748050"
+    },
+    {
+      "file": "data/asia-data.js",
+      "sha256": "e9f71a15591db1efd9cec634bea0062616399c2d0850dafc8f05444c6ce4857e"
+    },
+    {
+      "file": "data/asia-extension.js",
+      "sha256": "bb14e4116f7cda19fffa8f88cc5379a27b9780530792e101c071f84facd0dd3c"
+    },
+    {
+      "file": "data/asia-listing-identities.js",
+      "sha256": "3b0e93c82b488656c618edb951807c89aea75b31e7925ab718011a5df5c9348c"
+    },
+    {
+      "file": "data/december-data.js",
+      "sha256": "827f44758577a76bcd4b8253c9748f82b11b5724262b3e9eb2824e7c356916ed"
+    },
+    {
+      "file": "data/deepening-data.js",
+      "sha256": "0c195aa17225b42b57f07701beaf2008ad18ae7bb6f65bf997a2e44273814d64"
+    },
+    {
+      "file": "data/market-caps.js",
+      "sha256": "04841bf35acb1220046c822e43ae451b15a3fd689a016f39ae209ec860bc778c"
+    },
+    {
+      "file": "data/priority28-data.js",
+      "sha256": "4dcc68d3e5578931c838dd7c8f747cd7fcebdbffc27ad94972735027960e5e58"
+    },
+    {
+      "file": "data/tech20-data.js",
+      "sha256": "0326ff29f13e287b78383c182ec48ac0cb18fbc987620b42598ec137de08b933"
+    },
+    {
+      "file": "data/valuation-supplement.js",
+      "sha256": "d8a8ff761a41995d62a7e5f740e692f6711306baef20a665cf5665f05254ddb9"
+    },
+    {
+      "file": "data/workbench-data.js",
+      "sha256": "2abf48137fa622c6f548330edc94f06df46cb17afc6d758b55977a3913a7a0d9"
+    },
+    {
+      "file": "media/walkthrough.mp4",
+      "sha256": "4c45a58b52fb58afcc555767a267a7256b92fadd875381be08dd04a70dceb03e"
+    },
+    {
+      "file": "media/walkthrough.vtt",
+      "sha256": "950400c29f4accc97ee286a531d3b5f45079ee54830f2dbc1038e4939ea639b6"
+    }
+  ]
+}

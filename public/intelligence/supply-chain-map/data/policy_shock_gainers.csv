@@ -1,0 +1,13 @@
+scenario_id,node_id,name,confidence,reason,source_ids,gap_note
+gpu-access,,Huawei Ascend,Candidate,Denied U.S. supply could increase demand for an established domestic accelerator and software ecosystem.,S_HUAWEI_ASCEND_25,
+gpu-access,H_BAIDU,Baidu / Kunlunxin,Candidate,A domestic AI-computing subsidiary could gain negotiating leverage if customers seek non-U.S. capacity.,S_BAIDU_KUNLUN_26,
+gpu-access,H_ALIBABA,Alibaba Cloud,Candidate,Fleet-level optimization and access to heterogeneous capacity become more valuable when frontier accelerators are scarce.,S_ALIBABA_AIACC_26,
+eda-support,,Empyrean Technology,Candidate,Domestic EDA demand and foundry bargaining power could rise if U.S. updates and support are unavailable.,S_EMPYREAN_FOUNDRY,
+eda-support,H_HUAHONG,Hua Hong Semiconductor,Conditional candidate,Mature-node specialization may gain relative value if advanced-flow migration is slower than mature-node continuity.,S_SNPS_HUAHONG,
+connected-vehicle,H_HORIZON,Horizon Robotics,Candidate,A domestic full-stack vehicle-compute platform may gain bargaining power when cross-border software support becomes uncertain.,S_HORIZON_J6_26,
+connected-vehicle,H_BYD,BYD,Conditional candidate,Vertical integration may improve negotiating leverage relative to OEMs that depend on more external software layers.,S_NVDA_AUTO_26,
+critical-materials,,,,,,"No company-level bargaining-power gainer is established inside the two frozen universes. Phase 2D needs external miners, refiners and recyclers."
+cross-border-data,H_ALIBABA,Alibaba Cloud,Candidate,Localized cloud and model operations become more valuable as cross-border data movement becomes costlier.,S_CN_DATA,
+cross-border-data,H_TENCENT,Tencent Cloud,Candidate,Domestic cloud and data-processing capacity can gain negotiating leverage from localization demand.,S_CN_DATA,
+cross-border-data,H_CHINAMOBILE,China Mobile,Candidate,"Domestic network, cloud and data-center capacity can become a compliance-controlled operating perimeter.",S_CN_DATA,
+cross-border-data,H_CHINAUNICOM,China Unicom,Candidate,Localized network and cloud services may gain value when regulated workloads cannot move freely.,S_CN_DATA,

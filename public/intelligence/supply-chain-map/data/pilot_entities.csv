@@ -1,0 +1,45 @@
+id,side,symbol,company,sector,role,summary,phase
+N_NVDA,nasdaq,NVDA,NVIDIA,Compute,Accelerators + autonomous compute,GPU/AI software platform and vehicle compute.,core
+N_QCOM,nasdaq,QCOM,Qualcomm,Compute,Edge/mobile/vehicle SoCs,Snapdragon compute for devices and vehicles.,core
+N_TSLA,nasdaq,TSLA,Tesla,Autonomy,EV + physical AI platform,"EV manufacturer, autonomy stack and battery buyer.",core
+N_AAPL,nasdaq,AAPL,Apple,Devices,Device platform + buyer,Global device platform with Asian manufacturing depth.,core
+N_MSFT,nasdaq,MSFT,Microsoft,Cloud/software,"OS, cloud + AI services","Windows, Azure and AI software ecosystem.",core
+N_AMZN,nasdaq,AMZN,Amazon,Cloud/software,Cloud + robotics operator,AWS infrastructure and large-scale warehouse robotics.,core
+N_GOOG,nasdaq,GOOG/GOOGL,Alphabet,Cloud/software,"Cloud, models + autonomy",Google AI/cloud plus Waymo autonomous driving.,core
+N_META,nasdaq,META,Meta Platforms,Cloud/software,Models + consumer AI,Open-model and large AI-infrastructure buyer.,core
+N_AMD,nasdaq,AMD,AMD,Compute,CPU + GPU supplier,Data-center CPU/GPU and client AI compute.,core
+N_AVGO,nasdaq,AVGO,Broadcom,Compute,Networking + custom silicon,"AI-networking, connectivity and custom accelerator silicon.",core
+N_MU,nasdaq,MU,Micron,Compute,Memory supplier,"DRAM, NAND and high-bandwidth memory.",core
+N_AMAT,nasdaq,AMAT,Applied Materials,Chipmaking,Wafer-fab equipment,"Deposition, materials engineering and process equipment.",core
+N_LRCX,nasdaq,LRCX,Lam Research,Chipmaking,Wafer-fab equipment,"Etch, deposition and clean equipment.",core
+N_KLAC,nasdaq,KLAC,KLA,Chipmaking,Process control,Inspection and metrology for semiconductor manufacturing.,core
+N_SNPS,nasdaq,SNPS,Synopsys,EDA/IP,EDA + semiconductor IP,Chip-design software and reusable design IP.,core
+N_CDNS,nasdaq,CDNS,Cadence,EDA/IP,EDA + design IP,Chip/system design software and semiconductor IP.,core
+N_ASML,nasdaq,ASML,ASML,Chipmaking,Lithography,Critical lithography equipment; Netherlands-headquartered.,core
+N_ARM,nasdaq,ARM,Arm,EDA/IP,CPU architecture/IP,"Licensable compute architecture across edge, cloud and vehicles.",core
+N_INTC,nasdaq,INTC,Intel,Compute,"CPU, accelerator + platform",Compute hardware and platform software.,core
+N_NXPI,nasdaq,NXPI,NXP,Components,Automotive semiconductors,"MCUs, connectivity, secure access and vehicle networks.",core
+N_ADI,nasdaq,ADI,Analog Devices,Components,"Sensors, signal chain + vehicle connectivity","Analog, mixed-signal and sensing components used to turn physical signals into machine-readable data.",2A
+H_TENCENT,hkex,0700,Tencent,Cloud/software,"Cloud, models + distribution",Cloud/AI services and large consumer distribution.,core
+H_ALIBABA,hkex,9988,Alibaba,Cloud/software,"Cloud, models + commerce","Alibaba Cloud, model platform and commerce distribution.",core
+H_XIAOMI,hkex,1810,Xiaomi,Devices,"Phones, IoT + EV platform",Device ecosystem extending into intelligent vehicles.,core
+H_SMIC,hkex,0981,SMIC,Chipmaking,Semiconductor foundry,Mainland China's largest pure-play foundry.,core
+H_BYD,hkex,1211,BYD,Autonomy,EV + battery manufacturer,"Vertically integrated EV, battery and electronics platform.",core
+H_HUAHONG,hkex,1347,Hua Hong Semiconductor,Chipmaking,Specialty foundry,Specialty process foundry for embedded and power chips.,core
+H_BAIDU,hkex,9888,Baidu,Cloud/software,"Cloud, models + autonomy","AI cloud, foundation models and Apollo autonomy.",core
+H_JD,hkex,9618,JD.com,Cloud/software,Commerce + logistics automation,"E-commerce, logistics and automation demand platform.",core
+H_LENOVO,hkex,0992,Lenovo,Devices,Systems integration,"PC, server, edge and hybrid-AI systems integrator.",core
+H_CATL,hkex,3750,CATL,Energy,Battery cells + systems,EV and stationary battery-cell supplier.,core
+H_GEELY,hkex,0175,Geely,Autonomy,EV + vehicle platform,Automotive group spanning EV brands and vehicle engineering.,core
+H_XPENG,hkex,9868,XPeng,Autonomy,Smart EV + autonomy,Software-defined EV and driver-assistance developer.,core
+H_LIAUTO,hkex,2015,Li Auto,Autonomy,Smart EV + autonomy,Intelligent EV platform using multi-vendor compute.,core
+H_SUNNY,hkex,2382,Sunny Optical,Components,Optics + imaging,Optical components and imaging modules.,core
+H_SENSETIME,hkex,0020,SenseTime,Cloud/software,Computer vision + models,AI model and vision software platform.,core
+H_KINGDEE,hkex,0268,Kingdee,Cloud/software,Enterprise software,Enterprise-management software and cloud services.,core
+H_BYDE,hkex,0285,BYD Electronic,Devices,Contract manufacturing,Electronics manufacturing and device integration.,core
+H_HORIZON,hkex,9660,Horizon Robotics,Compute,Vehicle AI compute,Automotive compute chips and driving software.,core
+H_KUAISHOU,hkex,1024,Kuaishou,Cloud/software,Consumer AI + video,Video platform and model-driven content distribution.,core
+H_CHINAMOBILE,hkex,0941,China Mobile,Connectivity,Network + compute infrastructure,"Telecom network, data centers and cloud distribution.",core
+H_NIO,hkex,9866,NIO,Autonomy,Smart EV + autonomy platform,Premium smart-EV manufacturer with centralized vehicle compute and sensor stacks.,2A
+H_LEAPMOTOR,hkex,9863,Leapmotor,Autonomy,Smart EV + centralized compute,EV manufacturer developing highly integrated vehicle electronics and autonomy systems.,2A
+H_CHINAUNICOM,hkex,0762,China Unicom,Connectivity,"Network, cloud + data centers",Telecom and cloud operator deploying data-center compute and energy-management systems.,2A

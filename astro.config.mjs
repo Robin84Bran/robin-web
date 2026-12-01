@@ -4,6 +4,7 @@ import sitemap from '@astrojs/sitemap';
 import { sites } from '@openai/sites-vite-plugin';
 import languagePages from './scripts/language-pages.mjs';
 import sitemapDates from './scripts/sitemap-dates.mjs';
+import supplyChainArchivePages from './scripts/supply-chain-archive-pages.mjs';
 const dates = sitemapDates();
 
 const isSitesBuild = process.env.SITES_BUILD === '1';
@@ -15,6 +16,7 @@ export default defineConfig({
   output: 'static',
   integrations: [
     languagePages(),
+    supplyChainArchivePages(),
     dates.integration,
     sitemap({
       serialize: dates.serialize,

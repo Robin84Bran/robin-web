@@ -189,3 +189,21 @@ and homepage footer link. Approved source: `ef4ff356ad0972d54ce86810ea121ca4e4d8
 Release must preserve all existing content and automations, pass protected
 verification, and verify live pages, links, PDFs and phone layouts. Actual
 postdeployment evidence is recorded in the merged PR and private release receipt.
+
+## 2026-12-02.1 — U.S.–Asia supply-chain workbench
+
+- Robin explicitly approved deployment on December 2, following private review.
+- Parent website revision: `e930ac0c6b9144615511e91426193c9e95b44623`.
+- Branch: `codex/supply-chain-asia-release-20261202`.
+- 323 nodes, 282 capability records, 13 separately modeled capital/project records.
+- Combined geography, capability colors, selected matrices, documented-coverage
+  portraits, shock scenarios, candidate substitutes, bridge ledger and walkthrough.
+- Frozen research data unchanged. Preserve both August and December historical
+  editions, including the newer policy note. Archive metadata is adjusted only
+  in build output; source content remains byte-identical.
+- No private review or local research snapshots published. Current public guide
+  makes cutoff dates, historical video, incomplete coverage and financial limits explicit.
+- Local browser regression: 112 checks, desktop/mobile, light/dark, all 323 diagrams.
+- Reviewed source validation: 2,194 checks. Public data/archive hash regression added.
+- Final PR/build/live status is recorded in the release PR and private receipt;
+  this entry does not itself establish deployment.
