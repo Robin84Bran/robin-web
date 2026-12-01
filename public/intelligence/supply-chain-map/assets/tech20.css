@@ -3,3 +3,5 @@
 @media (max-width: 600px) {
   #tech20Summary > .wb-cards, #tech20Summary .int-regions { grid-template-columns: 1fr; }
 }
+/* The public site's fixed language button needs room above the map on phones. */
+@media (max-width: 640px) { .masthead .eyebrow { padding-right: 3rem; } }
