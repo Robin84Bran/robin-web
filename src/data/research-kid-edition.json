@@ -16,8 +16,9 @@
     "play": "/intelligence/checkpoint-or-restart/",
     "imagine": "You are halfway through a big puzzle when someone asks for urgent help. Do you finish the puzzle, sweep it away and start later, or take a moment to save where every piece belongs?",
     "question": "When urgent work interrupts a job, when is saving your place worth the time it costs?",
-    "finding": "In this scripted queue, saving one tick kept more completed value on average at the default setting. When saving cost three ticks, dropping the old work did better. During the busiest storm, restart narrowly beat checkpoint. These are toy rules, not results from real people or AI models.",
-    "wonder": "Your move: what would make a job important enough to interrupt, and what would you save first?"
+    "finding": "We tested AI models on an interrupted queue. None passed the full test. Claude usually kept almost all the possible value, but did not change its answer reliably enough when saving became costly or more work was already done. Some local models chose the same action every time. The original GLM replies went into the wrong response field; a later test stays separate.",
+    "wonder": "Your move: what would make a job important enough to interrupt, and what would you save first?",
+    "study": "/research/checkpoint-or-restart/"
   },
   {
     "id": "honest-agent",

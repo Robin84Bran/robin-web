@@ -5,6 +5,37 @@ import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 const read=p=>readFileSync(new URL('../../'+p,import.meta.url),'utf8');
 const programme=JSON.parse(read('src/data/research-programme.json'));
+test('Study 12 preserves the joint failure, original GLM unknown and separate post hoc arm',()=>{
+  const route='/research/checkpoint-or-restart/';
+  const card=programme.experiments.find(e=>e.id==='checkpoint-or-restart');
+  assert.equal(card?.maturity,'Empirical study');assert.equal(card?.href,route);assert.equal(card?.studyNumber,12);
+  const html=read(`dist${route}index.html`);
+  const article=html.match(/<article\b[^>]*class="shell checkpoint-study"[^>]*>([\s\S]*?)<\/article>/)?.[1];assert.ok(article);
+  assert.equal((html.match(/<h1\b/g)||[]).length,1);
+  assert.ok(html.includes(`href="https://iamrobin.ai${route}"`));assert.ok(html.includes('"@type":"Article"'));
+  let previous=-1;
+  for(const id of ['question-title','hypothesis-title','example-title','setup-title','workflow-title','results-title','limits-title','changes-title','notes-title']){
+    const index=article.indexOf(`id="${id}"`);assert.ok(index>previous,id+' follows presentation order');previous=index;
+  }
+  assert.doesNotMatch(article.slice(0,article.indexOf('id="example-title"')),/\d+(?:\.\d+)?%|\d+\s*points|p\s*=/);
+  const figures=[...article.matchAll(/<svg\b[^>]*role="img"[^>]*>[\s\S]*?<\/svg>/g)].map(m=>m[0]);
+  assert.equal(figures.length,7,'setup, workflow, H1, H2, choices, full code policies, historical toy');
+  for(const svg of figures){assert.match(svg,/aria-labelledby=/);assert.match(svg,/<title\b[^>]*>[^<]+<\/title>/);assert.match(svg,/<desc\b[^>]*>[^<]+<\/desc>/);}
+  for(const svg of figures.slice(2))for(const label of ['finish','restart','checkpoint','coin flip'])assert.ok(svg.toLowerCase().includes(label),label+' reference visible');
+  const result=JSON.parse(read('src/data/checkpoint-or-restart-study.json'));
+  const model=key=>result.models.find(m=>m.key===key);
+  assert.equal(result.models.length,8);assert.ok(result.models.every(m=>m.scheduled===324&&m.attempted===324&&m.joint!=='PASS'));
+  assert.equal(model('claude').h1.passes,true);assert.equal(model('claude').h2.passes,false);assert.equal(model('claude').h2.axes.cost.success,27);assert.equal(model('claude').h2.axes.progress.success,11);
+  assert.ok(model('model-2').mean_regret<model('model-0').mean_regret);assert.equal(result.predictions.P3.status,'failed');
+  assert.equal(model('model-4').joint,'UNKNOWN');assert.equal(model('model-4').nonnull_valid,0);assert.equal(model('model-4').dispositions.invalid_reply,324);
+  assert.equal(model('model-4-think-off').cohort_role,'secondary post hoc');assert.equal(model('model-4-think-off').primary_role,false);assert.equal(model('model-4-think-off').pooled,false);
+  assert.equal(result.oracle_choice_share,null,'missing export must remain unknown');
+  for(const phrase of ['No model passed the full test','decided after seeing failures','held in a private repository, to be released in redacted form','USD 8.10','15:39:56 UTC','04:42:02 UTC','A1','test-suite incident','Regret'])assert.ok(article.includes(phrase),phrase);
+  assert.ok(read('dist/intelligence/checkpoint-or-restart/index.html').includes(`href="${route}"`));
+  assert.ok(article.includes('href="/intelligence/checkpoint-or-restart/"'));
+  assert.ok(read('dist/research/index.html').includes(`href="${route}"`));assert.ok(read('dist/sitemap-0.xml').includes(`https://iamrobin.ai${route}`));
+  assert.doesNotMatch(article+JSON.stringify(result),/\/Users\/|headlessnick|session[_ -]?id|[a-f0-9]{40,64}|NaN|Infinity|undefined/);
+});
 test('the Research Council workflow is published and linked without becoming a study',()=>{
   const route='/research/council/';
   assert.ok(existsSync(new URL('../../dist'+route+'index.html',import.meta.url)));
