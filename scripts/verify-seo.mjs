@@ -35,6 +35,7 @@ const indexableRoutes = new Set([
   '/ja/', '/ja/about/', '/ja/network/',
   '/portfolio/', '/books/', '/meaning/', '/ouroboros/', '/ouroboros/execution-ledger/', '/binary/', '/asymmetry/hkipoblindbox/', '/asymmetry/black-friday-selloff/',
   '/intelligence/', '/intelligence/hardware/', '/intelligence/supply-chain/',
+  '/intelligence/hardware/power-is-not-one-number/',
   '/intelligence/hardware/capital-clock/',
   '/intelligence/hardware/bankable-megawatts/',
   '/intelligence/hardware/deliverable-megawatts/',
@@ -140,7 +141,7 @@ if (existsSync(dist)) {
   const binaryStoryRoutes = [...routes.keys()].filter(route=>/^\/binary\/stories\/[a-z0-9-]+\/(?:zh-hans\/|zh-hant\/|ja\/)?$/.test(route));
   const publicationRoutes = [...articleRoutes, ...actionFlowPublications, ...blogPublications, ...specialRoutes, ...binaryStoryRoutes];
   for (const route of [...publicationRoutes, ...diaryRoutes]) indexableRoutes.add(route);
-  check(routes.size === 85 + publicationRoutes.length + diaryRoutes.length + arcadeRoutes.length + agentSwarmRoutes.length, `expected ${85 + publicationRoutes.length + diaryRoutes.length + arcadeRoutes.length + agentSwarmRoutes.length} HTML routes, found ${routes.size}.`);
+  check(routes.size === 86 + publicationRoutes.length + diaryRoutes.length + arcadeRoutes.length + agentSwarmRoutes.length, `expected ${86 + publicationRoutes.length + diaryRoutes.length + arcadeRoutes.length + agentSwarmRoutes.length} HTML routes, found ${routes.size}.`);
   for (const route of agentSwarmRoutes) check(routes.has(route), `missing Agent Swarm route: ${route}`);
 
   for (const route of arcadeRoutes) check(routes.has(route), `missing arcade route: ${route}`);
@@ -252,6 +253,9 @@ if (existsSync(dist)) {
   const meaning = readFileSync(routes.get('/meaning/'), 'utf8');
   const infrastructure = readFileSync(routes.get('/intelligence/hardware/deliverable-megawatts/'), 'utf8');
   const capitalClock = readFileSync(routes.get('/intelligence/hardware/capital-clock/'), 'utf8');
+  const powerTerms = readFileSync(routes.get('/intelligence/hardware/power-is-not-one-number/'), 'utf8');
+  const supplyChain = readFileSync(routes.get('/intelligence/supply-chain/'), 'utf8');
+  const supplyChainMap = readFileSync(routes.get('/intelligence/supply-chain-map/'), 'utf8');
   check(homepage.includes('"@type":"Person"'), 'homepage: Person schema missing.');
   check(homepage.includes('"@type":"WebSite"'), 'homepage: WebSite schema missing.');
   check(homepage.includes('"@type":"ProfilePage"'), 'homepage: ProfilePage schema missing.');
@@ -302,6 +306,15 @@ if (existsSync(dist)) {
   check(capitalClock.includes('The dates behind financed compute'), 'AI infrastructure capital-clock field note: canonical thesis is missing.');
   check(capitalClock.includes('"@type":"Article"') && capitalClock.includes('"@type":"BreadcrumbList"'), 'AI infrastructure capital-clock field note: Article and BreadcrumbList schema are required.');
   check(!capitalClock.includes('sourceThread') && !capitalClock.includes('source_thread') && !capitalClock.includes('chatgpt.com/c/'), 'AI infrastructure capital-clock field note: private provenance pointer detected.');
+  check(powerTerms.includes('The four verbs behind a megawatt') && powerTerms.includes('The investable unit is not the megawatt'), 'AI infrastructure power-terms field note: canonical thesis is missing.');
+  check(powerTerms.includes('"@type":"Article"') && powerTerms.includes('"@type":"BreadcrumbList"'), 'AI infrastructure power-terms field note: Article and BreadcrumbList schema are required.');
+  check(!powerTerms.includes('sourceThread') && !powerTerms.includes('source_thread') && !powerTerms.includes('chatgpt.com/c/'), 'AI infrastructure power-terms field note: private provenance pointer detected.');
+  for (const html of [supplyChain, supplyChainMap]) {
+    check(html.includes('Remote compute became an export-control edge'), 'AI supply chain: November remote-compute overlay is missing.');
+    check(html.includes('2026-07-25') && html.includes('2026-11-19') && html.includes('2026-12-01'), 'AI supply chain: snapshot, evidence, and review dates must remain distinct.');
+    check(html.includes('UNKNOWN'), 'AI supply chain: material coverage gaps must remain explicit.');
+    check(!html.includes('sourceThread') && !html.includes('source_thread') && !html.includes('chatgpt.com/c/'), 'AI supply chain: private provenance pointer detected.');
+  }
   check(ouroboros.includes('data-publication-calendar') && ouroboros.includes('data-calendar-entries'), 'ouroboros: publication calendar and complete archive data required.');
   check(ouroboros.includes('id="daily-special"') && ouroboros.includes('Daily Special'), 'ouroboros: Daily Special shelf missing.');
   check(['build','invest','joy'].every(lane=>ouroboros.includes(`id="binary-lane-${lane}"`)), 'ouroboros: Build, Invest and Joy anchors required.');

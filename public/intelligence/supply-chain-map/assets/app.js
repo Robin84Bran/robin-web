@@ -42,7 +42,8 @@
       button.setAttribute("aria-controls","policyReviewPanel");
       button.setAttribute("aria-selected","false");
       button.tabIndex=-1;
-      button.innerHTML=`<span>${String(review.sequence).padStart(2,"0")}</span><strong>${escapeHtml(review.label_zh)}</strong><small>${escapeHtml(review.label_en)}</small><em>${review.review_disposition==="RETAIN_BASELINE"?"retained":"clarified"}</em>`;
+      const disposition={RETAIN_BASELINE:"retained",ADD_DATED_POLICY_OVERLAY:"new overlay",NO_REFRESH_CLAIM:"coverage gap"}[review.review_disposition]||"clarified";
+      button.innerHTML=`<span>${String(review.sequence).padStart(2,"0")}</span><strong>${escapeHtml(review.label_zh)}</strong><small>${escapeHtml(review.label_en)}</small><em>${disposition}</em>`;
       button.addEventListener("click",()=>{
         state.policyReview=review.id;
         renderPolicyWatch();
@@ -391,7 +392,7 @@
   }
 
   function reviewDispositionLabel(review) {
-    return review.review_disposition==="RETAIN_BASELINE"?"Baseline retained":"Scope clarified";
+    return {RETAIN_BASELINE:"Baseline retained",ADD_DATED_POLICY_OVERLAY:"Dated overlay added",NO_REFRESH_CLAIM:"Refresh held"}[review.review_disposition]||"Scope clarified";
   }
 
   function renderPolicyWatch() {

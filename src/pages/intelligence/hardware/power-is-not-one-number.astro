@@ -1,0 +1,187 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import IntelligencePageLead from '../../../components/intelligence/IntelligencePageLead.astro';
+
+const path = '/intelligence/hardware/power-is-not-one-number/';
+const title = 'Power Is Not One Number';
+const description = 'November 2026 AI infrastructure field note: four contract questions for separating headline megawatts from deliverable, interruptible, funded power.';
+const published = '2026-12-01';
+
+const powerTerms = [
+  { label: 'Deliver', note: 'Is capacity operating, contracted, studied, or only proposed?' },
+  { label: 'Curtail', note: 'Who can reduce it, by how much, and with what notice?' },
+  { label: 'Pay', note: 'Who funds the network and any stranded assets?' },
+  { label: 'Wait', note: 'Which date marks study, energization, acceptance, and billing?' },
+] as const;
+
+const schema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    '@id': `https://iamrobin.ai${path}#article`,
+    headline: title,
+    description,
+    url: `https://iamrobin.ai${path}`,
+    datePublished: published,
+    dateModified: published,
+    inLanguage: 'en',
+    author: { '@id': 'https://www.tideisun.com/robin#robin-xie' },
+    isPartOf: { '@id': 'https://iamrobin.ai/intelligence/#page' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Intelligence', item: 'https://iamrobin.ai/intelligence/' },
+      { '@type': 'ListItem', position: 2, name: 'AI Hardware', item: 'https://iamrobin.ai/intelligence/hardware/' },
+      { '@type': 'ListItem', position: 3, name: title, item: `https://iamrobin.ai${path}` },
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title={`${title} — Intelligence — Robin Xie`}
+  {description}
+  {path}
+  type="article"
+  {schema}
+>
+  <IntelligencePageLead
+    lens="Flow / November 2026"
+    title="Power terms."
+    line="The megawatt matters. Its contract decides what it can do."
+  />
+
+  <article class="field-note shell">
+    <header class="field-note__header">
+      <p class="field-note__date"><time datetime={published}>December 1, 2026</time> · 7 minute field note</p>
+      <h2>The four verbs behind a megawatt</h2>
+      <p class="field-note__lede">
+        November's useful AI-infrastructure signal was not another giant capacity announcement. It was evidence that the same headline number can represent four different assets: power expected, power interruptible, power awaiting a study, or power that must be proven before funding is released.
+      </p>
+    </header>
+
+    <ol class="power-terms" aria-label="Four questions behind an AI infrastructure megawatt">
+      {powerTerms.map((term, index) => (
+        <li>
+          <span>{String(index + 1).padStart(2, '0')}</span>
+          <strong>{term.label}</strong>
+          <small>{term.note}</small>
+        </li>
+      ))}
+    </ol>
+
+    <section>
+      <p class="eyebrow">01 / Deliver and curtail</p>
+      <h2>A service agreement can contain a flexibility asset.</h2>
+      <p>
+        Georgia Power says OpenAI's planned Effingham County campus is expected to require about <strong>3,200 megawatts</strong>. Under a 25-year agreement, the utility can reduce delivered power by up to <strong>1,000 megawatts</strong> at certain times to support the grid.
+      </p>
+      <p>
+        OpenAI also committed to pay the full cost of infrastructure and electric service needed for the site and to provide financial assurances intended to protect other customers. The agreement is material, but the campus remains under development: it is not 3,200 megawatts of unconditional operating service.
+      </p>
+    </section>
+
+    <section>
+      <p class="eyebrow">02 / Company promise, not system proof</p>
+      <h2>A flexibility policy still needs an operating record.</h2>
+      <p>
+        OpenAI used Effingham as the first example for its November Grid Protectors program. Its broader community compact describes cost allocation, financial assurances, reporting, and flexible-demand participation for future sites it owns and operates.
+      </p>
+      <p>
+        Those are forward-looking company commitments, not a national rule and not proof that every site already performs this way. The engineering test comes later: which workloads can pause, how quickly, for how long, and at what recovery cost?
+      </p>
+    </section>
+
+    <section>
+      <p class="eyebrow">03 / Wait</p>
+      <h2>A faster study is not faster electricity.</h2>
+      <p>
+        PJM's November 16 Fast Energization proposal would study new generation and large-load transmission service together. PJM says the projected study timeline could fall from two years to one, with readiness and financial requirements moved earlier.
+      </p>
+      <p>
+        The filing also contemplates interim service while network upgrades are built. That can shorten a path, but interim service may limit withdrawals, the filing still requires regulatory approval, and a one-year study is not electricity within one year.
+      </p>
+    </section>
+
+    <section>
+      <p class="eyebrow">04 / Prove the right before the machine</p>
+      <h2>Funding can depend on staged energization evidence.</h2>
+      <p>
+        The United Kingdom's November competition to host a heterogeneous AI supercomputer requires written evidence of firm connection capacity and staged energization: <strong>10 megawatts</strong> of IT load by March 31, 2028 and <strong>30 megawatts</strong> by March 31, 2029.
+      </p>
+      <p>
+        The grant supports the data-centre facility, not the supercomputer hardware. The distinction is deliberate: prove that the power right exists before public money helps build the place that will use it.
+      </p>
+    </section>
+
+    <aside class="field-note__rule">
+      <p class="eyebrow">The November rule</p>
+      <blockquote>
+        The investable unit is not the megawatt. It is the megawatt plus its terms.
+      </blockquote>
+    </aside>
+
+    <section>
+      <p class="eyebrow">05 / What to write down</p>
+      <h2>Replace one MW field with four verbs.</h2>
+      <ul class="watch-list">
+        <li><strong>Deliver:</strong> operating, contracted, studied, or proposed?</li>
+        <li><strong>Curtail:</strong> who can reduce it, by how much, for how long, and with what notice?</li>
+        <li><strong>Pay:</strong> who funds generation, transmission, interconnection, and stranded assets?</li>
+        <li><strong>Wait:</strong> which date marks the study, agreement, energization, acceptance, and billable compute?</li>
+      </ul>
+      <p>
+        A capacity headline names the quantity. A useful infrastructure record names the rights, duties, and dates that make the quantity usable.
+      </p>
+    </section>
+
+    <footer class="field-note__sources">
+      <p class="eyebrow">Primary sources / refreshed December 1, 2026</p>
+      <ul>
+        <li><a href="https://www.georgiapower.com/news-hub/press-releases/georgia-power-to-serve-openai-project-in-effingham-county.html">Georgia Power — OpenAI service agreement in Effingham County</a></li>
+        <li><a href="https://openai.com/index/grid-protectors-program/">OpenAI — Grid Protectors program</a></li>
+        <li><a href="https://cdn.openai.com/pdf/community-compact.pdf">OpenAI — National Community Compact</a></li>
+        <li><a href="https://insidelines.pjm.com/pjm-proposal-would-cut-interconnection-process-time-in-half/">PJM — Fast Energization proposal summary</a></li>
+        <li><a href="https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20261116-er27-531-000.pdf">PJM — November 16 FERC filing</a></li>
+        <li><a href="https://www.find-government-grants.service.gov.uk/grants/airr-heterogeneous-supercomputer-host-site-and-data-centre-grant-competition-1">UK government — AIRR host-site and data-centre grant competition</a></li>
+      </ul>
+      <a class="field-note__back" href="/intelligence/hardware/">← Return to AI Hardware</a>
+    </footer>
+  </article>
+</BaseLayout>
+
+<style>
+  .field-note { max-width: 58rem; margin-bottom: clamp(5rem, 10vw, 9rem); }
+  .field-note__header, .field-note section, .field-note__rule, .field-note__sources { max-width: 46rem; margin-inline: auto; }
+  .field-note__date { margin-bottom: 1rem; color: var(--muted); font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; }
+  .field-note__header h2, .field-note section h2 { font-family: var(--serif); font-weight: 400; letter-spacing: -0.025em; }
+  .field-note__header h2 { max-width: 14ch; font-size: clamp(2rem, 6vw, 4.2rem); line-height: 0.98; }
+  .field-note__lede { max-width: 40rem; margin-top: 1.5rem; color: var(--muted); font-family: var(--serif); font-size: clamp(1.1rem, 2.4vw, 1.45rem); line-height: 1.55; }
+  .power-terms { display: grid; grid-template-columns: repeat(4, 1fr); margin: clamp(3.5rem, 8vw, 6.5rem) 0; padding: 0; list-style: none; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .power-terms li { display: grid; gap: 0.45rem; min-height: 9.5rem; padding: 1rem; }
+  .power-terms li:not(:last-child) { border-right: 1px solid var(--line); }
+  .power-terms span { color: var(--silver); font-size: 0.58rem; letter-spacing: 0.12em; }
+  .power-terms strong { align-self: end; font-family: var(--serif); font-size: 1.08rem; font-weight: 500; }
+  .power-terms small { color: var(--muted); font-size: 0.68rem; line-height: 1.45; }
+  .field-note section { margin-top: clamp(4rem, 8vw, 7rem); }
+  .field-note section h2 { max-width: 22ch; margin: 0.75rem 0 1.4rem; font-size: clamp(1.75rem, 4vw, 2.8rem); line-height: 1.08; }
+  .field-note section > p:not(.eyebrow), .field-note section li { color: var(--muted); font-family: var(--serif); font-size: clamp(1rem, 1.8vw, 1.12rem); line-height: 1.72; }
+  .field-note section > p + p { margin-top: 1rem; }
+  .field-note strong { color: var(--ink); font-weight: 600; }
+  .field-note__rule { margin-top: clamp(4.5rem, 9vw, 8rem); padding: clamp(1.6rem, 4vw, 2.8rem); background: radial-gradient(circle at 88% 16%, rgba(180, 145, 93, 0.14), transparent 36%), rgba(255, 255, 255, 0.34); border: 1px solid rgba(180, 145, 93, 0.32); }
+  .field-note__rule blockquote { max-width: 31ch; margin: 1rem 0 0; font-family: var(--serif); font-size: clamp(1.45rem, 3.8vw, 2.4rem); line-height: 1.18; }
+  .watch-list { display: grid; gap: 0.55rem; margin: 1.5rem 0 0; padding-left: 1.25rem; }
+  .field-note__sources { margin-top: clamp(4.5rem, 9vw, 8rem); padding-top: 2rem; border-top: 1px solid var(--line); }
+  .field-note__sources ul { display: grid; gap: 0.55rem; margin: 1.2rem 0 0; padding: 0; list-style: none; }
+  .field-note__sources li, .field-note__sources a { color: var(--muted); font-size: 0.75rem; line-height: 1.5; }
+  .field-note__sources a { text-decoration-color: rgba(180, 145, 93, 0.55); text-underline-offset: 0.2em; }
+  .field-note__back { display: inline-block; margin-top: 2.2rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  @media (max-width: 48rem) {
+    .power-terms { grid-template-columns: 1fr; }
+    .power-terms li { grid-template-columns: 2rem 6rem 1fr; align-items: center; min-height: 0; padding: 1rem 0; }
+    .power-terms li:not(:last-child) { border-right: 0; border-bottom: 1px solid var(--line); }
+    .power-terms strong { align-self: center; }
+  }
+</style>
