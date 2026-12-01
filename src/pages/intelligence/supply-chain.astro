@@ -28,9 +28,39 @@ const schema = {
       </div>
       <div>
         <p>The fiber still holds. Across border global entanglement.</p>
-        <small>Frozen research map · 2026-08-17 · absence of evidence is not evidence of absence</small>
+        <small>Frozen map snapshot · 2026-07-25 · latest policy review · 2026-12-01</small>
       </div>
     </div>
+
+    <aside class="review-note" aria-labelledby="review-note-title">
+      <div class="review-note__meta">
+        <span>November policy overlay</span>
+        <dl>
+          <div><dt>Snapshot</dt><dd><time datetime="2026-07-25">July 25, 2026</time></dd></div>
+          <div><dt>Evidence</dt><dd><time datetime="2026-11-19">November 19, 2026</time></dd></div>
+          <div><dt>Review</dt><dd><time datetime="2026-12-01">December 1, 2026</time></dd></div>
+        </dl>
+      </div>
+      <div>
+        <p class="eyebrow">Advanced compute</p>
+        <h2 id="review-note-title">Remote compute became an export-control edge.</h2>
+        <p>
+          A new U.S. rule extends defined advanced-computing controls to significant remote compute supplied through overseas data centers to or for certain headquartered entities. It adds customer due diligence and destination controls.
+        </p>
+        <p>
+          This is a policy overlay, not a new commercial relationship. Product classifications, aggregate compute, end use, ownership, authorizations, and current relationship status remain <strong>UNKNOWN</strong> for the mapped edges.
+        </p>
+        <a href="https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors">Read the official rule ↗</a>
+      </div>
+      <div class="review-note__gaps">
+        <p class="eyebrow">Coverage gaps</p>
+        <ul>
+          <li>Critical-material freshness: <strong>UNKNOWN</strong> after a failed official retrieval.</li>
+          <li>Current HSCHK100 membership: <strong>UNKNOWN</strong>; no successor universe was created.</li>
+          <li>Relationship ledger: unchanged; fingerprint equality is not proof of continuity.</li>
+        </ul>
+      </div>
+    </aside>
 
     <div class="supply-frame">
       <div class="supply-frame-bar">
@@ -105,6 +135,40 @@ const schema = {
     box-shadow: 0 2rem 6rem rgba(63, 52, 42, 0.09);
   }
 
+  .review-note {
+    display: grid;
+    gap: clamp(1.4rem, 3vw, 2.4rem);
+    margin-bottom: clamp(2rem, 5vw, 3.5rem);
+    padding: clamp(1.4rem, 4vw, 2.5rem);
+    background: rgba(255, 255, 255, 0.34);
+    border: 1px solid rgba(180, 145, 93, 0.28);
+  }
+
+  .review-note h2 {
+    max-width: 20ch;
+    margin: 0.6rem 0 1rem;
+    font-family: var(--serif);
+    font-size: clamp(1.7rem, 4vw, 2.8rem);
+    font-weight: 400;
+    letter-spacing: -0.025em;
+    line-height: 1.06;
+  }
+
+  .review-note p,
+  .review-note li {
+    color: var(--muted);
+    line-height: 1.65;
+  }
+
+  .review-note strong { color: var(--ink); }
+  .review-note a { color: var(--ink); text-underline-offset: 0.25em; }
+  .review-note__meta > span { color: var(--gold-dark); font-size: 0.62rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+  .review-note dl { display: grid; gap: 0.65rem; margin: 1.25rem 0 0; }
+  .review-note dl div { padding-top: 0.65rem; border-top: 1px solid var(--line); }
+  .review-note dt { color: var(--muted); font-size: 0.59rem; letter-spacing: 0.09em; text-transform: uppercase; }
+  .review-note dd { margin: 0.15rem 0 0; font-family: var(--serif); }
+  .review-note__gaps ul { display: grid; gap: 0.7rem; margin: 1rem 0 0; padding-left: 1.1rem; }
+
   .supply-frame-bar {
     display: flex;
     gap: 1rem;
@@ -135,6 +199,10 @@ const schema = {
   @media (min-width: 48rem) {
     .supply-intro {
       grid-template-columns: 1.2fr 0.8fr;
+    }
+
+    .review-note {
+      grid-template-columns: 0.65fr 1.35fr 1fr;
     }
   }
 </style>

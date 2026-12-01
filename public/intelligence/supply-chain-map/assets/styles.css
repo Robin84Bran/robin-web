@@ -190,6 +190,26 @@ h1 {
 }
 
 main, footer { width: min(1540px, calc(100% - 40px)); margin: 0 auto; }
+.monthly-overlay {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(220px, .65fr) minmax(260px, .8fr);
+  gap: 28px;
+  margin-bottom: 18px;
+  padding: 26px 28px;
+  border: 1px solid color-mix(in srgb, var(--jade) 36%, var(--line));
+  border-radius: var(--radius);
+  background: var(--panel-background);
+  box-shadow: var(--shadow);
+}
+.monthly-overlay h2 { margin: 0 0 12px; font-size: clamp(1.65rem, 2.6vw, 2.45rem); font-weight: 500; letter-spacing: -.035em; }
+.monthly-overlay p:not(.kicker), .monthly-overlay li { color: var(--muted); font-size: .82rem; }
+.monthly-overlay strong { color: var(--ink); }
+.monthly-overlay dl { margin: 0; }
+.monthly-overlay dl div { padding: 9px 0; border-bottom: 1px solid var(--line); }
+.monthly-overlay dt { color: var(--muted); font-size: .62rem; letter-spacing: .09em; text-transform: uppercase; }
+.monthly-overlay dd { margin: 2px 0 0; font-family: var(--font-display); font-size: 1.05rem; }
+.monthly-overlay aside { padding-left: 24px; border-left: 1px solid var(--line); }
+.monthly-overlay ul { display: grid; gap: 8px; margin: 10px 0 0; padding-left: 18px; }
 .policy-watch {
   margin-bottom: 18px;
   overflow: hidden;
@@ -1004,6 +1024,8 @@ thead th { position: sticky; top: 0; z-index: 2; color: var(--muted); background
 footer { padding: 34px 0 50px; display: flex; justify-content: space-between; gap: 20px; color: var(--muted); font-size: .75rem; }
 
 @media (max-width: 1120px) {
+  .monthly-overlay { grid-template-columns: 1fr 1fr; }
+  .monthly-overlay > div:first-child { grid-column: 1 / -1; }
   .policy-watch-heading { align-items: start; }
   .policy-lane-tabs { grid-template-columns: repeat(3, 1fr); }
   .policy-lane-tab { border-bottom: 1px solid var(--line); }
@@ -1029,6 +1051,9 @@ footer { padding: 34px 0 50px; display: flex; justify-content: space-between; ga
 @media (max-width: 760px) {
   .masthead, main, footer { width: min(100% - 24px, 1540px); }
   .masthead { padding-top: 32px; display: block; }
+  .monthly-overlay { grid-template-columns: 1fr; padding: 20px; }
+  .monthly-overlay > div:first-child { grid-column: auto; }
+  .monthly-overlay aside { padding: 18px 0 0; border-left: 0; border-top: 1px solid var(--line); }
   .masthead-meta {
     margin-top: 24px;
     grid-template-columns: auto minmax(0, 1fr);
