@@ -214,3 +214,23 @@ After PR #393 merged, the final phone screenshot exposed overlap between the
 site-wide language control and the map's dated eyebrow. Reserve 3rem on phones
 in the expansion-only stylesheet. No research, graph, archived assets or desktop
 layout changes. This is release integration, not another research increment.
+
+
+## 2026-12-02 — A Seat for Warren, approved multilingual Diary
+
+- Owner approved the private draft and explicitly requested publication with two
+  sentence edits, the original PAIC note as a closing executive summary, Gemini’s
+  supplied Simplified Chinese, and a reviewed Traditional Chinese rendering.
+- Retain the eleven credited portraits, original illustration, 2026 timeline,
+  closing source notes and portrait licenses. English is the canonical edition;
+  the three pages carry reciprocal language navigation and metadata.
+- Scope the gallery and timeline styling to this entry. Preserve other Diary
+  texts, existing content, publication workflows and production settings.
+- Diary automation remains PAUSED. Private dialogue and source archives stay out
+  of the public repository. Reviewed article and artwork hashes are recorded in
+  `docs/releases/diary-warren-20261202.json`.
+- Full local release checks, dependency audit, AIDC tests and desktop/phone checks
+  passed. Protected PR, deployment and live verification follow; this entry does
+  not claim production completion before those receipts.
+
+- Protected release PR: https://github.com/Robin84Bran/robin-web/pull/400.
