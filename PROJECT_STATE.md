@@ -1,3 +1,10 @@
+## AI Supply Chain briefing · 2 December 2026
+
+The November briefing on the supply-chain page and current map explains what
+the U.S. remote-compute rule changes for cloud operators and AI teams booking
+training capacity. Lead monthly Intelligence updates with the development and
+its business consequence. Keep audit records with the underlying research.
+
 ## Basecamp steal an egg adventure · 2 December 2026
 
 Robin approved this game for Bran Lab. Meaning and the Curiosity Arcade link to the [playable adventure](/public/meaning/Bran_lab/basecamp-steal-an-egg-adventure/index.html). The kid-friendly address [iamrobin.ai/egg](https://iamrobin.ai/egg) redirects to the original game and opens the same camp. The site hosts the reviewed Orbital Division game and its fonts and artwork from the same origin. Progress and math/science history stay in the player's browser. A new site save starts independently of an earlier offline file. The protected PR records the release, Workers Build and public play checks.
