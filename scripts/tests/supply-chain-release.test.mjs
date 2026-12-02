@@ -15,10 +15,14 @@ test('reviewed data and walkthrough preserved byte for byte',()=>{
 });
 test('combined identities, sources, coverage and capital stay separate',()=>{
  const c={};c.window=c;
- for(const f of ['data/map-data.js','data/asia-data.js','data/asia-extension.js','data/asia-listing-identities.js','data/december-data.js','data/deepening-data.js','data/market-caps.js','data/valuation-supplement.js','data/priority28-data.js','data/tech20-data.js','data/frontier-labs-data.js','data/frontier-four-data.js','assets/asia-model.js','assets/integrated-model.js','data/workbench-data.js','assets/workbench-model.js'])vm.runInNewContext(fs.readFileSync(path.join(root,f),'utf8'),c);
+ for(const f of ['data/map-data.js','data/asia-data.js','data/asia-extension.js','data/asia-listing-identities.js','data/december-data.js','data/deepening-data.js','data/market-caps.js','data/valuation-supplement.js','data/priority28-data.js','data/tech20-data.js','data/frontier-labs-data.js','data/frontier-four-data.js','data/frontier-seven-data.js','assets/asia-model.js','assets/integrated-model.js','data/workbench-data.js','assets/workbench-model.js'])vm.runInNewContext(fs.readFileSync(path.join(root,f),'utf8'),c);
  const m=c.AsiaModel.build(c.MAP_DATA,c.ASIA_DATA),im=c.IntegratedModel.create(m,c.MARKET_CAPS);
- assert.equal(m.nodes.size,337);assert.equal([...m.nodes.values()].filter(n=>n.listed).length,313);assert.equal(m.edges.length,321);
- assert.equal(c.TECH20_DATA.capital_relationships.length,28);
+ assert.equal(m.nodes.size,350);assert.equal([...m.nodes.values()].filter(n=>n.listed).length,313);assert.equal(m.edges.length,342);
+ assert.equal(c.TECH20_DATA.capital_relationships.length,32);
+ assert.equal(im.stats('X_DEEPSEEK').peers.length,8);assert.equal(im.stats('F_QWEN').peers.length,8);assert.equal(im.stats('F_BYTEDANCE').peers.length,7);
+ assert.equal(m.edges.find(e=>e.id==='F7E01').propagation,false);
+ assert.equal(m.edges.find(e=>e.id==='F7E09').propagation,false);
+ assert.equal(m.edges.find(e=>e.id==='F7E07').relationship_scope,'internal_group');
  assert.equal(im.stats('F_DEEPMIND').peers.length,9);assert.equal(im.stats('X_XAI').peers.length,7);
  assert.equal(m.edges.find(e=>e.id==='B23').propagation,false);assert.equal(m.edges.find(e=>e.id==='B24').frontier_stage,'planned');
  assert.equal(im.stats('X_OPENAI').peers.length,20);assert.equal(im.stats('X_ANTHROPIC').peers.length,16);
@@ -31,7 +35,8 @@ test('combined identities, sources, coverage and capital stay separate',()=>{
 test('frontier source parity, optional navigation and public-only packaging',()=>{
  const release=JSON.parse(fs.readFileSync('docs/releases/supply-chain-frontier-20261202-manifest.json','utf8'));
  const four=JSON.parse(fs.readFileSync('docs/releases/supply-chain-four-labs-20261202-manifest.json','utf8'));
- const effective=new Map([...release.sourceMatched,...four.sourceMatched].map(f=>[f.file,f]));
+ const seven=JSON.parse(fs.readFileSync('docs/releases/supply-chain-seven-labs-20261202-manifest.json','utf8'));
+ const effective=new Map([...release.sourceMatched,...four.sourceMatched,...seven.sourceMatched].map(f=>[f.file,f]));
  for(const f of effective.values())assert.equal(hash(path.join(root,f.file)),f.sha256,f.file);
  const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
  assert(html.indexOf('data-tool="overview"')<html.indexOf('data-tool="frontier"'));
@@ -41,6 +46,9 @@ test('frontier source parity, optional navigation and public-only packaging',()=
  assert(!app.includes("Workbench.selectTool('frontier')"));assert(!app.includes('Private research preview'));assert(!app.includes('Teddy'));
  assert(!fs.existsSync(path.join(root,'docs/FRONTIER_LABS_REVIEW.md')));
  assert(!fs.existsSync(path.join(root,'docs/FOUR_LABS_REVIEW.md')));
+ assert(!fs.existsSync(path.join(root,'docs/SEVEN_LABS_REVIEW.md')));
+ assert(app.includes("'X_DEEPSEEK','F_QWEN','F_BYTEDANCE'"));
+ assert(html.includes('data/frontier-seven-data.js'));
  assert(app.includes("'F_DEEPMIND','X_XAI'"));assert(app.includes('flBoundary'));
  assert.equal(crypto.createHash('sha256').update(html.slice(html.indexOf('id="baselinePanel"'),html.indexOf('  <script src="phase2e/'))).digest('hex'),four.frozenPanelSha256);
  assert(!fs.existsSync(path.join(root,'PROJECT_STATE.md')));

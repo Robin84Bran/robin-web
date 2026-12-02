@@ -20,6 +20,23 @@ until protected PR verify, merge, Workers Build and exact live readback.
 
 # iamrobin.ai — current website checkpoint
 
+## Seven-ecosystem extension — approved release, 2 December 2026
+
+Robin authorized DeepSeek, Alibaba Qwen and ByteDance alongside the four retained
+dossiers. U.S.–Asia / Company map remains the homepage. Totals: 350 nodes
+(313 listed, 37 context), 342 capability records and 32 separate capital records.
+Open-model reuse, hosted inference, internal resources, hardware history and
+historical backing are distinct; current undisclosed funding remains UNKNOWN.
+
+Reviewed source: private RobinOS2 PR #48, commit f47880d797a48a9308e0095841ea1adf13985485.
+Public parity manifest: docs/releases/supply-chain-seven-labs-20261202-manifest.json.
+Frozen-panel and protected evidence hashes remain enforced by release tests.
+Earlier source manifests and archives stay unchanged. Only the approved assets,
+data and neutral public guide are packaged; no private review or browser state.
+
+Production status UNKNOWN until protected PR, hosting deployment and live readback
+complete. Rollback: revert this scoped release through the same protected route.
+
 ## Four-lab extension — approved release, 2 December 2026
 
 Robin authorized publication of the reviewed Google DeepMind/xAI extension.
