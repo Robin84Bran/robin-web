@@ -20,7 +20,7 @@ export default defineConfig({
     dates.integration,
     sitemap({
       serialize: dates.serialize,
-      customPages: ["https://iamrobin.ai/asymmetry/btc-cycle-hypothesis/", "https://iamrobin.ai/asymmetry/black-friday-selloff/", "https://iamrobin.ai/intelligence/supply-chain-map/", "https://iamrobin.ai/meaning/Bran_lab/", "https://iamrobin.ai/meaning/Bran_lab/SuperRun/", "https://iamrobin.ai/meaning/Bran_lab/GeoDash/", "https://iamrobin.ai/meaning/Bran_lab/PacMan/", "https://iamrobin.ai/meaning/Bran_lab/BlockLab/", "https://iamrobin.ai/meaning/Bran_lab/WonderTrail/", "https://iamrobin.ai/meaning/Bran_lab/KartLab/", "https://iamrobin.ai/meaning/Bran_lab/CloudMunch/", "https://iamrobin.ai/meaning/Bran_lab/BounceTrials/", "https://iamrobin.ai/meaning/Bran_lab/StarboundMath/"],
+      customPages: ["https://iamrobin.ai/asymmetry/btc-cycle-hypothesis/", "https://iamrobin.ai/asymmetry/black-friday-selloff/", "https://iamrobin.ai/intelligence/supply-chain-map/", "https://iamrobin.ai/meaning/Bran_lab/", "https://iamrobin.ai/meaning/Bran_lab/SuperRun/", "https://iamrobin.ai/meaning/Bran_lab/GeoDash/", "https://iamrobin.ai/meaning/Bran_lab/PacMan/", "https://iamrobin.ai/meaning/Bran_lab/BlockLab/", "https://iamrobin.ai/meaning/Bran_lab/WonderTrail/", "https://iamrobin.ai/meaning/Bran_lab/KartLab/", "https://iamrobin.ai/meaning/Bran_lab/CloudMunch/", "https://iamrobin.ai/meaning/Bran_lab/BounceTrials/", "https://iamrobin.ai/meaning/Bran_lab/StarboundMath/", "https://iamrobin.ai/meaning/Bran_lab/basecamp-steal-an-egg-adventure/"],
       filter: (page) => {
         const path = new URL(page).pathname;
         return [
@@ -49,7 +49,7 @@ export default defineConfig({
           || /^\/intelligence\/swarm-lab\/(?:cell-city\/|self-assembly\/|mars-jar\/|memory-islands\/|known-trap\/|attention-windows\/|taste-drift\/|shared-channel\/|tuna-redux\/)?$/.test(path)
           || /^\/intelligence\/agent-swarm\/(?:roach-emergence\/|shared-reality\/|learn-forget-evolve\/|asteroid-button\/|ocean-swarm\/|minimum-intelligence\/)?$/.test(path)
           || /^\/binary\/stories\/[a-z0-9-]+\/(?:zh-hans\/|zh-hant\/|ja\/)?$/.test(path)
-          || /^\/meaning\/Bran_lab\/(?:SuperRun|GeoDash|PacMan|BlockLab|WonderTrail|KartLab|CloudMunch|BounceTrials|StarboundMath)?\/?$/.test(path)
+          || /^\/meaning\/Bran_lab\/(?:SuperRun|GeoDash|PacMan|BlockLab|WonderTrail|KartLab|CloudMunch|BounceTrials|StarboundMath|basecamp-steal-an-egg-adventure)?\/?$/.test(path)
           || /^\/intelligence\/(?:hardware\/(?:(?:capital-clock|power-is-not-one-number|(?:bankable|deliverable)-megawatts)\/)?|supply-chain\/|supply-chain-map\/|swarm\/)?$/.test(path)
           || /^\/meaning\/diary\/\d{6}\/\d{4}-\d{2}-\d{2}-[a-z0-9-]+\/(?:en\/|zh-hans\/|zh-hant\/|ja\/)?$/.test(path)
           || /^\/ouroboros\/\d{6}\/\d{8}\/$/.test(path)
