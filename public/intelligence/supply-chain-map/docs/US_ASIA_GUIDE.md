@@ -1,12 +1,26 @@
 # U.S.–Asia supply-chain map
 
-Released December 2, 2026. Latest research cutoff: December 1, 2026.
+Updated December 2, 2026. Latest focused lab research: December 2; earlier evidence retains its original dates.
 
 ## What is included
 
-323 company/context nodes: 308 listed issuers and 15 context nodes. The combined map contains 282 capability/service records and a separate 13-record capital/project ledger. Each relationship retains its evidence date, source links, stage and limitations. The original 100 Nasdaq and 100 Hong Kong issuer universes are historical benchmarks, not current index membership.
+332 company/context nodes: 313 listed issuers and 19 context nodes. The combined map contains 305 capability/service records and a separate 23-record capital/project ledger. Each relationship retains its evidence date, source links, stage and limitations. The original 100 Nasdaq and 100 Hong Kong issuer universes are historical benchmarks, not current index membership.
 
-The latest research pass adds 58 capability records and 75 registered sources. It examines a selected twenty-company U.S. AI/technology cohort, not an exhaustive exchange-wide technology ranking. SoftBank Group and SoftBank Corp remain distinct. Capital participation is not operating supply, paid cash or completed project capacity.
+The December 1 pass added 58 capability records and 75 registered sources for a selected twenty-company U.S. AI/technology cohort. The December 2 lab pass adds 23 capability records, 10 separate capital records, nine nodes and 23 primary sources. Neither is an exhaustive technology ranking. SoftBank Group and SoftBank Corp remain distinct. Capital participation is not operating supply, paid cash or completed project capacity.
+
+## Follow a company — the new lab dossier
+
+U.S.–Asia expansion / Company map remains the homepage. Choose **Follow a company** beside it to inspect OpenAI or Anthropic. Five families distinguish physical supply, compute/data services, technical collaboration, distribution/adoption, and capital/governance. Evidence stages distinguish operating, planned, technical, limited pilot and inherited dated evidence. The original capability colors remain intact.
+
+OpenAI has 20 documented capability counterparties and Anthropic 16, each up from 10. Each also has seven capital counterparties; those sets overlap the capability sets, so do not sum them. Several records can describe one counterparty. These are coverage counts, not complete ecosystems, economic centrality or spending weights.
+
+CoreWeave supplies a cumulative contract ceiling, not proof all compute was delivered. Cerebras' filing separates operating revenue, delayed capacity, a loan and warrants. Foxconn co-design does not establish a purchase commitment. Samsung and SK hynix plans do not establish delivered chips. Snowflake distributes models while OpenAI also consumes Snowflake's data platform. Cloud suppliers can also be distributors and investors; those roles remain separate. Akamai's CPU contract and conditional warrant are not another inferred GPU purchase. Fluidstack development is not commissioning evidence.
+
+The lab what-if has two gates: documented operating interruption, or announced capacity at risk. Its second hop follows operating distribution evidence, not financing or technical collaboration. These are possible paths through the dataset, not proof the same workload traverses both contracts or a customer would lose service. Candidate alternatives have UNKNOWN availability, switching delays, compatibility and dependency shares. Analytics is not an inference-cluster substitute.
+
+Open any card for dates, primary links and limitations. Export retains the selected filters and records. New [capability](../data/frontier-labs-records.csv), [capital](../data/frontier-labs-capital.csv) and [source](../data/frontier-labs-sources.csv) ledgers are available separately. Do not sum dollars or MW across overlapping commitments and options. Announced investments are not settlement receipts, and instrument direction is not always cash direction.
+
+The full Anthropic prospectus URL redirected during review, so commitment-table snippets are not accepted evidence. The inspected Google SEC agreement stands on its own. SB Energy's later Ohio/NVIDIA guarantee perimeter remains a research gap; the accepted Milam record is site-specific. Current ownership, utilization, paid amounts and operational continuity remain incomplete. Earlier records are dated, not comprehensively recertified.
 
 ## How to use it
 

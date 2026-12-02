@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-02",
+  "privateReviewedCommit": "2cdeaf76e05f5d2b75c19d436f5f0d8b3dfb1d11",
+  "priorPublicCommit": "a89177f97c43f366ed9335c4730e9f9fef5f3c6f",
+  "nodes": 332,
+  "listed": 313,
+  "capabilityRecords": 305,
+  "capitalRecords": 23,
+  "sourceMatched": [
+    {
+      "file": "data/frontier-labs-data.js",
+      "sha256": "cfe3c73759be94852ee933bd938e0fa2f1627266489c7e6d7c4663c0d87a9262"
+    },
+    {
+      "file": "data/frontier-labs-records.csv",
+      "sha256": "296e53e6b16ac24ade43f589114ae1e1e0395db3a2b19bc3c40ed777270b0af9"
+    },
+    {
+      "file": "data/frontier-labs-capital.csv",
+      "sha256": "44b58e21ea345c74bad90b1472512644c6fd5f64faae860ca0df565b561b5836"
+    },
+    {
+      "file": "data/frontier-labs-sources.csv",
+      "sha256": "4258639b115c2cb77149cead50639f3813c32d3a18c4b52196f894e04526dc00"
+    },
+    {
+      "file": "assets/frontier-labs.css",
+      "sha256": "2b37e44411d62d1893c0d6ccc11c3817eaccc97bd17ed7f663546e943d6ca60c"
+    },
+    {
+      "file": "assets/asia-model.js",
+      "sha256": "12c00922079cd12dd16ec22ea422e53bf5b9a4d5dd181e245e0f2ef8a6878a0e"
+    }
+  ],
+  "transforms": [
+    "Frontier UI: public research heading; neutral research summary heading; public methodology link.",
+    "Existing public index: optional tool and script imports; homepage, canonical metadata and mobile spacing retained.",
+    "Existing workbench: add frontier renderer; qualify substitute label."
+  ],
+  "exclusions": [
+    "Private research reviews and checkpoints",
+    "Browser state and QA output",
+    "Raw source downloads"
+  ]
+}
