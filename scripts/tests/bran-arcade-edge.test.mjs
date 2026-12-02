@@ -36,3 +36,15 @@ test('arcade casing aliases preserve game paths and query parameters', async () 
   const unrelated = await worker.fetch(new Request('https://iamrobin.ai/meaning/bran_laboratory/'), env);
   assert.equal(unrelated.status, 200);
 });
+
+test('short egg address opens the existing camp and keeps the query', async () => {
+  for (const path of ['/egg', '/egg/', '/EGG', '/Egg/']) {
+    const response = await worker.fetch(new Request('https://iamrobin.ai' + path + '?mission=1'), env);
+    assert.equal(response.status, 301);
+    assert.equal(response.headers.get('Location'), 'https://iamrobin.ai/meaning/Bran_lab/basecamp-steal-an-egg-adventure/?mission=1');
+  }
+  for (const path of ['/eggplant', '/egg/other']) {
+    const response = await worker.fetch(new Request('https://iamrobin.ai' + path), env);
+    assert.equal(response.headers.get('Location'), null);
+  }
+});
