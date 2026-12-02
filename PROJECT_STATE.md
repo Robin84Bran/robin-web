@@ -12,6 +12,7 @@ footer, authored globe links and scoped portrait/timeline styles. Existing Diary
 bodies, automations, other publication workflows and production settings remain
 unchanged. The Diary scheduler remains PAUSED. No raw chats or account metadata
 are included in the release. Manifest: `docs/releases/diary-warren-20261202.json`.
+Protected release: https://github.com/Robin84Bran/robin-web/pull/400.
 
 Full release checks, dependency audit, six AIDC checks, source-body and image
 hashes, and desktop/phone rendering checks passed. Production remains UNKNOWN

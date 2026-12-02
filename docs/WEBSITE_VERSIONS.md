@@ -232,3 +232,5 @@ layout changes. This is release integration, not another research increment.
 - Full local release checks, dependency audit, AIDC tests and desktop/phone checks
   passed. Protected PR, deployment and live verification follow; this entry does
   not claim production completion before those receipts.
+
+- Protected release PR: https://github.com/Robin84Bran/robin-web/pull/400.
