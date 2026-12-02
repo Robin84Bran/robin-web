@@ -1,9 +1,9 @@
 # Knowledge Sphere
 
 Owner-requested implementation of [Teddy’s design handoff](SITE_GRAPH_PROPOSAL_20261202.md).
-The handoff was merged in PR #405. This implementation remains a private preview
-until Robin approves the new homepage; merging its implementation PR into main
-would trigger the existing production build.
+The handoff was merged in PR #405. Robin approved the revised implementation for
+publication on 3 December 2026. PR #406 uses protected main and the existing
+production build; earlier preview holds are historical.
 
 ## Keep it small
 
@@ -74,6 +74,8 @@ it never edits original style sheets, images, canvas pixels, chart data, game
 logic or scientific source. Supply Chain and PacMan already have native theme
 engines: the universal button reuses their existing control, preserving chart/game
 color semantics; their duplicate display control is hidden only when ours is ready.
+About's decorative paper illustration has an owner-requested Night blend. This
+single decorative image treatment does not apply to portraits or scientific media.
 The globe remains a night-sky illustration in Day
 reading mode. No blanket inversion filter, remote theme service or dependency.
 The language client has only the wrapper-positioning change needed for the two

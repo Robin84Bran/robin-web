@@ -1,5 +1,9 @@
 .core-story { position: relative; overflow: clip; isolation: isolate; }
 .core-thread { position: absolute; z-index: -1; top: 5rem; right: -3rem; width: min(66vw, 65rem); height: 112rem; object-fit: cover; object-position: top right; mix-blend-mode: multiply; pointer-events: none; opacity: .82; }
+/* This decorative illustration has a paper-colored ground. In Night it becomes
+   a faint illuminated thread; body copy, portraits and scientific media stay intact. */
+html[data-site-tone=night] .core-story { background: var(--moon); }
+html[data-site-tone=night] .core-thread { mix-blend-mode: screen; filter: invert(1) hue-rotate(180deg); opacity: .3; mask-image: radial-gradient(ellipse 75% 65% at 60% 45%, #000 48%, transparent 100%); }
 .core-shell { width: min(84%, 74rem); margin: 0 auto; }
 .core-opening { padding: 4rem 0 2.8rem; max-width: 60rem; }
 .core-eyebrow, .core-kicker { color: var(--gold-dark); font-family: var(--sans); font-size: .65rem; letter-spacing: .19em; text-transform: uppercase; line-height: 1.7; }

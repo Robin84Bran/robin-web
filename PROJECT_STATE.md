@@ -1,3 +1,15 @@
+## Knowledge Sphere — owner-approved release, 3 December 2026
+
+Robin approved the revised homepage and shared Day/Night control for publication.
+Fix About's decorative paper illustration in Night with a scoped dark blend;
+its native Day appearance, all biography text and source image remain unchanged.
+This approval supersedes the earlier preview holds recorded below. Complete
+PR #406 through required exact-head verify, protected main and existing Workers
+Builds, then verify live homepage, destinations and Day/Night on desktop/iPhone.
+Publication schedules, content, scientific media/data and workflows are preserved.
+Verify live pages against the exact merged source; publication receipts are
+recorded with PR #406 and in the private release review folder.
+
 ## Knowledge Sphere — owner revisions, private preview, 2 December 2026
 
 Robin requested a continuous dark sphere-first homepage, the original watch

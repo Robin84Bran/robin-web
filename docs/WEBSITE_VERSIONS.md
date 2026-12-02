@@ -278,3 +278,14 @@ layout changes. This is release integration, not another research increment.
   check now reads the actual html lang attribute with additional root attributes
   present; it still requires the exact locale. No check is skipped or disabled.
 - Status: **PRIVATE PREVIEW in PR #406; revised homepage deployment awaits approval.**
+
+## 2026-12-03 — Owner-approved Knowledge Sphere release
+
+- Robin approved the revised sphere-first homepage and universal Day/Night for
+  publication through PR #406 and the existing protected release route.
+- About keeps its original Day design. In Night, its decorative living-thread
+  illustration blends into the dark ground instead of retaining a paper rectangle.
+  This scoped art treatment leaves biography copy, portraits and scientific media
+  unchanged; the original illustration bytes are preserved.
+- Preserve all content and publication workflows. Verify live homepage, its links,
+  and Day/Night on desktop and iPhone after the Workers Build completes.
