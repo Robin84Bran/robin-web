@@ -15,6 +15,14 @@ Historical authored article bodies and frozen research evidence are unchanged.
 Sphere auto-refresh behavior is documented accurately; its selection is curated,
 and newly playable games currently enter through published study/game pairs.
 
+Release checkpoint: [PR #407](https://github.com/Robin84Bran/robin-web/pull/407).
+The full local release check, 40 autonomy tests, 15 Special tests and rendered
+Action Flow checks at desktop/iPhone widths in all four languages passed.
+At this checkpoint the required GitHub check has not started during the reported
+Actions/webhook incident; one PR event retry was attempted. Public deployment
+remains gated by exact-head `verify`, protected merge and Workers Build success.
+Private evidence: `private_reviews/reader-voice-20261203/` (excluded from Git).
+
 ## Knowledge Sphere — owner-approved release, 3 December 2026
 
 Robin approved the revised homepage and shared Day/Night control for publication.
