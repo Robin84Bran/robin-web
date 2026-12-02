@@ -24,11 +24,15 @@ interface Props {
 }
 
 const { title, description, path, image, imageAlt, imageWidth, imageHeight, type, noindex, schema, language = 'en', alternates } = Astro.props;
+const nightDefault = /^\/(?:zh-hans\/|zh-hant\/|ja\/)?(?:asymmetry(?:\/|$))/.test(path) || ['/', '/zh-hans/', '/zh-hant/', '/ja/'].includes(path);
 ---
 
 <!doctype html>
-<html lang={language}>
+<html lang={language} data-theme-family="robin" data-site-theme={nightDefault ? 'night' : undefined} data-site-tone={nightDefault ? 'night' : undefined}>
   <head>
+    <script is:inline src="/theme/init.js"></script>
+    <link rel="stylesheet" href="/theme/theme.css" />
+    <script is:inline type="module" src="/theme/client.mjs"></script>
     <meta name="source-language" content={language} />
     <SeoHead {title} {description} {path} {image} {imageAlt} {imageWidth} {imageHeight} {type} {noindex} {schema} {language} {alternates} />
     <link rel="stylesheet" href="/language/menu.css" />

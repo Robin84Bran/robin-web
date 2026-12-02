@@ -7,7 +7,7 @@ would trigger the existing production build.
 
 ## Keep it small
 
-The second homepage section is a deterministic 3D scene: spherical coordinates,
+The homepage opens with a deterministic 3D scene: spherical coordinates,
 camera rotation, perspective, depth and pointer picking, rasterized with native
 Canvas 2D. DOM labels and a complete HTML directory provide navigation. No Three.js,
 framework migration, WebGL requirement, remote graph service or runtime dependency.
@@ -15,10 +15,12 @@ JavaScript loads near the section and drawing stops offscreen, in a hidden tab,
 on interaction or when paused. Reduced motion starts paused. Vertical mobile
 scrolling and browser pinch zoom remain native; horizontal gestures turn the sphere.
 
-The existing hero and eight doors stay unchanged. The full Now/Past narrative is
-retained in the native expandable reading section below the map. Its English,
-Chinese and Japanese owner-copy packet is preserved. New controls participate in
-the existing language-change event without changing the language service.
+Robin's revised direction places the name and softly masked watch portrait above
+the sphere in one continuous night scene. The eight-door garden is replaced by
+the sphere; the other pages retain their existing navigation. The full Now/Past
+narrative remains in the expandable reading section below the map. Its English,
+Chinese and Japanese owner-copy packet is preserved. Controls participate in the
+existing language-change event without changing the translation service.
 
 ## One source of public work
 
@@ -32,9 +34,10 @@ the existing language-change event without changing the language service.
   Draft and future-dated editions are excluded. Only title, public canonical,
   excerpt and publication date enter the projection; source provenance and bodies
   are never serialized into the graph.
-- Bounded windows keep the graph below fifty destinations as the site grows.
+- Bounded windows cap the graph at 56 destinations, allowing future windows and
+  Model Olympics alongside Robin's pinned diary/game/research destinations.
   Existing publishing builds refresh it automatically. No new scheduler or poller.
-- Lines mean door membership or a recorded study/playable-seed relationship.
+- Lines mean door/section membership or a recorded study/playable-seed relationship.
   They are navigation, not inferred causal dependencies or investment weights.
 
 The Asymmetry landing page is an existing owner-selected navigation door with an
@@ -52,6 +55,30 @@ Existing checks are retained. Publication schedules and workflow YAML are untouc
 
 Implementation: `KnowledgeSphere.astro`, `knowledgeSphere.ts`, `knowledgeGraph.ts`
 and `knowledgeCopy.ts`. Inspector copy is text-only; search stays entirely local.
+
+## Day and Night
+
+One small sun/moon button sits beside the existing language control, from the
+same shared markup. `BaseLayout` and the existing standalone-HTML build hook load
+the self-hosted files in `public/theme/`, so future published pages inherit it.
+The homepage and all Asymmetry routes default to Night. Other routes retain their
+author's original palette. An explicit Day/Night preference persists locally and
+wins on subsequent pages; blocked storage still permits switching for the visit.
+
+Shared pages use the existing palette tokens. For standalone tools with their own
+styles, alternate mode adapts CSS paint declarations in a reversible override;
+it never edits original style sheets, images, canvas pixels, chart data, game
+logic or scientific source. Supply Chain and PacMan already have native theme
+engines: the universal button reuses their existing control, preserving chart/game
+color semantics; their duplicate display control is hidden only when ours is ready.
+The globe remains a night-sky illustration in Day
+reading mode. No blanket inversion filter, remote theme service or dependency.
+The language client has only the wrapper-positioning change needed for the two
+adjacent controls. Its translation policy, provider and privacy boundaries remain.
+
+The initial theme is set before paint. The button is disabled until its controller
+is ready. Keyboard access, native palette round trips, persistent cross-page
+choices, blocked storage and the language panel are included in preview QA.
 
 Private preview checks cover 1440/1024/768/390/375px, selection, filters, search,
 drag, touch, zoom, pause/resume, keyboard links, retained narrative, four locales,

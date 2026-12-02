@@ -1,4 +1,22 @@
-## Knowledge Sphere — private preview, 2 December 2026
+## Knowledge Sphere — owner revisions, private preview, 2 December 2026
+
+Robin requested a continuous dark sphere-first homepage, the original watch
+portrait beside the name, replacement of the large eight-door garden, and more
+specific diary/game/research/Asymmetry destinations. Those revisions are in the
+same task branch and draft PR #406; the full narrative and source copy remain.
+
+A shared Day/Night control now sits beside Language on regular and standalone
+pages through the existing build. Homepage and Asymmetry default to Night; other
+pages retain their native designs. Explicit preferences persist locally. CSS
+paint adaptation leaves scientific media/data and playable logic intact. No
+publication schedule, workflow YAML, research protocol or account setting changes.
+
+The implementation remains a private preview. **Do not merge PR #406 or deploy
+the homepage before Robin approves this revised preview.** Run required checks
+on the final head, then use the normal protected main / Workers Builds route only
+after approval. Implementation/maintenance: `docs/KNOWLEDGE_SPHERE.md`.
+
+## Knowledge Sphere — first preview, 2 December 2026
 
 Robin requested implementation of Teddy’s PR #405 design and a working private
 preview before the new homepage is deployed. The documentation-only handoff is

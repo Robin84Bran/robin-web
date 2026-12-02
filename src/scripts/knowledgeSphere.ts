@@ -95,8 +95,8 @@ export function mountKnowledgeSphere(root:HTMLElement) {
     if(node){
       graph.edges.filter(edge=>edge.source===node.id||edge.target===node.id).forEach(edge=>ids.add(edge.source===node.id?edge.target:edge.source));
       if(node.kind==='page') graph.nodes.filter(other=>other.domain===node.domain&&other.id!==node.id).slice(0,3).forEach(other=>ids.add(other.id));
-    } else ['supply-chain','study-3','latest-the-latest-diary'].forEach(id=>ids.add(id));
-    related.replaceChildren(...[...ids].map(id=>nodeMap.get(id)).filter((node):node is SphereNode=>Boolean(node)).slice(0,3).map(item=>{
+    } else ['supply-chain','honest-agent','latest-the-latest-diary'].forEach(id=>ids.add(id));
+    related.replaceChildren(...[...ids].map(id=>nodeMap.get(id)).filter((node):node is SphereNode=>Boolean(node)).slice(0,node?.kind==='domain'?8:3).map(item=>{
       const link=document.createElement('a');link.href=item.url;link.textContent=item.label+' ↗';return link;
     }));
   }

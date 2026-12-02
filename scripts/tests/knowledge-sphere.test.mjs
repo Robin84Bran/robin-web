@@ -1,13 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync,existsSync} from 'node:fs';
-import {buildKnowledgeGraph,publicPath,sphereDomains} from '../../src/lib/knowledgeGraph.ts';
+import {buildKnowledgeGraph,publicPath,sphereDomains,MAX_SPHERE_NODES} from '../../src/lib/knowledgeGraph.ts';
 
 const base={experiments:[],studies:[],seeds:[],councils:[],editions:[],today:'2026-12-02',modelOlympicsPublic:false};
 test('graph is deterministic, bounded, public-only and structurally valid',()=>{
   const a=buildKnowledgeGraph(base),b=buildKnowledgeGraph(base);
   assert.deepEqual(a,b);assert.equal(a.nodes.filter(n=>n.kind==='domain').length,8);
-  assert.ok(a.nodes.length<=50);assert.equal(new Set(a.nodes.map(n=>n.url)).size,a.nodes.length);
+  assert.ok(a.nodes.length<=MAX_SPHERE_NODES);assert.equal(new Set(a.nodes.map(n=>n.url)).size,a.nodes.length);
   const ids=new Set(a.nodes.map(n=>n.id));
   for(const edge of a.edges){assert.ok(ids.has(edge.source));assert.ok(ids.has(edge.target));}
   for(const node of a.nodes)assert.ok(a.edges.some(edge=>edge.source===node.id||edge.target===node.id),node.id);
@@ -29,11 +29,24 @@ test('private, external and active-script URLs are rejected',()=>{
   for(const url of ['/private_reviews/foo/','/runtime/log/','/%70rivate/file','https://example.com/','javascript:alert(1)','//example.com/','/research/?token=private'])assert.throws(()=>publicPath(url));
   assert.equal(publicPath('/binary/#books'),'/binary/#books');
 });
+test('owner-selected branches have real destinations and explicit parent connections',()=>{
+  const programme=JSON.parse(readFileSync(new URL('../../src/data/research-programme.json',import.meta.url),'utf8'));
+  const graph=buildKnowledgeGraph({...base,...programme});
+  for(const id of ['honest-agent','signal-or-silence','portable-self','btc-cycle','black-friday','american-hong-kong','art-immortal-cells','curiosity-arcade','steal-an-egg'])assert.ok(graph.nodes.some(n=>n.id===id),id);
+  for(const [source,target] of [['diary','american-hong-kong'],['diary','art-immortal-cells'],['bran-lab','curiosity-arcade'],['bran-lab','steal-an-egg']])assert.ok(graph.edges.some(e=>e.source===source&&e.target===target),target);
+});
+test('future weekly windows and a public Model Olympics fit alongside the pinned destinations',()=>{
+  const future=i=>({title:`Future study ${i}`,href:`/research/future-${i}/`,question:'A new public question',maturity:'Empirical study'});
+  const programme=JSON.parse(readFileSync(new URL('../../src/data/research-programme.json',import.meta.url),'utf8'));
+  const graph=buildKnowledgeGraph({...base,...programme,modelOlympicsPublic:true,experiments:[0,1,2].map(future).concat(programme.experiments),studies:[3,4,5,6].map(future).concat(programme.studies),seeds:[0,1,2].map(i=>({study:future(i).href,play:`/intelligence/future-${i}/`}))});
+  assert.ok(graph.nodes.length<=MAX_SPHERE_NODES);
+  for(const id of ['honest-agent','portable-self','signal-or-silence','model-olympics'])assert.ok(graph.nodes.some(n=>n.id===id));
+});
 test('built homepages have valid public graph targets, fragments and accessible fallback',()=>{
   for(const route of ['','zh-hans/','zh-hant/','ja/']){
     const home=readFileSync(new URL('../../dist/'+route+'index.html',import.meta.url),'utf8');
     const raw=home.match(/<script[^>]*class="knowledge-graph-data"[^>]*>([\s\S]*?)<\/script>/)?.[1];assert.ok(raw,route);
-    const {graph}=JSON.parse(raw);assert.ok(graph.nodes.length<=50);
+    const {graph}=JSON.parse(raw);assert.ok(graph.nodes.length<=MAX_SPHERE_NODES);
     assert.match(home,/class="atlas-directory" open/);assert.match(home,/class="home-reading shell"/);
     for(const node of graph.nodes){
       const url=new URL(node.url,'https://iamrobin.ai');

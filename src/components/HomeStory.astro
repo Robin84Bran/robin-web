@@ -1,6 +1,5 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import IdentityGarden from '../components/IdentityGarden.astro';
 import IdentityBridge from '../components/IdentityBridge.astro';
 import KnowledgeSphere from './KnowledgeSphere.astro';
 import { knowledgeCopy } from '../data/knowledgeCopy';
@@ -23,30 +22,20 @@ const { t, a } = homepageCopy(locale);
   alternates={identityHomeAlternates}
   schema={locale === 'en' ? createHomeSchemas() : createIdentityPageSchemas(locale, identity.homePath, identity.title, identity.description)}
 >
-  <section class="zen-home shell" aria-labelledby="zen-home-title">
-    <header class="zen-name">
+  <section class="home-stage" aria-labelledby="zen-home-title">
+    <header class="home-masthead shell">
+    <div class="home-name">
       <p class="eyebrow" {...a("roles", "ENTREPRENEUR · INVESTOR · ENGINEER")}>{t("roles", "ENTREPRENEUR · INVESTOR · ENGINEER")}</p>
       <h1 id="zen-home-title" data-home-html {...a('title','<span>Ms.</span> Robin Xie<small>谢玢 · 謝玢</small>')} set:html={t('title','<span>Ms.</span> Robin Xie<small>谢玢 · 謝玢</small>')} />
       <a class="zen-about quiet-link" href={identity.aboutPath}><span {...a('aboutLink','Read About Robin')}>{t('aboutLink',identity.aboutLinkLabel)}</span><span aria-hidden="true"> ↗</span></a>
-    </header>
-
-    <figure class="time-portrait">
-      <img src="/photos/hero-watch.jpg" alt="Robin pictured inside a watch face" width="829" height="1122" />
-      <span class="time-portrait__orbit time-portrait__orbit--one" aria-hidden="true"></span>
-      <span class="time-portrait__orbit time-portrait__orbit--two" aria-hidden="true"></span>
-      <figcaption><span>Time is a loop.</span><small>HK ↔ US</small></figcaption>
+    </div>
+    <figure class="home-portrait">
+      <img src="/photos/hero-watch.jpg" alt="Robin pictured inside a watch face" width="829" height="1122" fetchpriority="high" />
+      <figcaption>Time is a loop.</figcaption>
     </figure>
-
-    <span class="zen-axis" aria-hidden="true"></span>
-    <div class="zen-garden"><IdentityGarden locale={locale} /></div>
-
-    <p class="zen-mantra">I seek. <span>I become.</span> I AM.</p>
-    <nav class="zen-portals" aria-label="Continue exploring">
-      <a href="/about/">About</a>
-    </nav>
-    <p class="zen-side-note" aria-hidden="true">AMERICAN FRONTIER MIND · JAPANESE ZEN SURFACE</p>
-  </section>
+    </header>
   <KnowledgeSphere locale={locale} />
+  </section>
   <details class="home-reading shell">
     <summary><span data-atlas-copy="story">{knowledgeCopy(locale).story}</span><span><span data-atlas-copy="storyNote">{knowledgeCopy(locale).storyNote}</span> <i aria-hidden="true">↗</i></span></summary>
     <IdentityBridge locale={locale} />
@@ -55,6 +44,31 @@ const { t, a } = homepageCopy(locale);
 </BaseLayout>
 
 <style>
+  .home-stage { padding-top: .5rem; }
+  .home-masthead { display:flex; justify-content:center; align-items:center; gap:clamp(1rem,4vw,4rem); min-height:11rem; padding-block:.5rem; }
+  .home-name { position:relative; z-index:1; }
+  .home-name .eyebrow { font-size:.6rem; letter-spacing:.18em; color:var(--muted); margin:0 0 .9rem; }
+  .home-name h1 { font:400 clamp(2.5rem,5.5vw,4.3rem)/1 var(--serif); letter-spacing:-.05em; margin:0; }
+  .home-name h1 :global(span) { font-size:.4em; font-style:italic; color:var(--sakura); margin-right:.35em; }
+  .home-name h1 :global(small) { display:block; color:var(--muted); font:.65rem var(--sans); letter-spacing:.2em; margin-top:.85rem; }
+  .home-portrait { position:relative; margin:0; width:clamp(8rem,14vw,11rem); aspect-ratio:1; flex-shrink:0; }
+  .home-portrait img { position:absolute; top:50%; left:0; transform:translateY(-50%); width:100%; height:auto; filter:saturate(.65) brightness(.84); mask-image:radial-gradient(ellipse 48% 36% at 60% 50%,#000 48%,#0009 72%,transparent 100%); }
+  .home-portrait figcaption { position:absolute; inset:auto 0 -.5rem; text-align:center; color:var(--muted); opacity:.55; font:italic .65rem var(--serif); }
+  .home-stage :global(.knowledge-atlas) { padding-top:0; }
+  .home-stage :global(.atlas-heading) { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); }
+  .home-stage :global(.atlas-frame) { background:transparent; border:0; min-height:clamp(32rem,calc(100svh - 17rem),39rem); }
+  .home-stage :global(.atlas-frame::before) { background:radial-gradient(ellipse at 52% 45%,#283b4a45,transparent 65%); }
+  @media(max-width:52rem) {
+    .home-masthead { min-height:10rem; justify-content:space-between; gap:.3rem; padding-block:0; }
+    .home-name .eyebrow { max-width:16rem; font-size:.48rem; line-height:1.8; margin-bottom:.65rem; }
+    .home-name h1 { font-size:clamp(2.3rem,8.8vw,3.3rem); }
+    .home-name h1 :global(small) { margin-top:.7rem; font-size:.55rem; }
+    .home-portrait { width:7.5rem; margin-right:-.4rem; }
+    .home-portrait figcaption { bottom:.1rem; font-size:.55rem; }
+    .home-stage :global(.atlas-frame) { min-height:0; }
+    .home-stage :global(.atlas-tools) { margin-top:0; }
+    .home-stage :global(.atlas-world) { height:22rem; }
+  }
   .zen-about { display: inline-flex; align-items: center; min-height: 44px; margin-top: .8rem; font-size: .7rem; letter-spacing: .12em; text-transform: uppercase; }
   .home-reading { margin-block: 2rem 5rem; border-bottom: 1px solid var(--line); }
   .home-reading > summary { list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.5rem; cursor: pointer; }
@@ -68,5 +82,12 @@ const { t, a } = homepageCopy(locale);
 
 <style is:global>
   /* Owner's regular-weight direction applies to the homepage in every language. */
-  body:has(.zen-home) * { font-weight: 400 !important; }
+  body:has(.home-stage) * { font-weight: 400 !important; }
+  body:has(.home-stage) .site-header .wordmark > span:last-child { display:none; }
+  body:has(.home-stage) .site-header .header-inner { min-height:3.5rem; padding-block:.25rem; }
+  body:has(.home-stage) .site-header .header-inner > nav { display:none; }
+  body:has(.home-stage) .site-header .official-links { grid-column:3; }
+  body:has(.home-stage) .site-header { position:relative; background:transparent !important; border-color:transparent; }
+  body:has(.home-stage) .site-footer { background:transparent !important; }
+  html[data-site-tone=day] .home-stage .atlas-frame { background:#101d2b; border-radius:2px; }
 </style>

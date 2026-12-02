@@ -10,6 +10,7 @@ export const sphereDomains = [
   ['network', 'N', 'Network', 'People, encounters and shared frontiers.', '#b9c4cf'],
 ] as const;
 export type Domain = typeof sphereDomains[number][0];
+export const MAX_SPHERE_NODES = 56;
 export interface SphereNode { id: string; label: string; domain: Domain; url: string; summary: string; kind: 'domain' | 'page'; tags: string[]; }
 export interface SphereGraph { nodes: SphereNode[]; edges: { source: string; target: string; kind: 'belongs_to' | 'playable_seed' }[]; }
 interface Study { title: string; href?: string; question: string; maturity?: string; id?: string; }
@@ -25,12 +26,12 @@ export function buildKnowledgeGraph(input: GraphInput): SphereGraph {
   const edges: SphereGraph['edges'] = [];
   const seen = new Map<string,string>();
   const aliases:Record<Domain,string[]> = {identity:['身份','本真','アイデンティティ'],asymmetry:['非对称','非對稱','投資'],meaning:['意义','意義','意味'],research:['研究','リサーチ'],ouroboros:['衔尾蛇','銜尾蛇','信号','信號'],binary:['书籍','書籍','ポートフォリオ'],intelligence:['智能','智慧','知能'],network:['网络','網絡','ネットワーク']};
-  const add = (id: string, label: string, domain: Domain, url: string, summary: string, kind: SphereNode['kind'] = 'page') => {
+  const add = (id: string, label: string, domain: Domain, url: string, summary: string, kind: SphereNode['kind'] = 'page', parent: string = domain) => {
     const href = publicPath(url);
     if (seen.has(href)) return seen.get(href)!;
     seen.set(href,id);
     nodes.push({ id, label, domain, url: href, summary, kind, tags: [domain, kind,...aliases[domain]] });
-    if (kind === 'page') edges.push({ source: domain, target: id, kind: 'belongs_to' });
+    if (kind === 'page') edges.push({ source: parent, target: id, kind: 'belongs_to' });
     return id;
   };
   sphereDomains.forEach(([id, , label, summary]) => add(id, label, id, `/${id}/`, summary, 'domain'));
@@ -39,12 +40,21 @@ export function buildKnowledgeGraph(input: GraphInput): SphereGraph {
   add('public-record', 'People and public records', 'network', '/network/#engineering-record', 'Career chapters, conversations and independently linked records.');
   add('quant-lab', 'Quant Lab', 'asymmetry', '/asymmetry/quant_lab/', 'Ideas meet markets, controls and measured outcomes.');
   add('btc-cycle', 'Bitcoin Cycle Hypothesis', 'asymmetry', '/asymmetry/btc-cycle-hypothesis/', 'An evolving hypothesis, with evidence and limits.');
+  add('black-friday', 'Black Friday Selloff', 'asymmetry', '/asymmetry/black-friday-selloff/', 'Which weekdays get the sharpest market moves?');
   add('btc-atlas', 'BTC Probability Atlas', 'asymmetry', '/asymmetry/btc_probability_atlas/', 'Explore scenarios instead of pretending to know the future.');
   add('flash-crash', 'Flash Crash Lab', 'asymmetry', '/asymmetry/flash-crash-lab/', 'What survives when the market stops behaving politely?');
   if (input.modelOlympicsPublic) add('model-olympics', 'Model Olympics', 'asymmetry', '/asymmetry/model-olympics/', 'Different computational minds meet the same frozen decisions.');
-  add('bran-lab', 'Bran Lab', 'meaning', '/meaning/Bran_lab/', 'A small arcade for a growing curiosity.');
+  add('bran-lab', 'Bran Lab', 'meaning', '/meaning/#bran-lab', 'Small worlds for a growing curiosity.');
+  add('curiosity-arcade', 'Curiosity Arcade', 'meaning', '/meaning/Bran_lab/', 'Games for curious minds, made to be explored.', 'page', 'bran-lab');
+  add('steal-an-egg', 'Steal an Egg', 'meaning', '/meaning/Bran_lab/basecamp-steal-an-egg-adventure/', 'An expedition, an alien egg and a little science along the way.', 'page', 'bran-lab');
   add('diary', 'Diary', 'meaning', '/meaning/#diary', 'Moments, questions and a life in its own words.');
+  add('american-hong-kong', 'American in Hong Kong', 'meaning', '/meaning/diary/202609/2026-09-07-american-in-hong-kong/', 'A letter across places, friendships and the years in between.', 'page', 'diary');
+  add('art-immortal-cells', 'From ART to Immortal Cells', 'meaning', '/meaning/diary/202609/2026-09-24-from-art-to-immortal-cells/en/', 'A conversation that wanders from cells to curiosity and emergence.', 'page', 'diary');
   add('research-council', 'Research Council', 'research', '/research/council/', 'How a human and AI minds pursue a question together.');
+  for (const [id,href] of [['honest-agent','/research/honestagent/'],['signal-or-silence','/research/signal-or-silence/'],['portable-self','/research/portable-self/']]) {
+    const study=[...input.studies,...input.experiments].find(item=>item.href===href&&item.maturity==='Empirical study');
+    if(study) add(id,study.title,'research',href,study.question);
+  }
   add('second-hand', 'The Second Hand', 'ouroboros', '/binary/coevolution/', 'Short plays on human–AI coevolution.');
   add('books', 'Books in the making', 'binary', '/binary/#books', 'Longer thoughts, still unfolding.');
   add('portfolio', 'An attention field', 'binary', '/binary/#portfolio', 'Subjects to study and connections to follow.');
@@ -70,6 +80,6 @@ export function buildKnowledgeGraph(input: GraphInput): SphereGraph {
     if (item) add(`latest-${group.label.toLowerCase().replaceAll(' ', '-')}`, group.label, group.domain, item.canonical, item.title + ' — ' + item.excerpt);
   }
   const ids = new Set(nodes.map(node => node.id));
-  if (ids.size !== nodes.length || nodes.length > 50 || edges.some(edge => !ids.has(edge.source) || !ids.has(edge.target))) throw new Error('Invalid or over-budget knowledge graph');
+  if (ids.size !== nodes.length || nodes.length > MAX_SPHERE_NODES || edges.some(edge => !ids.has(edge.source) || !ids.has(edge.target))) throw new Error('Invalid or over-budget knowledge graph');
   return { nodes, edges: [...new Map(edges.map(edge=>[`${edge.source}:${edge.target}:${edge.kind}`,edge])).values()] };
 }

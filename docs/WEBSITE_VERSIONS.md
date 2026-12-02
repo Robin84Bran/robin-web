@@ -261,3 +261,20 @@ layout changes. This is release integration, not another research increment.
 
 - Implementation preview PR: https://github.com/Robin84Bran/robin-web/pull/406
   (draft, held for owner approval).
+
+## 2026-12-02 — Sphere-first night homepage and shared Day/Night (revised private preview)
+
+- Robin requested one dark opening scene: name and original watch portrait above
+  the sphere. Replace the large eight-door garden with the interactive atlas;
+  retain the original narrative, all supplied language copy and canonical routes.
+- Add the specified Diary and Bran Lab branches, Honest Agent / Signal or Silence /
+  Portable Self studies, Bitcoin Cycle Hypothesis and Black Friday Selloff. The
+  default suggested study is The Honest Agent. Keep dynamic weekly windows bounded.
+- Add one self-hosted Day/Night control beside Language, including standalone
+  tools and future pages through the existing build. Default Night on homepage
+  and Asymmetry; preserve all other native page designs unless a reader chooses.
+  Persist explicit preferences locally; preserve scientific media and game logic.
+- Keep all publication workflows and existing source material. The SEO language
+  check now reads the actual html lang attribute with additional root attributes
+  present; it still requires the exact locale. No check is skipped or disabled.
+- Status: **PRIVATE PREVIEW in PR #406; revised homepage deployment awaits approval.**
