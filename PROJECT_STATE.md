@@ -1,3 +1,23 @@
+## Knowledge Sphere — private preview, 2 December 2026
+
+Robin requested implementation of Teddy’s PR #405 design and a working private
+preview before the new homepage is deployed. The documentation-only handoff is
+merged; homepage implementation remains on `codex/knowledge-sphere-20261202`.
+**Owner preview approval is required before merging this homepage into main.**
+
+The second section now presents a lightweight native 3D site map with drag/touch,
+selection, filters, local search, zoom, pause/reset, public page links and a full
+HTML fallback. Public metadata refreshes bounded research/publication windows at
+build time. Existing hero, eight doors and all owner-authored narrative/languages
+are retained; Now/Past expands below the sphere. No runtime dependency, service,
+publication cadence, workflow YAML, production setting or scheduler was changed.
+
+Desktop/phone and failure-path browser checks passed, as did all generated-route
+checks. Added JS is approximately 7.5 KB gzip; local initial-load comparisons had
+zero layout shift. The full release suite and dependency audit must pass on the
+final proposed revision. Private screenshots and benchmark receipts are retained
+locally. Maintenance and release boundaries: `docs/KNOWLEDGE_SPHERE.md`.
+
 ## AI Supply Chain briefing · 2 December 2026
 
 The November briefing on the supply-chain page and current map explains what

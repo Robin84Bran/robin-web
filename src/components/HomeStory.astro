@@ -2,6 +2,8 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import IdentityGarden from '../components/IdentityGarden.astro';
 import IdentityBridge from '../components/IdentityBridge.astro';
+import KnowledgeSphere from './KnowledgeSphere.astro';
+import { knowledgeCopy } from '../data/knowledgeCopy';
 import { identityHomeAlternates, identityProfiles } from '../data/identity';
 import { homeJapanese } from '../data/homeJapanese';
 import { createIdentityPageSchemas, createHomeSchemas } from '../lib/seo';
@@ -44,12 +46,24 @@ const { t, a } = homepageCopy(locale);
     </nav>
     <p class="zen-side-note" aria-hidden="true">AMERICAN FRONTIER MIND · JAPANESE ZEN SURFACE</p>
   </section>
-  <IdentityBridge locale={locale} />
+  <KnowledgeSphere locale={locale} />
+  <details class="home-reading shell">
+    <summary><span data-atlas-copy="story">{knowledgeCopy(locale).story}</span><span><span data-atlas-copy="storyNote">{knowledgeCopy(locale).storyNote}</span> <i aria-hidden="true">↗</i></span></summary>
+    <IdentityBridge locale={locale} />
+  </details>
   <script is:inline type="application/json" id="home-owner-copy" set:html={JSON.stringify({'zh-CN':homeHans,'zh-TW':homeHant,ja:homeJapanese}).replaceAll('<','\\u003c')} />
 </BaseLayout>
 
 <style>
   .zen-about { display: inline-flex; align-items: center; min-height: 44px; margin-top: .8rem; font-size: .7rem; letter-spacing: .12em; text-transform: uppercase; }
+  .home-reading { margin-block: 2rem 5rem; border-bottom: 1px solid var(--line); }
+  .home-reading > summary { list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.5rem; cursor: pointer; }
+  .home-reading > summary::-webkit-details-marker { display: none; }
+  .home-reading > summary > span:first-child { font: 400 clamp(1.4rem,3vw,2rem) var(--serif); }
+  .home-reading > summary > span:last-child { color: var(--muted); font: .68rem var(--sans); }
+  .home-reading summary i { display: inline-block; margin-left: 1rem; font-style: normal; color: var(--gold-dark); }
+  .home-reading[open] summary i { transform: rotate(90deg); }
+  .home-reading :global(.identity-bridge) { width: 100%; padding-block: 2rem 4rem; }
 </style>
 
 <style is:global>
