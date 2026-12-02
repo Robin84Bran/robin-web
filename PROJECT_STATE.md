@@ -1,5 +1,22 @@
 # iamrobin.ai — current website checkpoint
 
+## Frontier AI lab addition — approved release, 2 December 2026
+
+Robin approved the reviewed lab dossier and subsequent homepage refinement.
+U.S.–Asia expansion / Company map remains the opening view; Follow a company is
+an additional tool for OpenAI and Anthropic. Updated totals: 332 nodes (313 listed,
+19 context), 305 capability records and 23 separate capital records. Capability
+counterparties: OpenAI 20, Anthropic 16; documented coverage, not complete networks.
+
+Public packaging retains existing index metadata, mobile language-control spacing,
+historical archives, frozen evidence and walkthrough. No private review, checkpoint,
+browser state or raw download is published. Source parity and preservation tests
+are in `scripts/tests/supply-chain-release.test.mjs`; new source manifest is
+`docs/releases/supply-chain-frontier-20261202-manifest.json`.
+
+Route remains protected PR → verify → main → Workers Builds → live readback.
+Deployment is UNKNOWN until observed; previous release entries below are history.
+
 ## Study 13 page — local build, 2 December 2026
 
 Task branch `claude/research-your-queue-or-mine`: static W48 study page,
