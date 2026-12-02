@@ -4,13 +4,13 @@ Updated December 2, 2026. Latest focused lab research: December 2; earlier evide
 
 ## What is included
 
-337 company/context nodes: 313 listed issuers and 24 context nodes. The combined map contains 321 capability/service records and a separate 28-record capital/project ledger. Each relationship retains its evidence date, source links, stage and limitations. The original 100 Nasdaq and 100 Hong Kong issuer universes are historical benchmarks, not current index membership.
+350 company/context nodes: 313 listed issuers and 37 context nodes. The combined map contains 342 capability/service records and a separate 32-record capital/project ledger. Each relationship retains its evidence date, source links, stage and limitations. The original 100 Nasdaq and 100 Hong Kong issuer universes are historical benchmarks, not current index membership.
 
 The December 1 pass added 58 capability records and 75 registered sources for a selected twenty-company U.S. AI/technology cohort. The December 2 lab pass adds 23 capability records, 10 separate capital records, nine nodes and 23 primary sources. Neither is an exhaustive technology ranking. SoftBank Group and SoftBank Corp remain distinct. Capital participation is not operating supply, paid cash or completed project capacity.
 
 ## Follow a company — the new lab dossier
 
-U.S.–Asia expansion / Company map remains the homepage. Choose **Follow a company** beside it to inspect OpenAI, Anthropic, Google DeepMind or xAI. Five families distinguish physical supply, compute/data services, technical collaboration, distribution/adoption, and capital/governance. Evidence stages distinguish operating, planned, technical, limited pilot, historical installation/sale and inherited dated evidence. Corporate-boundary filters separate internal group resources from external counterparties. The original capability colors remain intact.
+U.S.–Asia expansion / Company map remains the homepage. Choose **Follow a company** beside it to inspect OpenAI, Anthropic, Google DeepMind, xAI, DeepSeek, Alibaba Qwen or ByteDance. Five families distinguish physical supply, compute/data services, technical collaboration, distribution/adoption, and capital/governance. Evidence stages distinguish operating, planned, technical, limited pilot, historical installation/sale and inherited dated evidence. Corporate-boundary filters separate internal group resources from external counterparties. The original capability colors remain intact.
 
 OpenAI has 20 documented capability counterparties and Anthropic 16, each up from 10. Each also has seven capital counterparties; those sets overlap the capability sets, so do not sum them. Several records can describe one counterparty. These are coverage counts, not complete ecosystems, economic centrality or spending weights.
 
@@ -36,6 +36,20 @@ Colossus access agreements remain planned without independent delivery confirmat
 
 Sources and limitations are attached to each card. Download the extension's [capability records](../data/frontier-four-records.csv), [capital records](../data/frontier-four-capital.csv) and [primary-source ledger](../data/frontier-four-sources.csv). The previous lab ledgers remain unchanged.
 
+### DeepSeek, Qwen and ByteDance
+
+The seven-ecosystem extension adds 21 capability/service records, four capital records, 13 context nodes and 23 sources: 22 primary and one labelled official secondary analysis. DeepSeek has eight documented capability peers (nine records), Qwen eight (nine), and ByteDance seven (seven). Funding records remain separate. Context nodes may be public companies outside the frozen listed universes; they are not all private firms.
+
+DeepSeek's technical report establishes historical NVIDIA H800 training hardware, not current procurement. Huawei compatibility and hosted APIs do not prove a training purchase. Qwen and Llama lineage in distilled models is open-model reuse, not a bilateral investment or paid partnership. The High-Flyer record is historical reporting attributed by CRS; current funding, ownership and later reported fundraising remain UNKNOWN.
+
+Qwen is an Alibaba team and model/product family, not a separate issuer. Internal PAI support and Model Studio distribution are distinct from AWS, Azure, Hugging Face and Kaggle channels. BMW integration via Banma remains planned without shipment verification; China Eastern's app integration is a separate service connection. Group-wide Alibaba capex is not assigned to Qwen.
+
+ByteDance's documented AI network uses DriveNets software, Broadcom silicon and UfiSpace systems. This does not establish its current GPU procurement, whole fleet or Seed-specific budget. BytePlus, Volcano Engine, Doubao and Dola are internal channels. General Atlantic's investment is historical; SoftBank Vision Fund 1 exposure and fair-value gains are not new cash paid to Seed.
+
+Independent hosted copies of open-weight models do not automatically lose service when the originating lab loses a supplier. Such distribution is excluded from outage propagation unless continuing upstream dependence is established. Contract values, current stakes, available substitute capacity and switching times remain UNKNOWN where undisclosed.
+
+Download the [capability records](../data/frontier-seven-records.csv), [capital ledger](../data/frontier-seven-capital.csv) and [sources](../data/frontier-seven-sources.csv). Each card exposes dates and claim-specific limitations.
+
 ### Explore the tools
 
 1. **Company map:** choose a company. Inspect incoming and outgoing relationships, then open individual source records. Micron, AMD and the large platform companies are included in the reviewed expansion.
@@ -53,7 +67,7 @@ Sources and limitations are attached to each card. Download the extension's [cap
 
 Green: compute/IP. Blue: cloud/software. Purple: co-development/technical enablement. Yellow: manufacturing/packaging. Orange: components/materials. Red: EDA/tooling. Teal: launch transport. Multicolor matrix cells show multiple relationship families, not economic weights.
 
-The ten illustrated hubs rank **documented network coverage**: unique counterparties, then record count. They are not an industry-wide centrality ranking. Research selection favors certain hubs; degree is not revenue, market share, concentration or real-world importance. 145 nodes have no capability relationship mapped in this release, including capital-only contexts. This reflects incomplete research, not independent businesses.
+The ten illustrated hubs rank **documented network coverage**: unique counterparties, then record count. They are not an industry-wide centrality ranking. Research selection favors certain hubs; degree is not revenue, market share, concentration or real-world importance. 147 nodes have no capability relationship mapped in this release, including capital-only contexts. This reflects incomplete research, not independent businesses.
 
 ## Valuations and evidence
 

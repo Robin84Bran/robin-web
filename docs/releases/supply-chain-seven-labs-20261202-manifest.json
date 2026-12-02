@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-02",
+  "privateReviewedCommit": "f47880d797a48a9308e0095841ea1adf13985485",
+  "priorPublicCommit": "a9c7aa9",
+  "nodes": 350,
+  "listed": 313,
+  "capabilityRecords": 342,
+  "capitalRecords": 32,
+  "frozenPanelSha256": "94990d8e238ec501506d4d56cfc1049ba0a435e09d7193219b074f1799c34d4c",
+  "sourceMatched": [
+    {
+      "file": "data/frontier-seven-data.js",
+      "sha256": "50fd76657ac1ab4f69cf736ebf6b8282f15598701c66b7171b0489a1b4643bd8"
+    },
+    {
+      "file": "data/frontier-seven-records.csv",
+      "sha256": "f8abbf6500c696176f6c0095b539b060b2985f8fe8973a026939a7f6f786f2a2"
+    },
+    {
+      "file": "data/frontier-seven-capital.csv",
+      "sha256": "44913615a80c2260e34646a33b475f9745aa13eac9c4b5c3907b9f6e1a32141a"
+    },
+    {
+      "file": "data/frontier-seven-sources.csv",
+      "sha256": "01d67739edce131906cf8e95875bc23abd03846f81450ae89fba0fb67553822f"
+    },
+    {
+      "file": "assets/frontier-labs.css",
+      "sha256": "02e00ec3e835fb6e4cab87f6d72eeb32ea435e2cd2f6759679398063a6af8fe1"
+    }
+  ],
+  "transforms": [
+    "Seven-dossier UI: neutral public research heading and public methodology links only.",
+    "Public index: additional data import and seven-company tooltip; existing homepage and frozen tab retained.",
+    "Landing: current node count and optional seven-company tool description."
+  ],
+  "exclusions": [
+    "Private research reviews and checkpoints",
+    "Browser state and QA output",
+    "Raw source downloads"
+  ]
+}
