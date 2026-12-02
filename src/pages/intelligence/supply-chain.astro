@@ -32,35 +32,22 @@ const schema = {
       </div>
     </div>
 
-    <aside class="review-note" aria-labelledby="review-note-title">
-      <div class="review-note__meta">
-        <span>November policy overlay</span>
-        <dl>
-          <div><dt>Snapshot</dt><dd><time datetime="2026-07-25">July 25, 2026</time></dd></div>
-          <div><dt>Evidence</dt><dd><time datetime="2026-11-19">November 19, 2026</time></dd></div>
-          <div><dt>Review</dt><dd><time datetime="2026-12-01">December 1, 2026</time></dd></div>
-        </dl>
+    <section class="review-note" aria-labelledby="review-note-title">
+      <div>
+        <p class="eyebrow">November briefing</p>
+        <h2 id="review-note-title">U.S. chip controls reach into the cloud</h2>
       </div>
       <div>
-        <p class="eyebrow">Advanced compute</p>
-        <h2 id="review-note-title">Remote compute became an export-control edge.</h2>
         <p>
-          A new U.S. rule extends defined advanced-computing controls to significant remote compute supplied through overseas data centers to or for certain headquartered entities. It adds customer due diligence and destination controls.
+          Since <time datetime="2026-11-19">November 19</time>, U.S. export controls can require a license when an overseas data center uses certain advanced chips to supply substantial remote computing power to customers. Where the customer or its ultimate parent is headquartered matters, including in China and Macau.
         </p>
         <p>
-          This is a policy overlay, not a new commercial relationship. Product classifications, aggregate compute, end use, ownership, authorizations, and current relationship status remain <strong>UNKNOWN</strong> for the mapped edges.
+          For cloud operators, screening customers and how they plan to use the compute becomes part of selling capacity. For AI teams buying large blocks of compute, it makes access worth checking before committing to a training schedule.
         </p>
-        <a href="https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors">Read the official rule ↗</a>
+        <a href="https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors">Read the U.S. rule ↗</a>
+        <p class="review-note__dates">Policy reviewed <time datetime="2026-12-01">December 1, 2026</time> · Original map snapshot <time datetime="2026-07-25">July 25, 2026</time></p>
       </div>
-      <div class="review-note__gaps">
-        <p class="eyebrow">Coverage gaps</p>
-        <ul>
-          <li>Critical-material freshness: <strong>UNKNOWN</strong> after a failed official retrieval.</li>
-          <li>Current HSCHK100 membership: <strong>UNKNOWN</strong>; no successor universe was created.</li>
-          <li>Relationship ledger: unchanged; fingerprint equality is not proof of continuity.</li>
-        </ul>
-      </div>
-    </aside>
+    </section>
 
     <div class="supply-frame">
       <div class="supply-frame-bar">
@@ -154,20 +141,14 @@ const schema = {
     line-height: 1.06;
   }
 
-  .review-note p,
-  .review-note li {
+  .review-note p {
     color: var(--muted);
     line-height: 1.65;
   }
 
-  .review-note strong { color: var(--ink); }
   .review-note a { color: var(--ink); text-underline-offset: 0.25em; }
-  .review-note__meta > span { color: var(--gold-dark); font-size: 0.62rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
-  .review-note dl { display: grid; gap: 0.65rem; margin: 1.25rem 0 0; }
-  .review-note dl div { padding-top: 0.65rem; border-top: 1px solid var(--line); }
-  .review-note dt { color: var(--muted); font-size: 0.59rem; letter-spacing: 0.09em; text-transform: uppercase; }
-  .review-note dd { margin: 0.15rem 0 0; font-family: var(--serif); }
-  .review-note__gaps ul { display: grid; gap: 0.7rem; margin: 1rem 0 0; padding-left: 1.1rem; }
+  .review-note .eyebrow { color: var(--gold-dark); }
+  .review-note__dates { margin: 1rem 0 0; font-size: 0.82rem; }
 
   .supply-frame-bar {
     display: flex;
@@ -202,7 +183,7 @@ const schema = {
     }
 
     .review-note {
-      grid-template-columns: 0.65fr 1.35fr 1fr;
+      grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
     }
   }
 </style>

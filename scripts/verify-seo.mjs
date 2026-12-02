@@ -321,9 +321,10 @@ if (existsSync(dist)) {
   check(powerTerms.includes('"@type":"Article"') && powerTerms.includes('"@type":"BreadcrumbList"'), 'AI infrastructure power-terms field note: Article and BreadcrumbList schema are required.');
   check(!powerTerms.includes('sourceThread') && !powerTerms.includes('source_thread') && !powerTerms.includes('chatgpt.com/c/'), 'AI infrastructure power-terms field note: private provenance pointer detected.');
   for (const html of [supplyChain, supplyChainMap]) {
-    check(html.includes('Remote compute became an export-control edge'), 'AI supply chain: November remote-compute overlay is missing.');
-    check(html.includes('2026-07-25') && html.includes('2026-11-19') && html.includes('2026-12-01'), 'AI supply chain: snapshot, evidence, and review dates must remain distinct.');
-    check(html.includes('UNKNOWN'), 'AI supply chain: material coverage gaps must remain explicit.');
+    const briefing = html.match(/<(?:section|details)\b[^>]*(?:aria-labelledby="review-note-title"|id="november-policy-note")[^>]*>[\s\S]*?<\/(?:section|details)>/)?.[0] ?? '';
+    check(briefing.includes('U.S. chip controls reach into the cloud') && briefing.includes('license'), 'AI supply chain: November cloud export-control briefing is missing.');
+    check(['2026-07-25', '2026-11-19', '2026-12-01'].every((date) => briefing.includes(`datetime="${date}"`)), 'AI supply chain: the briefing must distinguish snapshot, effective, and review dates.');
+    check(!/\bUNKNOWN\b|Coverage gaps/i.test(briefing), 'AI supply chain: keep audit statuses out of executive briefing copy.');
     check(!html.includes('sourceThread') && !html.includes('source_thread') && !html.includes('chatgpt.com/c/'), 'AI supply chain: private provenance pointer detected.');
   }
   check(ouroboros.includes('data-publication-calendar') && ouroboros.includes('data-calendar-entries'), 'ouroboros: publication calendar and complete archive data required.');
