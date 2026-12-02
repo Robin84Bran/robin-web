@@ -45,7 +45,8 @@ const indexableRoutes = new Set([
   '/intelligence/swarm-lab/', '/intelligence/swarm-lab/cell-city/', '/intelligence/swarm-lab/self-assembly/', '/intelligence/swarm-lab/mars-jar/', '/intelligence/swarm-lab/memory-islands/',
   '/intelligence/swarm-lab/known-trap/', '/intelligence/swarm-lab/attention-windows/', '/intelligence/swarm-lab/taste-drift/', '/intelligence/swarm-lab/shared-channel/', '/intelligence/swarm-lab/tuna-redux/',
 ]);
-const arcadeRoutes = ["/meaning/Bran_lab/", "/meaning/Bran_lab/SuperRun/", "/meaning/Bran_lab/GeoDash/", "/meaning/Bran_lab/PacMan/", "/meaning/Bran_lab/BlockLab/", "/meaning/Bran_lab/WonderTrail/", "/meaning/Bran_lab/KartLab/", "/meaning/Bran_lab/CloudMunch/", "/meaning/Bran_lab/BounceTrials/", "/meaning/Bran_lab/StarboundMath/"];
+const basecampRoute = "/meaning/Bran_lab/basecamp-steal-an-egg-adventure/";
+const arcadeRoutes = ["/meaning/Bran_lab/", "/meaning/Bran_lab/SuperRun/", "/meaning/Bran_lab/GeoDash/", "/meaning/Bran_lab/PacMan/", "/meaning/Bran_lab/BlockLab/", "/meaning/Bran_lab/WonderTrail/", "/meaning/Bran_lab/KartLab/", "/meaning/Bran_lab/CloudMunch/", "/meaning/Bran_lab/BounceTrials/", "/meaning/Bran_lab/StarboundMath/", basecampRoute];
 const agentSwarmRoutes = ['/intelligence/agent-swarm/', ...['roach-emergence', 'shared-reality', 'learn-forget-evolve', 'asteroid-button', 'ocean-swarm', 'minimum-intelligence'].map(slug => `/intelligence/agent-swarm/${slug}/`)];
 for (const route of agentSwarmRoutes) indexableRoutes.add(route);
 for (const route of arcadeRoutes) indexableRoutes.add(route);
@@ -164,6 +165,13 @@ if (existsSync(dist)) {
     }
     for (const name of ['twitter:card', 'twitter:title', 'twitter:description', 'twitter:image']) {
       check(html.includes(`name="${name}"`), `${route}: missing ${name}.`);
+    }
+
+    if (route === basecampRoute) {
+      check(one(html, /<title>([^<]+)<\/title>/i) === 'Basecamp steal an egg adventure', 'Basecamp: incorrect public title.');
+      check(html.includes('href="/meaning/Bran_lab/"'), 'Basecamp: missing arcade return link.');
+      const preview = new URL('art/orbit/vector-outpost.webp', expectedCanonical);
+      check(one(html, /<meta\s+property="og:image"\s+content="([^"]+)"/i) === preview.href && Boolean(fileForPath(preview.pathname)), 'Basecamp: missing or incorrect game preview.');
     }
 
     if (indexableRoutes.has(route)) {

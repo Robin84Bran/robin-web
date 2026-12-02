@@ -1,3 +1,7 @@
+## Basecamp steal an egg adventure · 2 December 2026
+
+Robin approved this game for Bran Lab. Meaning and the Curiosity Arcade link to the [playable adventure](/public/meaning/Bran_lab/basecamp-steal-an-egg-adventure/index.html). The site hosts the reviewed Orbital Division game and its fonts and artwork from the same origin. Progress and math/science history stay in the player's browser. A new site save starts independently of an earlier offline file. The protected PR records the release, Workers Build and public play checks.
+
 ## A Seat for Warren — owner-approved Diary release, 2 December 2026
 
 Robin approved the illustrated private draft, then requested two sentence edits,
