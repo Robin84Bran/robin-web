@@ -1,0 +1,89 @@
+{
+  "edition": "A Seat for Warren",
+  "date": "2026-12-02",
+  "status": "OWNER_APPROVED_LOCALLY_VERIFIED",
+  "baseline": "d8825ba94963dff6333b5f036c34b6209b2d3242",
+  "editions": [
+    {
+      "file": "src/content/diary/2026-12-02-a-seat-for-warren/article.md",
+      "language": "en",
+      "bodySha256": "d48183dc03c4a4af309e5e931f27c6f6818b5149e18342e4b61db6bbabeb8d79",
+      "canonical": "https://iamrobin.ai/meaning/diary/202612/2026-12-02-a-seat-for-warren/"
+    },
+    {
+      "file": "src/content/diary/2026-12-02-a-seat-for-warren/zh-hans.md",
+      "language": "zh-Hans",
+      "bodySha256": "9120296faa6111508e6ad2f5084ab58dba3b0962785f50b5330b2a630969ae52",
+      "canonical": "https://iamrobin.ai/meaning/diary/202612/2026-12-02-a-seat-for-warren/zh-hans/"
+    },
+    {
+      "file": "src/content/diary/2026-12-02-a-seat-for-warren/zh-hant.md",
+      "language": "zh-Hant",
+      "bodySha256": "285d4b86a4390f84d097a635fad1405d017ecdc9e2587df63361693c2a8b8457",
+      "canonical": "https://iamrobin.ai/meaning/diary/202612/2026-12-02-a-seat-for-warren/zh-hant/"
+    }
+  ],
+  "assetSha256": [
+    {
+      "sha256": "4971877772aa927d41c9493c0679bfb7f8cf9bb3735b5dc82b25f083f6869e99",
+      "path": "public/diary/2026-12-02-a-seat-for-warren/hero.webp"
+    },
+    {
+      "sha256": "290db363f3987af8b7c1af61a2344cba775746d813a00e407868421a03b52129",
+      "path": "public/diary/2026-12-02-a-seat-for-warren/og.webp"
+    },
+    {
+      "sha256": "57cc40ce6bdfab67ba6ebeefca70078d02ce51eae52e8b449269038b192fba08",
+      "path": "public/diary/2026-12-02-a-seat-for-warren/portraits/charles-darwin.jpg"
+    },
+    {
+      "sha256": "ec22fc3b8274adaacd7beb540c6e005b8b4ed93c42114ad5376b2cc8ce860b8b",
+      "path": "public/diary/2026-12-02-a-seat-for-warren/portraits/charlie-munger.jpg"
+    },
+    {
+      "sha256": "ecad69340b8aa1540fef3d6a9df3b97e9e3617a209d102e841d2e95e00b1584c",
+      "path": "public/diary/2026-12-02-a-seat-for-warren/portraits/claude-shannon-portrait.jpg"
+    },
+    {
+      "sha256": "3371c57fb86af47bbece2d2fe6fc0ac9910b4a74e8f8fa189663f154a94387fe",
+      "path": "public/diary/2026-12-02-a-seat-for-warren/portraits/friedrich-hayek.jpg"
+    },
+    {
+      "sha256": "f01097e573b55556647d4d735bfd5782d0edebac769e623de6883cba9632694e",
+      "path": "public/diary/2026-12-02-a-seat-for-warren/portraits/george-soros.jpg"
+    },
+    {
+      "sha256": "2773c941efdba3e465c54d08e95b1624088f5871cee88fbbd99778f01e612884",
+      "path": "public/diary/2026-12-02-a-seat-for-warren/portraits/isaac-newton.jpg"
+    },
+    {
+      "sha256": "ce39f56144d308991a86f67e1aedff5d802059e686fc9f43478ef9bc95e8031b",
+      "path": "public/diary/2026-12-02-a-seat-for-warren/portraits/john-maynard-keynes-portrait.jpg"
+    },
+    {
+      "sha256": "6a78823ad8f1b4ac785975866aa35b6e96d6d3711f05eda53e41a806cd4a23e1",
+      "path": "public/diary/2026-12-02-a-seat-for-warren/portraits/nassim-taleb.jpg"
+    },
+    {
+      "sha256": "89f19698a2363f5f48c37781291fa4223d287ed8775b36acc19b6061de3a21d4",
+      "path": "public/diary/2026-12-02-a-seat-for-warren/portraits/nikola-tesla-portrait.jpg"
+    },
+    {
+      "sha256": "e055e777cea6554ab0edb0b1e9377197113500000ff78fed8ed2dca8586e3d4f",
+      "path": "public/diary/2026-12-02-a-seat-for-warren/portraits/ray-dalio.jpg"
+    },
+    {
+      "sha256": "47710b31d4bf78fdb1a5ed06e5f8b0721b2217e7c7c9f4e727d2aed28a52c093",
+      "path": "public/diary/2026-12-02-a-seat-for-warren/portraits/warren-buffett.jpg"
+    }
+  ],
+  "verification": {
+    "releaseCheck": "PASS",
+    "dependencyAudit": "PASS",
+    "aidcTests": "6 PASS",
+    "browserLayouts": "All three editions at 1440, 390 and 375 pixels; no overflow; twelve loaded images per page; authored language navigation and Meaning discovery PASS",
+    "privacy": "No private chats, account metadata or research archives included"
+  },
+  "diaryAutomation": "PAUSED, unchanged",
+  "production": "UNKNOWN until protected merge, Workers Build and live byte readback"
+}

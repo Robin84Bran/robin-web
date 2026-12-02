@@ -1,3 +1,22 @@
+## A Seat for Warren — owner-approved Diary release, 2 December 2026
+
+Robin approved the illustrated private draft, then requested two sentence edits,
+the complete PAIC 2.0 note as a closing executive summary, and Gemini’s supplied
+Chinese translation in Simplified and Traditional Chinese. All three editions
+retain the eleven credited portraits, the reading-room illustration, the six-part
+2026 timeline, source notes and portrait licensing. Codex translated the appended
+notes, timeline and executive summary; the original Gemini text stays private.
+
+The shared Diary component changes only this entry’s localized introduction,
+footer, authored globe links and scoped portrait/timeline styles. Existing Diary
+bodies, automations, other publication workflows and production settings remain
+unchanged. The Diary scheduler remains PAUSED. No raw chats or account metadata
+are included in the release. Manifest: `docs/releases/diary-warren-20261202.json`.
+
+Full release checks, dependency audit, six AIDC checks, source-body and image
+hashes, and desktop/phone rendering checks passed. Production remains UNKNOWN
+until protected PR verify, merge, Workers Build and exact live readback.
+
 # iamrobin.ai — current website checkpoint
 
 ## Four-lab extension — approved release, 2 December 2026
