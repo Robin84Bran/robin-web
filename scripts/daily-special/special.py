@@ -290,6 +290,11 @@ class DailySpecial:
                   "Run the documented finish command only after deployed artifact, GitHub source and four public routes agree. "
                   "Update the public action progress receipt and the next-brief context, distinguishing research completion from any underlying decision. "
                   "Keep private state, prompts and logs out of public GitHub. If retried, inspect existing branch/PR/release before doing new work.")
+        if day >= "2026-12-03":
+            prompt += (" Public prose follows docs/PUBLIC_EDITORIAL_VOICE.md: tell the story of what we "
+                       "discovered in an inspiring, positive, sharp and elegant tone. Mention uncertainty "
+                       "when it matters; keep technical status labels in internal records. Preserve all "
+                       "measured outcomes, source qualifications and the existing authoring relay.")
         try:
             with (folder / "execution.jsonl").open("a") as log:
                 os.chmod(log.name, 0o600)

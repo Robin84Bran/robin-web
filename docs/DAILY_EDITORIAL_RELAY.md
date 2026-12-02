@@ -1,5 +1,10 @@
 # Daily Action and Daily Special — human-readable editorial relay
 
+3 December 2026: public prose follows `PUBLIC_EDITORIAL_VOICE.md`. Tell the
+discovery story for humans in an inspiring, positive, sharp and elegant voice.
+Mention uncertainty when it matters; keep technical verdicts in internal records.
+This changes prose, not the active model relay, factual checks or release gates.
+
 Owner direction: 23 October 2026. Active for the next new daily editions, dated
 24 October onward. Today's completed release and historical articles stay intact.
 This supersedes older daily article length, rigid report-style opening/ending,
