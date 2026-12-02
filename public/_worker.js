@@ -76,6 +76,11 @@ export default {
       return redirect(url, 301);
     }
 
+    if (/^\/egg\/?$/i.test(url.pathname)) {
+      url.pathname = '/meaning/Bran_lab/basecamp-steal-an-egg-adventure/';
+      return redirect(url, 301);
+    }
+
     // Keep shared/bookmarked arcade links on one canonical, case-sensitive path.
     const arcadePrefix = url.pathname.match(/^\/meaning\/bran_lab(?=\/|$)/i);
     if (arcadePrefix) {
