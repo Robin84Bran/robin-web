@@ -4,13 +4,13 @@ Updated December 2, 2026. Latest focused lab research: December 2; earlier evide
 
 ## What is included
 
-332 company/context nodes: 313 listed issuers and 19 context nodes. The combined map contains 305 capability/service records and a separate 23-record capital/project ledger. Each relationship retains its evidence date, source links, stage and limitations. The original 100 Nasdaq and 100 Hong Kong issuer universes are historical benchmarks, not current index membership.
+337 company/context nodes: 313 listed issuers and 24 context nodes. The combined map contains 321 capability/service records and a separate 28-record capital/project ledger. Each relationship retains its evidence date, source links, stage and limitations. The original 100 Nasdaq and 100 Hong Kong issuer universes are historical benchmarks, not current index membership.
 
 The December 1 pass added 58 capability records and 75 registered sources for a selected twenty-company U.S. AI/technology cohort. The December 2 lab pass adds 23 capability records, 10 separate capital records, nine nodes and 23 primary sources. Neither is an exhaustive technology ranking. SoftBank Group and SoftBank Corp remain distinct. Capital participation is not operating supply, paid cash or completed project capacity.
 
 ## Follow a company — the new lab dossier
 
-U.S.–Asia expansion / Company map remains the homepage. Choose **Follow a company** beside it to inspect OpenAI or Anthropic. Five families distinguish physical supply, compute/data services, technical collaboration, distribution/adoption, and capital/governance. Evidence stages distinguish operating, planned, technical, limited pilot and inherited dated evidence. The original capability colors remain intact.
+U.S.–Asia expansion / Company map remains the homepage. Choose **Follow a company** beside it to inspect OpenAI, Anthropic, Google DeepMind or xAI. Five families distinguish physical supply, compute/data services, technical collaboration, distribution/adoption, and capital/governance. Evidence stages distinguish operating, planned, technical, limited pilot, historical installation/sale and inherited dated evidence. Corporate-boundary filters separate internal group resources from external counterparties. The original capability colors remain intact.
 
 OpenAI has 20 documented capability counterparties and Anthropic 16, each up from 10. Each also has seven capital counterparties; those sets overlap the capability sets, so do not sum them. Several records can describe one counterparty. These are coverage counts, not complete ecosystems, economic centrality or spending weights.
 
@@ -23,6 +23,20 @@ Open any card for dates, primary links and limitations. Export retains the selec
 The full Anthropic prospectus URL redirected during review, so commitment-table snippets are not accepted evidence. The inspected Google SEC agreement stands on its own. SB Energy's later Ohio/NVIDIA guarantee perimeter remains a research gap; the accepted Milam record is site-specific. Current ownership, utilization, paid amounts and operational continuity remain incomplete. Earlier records are dated, not comprehensively recertified.
 
 ## How to use it
+
+### Google DeepMind and xAI
+
+The four-lab extension adds 16 capability/service records, five separate capital/ownership records, five contextual nodes and 18 primary sources. DeepMind has nine documented capability counterparties (10 records) and one internal funding counterpart. xAI has seven capability counterparties (eight records) and four capital counterparties. These are bounded coverage counts, not full ecosystems or a fair ranking of commercial importance. Internal and external peers are not interchangeable.
+
+Google supplies DeepMind's internal TPU/data-center resources and product channels. External records cover NVIDIA technical collaboration, Apptronik's robotics pilot, Boston Dynamics research and five enterprise consultancy partnerships. Parent funding is documented, but the standalone lab budget is UNKNOWN; Alphabet's entire capex is not assigned to DeepMind. Google procurement and customers are not automatically direct lab relationships.
+
+xAI's dossier separates historical NVIDIA/Supermicro installations and Tesla Megapack sales from Grok distribution through Microsoft, Google, Tesla and X. Distribution is not evidence that the distributor trains Grok. X is an internal group channel. SpaceX ownership and pre-acquisition Series E participation stay in the capital ledger; investor amounts and current stakes remain UNKNOWN. Tesla's proposed xAI investment became SpaceX stock: the existing parent-level record is available as context, not counted as a second direct lab investment.
+
+Colossus access agreements remain planned without independent delivery confirmation. Removing a hardware vendor does not erase already-installed equipment. Announced capacity risk is a separate scenario from operating service interruption; same-supplier round trips are excluded. DeepMind's complete vendor allocation, xAI's current procurement/debt and spare compute capacity remain research gaps.
+
+Sources and limitations are attached to each card. Download the extension's [capability records](../data/frontier-four-records.csv), [capital records](../data/frontier-four-capital.csv) and [primary-source ledger](../data/frontier-four-sources.csv). The previous lab ledgers remain unchanged.
+
+### Explore the tools
 
 1. **Company map:** choose a company. Inspect incoming and outgoing relationships, then open individual source records. Micron, AMD and the large platform companies are included in the reviewed expansion.
 2. **Physical & service / Reverse cash / Policy exposure:** these are separate interpretations. Reverse cash is a derived economic direction, not a payment receipt. Collaboration does not establish a purchase.

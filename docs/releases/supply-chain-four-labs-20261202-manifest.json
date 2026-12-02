@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-02",
+  "privateReviewedCommit": "c1b0e0b4d807f0459dc73df457adca076a5ac302",
+  "priorPublicCommit": "d8825ba94963dff6333b5f036c34b6209b2d3242",
+  "nodes": 337,
+  "listed": 313,
+  "capabilityRecords": 321,
+  "capitalRecords": 28,
+  "frozenPanelSha256": "94990d8e238ec501506d4d56cfc1049ba0a435e09d7193219b074f1799c34d4c",
+  "sourceMatched": [
+    {
+      "file": "data/frontier-four-data.js",
+      "sha256": "cdb522072990e7ef38ab4f5cec1f766665439d76472e919ac4122ea886b72e29"
+    },
+    {
+      "file": "data/frontier-four-records.csv",
+      "sha256": "b2b847aa01d223da1fb6335570d10a8a83dbddc892ba5d86c49e8700fb7747fd"
+    },
+    {
+      "file": "data/frontier-four-capital.csv",
+      "sha256": "c6834428a6b33ba805bfc1d859e131a2e8e3545b82591a0dd901638d14b57c43"
+    },
+    {
+      "file": "data/frontier-four-sources.csv",
+      "sha256": "468016c3338402a9cb7654abbadcda1b482b6b849562e56f0df61d9d755fcd72"
+    },
+    {
+      "file": "assets/frontier-labs.css",
+      "sha256": "0cec9fc3e23038399ba7fbc3675fa487cc4247cb3cb6aaa5e3a433cf4a9770ad"
+    },
+    {
+      "file": "assets/asia-model.js",
+      "sha256": "0da102ccf440532638965bd2b992a2fbfadf028bb2c132b3f7ab5e0217ae92c7"
+    }
+  ],
+  "transforms": [
+    "Four-lab UI: neutral public research heading and public methodology links only.",
+    "Public index: additional data import and four-lab tooltip; existing homepage and frozen tab retained.",
+    "Public directory: Frontier evidence-layer label.",
+    "Landing: current node count and optional four-lab tool description."
+  ],
+  "exclusions": [
+    "Private research reviews and checkpoints",
+    "Browser state and QA output",
+    "Raw source downloads"
+  ]
+}
