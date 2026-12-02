@@ -82,7 +82,7 @@ test('About uses one structure, all approved paragraphs and intact public links'
   assert.match(pages[2],/<p data-about-copy="roots0"[^>]*>年方十三半，正值豆蔻年華/);
 });
 
-test('homepage editions share all owner copy, eight doors and original link destinations', () => {
+test('homepage editions share owner narrative and link destinations, with the sphere replacing the door garden', () => {
   const read = p => readFileSync(new URL('../../dist/'+p+'index.html',import.meta.url),'utf8');
   const pages = ['', 'zh-hans/', 'zh-hant/', 'ja/'].map(read);
   const packet = JSON.parse(pages[0].match(/id="home-owner-copy"[^>]*>(.*?)<\/script>/s)[1]);
@@ -98,7 +98,9 @@ test('homepage editions share all owner copy, eight doors and original link dest
     assert.equal((html.match(/<h1\b/g)||[]).length,1);
     assert.equal((html.match(/data-home-copy="past\d"/g)||[]).length,5);
     assert.equal((html.match(/data-home-copy="now\d"/g)||[]).length,7);
-    assert.equal((html.match(/data-home-copy="door\d"/g)||[]).length,8);
+    assert.equal((html.match(/data-home-copy="door\d"/g)||[]).length,0);
+    assert.match(html,/data-knowledge-sphere/);
+    assert.doesNotMatch(html,/class="zen-garden"/);
     assert.equal((html.match(/data-home-copy="phase\d"/g)||[]).length,4);
     for (const href of links) assert.ok(hrefs(html).includes(href),href);
     assert.match(html,/width="829" height="1122"/);

@@ -51,4 +51,5 @@ const { currentPath } = Astro.props;
   @media(max-width: 640px) { .header-inner { grid-template-columns: 1fr auto; } .header-inner > nav { grid-row: 2; grid-column: 1 / -1; width: 100%; } .nav-list { justify-content: space-between; gap: .3rem; } .official-links { grid-column: 2; grid-row: 1; } }
   .official-links { display: flex; flex-wrap: nowrap; align-items: center; justify-content: flex-end; gap: .4rem .85rem; }
   .official-links a { text-decoration: none; }
+  @media(max-width:640px) { .official-links { column-gap:.35rem; } }
 </style>

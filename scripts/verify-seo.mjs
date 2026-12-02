@@ -191,7 +191,7 @@ if (existsSync(dist)) {
         'zh-Hant': new URL(`${family}zh-hant/`, `${origin}/`).toString(),
         ja: new URL(`${family}ja/`, `${origin}/`).toString(),
       };
-      check(html.includes(`<html lang="${locale}">`), `${route}: html lang must be ${locale}.`);
+      check(one(html, /<html\b[^>]*\slang=["']([^"']+)["']/i) === locale, `${route}: html lang must be ${locale}.`);
       for (const [hreflang, href] of Object.entries(expectedAlternates)) {
         check(html.includes(`rel="alternate" hreflang="${hreflang}" href="${href}"`), `${route}: missing reciprocal ${hreflang} alternate.`);
       }
@@ -201,7 +201,7 @@ if (existsSync(dist)) {
 
     const identityFamily = identityFamilyByRoute.get(route);
     if (identityFamily) {
-      check(html.includes(`<html lang="${identityFamily.locale}">`), `${route}: identity html lang must be ${identityFamily.locale}.`);
+      check(one(html, /<html\b[^>]*\slang=["']([^"']+)["']/i) === identityFamily.locale, `${route}: identity html lang must be ${identityFamily.locale}.`);
       for (const [hreflang, alternateRoute] of Object.entries(identityFamily.family)) {
         const href = new URL(alternateRoute, `${origin}/`).toString();
         check(html.includes(`rel="alternate" hreflang="${hreflang}" href="${href}"`), `${route}: missing reciprocal identity ${hreflang} alternate.`);

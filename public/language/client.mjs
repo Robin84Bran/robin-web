@@ -20,7 +20,7 @@ let menu = document.querySelector('#site-language');
 if (!menu) {
   document.body.insertAdjacentHTML('beforeend', languageMenuMarkup());
   menu = document.querySelector('#site-language');
-  menu.classList.add('site-language--floating');
+  menu.closest('.site-controls').classList.add('site-controls--floating');
 }
 const status = menu.querySelector('[role="status"]');
 const buttons = [...menu.querySelectorAll('[data-language]')];

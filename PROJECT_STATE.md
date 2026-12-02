@@ -1,3 +1,54 @@
+## Knowledge Sphere — owner-approved release, 3 December 2026
+
+Robin approved the revised homepage and shared Day/Night control for publication.
+Fix About's decorative paper illustration in Night with a scoped dark blend;
+its native Day appearance, all biography text and source image remain unchanged.
+This approval supersedes the earlier preview holds recorded below. Complete
+PR #406 through required exact-head verify, protected main and existing Workers
+Builds, then verify live homepage, destinations and Day/Night on desktop/iPhone.
+Publication schedules, content, scientific media/data and workflows are preserved.
+Verify live pages against the exact merged source; publication receipts are
+recorded with PR #406 and in the private release review folder.
+
+## Knowledge Sphere — owner revisions, private preview, 2 December 2026
+
+Robin requested a continuous dark sphere-first homepage, the original watch
+portrait beside the name, replacement of the large eight-door garden, and more
+specific diary/game/research/Asymmetry destinations. Those revisions are in the
+same task branch and draft PR #406; the full narrative and source copy remain.
+
+A shared Day/Night control now sits beside Language on regular and standalone
+pages through the existing build. Homepage and Asymmetry default to Night; other
+pages retain their native designs. Explicit preferences persist locally. CSS
+paint adaptation leaves scientific media/data and playable logic intact. No
+publication schedule, workflow YAML, research protocol or account setting changes.
+
+The implementation remains a private preview. **Do not merge PR #406 or deploy
+the homepage before Robin approves this revised preview.** Run required checks
+on the final head, then use the normal protected main / Workers Builds route only
+after approval. Implementation/maintenance: `docs/KNOWLEDGE_SPHERE.md`.
+
+## Knowledge Sphere — first preview, 2 December 2026
+
+Robin requested implementation of Teddy’s PR #405 design and a working private
+preview before the new homepage is deployed. The documentation-only handoff is
+merged; homepage implementation remains on `codex/knowledge-sphere-20261202`
+in draft PR https://github.com/Robin84Bran/robin-web/pull/406.
+**Owner preview approval is required before merging this homepage into main.**
+
+The second section now presents a lightweight native 3D site map with drag/touch,
+selection, filters, local search, zoom, pause/reset, public page links and a full
+HTML fallback. Public metadata refreshes bounded research/publication windows at
+build time. Existing hero, eight doors and all owner-authored narrative/languages
+are retained; Now/Past expands below the sphere. No runtime dependency, service,
+publication cadence, workflow YAML, production setting or scheduler was changed.
+
+Desktop/phone and failure-path browser checks passed, as did all generated-route
+checks. Added JS is approximately 7.5 KB gzip; local initial-load comparisons had
+zero layout shift. The full release suite and dependency audit must pass on the
+final proposed revision. Private screenshots and benchmark receipts are retained
+locally. Maintenance and release boundaries: `docs/KNOWLEDGE_SPHERE.md`.
+
 ## AI Supply Chain briefing · 2 December 2026
 
 The November briefing on the supply-chain page and current map explains what

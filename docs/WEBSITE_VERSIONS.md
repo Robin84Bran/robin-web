@@ -234,3 +234,58 @@ layout changes. This is release integration, not another research increment.
   not claim production completion before those receipts.
 
 - Protected release PR: https://github.com/Robin84Bran/robin-web/pull/400.
+
+
+## 2026-12-02 — Knowledge Sphere homepage (private preview)
+
+- Teddy’s documentation-only design handoff, PR #405, is merged. Baseline:
+  `5d1c5ede3b706d438054f816f5235c84ce570f2d`.
+- Working implementation: `codex/knowledge-sphere-20261202`. Status:
+  **PRIVATE PREVIEW — new homepage deployment awaits Robin’s approval**.
+- Add a true spherical-coordinate/perspective site map in the second homepage
+  section, with native Canvas drawing, readable DOM labels, domain filters,
+  local search, selection/open links, drag/touch, zoom, reset and pause/resume.
+- Generate a bounded, public-only graph from existing registries and published
+  metadata. Validate targets, fragments, privacy, deterministic structure and
+  actual study-to-playable mappings during existing builds. No new scheduler.
+- Preserve the hero, eight doors, canonical routes, original Now/Past markup,
+  and all supplied language copy. Keep the full story in a native expandable
+  section below the map. Existing language-control service remains unchanged.
+- Added JS measured about 7.5 KB gzip, with no new runtime dependency. Browser
+  checks passed at five widths, all four locales, touch/keyboard navigation,
+  reduced motion, no JavaScript/Canvas and blocked WebGL. Local measured CLS: 0.
+- No publication workflow cadence, workflow YAML, dependency version, account,
+  production setting or artifact archive is changed. See `KNOWLEDGE_SPHERE.md`.
+- Production homepage replacement, implementation merge, deployment and live
+  verification remain gated on owner preview approval.
+
+- Implementation preview PR: https://github.com/Robin84Bran/robin-web/pull/406
+  (draft, held for owner approval).
+
+## 2026-12-02 — Sphere-first night homepage and shared Day/Night (revised private preview)
+
+- Robin requested one dark opening scene: name and original watch portrait above
+  the sphere. Replace the large eight-door garden with the interactive atlas;
+  retain the original narrative, all supplied language copy and canonical routes.
+- Add the specified Diary and Bran Lab branches, Honest Agent / Signal or Silence /
+  Portable Self studies, Bitcoin Cycle Hypothesis and Black Friday Selloff. The
+  default suggested study is The Honest Agent. Keep dynamic weekly windows bounded.
+- Add one self-hosted Day/Night control beside Language, including standalone
+  tools and future pages through the existing build. Default Night on homepage
+  and Asymmetry; preserve all other native page designs unless a reader chooses.
+  Persist explicit preferences locally; preserve scientific media and game logic.
+- Keep all publication workflows and existing source material. The SEO language
+  check now reads the actual html lang attribute with additional root attributes
+  present; it still requires the exact locale. No check is skipped or disabled.
+- Status: **PRIVATE PREVIEW in PR #406; revised homepage deployment awaits approval.**
+
+## 2026-12-03 — Owner-approved Knowledge Sphere release
+
+- Robin approved the revised sphere-first homepage and universal Day/Night for
+  publication through PR #406 and the existing protected release route.
+- About keeps its original Day design. In Night, its decorative living-thread
+  illustration blends into the dark ground instead of retaining a paper rectangle.
+  This scoped art treatment leaves biography copy, portraits and scientific media
+  unchanged; the original illustration bytes are preserved.
+- Preserve all content and publication workflows. Verify live homepage, its links,
+  and Day/Night on desktop and iPhone after the Workers Build completes.
