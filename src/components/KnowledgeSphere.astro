@@ -44,7 +44,7 @@ const graph = buildKnowledgeGraph({ experiments:programme.experiments, studies:p
     <aside class="atlas-inspector" aria-live="polite" aria-atomic="true" data-enhanced hidden>
       <p class="atlas-selection-kind" data-selected-kind>{words.selected}</p><span class="atlas-inspector-rule" aria-hidden="true"></span>
       <h3 data-selected-title>{words.overviewTitle}</h3><p data-selected-description>{words.overview}</p>
-      <a class="atlas-open" data-open-page href="/research/"><span data-atlas-copy="open">{words.open}</span><span aria-hidden="true"> ↗</span></a>
+      <a class="atlas-open" data-open-page href="/research/" hidden><span data-atlas-copy="open">{words.open}</span><span aria-hidden="true"> ↗</span></a>
       <div class="atlas-related"><p data-atlas-copy="connected">{words.connected}</p><div data-related></div></div>
     </aside>
     <div class="atlas-controls" data-enhanced hidden>
@@ -63,13 +63,20 @@ const graph = buildKnowledgeGraph({ experiments:programme.experiments, studies:p
 <script>
   const atlas = document.querySelector<HTMLElement>('[data-knowledge-sphere]');
   if (atlas) {
+    const fallback = () => { atlas.dataset.state = 'fallback'; };
+    if (!('IntersectionObserver' in window)) fallback();
+    else {
     const observer = new IntersectionObserver(async entries => {
       if (!entries.some(entry=>entry.isIntersecting)) return;
       observer.disconnect();
-      try { const { mountKnowledgeSphere } = await import('../scripts/knowledgeSphere'); mountKnowledgeSphere(atlas); }
-      catch { /* The complete, crawlable directory remains the fallback. */ }
+      try {
+        const { mountKnowledgeSphere } = await import('../scripts/knowledgeSphere'); mountKnowledgeSphere(atlas);
+        if (atlas.dataset.state !== 'interactive') fallback();
+      }
+      catch { fallback(); }
     }, {rootMargin:'250px'});
     observer.observe(atlas);
+    }
   }
 </script>
 <style>
@@ -147,7 +154,13 @@ const graph = buildKnowledgeGraph({ experiments:programme.experiments, studies:p
   .atlas-directory-grid li a > span { color:var(--gold); }
   .atlas-no-results { font:.85rem/1.7 var(--sans); }
   [hidden] { display:none !important; }
-  [data-state=static] .atlas-frame { display:none; }
+  [data-state=static] .atlas-frame,[data-state=fallback] .atlas-frame { display:none; }
+  /* The first-screen globe reserves its final layout before the lazy controller
+     arrives. Without JS, or after enhancement failure, the open list is primary. */
+  :global(html[data-site-js=true]) [data-state=static] .atlas-frame { display:flex; }
+  :global(html[data-site-js=true]) [data-state=static] .atlas-directory { display:none; }
+  :global(html[data-site-js=true]) [data-state=static] :is(.atlas-tools,.atlas-inspector)[hidden] { display:block !important; visibility:hidden; }
+  :global(html[data-site-js=true]) [data-state=static] .atlas-controls[hidden] { display:flex !important; visibility:hidden; }
   @media (max-width:68rem) {
     .atlas-tools { left:1.5rem; width:9rem; }
     .atlas-inspector { right:1.5rem; width:11rem; }

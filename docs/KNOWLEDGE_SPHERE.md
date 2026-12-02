@@ -14,6 +14,9 @@ framework migration, WebGL requirement, remote graph service or runtime dependen
 JavaScript loads near the section and drawing stops offscreen, in a hidden tab,
 on interaction or when paused. Reduced motion starts paused. Vertical mobile
 scrolling and browser pinch zoom remain native; horizontal gestures turn the sphere.
+The initial scene reserves its enhanced layout, including phone controls, to avoid
+a directory-to-globe jump. Missing Canvas/observer/module support restores the
+complete open directory; one five-second recovery also handles a missing bundle.
 
 Robin's revised direction places the name and softly masked watch portrait above
 the sphere in one continuous night scene. The eight-door garden is replaced by
