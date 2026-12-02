@@ -18,7 +18,7 @@
     const superseded = new Set(expansion.relationships.flatMap(e => e.supersedes));
     const frozen = [...baseline.relationships,...baseline.bridgeRelationships].filter(e => !superseded.has(e.id)).map(e => ({...e, layer:'frozen', review_date:'2026-07-25'}));
     const annotations = new Map((expansion.frontier_annotations||[]).map(a=>[a.id,a]));
-    const edges = [...frozen, ...expansion.relationships.map(e => ({...e,layer:e.layer||'new',review_date:e.review_date||expansion.reviewed}))].map(e=>{const a=annotations.get(e.id);return a?{...e,family:a.family,frontier_stage:a.frontier_stage,status:a.status||e.status,annotation:a.reason,annotation_sources:a.source_ids}:e;});
+    const edges = [...frozen, ...expansion.relationships.map(e => ({...e,layer:e.layer||'new',review_date:e.review_date||expansion.reviewed}))].map(e=>{const a=annotations.get(e.id);return a?{...e,family:a.family,frontier_stage:a.frontier_stage,status:a.status||e.status,annotation:a.reason,annotation_sources:a.source_ids,...Object.fromEntries(['propagation','resource_group','relationship_scope'].filter(k=>Object.hasOwn(a,k)).map(k=>[k,a[k]]))}:e;});
     const sources = new Map([...baseline.sources, ...expansion.sources].map(s => [s.id,s]));
     const policies = new Map(baseline.policies.map(p => [p.id,p]));
     function select({focus,kind='all',layer='all',view='dependency'}) {

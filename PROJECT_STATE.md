@@ -1,5 +1,22 @@
 # iamrobin.ai — current website checkpoint
 
+## Four-lab extension — approved release, 2 December 2026
+
+Robin authorized publication of the reviewed Google DeepMind/xAI extension.
+Company map remains the U.S.–Asia homepage; Follow a company covers four labs.
+Totals: 337 nodes (313 listed, 24 context), 321 capability records and 28 capital
+records. Internal group services, external distribution, historical hardware and
+capital remain separate. Counts represent documented coverage, not completeness.
+
+Private reviewed source: RobinOS2 PR #45, merge c1b0e0b4d807f0459dc73df457adca076a5ac302.
+Public source/parity manifest: docs/releases/supply-chain-four-labs-20261202-manifest.json.
+Earlier manifests, benchmark ledgers and archives are untouched. Public UI uses
+neutral research wording and the public guide; private reviews/QA are not copied.
+Frozen-tab hash and prior source hashes are enforced by release tests.
+
+Production status is UNKNOWN until the protected PR, deployment and live readback
+complete. Rollback: revert this scoped release through the same protected route.
+
 ## Frontier AI lab addition — approved release, 2 December 2026
 
 Robin approved the reviewed lab dossier and subsequent homepage refinement.
