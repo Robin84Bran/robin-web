@@ -2,7 +2,8 @@
 
 Robin requested implementation of Teddy’s PR #405 design and a working private
 preview before the new homepage is deployed. The documentation-only handoff is
-merged; homepage implementation remains on `codex/knowledge-sphere-20261202`.
+merged; homepage implementation remains on `codex/knowledge-sphere-20261202`
+in draft PR https://github.com/Robin84Bran/robin-web/pull/406.
 **Owner preview approval is required before merging this homepage into main.**
 
 The second section now presents a lightweight native 3D site map with drag/touch,

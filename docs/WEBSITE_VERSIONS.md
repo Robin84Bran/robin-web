@@ -258,3 +258,6 @@ layout changes. This is release integration, not another research increment.
   production setting or artifact archive is changed. See `KNOWLEDGE_SPHERE.md`.
 - Production homepage replacement, implementation merge, deployment and live
   verification remain gated on owner preview approval.
+
+- Implementation preview PR: https://github.com/Robin84Bran/robin-web/pull/406
+  (draft, held for owner approval).
