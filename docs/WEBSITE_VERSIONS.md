@@ -302,3 +302,14 @@ layout changes. This is release integration, not another research increment.
   article bodies, structured outcomes and historical source evidence remain.
 - Document the sphere's actual automatic windows and its study-linked game
   selection. Its curation and code are unchanged by this writing update.
+
+## 2026-12-03 — Playable experiments join the Sphere immediately
+
+- The latest three weekly games now appear from the existing programme and Kid
+  catalogues as soon as their playable release is built. Research readiness no
+  longer controls game discovery; future weeks and drafts remain excluded.
+- Published research adds its recorded study/game connection automatically on
+  the normal publication build. The connection leads "Keep exploring" in both
+  directions. Protocols never become empirical-study links.
+- Preserve the current design, pinned destinations, bounded map, complete
+  libraries and publication/research workflows. No new scheduler or dependency.

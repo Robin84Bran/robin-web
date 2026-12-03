@@ -93,7 +93,9 @@ export function mountKnowledgeSphere(root:HTMLElement) {
   function relate(node?:SphereNode){
     const ids=new Set<string>();
     if(node){
-      graph.edges.filter(edge=>edge.source===node.id||edge.target===node.id).forEach(edge=>ids.add(edge.source===node.id?edge.target:edge.source));
+      graph.edges.filter(edge=>edge.source===node.id||edge.target===node.id)
+        .sort((a,b)=>Number(b.kind==='playable_seed')-Number(a.kind==='playable_seed'))
+        .forEach(edge=>ids.add(edge.source===node.id?edge.target:edge.source));
       if(node.kind==='page') graph.nodes.filter(other=>other.domain===node.domain&&other.id!==node.id).slice(0,3).forEach(other=>ids.add(other.id));
     } else ['supply-chain','honest-agent','latest-the-latest-diary'].forEach(id=>ids.add(id));
     related.replaceChildren(...[...ids].map(id=>nodeMap.get(id)).filter((node):node is SphereNode=>Boolean(node)).slice(0,node?.kind==='domain'?8:3).map(item=>{
