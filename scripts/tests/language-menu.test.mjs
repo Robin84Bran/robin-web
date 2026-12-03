@@ -200,3 +200,14 @@ test('authored Diary language routes are complete, local and isolated from histo
     assert.doesNotMatch(readFileSync(new URL(route+'index.html',root),'utf8'), /id="diary-authored-editions"/);
   }
 });
+
+test('authored Binary editions keep saved automatic translation from replacing reviewed copy', () => {
+  const root = new URL('../../dist/', import.meta.url);
+  const base = '/binary/stories/the-reward-ended-the-quote-improved/';
+  const expected = { en: base, 'zh-Hans': base+'zh-hans/', 'zh-Hant': base+'zh-hant/', ja: base+'ja/' };
+  for (const route of Object.values(expected)) {
+    const html = readFileSync(new URL(route.slice(1)+'index.html',root),'utf8');
+    const packet = JSON.parse(html.match(/id="diary-authored-editions"[^>]*>(.*?)<\/script>/s)[1]);
+    assert.deepEqual(packet,expected);
+  }
+});
