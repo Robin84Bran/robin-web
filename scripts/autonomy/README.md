@@ -6,6 +6,11 @@ uncertainty when it matters; keep technical status labels in internal records.
 Apply this to experiment explanations, Kid editions, stories and Research pages.
 Existing job ownership, scientific protocols, reviews and release gates remain.
 
+The Knowledge Sphere reads those same programme/Kid catalogues on each build.
+New playable games enter its recent weekly window immediately; their published
+studies gain the recorded game connection when ready. Keep the existing shared
+catalogue updates and release checks; no separate Sphere update job is required.
+
 ## Current workflow — owner update 30 November 2026
 
 See the [automation map and Mermaid diagrams](../../docs/AUTOMATION_MAP.md).

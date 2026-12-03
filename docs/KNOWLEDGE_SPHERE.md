@@ -29,14 +29,32 @@ existing language-change event without changing the translation service.
 
 The sphere refreshes on each normal publication build. It is a curated, rotating
 selection, with links into the full libraries, rather than an expanding archive
-of every page. The latest Diary link updates automatically. Research uses the
-existing programme registry, and the current weekly-game stars come from its
-published empirical-study entries and explicit study-to-game pairs. A new playable
-game appears in Intelligence before its study is ready; that game does not gain a
-new sphere star solely because its playable page exists. Keep those existing
-registries synchronized through the publishing workflow. New sections and pinned
-favorites are deliberate editorial choices. No manual sphere edit is needed for
-the automatic windows once their source metadata is published.
+of every page. The latest Diary link updates automatically. The newest three
+playable weekly experiments enter immediately on their normal publication build,
+independently of research maturity. They are ordered by ISO week, so an appended
+catalogue entry works too. The week is an ordering label, never an extra wait for
+an already playable release. Drafts and entries without an explicit playable
+destination are excluded; built destinations must pass the existing public-route
+checks. Upcoming games stay out until the weekly workflow registers their release.
+
+The update mechanism uses the existing shared catalogues:
+
+1. The weekly workflow registers the game in `research-programme.json` and its
+   matching Kid chapter in `research-kid-edition.json`, as it already does.
+   The Sphere matches their stable IDs and uses the chapter's actual `play` URL.
+2. The same protected publication build adds the game to the recent window.
+   A protocol or an upcoming study supplies no empirical-study star or link.
+3. When research is published, the workflow records its real study URL in those
+   same catalogues. The next normal build adds the study star and its explicit
+   connection to the game. Each appears in the other's "Keep exploring" links,
+   with the game/study connection placed first. On phones, that paired link stays
+   visible with a full-height tap target while the unselected view stays compact.
+   No Sphere-specific edit is needed.
+
+Older games rotate into the complete Intelligence library as new weeks arrive;
+existing research windows and pinned favourites remain. New sections and pinned
+favourites are deliberate editorial choices. No second registry, scheduler,
+poller, model call or maintenance service is introduced.
 
 - Eight structural doors and a small explicit public destination allowlist live
   in `src/lib/knowledgeGraph.ts`.
@@ -63,8 +81,9 @@ runtime, inbox, external or active-script URL is eligible.
 
 Run the existing `pnpm run release:check`. The postbuild suite now includes
 `scripts/tests/knowledge-sphere.test.mjs`: deterministic graph construction,
-deduplication, valid edges, draft/future/private-metadata exclusion, actual seed
-mapping, and every built destination/fragment/fallback link in all four homepages.
+deduplication, valid edges, draft/future-edition/private-metadata exclusion, immediate play
+discovery, the seed-to-published-study transition, ISO-week ordering across years,
+actual seed mapping, and every built destination/fragment/fallback link in all four homepages.
 Existing checks are retained. Publication schedules and workflow YAML are untouched.
 
 Implementation: `KnowledgeSphere.astro`, `knowledgeSphere.ts`, `knowledgeGraph.ts`

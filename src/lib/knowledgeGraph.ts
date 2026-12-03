@@ -13,9 +13,10 @@ export type Domain = typeof sphereDomains[number][0];
 export const MAX_SPHERE_NODES = 56;
 export interface SphereNode { id: string; label: string; domain: Domain; url: string; summary: string; kind: 'domain' | 'page'; tags: string[]; }
 export interface SphereGraph { nodes: SphereNode[]; edges: { source: string; target: string; kind: 'belongs_to' | 'playable_seed' }[]; }
-interface Study { title: string; href?: string; question: string; maturity?: string; id?: string; }
+interface Study { title: string; href?: string; question: string; maturity?: string; id?: string; week?: string; draft?: boolean; }
+interface Seed { id: string; study?: string | null; play?: string | null; related?: boolean; }
 export interface PublicEdition { title: string; canonical: string; excerpt: string; date: string; draft: boolean; }
-export interface GraphInput { experiments: Study[]; studies: Study[]; seeds: {study?:string|null;play?:string|null}[]; councils: { title: string; slug: string; date: string }[]; editions: { domain: Domain; label: string; items: PublicEdition[] }[]; today: string; modelOlympicsPublic: boolean; }
+export interface GraphInput { experiments: Study[]; studies: Study[]; seeds: Seed[]; councils: { title: string; slug: string; date: string }[]; editions: { domain: Domain; label: string; items: PublicEdition[] }[]; today: string; modelOlympicsPublic: boolean; }
 export function publicPath(url: string): string {
   const parsed = new URL(url, 'https://iamrobin.ai');
   if (parsed.origin !== 'https://iamrobin.ai' || parsed.search || !parsed.pathname.startsWith('/') || /(?:private|runtime|inbox|draft|\.\.)/i.test(decodeURIComponent(parsed.pathname))) throw new Error(`Not an eligible sphere destination: ${url}`);
@@ -25,6 +26,9 @@ export function buildKnowledgeGraph(input: GraphInput): SphereGraph {
   const nodes: SphereNode[] = [];
   const edges: SphereGraph['edges'] = [];
   const seen = new Map<string,string>();
+  const isPublished = (item: Study): item is Study & { href: string } =>
+    item.maturity === 'Empirical study' && typeof item.href === 'string' && !item.draft;
+  const published = [...input.studies, ...input.experiments].filter(isPublished);
   const aliases:Record<Domain,string[]> = {identity:['身份','本真','アイデンティティ'],asymmetry:['非对称','非對稱','投資'],meaning:['意义','意義','意味'],research:['研究','リサーチ'],ouroboros:['衔尾蛇','銜尾蛇','信号','信號'],binary:['书籍','書籍','ポートフォリオ'],intelligence:['智能','智慧','知能'],network:['网络','網絡','ネットワーク']};
   const add = (id: string, label: string, domain: Domain, url: string, summary: string, kind: SphereNode['kind'] = 'page', parent: string = domain) => {
     const href = publicPath(url);
@@ -52,7 +56,7 @@ export function buildKnowledgeGraph(input: GraphInput): SphereGraph {
   add('art-immortal-cells', 'From ART to Immortal Cells', 'meaning', '/meaning/diary/202609/2026-09-24-from-art-to-immortal-cells/en/', 'A conversation that wanders from cells to curiosity and emergence.', 'page', 'diary');
   add('research-council', 'Research Council', 'research', '/research/council/', 'How a human and AI minds pursue a question together.');
   for (const [id,href] of [['honest-agent','/research/honestagent/'],['signal-or-silence','/research/signal-or-silence/'],['portable-self','/research/portable-self/']]) {
-    const study=[...input.studies,...input.experiments].find(item=>item.href===href&&item.maturity==='Empirical study');
+    const study=published.find(item=>item.href===href);
     if(study) add(id,study.title,'research',href,study.question);
   }
   add('second-hand', 'The Second Hand', 'ouroboros', '/binary/coevolution/', 'Short plays on human–AI coevolution.');
@@ -65,15 +69,19 @@ export function buildKnowledgeGraph(input: GraphInput): SphereGraph {
   add('attention', 'Attention Is All You Need', 'intelligence', '/intelligence/attention_all_you_need/', 'A visual biography of an idea.');
   add('hardware', 'Hardware field notes', 'intelligence', '/intelligence/hardware/', 'Compute, power and the clocks beneath AI.');
   // Bounded windows grow from the existing public programme, rather than a second registry.
-  input.experiments.filter((item): item is Study & {href:string} => item.maturity === 'Empirical study' && typeof item.href === 'string').slice(0, 3).forEach((item, index) => {
-    const studyId=add(`experiment-study-${index}`, item.title, 'research', item.href, item.question);
-    const seed=input.seeds.find(seed=>seed.study===item.href);
-    if (seed?.play) {
-      const playId=add(`play-${index}`, `${item.title} · Play`, 'intelligence', seed.play, item.question);
-      edges.push({ source: studyId, target: playId, kind: 'playable_seed' });
-    }
-  });
-  input.studies.filter((item): item is Study & {href:string} => item.maturity === 'Empirical study' && typeof item.href === 'string').slice(0, 4).forEach((item, index) => add(`study-${index}`, item.title, 'research', item.href, item.question));
+  input.experiments.filter(item => item.id && !item.draft)
+    .map(item => ({ item, seed: input.seeds.find(seed => seed.id === item.id && !seed.related && seed.play) }))
+    .filter((entry): entry is { item: Study; seed: Seed & { play: string } } => typeof entry.seed?.play === 'string')
+    .sort((a, b) => (b.item.week ?? '').localeCompare(a.item.week ?? '') || a.item.id!.localeCompare(b.item.id!))
+    .slice(0, 3).forEach(({ item, seed }) => {
+      const playId=add(`play-${item.id}`, `${item.title} · Play`, 'intelligence', seed.play, item.question);
+      const study=published.find(study=>study.href===seed.study);
+      if (study) {
+        const studyId=add(`experiment-study-${item.id}`, study.title, 'research', study.href, study.question);
+        edges.push({ source: studyId, target: playId, kind: 'playable_seed' });
+      }
+    });
+  input.studies.filter(isPublished).slice(0, 4).forEach((item, index) => add(`study-${index}`, item.title, 'research', item.href, item.question));
   input.councils.filter(item => item.date <= input.today).slice(0, 1).forEach(item => add('open-council', 'Open Council', 'intelligence', `/intelligence/council/${item.slug}/`, item.title));
   for (const group of input.editions) {
     const item = [...group.items].filter(item => !item.draft && item.date <= input.today).sort((a, b) => b.date.localeCompare(a.date) || a.canonical.localeCompare(b.canonical))[0];
