@@ -6,7 +6,7 @@ programme and Kid catalogues by stable ID, with explicit play URLs independent o
 research maturity. Published empirical studies use the recorded study/game pair;
 protocols stay separate. Game/study connections lead the related links.
 
-Normal publication builds perform the update. Week sorting, draft/future filtering,
+Normal publication builds perform the update. Week sorting, draft/edition filtering,
 public-route checks, the bounded graph and existing schedules/release gates remain.
 No new catalogue, scheduler, dependency, model run or research authority is added.
 Private evidence: `private_reviews/sphere-seeds-20261203/`.

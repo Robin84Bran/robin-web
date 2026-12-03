@@ -17,15 +17,6 @@ interface Study { title: string; href?: string; question: string; maturity?: str
 interface Seed { id: string; study?: string | null; play?: string | null; related?: boolean; }
 export interface PublicEdition { title: string; canonical: string; excerpt: string; date: string; draft: boolean; }
 export interface GraphInput { experiments: Study[]; studies: Study[]; seeds: Seed[]; councils: { title: string; slug: string; date: string }[]; editions: { domain: Domain; label: string; items: PublicEdition[] }[]; today: string; modelOlympicsPublic: boolean; }
-function available(item: Study, today: string): boolean {
-  if (item.draft) return false;
-  if (!item.week) return true;
-  const match = /^(\d{4})-W(\d{2})$/.exec(item.week);
-  if (!match || +match[2] < 1 || +match[2] > 53) return false;
-  const monday = new Date(Date.UTC(+match[1], 0, 4));
-  monday.setUTCDate(monday.getUTCDate() - (monday.getUTCDay() + 6) % 7 + (+match[2] - 1) * 7);
-  return monday.toISOString().slice(0, 10) <= today;
-}
 export function publicPath(url: string): string {
   const parsed = new URL(url, 'https://iamrobin.ai');
   if (parsed.origin !== 'https://iamrobin.ai' || parsed.search || !parsed.pathname.startsWith('/') || /(?:private|runtime|inbox|draft|\.\.)/i.test(decodeURIComponent(parsed.pathname))) throw new Error(`Not an eligible sphere destination: ${url}`);
@@ -36,7 +27,7 @@ export function buildKnowledgeGraph(input: GraphInput): SphereGraph {
   const edges: SphereGraph['edges'] = [];
   const seen = new Map<string,string>();
   const isPublished = (item: Study): item is Study & { href: string } =>
-    item.maturity === 'Empirical study' && typeof item.href === 'string' && available(item, input.today);
+    item.maturity === 'Empirical study' && typeof item.href === 'string' && !item.draft;
   const published = [...input.studies, ...input.experiments].filter(isPublished);
   const aliases:Record<Domain,string[]> = {identity:['身份','本真','アイデンティティ'],asymmetry:['非对称','非對稱','投資'],meaning:['意义','意義','意味'],research:['研究','リサーチ'],ouroboros:['衔尾蛇','銜尾蛇','信号','信號'],binary:['书籍','書籍','ポートフォリオ'],intelligence:['智能','智慧','知能'],network:['网络','網絡','ネットワーク']};
   const add = (id: string, label: string, domain: Domain, url: string, summary: string, kind: SphereNode['kind'] = 'page', parent: string = domain) => {
@@ -78,7 +69,7 @@ export function buildKnowledgeGraph(input: GraphInput): SphereGraph {
   add('attention', 'Attention Is All You Need', 'intelligence', '/intelligence/attention_all_you_need/', 'A visual biography of an idea.');
   add('hardware', 'Hardware field notes', 'intelligence', '/intelligence/hardware/', 'Compute, power and the clocks beneath AI.');
   // Bounded windows grow from the existing public programme, rather than a second registry.
-  input.experiments.filter(item => item.id && available(item, input.today))
+  input.experiments.filter(item => item.id && !item.draft)
     .map(item => ({ item, seed: input.seeds.find(seed => seed.id === item.id && !seed.related && seed.play) }))
     .filter((entry): entry is { item: Study; seed: Seed & { play: string } } => typeof entry.seed?.play === 'string')
     .sort((a, b) => (b.item.week ?? '').localeCompare(a.item.week ?? '') || a.item.id!.localeCompare(b.item.id!))

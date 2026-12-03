@@ -307,7 +307,7 @@ layout changes. This is release integration, not another research increment.
 
 - The latest three weekly games now appear from the existing programme and Kid
   catalogues as soon as their playable release is built. Research readiness no
-  longer controls game discovery; future weeks and drafts remain excluded.
+  longer controls game discovery; drafts and unreleased play mappings remain excluded.
 - Published research adds its recorded study/game connection automatically on
   the normal publication build. The connection leads "Keep exploring" in both
   directions. Protocols never become empirical-study links.

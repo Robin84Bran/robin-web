@@ -42,10 +42,12 @@ test('a playable seed appears before research and connects to its published stud
   assert.equal(ready.nodes.find(n=>n.url===seed.play).id,play.id,'stable game identity across its research lifecycle');
   assert.ok(ready.edges.some(e=>e.kind==='playable_seed'&&e.source===counterpart.id&&e.target===play.id));
   assert.equal(ready.nodes.filter(n=>n.url===href).length,1,'shared study window is deduplicated');
-  const unpaired=buildKnowledgeGraph({...input,seeds:[seed],studies:[study]});
+  const held=buildKnowledgeGraph({...input,studies:[{...study,draft:true}],seeds:[{...seed,study:href}]});
+  assert.ok(!held.nodes.some(n=>n.url===href),'a draft study never becomes a published connection');
+  const unpaired=buildKnowledgeGraph({...input,seeds:[seed],studies:[{...study,title:game.title}]});
   assert.equal(unpaired.edges.filter(e=>e.kind==='playable_seed').length,0,'same titles or IDs do not invent a study/game relationship');
 });
-test('the newest playable weeks win even when appended; drafts, future weeks and missing play mappings stay out',()=>{
+test('the newest playable weeks win even when appended; drafts and missing play mappings stay out',()=>{
   const games=[46,47,48,49,50].map(week=>({id:`week-${week}`,week:`2026-W${week}`,title:`Week ${week}`,question:'One useful question',maturity:'Playable seed'}));
   const missing={...games[3],id:'no-play',week:'2026-W49'};
   const draft={...games[3],id:'draft-game',draft:true};
@@ -54,9 +56,9 @@ test('the newest playable weeks win even when appended; drafts, future weeks and
   const input={...base,experiments:[...games,missing,draft,related],seeds};
   const before=JSON.stringify(input),graph=buildKnowledgeGraph(input);
   assert.equal(JSON.stringify(input),before,'building the sphere never rewrites the catalogue');
-  assert.deepEqual(graph.nodes.filter(n=>n.id.startsWith('play-')).map(n=>n.url),[49,48,47].map(w=>`/intelligence/week-${w}/`));
+  assert.deepEqual(graph.nodes.filter(n=>n.id.startsWith('play-')).map(n=>n.url),[50,49,48].map(w=>`/intelligence/week-${w}/`));
   const boundary=buildKnowledgeGraph({...base,today:'2027-01-01',experiments:[{...games[0],id:'year-end',week:'2026-W53'},{...games[0],id:'next-year',week:'2027-W01'}],seeds:[{id:'year-end',play:'/intelligence/year-end/'},{id:'next-year',play:'/intelligence/next-year/'}]});
-  assert.ok(boundary.nodes.some(n=>n.url==='/intelligence/year-end/'));assert.ok(!boundary.nodes.some(n=>n.url==='/intelligence/next-year/'));
+  assert.deepEqual(boundary.nodes.filter(n=>n.id.startsWith('play-')).map(n=>n.url),['/intelligence/next-year/','/intelligence/year-end/'],'a week label orders published games; it never delays an already playable release');
 });
 test('private, external and active-script URLs are rejected',()=>{
   for(const url of ['/private_reviews/foo/','/runtime/log/','/%70rivate/file','https://example.com/','javascript:alert(1)','//example.com/','/research/?token=private'])assert.throws(()=>publicPath(url));

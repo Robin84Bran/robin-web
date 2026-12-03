@@ -32,8 +32,10 @@ selection, with links into the full libraries, rather than an expanding archive
 of every page. The latest Diary link updates automatically. The newest three
 playable weekly experiments enter immediately on their normal publication build,
 independently of research maturity. They are ordered by ISO week, so an appended
-catalogue entry works too. Drafts, future weeks and entries without an explicit
-playable destination are excluded.
+catalogue entry works too. The week is an ordering label, never an extra wait for
+an already playable release. Drafts and entries without an explicit playable
+destination are excluded; built destinations must pass the existing public-route
+checks. Upcoming games stay out until the weekly workflow registers their release.
 
 The update mechanism uses the existing shared catalogues:
 
@@ -77,8 +79,8 @@ runtime, inbox, external or active-script URL is eligible.
 
 Run the existing `pnpm run release:check`. The postbuild suite now includes
 `scripts/tests/knowledge-sphere.test.mjs`: deterministic graph construction,
-deduplication, valid edges, draft/future/private-metadata exclusion, immediate play
-discovery, the seed-to-published-study transition, ISO-week ordering/boundaries,
+deduplication, valid edges, draft/future-edition/private-metadata exclusion, immediate play
+discovery, the seed-to-published-study transition, ISO-week ordering across years,
 actual seed mapping, and every built destination/fragment/fallback link in all four homepages.
 Existing checks are retained. Publication schedules and workflow YAML are untouched.
 
