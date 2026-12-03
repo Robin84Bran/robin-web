@@ -313,3 +313,16 @@ layout changes. This is release integration, not another research increment.
   directions, with a visible paired link on phones. Protocols never become empirical-study links.
 - Preserve the current design, pinned destinations, bounded map, complete
   libraries and publication/research workflows. No new scheduler or dependency.
+
+## 2026-12-03.3 — Open Council: When a Brief Becomes a Device
+
+- Scheduled weekly council, using November's Anthropic/Diode prototype report.
+- Original Codex opening and four motions; ChatGPT, Claude, Gemini and Grok seats
+  remain open because supported browser access failed after checks and retry.
+  No provider participation or Robin choices invented.
+- Reuses the existing local-only reply controls and accessible council format.
+- Registers the seventh council in the Intelligence library; the Knowledge Sphere
+  discovers it through the existing programme catalogue during the normal build.
+- Prior councils, games, studies, schedules and publication workflows preserved.
+- Protected release and exact live proof recorded privately under the dated council
+  review folder; this source checkpoint does not itself claim deployment.
