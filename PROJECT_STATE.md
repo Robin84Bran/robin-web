@@ -18,10 +18,25 @@ and newly playable games currently enter through published study/game pairs.
 Release checkpoint: [PR #407](https://github.com/Robin84Bran/robin-web/pull/407).
 The full local release check, 40 autonomy tests, 15 Special tests and rendered
 Action Flow checks at desktop/iPhone widths in all four languages passed.
-At this checkpoint the required GitHub check has not started during the reported
-Actions/webhook incident; one PR event retry was attempted. Public deployment
-remains gated by exact-head `verify`, protected merge and Workers Build success.
+The original revision passed required `verify` after the Actions/webhook delay.
+Robin requested release; reconcile the 3 December publications from protected
+main and repeat `verify` on that integrated head. Deployment uses protected merge,
+Workers Builds and exact live readback. Existing published content is preserved.
 Private evidence: `private_reviews/reader-voice-20261203/` (excluded from Git).
+
+## Binary story — protected release, 3 December 2026
+
+Owner-authorized Binary job `binary:2026-12-03:1e16db78bd2616dc37b98ae0ecb90c2b826fe18cc30c54bf119b8ac9680735ae`
+publishes a four-language INVEST story and reviewed seven-page carousel from the
+3 December Daily Special. The measured quote improvement is preserved exactly:
+same-size impact fell from 8.56% to 0.92%, while initialized ticks crossed fell
+from 21 to four. The public story does not call this subsidy-free liquidity:
+the next reward phase had already begun, so the clean causal test remains open.
+
+Release route is task-owned PR, exact-head `verify`, protected `main`, existing
+Workers Builds and live route/asset readback. No scheduler, account setting,
+binding, route, secret, Git identity or social account is changed. The private
+autonomy receipt records the final PR, deployment and browser evidence.
 
 ## Knowledge Sphere — owner-approved release, 3 December 2026
 
