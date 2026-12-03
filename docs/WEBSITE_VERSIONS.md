@@ -310,6 +310,6 @@ layout changes. This is release integration, not another research increment.
   longer controls game discovery; drafts and unreleased play mappings remain excluded.
 - Published research adds its recorded study/game connection automatically on
   the normal publication build. The connection leads "Keep exploring" in both
-  directions. Protocols never become empirical-study links.
+  directions, with a visible paired link on phones. Protocols never become empirical-study links.
 - Preserve the current design, pinned destinations, bounded map, complete
   libraries and publication/research workflows. No new scheduler or dependency.

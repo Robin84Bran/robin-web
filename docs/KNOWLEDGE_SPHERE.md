@@ -47,7 +47,9 @@ The update mechanism uses the existing shared catalogues:
 3. When research is published, the workflow records its real study URL in those
    same catalogues. The next normal build adds the study star and its explicit
    connection to the game. Each appears in the other's "Keep exploring" links,
-   with the game/study connection placed first. No Sphere-specific edit is needed.
+   with the game/study connection placed first. On phones, that paired link stays
+   visible with a full-height tap target while the unselected view stays compact.
+   No Sphere-specific edit is needed.
 
 Older games rotate into the complete Intelligence library as new weeks arrive;
 existing research windows and pinned favourites remain. New sections and pinned

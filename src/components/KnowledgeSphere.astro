@@ -195,6 +195,9 @@ const graph = buildKnowledgeGraph({ experiments:programme.experiments, studies:p
     .atlas-inspector h3 { margin:.5rem 0 .7rem; font-size:1.55rem; }
     .atlas-inspector > p:not(.atlas-selection-kind) { font-size:.75rem; margin-bottom:.8rem; max-width:32rem; }
     .atlas-related { display:none; }
+    .atlas-related--paired { display:block; margin-top:1rem; padding-top:.8rem; }
+    .atlas-related :global(a:not([data-study-game-link])) { display:none; }
+    .atlas-related :global(a[data-study-game-link]) { display:flex; align-items:center; min-height:2.75rem; margin:0; font-size:.75rem; }
     .atlas-controls { position:relative; inset:auto; margin:.75rem 1.3rem 1rem; }
     .atlas-caption { font-size:.57rem; gap:1rem; }
     .atlas-caption > p { max-width:20rem; }
