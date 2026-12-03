@@ -393,7 +393,7 @@ if (existsSync(dist)) {
     const deepDiveAvailable = signalFive?.deepDiveAvailable !== false;
     check(article.includes('Daily Action Flow') || /每日(?:行动|行動)流|アクション・フロー/.test(article), `${route}: Daily Action Flow title is missing.`);
     check(article.includes('CIO') || /中心判断|核心判斷|核心判断/.test(article), `${route}: CIO decision framing is missing.`);
-    check(article.includes('Definition of done') || /完成定義|完成定义|完了条件/.test(article), `${route}: definition-of-done field is missing.`);
+    check(/<p\b[^>]*\bdata-definition-of-done(?:="[^"]*")?[^>]*>\s*[^<\s][\s\S]*?<\/p>/.test(article), `${route}: definition-of-done field is missing or empty.`);
     check(Boolean(flow), `${route}: action-flow source data is missing.`);
     check(
       deepDiveAvailable ? article.includes(flow?.actionItemPath) : !article.includes(flow?.actionItemPath),

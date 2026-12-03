@@ -27,6 +27,17 @@ existing language-change event without changing the translation service.
 
 ## One source of public work
 
+The sphere refreshes on each normal publication build. It is a curated, rotating
+selection, with links into the full libraries, rather than an expanding archive
+of every page. The latest Diary link updates automatically. Research uses the
+existing programme registry, and the current weekly-game stars come from its
+published empirical-study entries and explicit study-to-game pairs. A new playable
+game appears in Intelligence before its study is ready; that game does not gain a
+new sphere star solely because its playable page exists. Keep those existing
+registries synchronized through the publishing workflow. New sections and pinned
+favorites are deliberate editorial choices. No manual sphere edit is needed for
+the automatic windows once their source metadata is published.
+
 - Eight structural doors and a small explicit public destination allowlist live
   in `src/lib/knowledgeGraph.ts`.
 - Current research and experiment windows come from `research-programme.json`.

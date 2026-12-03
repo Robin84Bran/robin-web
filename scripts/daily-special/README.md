@@ -1,5 +1,11 @@
 # Daily Special
 
+For public prose, read `docs/PUBLIC_EDITORIAL_VOICE.md`. Tell the discovery story
+in an inspiring, positive, sharp and elegant voice. Explain uncertainty only when
+it matters to the reader; keep technical status labels in internal evidence.
+This applies to Special articles and their stories/PDFs, preserving the active
+authoring relay, factual audit, selection cadence and publication gates.
+
 ## October 23 daily writing update
 
 For new editions dated October 24 onward, read `docs/DAILY_EDITORIAL_RELAY.md`

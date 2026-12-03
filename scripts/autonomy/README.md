@@ -1,5 +1,11 @@
 # Ouroboros → Binary → Intelligence
 
+Public writing follows `docs/PUBLIC_EDITORIAL_VOICE.md`: tell the discovery
+story for humans in an inspiring, positive, sharp and elegant voice. Mention
+uncertainty when it matters; keep technical status labels in internal records.
+Apply this to experiment explanations, Kid editions, stories and Research pages.
+Existing job ownership, scientific protocols, reviews and release gates remain.
+
 ## Current workflow — owner update 30 November 2026
 
 See the [automation map and Mermaid diagrams](../../docs/AUTOMATION_MAP.md).

@@ -1,5 +1,12 @@
 # iamrobin.ai — Website v2 / Zen Loop
 
+## Public writing
+
+Read the [shared editorial voice](docs/PUBLIC_EDITORIAL_VOICE.md) before writing
+or revising public copy. Tell the discovery story in an inspiring, positive,
+sharp and elegant voice. Mention uncertainty when it matters; keep technical
+status labels in internal records. Apply this across the site and its workflows.
+
 ## Version history
 
 [Website version tracker](docs/WEBSITE_VERSIONS.md) preserves dated upgrades,

@@ -289,3 +289,16 @@ layout changes. This is release integration, not another research increment.
   unchanged; the original illustration bytes are preserved.
 - Preserve all content and publication workflows. Verify live homepage, its links,
   and Day/Night on desktop and iPhone after the Workers Build completes.
+
+## 2026-12-03 — Human-first discovery writing
+
+- Robin made inspiring, positive, sharp and elegant storytelling the shared
+  public voice across the website and future publishing workflows. Explain
+  uncertainty when it matters; keep technical status labels in internal records.
+- Wire the guidance into new dated weekly authoring jobs, Research page reviews,
+  Special prompts and the canonical private native writing runner. Preserve old
+  prompt hashes, model roles, results, protocols and publication/scheduling gates.
+- Action Flow headings use everyday language in all four editions; original
+  article bodies, structured outcomes and historical source evidence remain.
+- Document the sphere's actual automatic windows and its study-linked game
+  selection. Its curation and code are unchanged by this writing update.

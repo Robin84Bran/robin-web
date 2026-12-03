@@ -222,6 +222,12 @@ class Workflow:
                     "learningPath/gates.learningPaths and actual public release proof. A kickoff or protocol alone "
                     "does not complete this research job. Record missing access/HOLD truthfully and retain artifacts. "
                     "Existing bot owns retries; do not start another worker or reopen historical COMPLETE jobs.")
+        if job.get("date", "") >= "2026-12-03":
+            prompt += (" Public writing follows docs/PUBLIC_EDITORIAL_VOICE.md: tell the story of what we "
+                       "discovered in an inspiring, positive, sharp and elegant voice. Mention uncertainty "
+                       "only when it matters to the reader. Keep technical status labels in internal research "
+                       "records; explain meaningful findings and limits in ordinary language. Preserve exact "
+                       "results, frozen prompts and all existing evidence and publication gates.")
         folder = self.folder(key)
         folder.mkdir(parents=True, exist_ok=True, mode=0o700)
         try:

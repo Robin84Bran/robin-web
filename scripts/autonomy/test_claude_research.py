@@ -74,6 +74,22 @@ class ClaudeResearchTest(unittest.TestCase):
         self.assertEqual(self.review()['status'], 'COMPLETE')
         self.assertEqual(len(self.calls), 1)
 
+    def test_public_page_voice_applies_to_new_jobs_and_preserves_legacy_prompts(self):
+        self.job['date'] = '2026-12-03'
+        atomic(self.root / 'autonomy/runtime/jobs.json', {'version': 1, 'jobs': self.jobs})
+        cr.review(self.root, self.job['id'], 'page', self.packet,
+                  binary='/fixture/claude', run=self.run_cli)
+        current = (self.folder / 'claude-page-r1/prompt.txt').read_text()
+        self.assertIn('PUBLIC PAGE VOICE', current)
+        self.assertIn('inspiring, positive, sharp and elegant', current)
+        self.assertIn('otherwise HOLD', current)
+        self.job['date'] = '2026-12-02'
+        atomic(self.root / 'autonomy/runtime/jobs.json', {'version': 1, 'jobs': self.jobs})
+        cr.review(self.root, self.job['id'], 'page', self.packet, round_number=2,
+                  binary='/fixture/claude', run=self.run_cli)
+        historical = (self.folder / 'claude-page-r2/prompt.txt').read_text()
+        self.assertNotIn('PUBLIC PAGE VOICE', historical)
+
     def test_api_auth_and_wrong_provider_never_pass_subscription_gate(self):
         def run(command, **kwargs):
             return SimpleNamespace(returncode=0, stdout=json.dumps({

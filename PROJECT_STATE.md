@@ -1,3 +1,29 @@
+## Human-first public writing — 3 December 2026
+
+Robin made inspiring, positive, sharp and elegant discovery storytelling the
+shared public voice across Ouroboros/Action Flow, Intelligence, Research and
+future publishing. `docs/PUBLIC_EDITORIAL_VOICE.md` is the shared rule: explain
+uncertainty when it matters; retain technical status labels in internal records.
+Public methods and material results remain truthful and accessible. Existing
+authoring roles, factual checks, protocols, schedules and release gates remain.
+
+New dated autonomy jobs and public Research-page reviews carry the voice into
+their prompts; older prompt hashes and scientific stages are preserved. The
+canonical private native writing runner and Special worker receive the same
+direction. Action Flow headings now use everyday language in all four languages.
+Historical authored article bodies and frozen research evidence are unchanged.
+Sphere auto-refresh behavior is documented accurately; its selection is curated,
+and newly playable games currently enter through published study/game pairs.
+
+Release checkpoint: [PR #407](https://github.com/Robin84Bran/robin-web/pull/407).
+The full local release check, 40 autonomy tests, 15 Special tests and rendered
+Action Flow checks at desktop/iPhone widths in all four languages passed.
+The original revision passed required `verify` after the Actions/webhook delay.
+Robin requested release; reconcile the 3 December publications from protected
+main and repeat `verify` on that integrated head. Deployment uses protected merge,
+Workers Builds and exact live readback. Existing published content is preserved.
+Private evidence: `private_reviews/reader-voice-20261203/` (excluded from Git).
+
 ## Binary story — protected release, 3 December 2026
 
 Owner-authorized Binary job `binary:2026-12-03:1e16db78bd2616dc37b98ae0ecb90c2b826fe18cc30c54bf119b8ac9680735ae`

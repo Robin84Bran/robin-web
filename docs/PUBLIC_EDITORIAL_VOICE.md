@@ -1,5 +1,37 @@
 # Public editorial voice
 
+## Current owner direction — 3 December 2026
+
+Make iamrobin.ai readable and enjoyable for humans. Tell the story of what we
+discovered. Use an inspiring, positive, sharp and elegant tone.
+
+This governs new and revised public writing across the entire website: Ouroboros
+briefings and Action Flow, essays, Intelligence, Research, councils, Kid editions,
+and site introductions, in every language and future publishing workflow.
+
+- Give readers a place to begin: the situation, the question, what we explored,
+  what we discovered, and why it opens a useful possibility. Use concrete examples
+  and explain essential terms naturally. Let the discovery story lead.
+- Be warm, vivid and economical. Make the work inspiring through insight. A failed
+  hypothesis can be a valuable discovery; preserve its measured meaning.
+- Mention uncertainty or unknowns when they change the reader's understanding,
+  a meaningful decision, or the claim's scope. Explain those limits in ordinary
+  words alongside the claim; supporting detail belongs in notes and sources.
+- Keep technical status labels such as PASS, FAIL, HOLD, NO_GO and UNKNOWN in
+  internal research/evidence records. Public prose explains what happened. Useful
+  reader links such as Play, Read the study and Sources remain clear. A material
+  limitation stays visible; positive tone never invents a successful outcome.
+- Make methods, figures, sources and reproducible evidence available where they
+  help. Avoid routine audit headings, repeated disclaimers, formulaic verdicts
+  and compulsory lists of missing information.
+- This direction takes precedence over older presentation defaults and mechanical
+  wording quotas. Preserve authorial voice, exact results and frozen records.
+  Existing authoring roles, factual checks, privacy, budgets, schedules and release
+  authority remain unchanged. Apply the rule to new and deliberately revised copy;
+  preserve approved historical manuscripts and immutable source bytes.
+
+## Earlier guidance and factual-audit principles
+
 October 23 update: new Daily Action and Daily Special editions use
 `DAILY_EDITORIAL_RELAY.md` from October 24: source/background packet → Teddy
 brainstorm → Claude hook/logic → Gemini engaging article → Codex factual audit.
