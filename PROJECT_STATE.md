@@ -1,3 +1,17 @@
+## Binary story — protected release, 3 December 2026
+
+Owner-authorized Binary job `binary:2026-12-03:1e16db78bd2616dc37b98ae0ecb90c2b826fe18cc30c54bf119b8ac9680735ae`
+publishes a four-language INVEST story and reviewed seven-page carousel from the
+3 December Daily Special. The measured quote improvement is preserved exactly:
+same-size impact fell from 8.56% to 0.92%, while initialized ticks crossed fell
+from 21 to four. The public story does not call this subsidy-free liquidity:
+the next reward phase had already begun, so the clean causal test remains open.
+
+Release route is task-owned PR, exact-head `verify`, protected `main`, existing
+Workers Builds and live route/asset readback. No scheduler, account setting,
+binding, route, secret, Git identity or social account is changed. The private
+autonomy receipt records the final PR, deployment and browser evidence.
+
 ## Knowledge Sphere — owner-approved release, 3 December 2026
 
 Robin approved the revised homepage and shared Day/Night control for publication.

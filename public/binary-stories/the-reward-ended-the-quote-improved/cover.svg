@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">The reward ended. The quote improved.</title>
+  <desc id="desc">A fixed 1,000 USDG order moves from 8.56 percent price impact across 21 ticks to 0.92 percent across four ticks, while overlapping reward clocks continue.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#081126"/><stop offset="1" stop-color="#111D37"/></linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#61D4D7"/><stop offset="1" stop-color="#8DE3DF"/></linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="1380" cy="130" r="250" fill="#61D4D7" opacity="0.06"/>
+  <circle cx="1340" cy="800" r="300" fill="#D8B86B" opacity="0.05"/>
+  <text x="92" y="88" fill="#61D4D7" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="5">BINARY / INVEST</text>
+  <text x="92" y="180" fill="#F4F1E9" font-family="Georgia, serif" font-size="68" font-weight="700">The reward ended.</text>
+  <text x="92" y="258" fill="#F4F1E9" font-family="Georgia, serif" font-size="68" font-weight="700">The quote improved.</text>
+  <text x="96" y="318" fill="#B8C3D9" font-family="Arial, sans-serif" font-size="27">One deadline passed. The incentive mechanism kept moving.</text>
+  <g transform="translate(96 405)">
+    <text x="0" y="0" fill="#8C9AB5" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3">PRICE IMPACT FOR 1,000 USDG</text>
+    <text x="0" y="68" fill="#F4F1E9" font-family="Georgia, serif" font-size="50" font-weight="700">8.56%</text>
+    <rect x="170" y="30" width="580" height="48" rx="24" fill="#24304A"/>
+    <rect x="170" y="30" width="510" height="48" rx="24" fill="#D8B86B"/>
+    <text x="785" y="63" fill="#D8B86B" font-family="Arial, sans-serif" font-size="22" font-weight="700">21 TICKS</text>
+    <text x="0" y="185" fill="#61D4D7" font-family="Georgia, serif" font-size="50" font-weight="700">0.92%</text>
+    <rect x="170" y="147" width="580" height="48" rx="24" fill="#24304A"/>
+    <rect x="170" y="147" width="74" height="48" rx="24" fill="url(#cyan)"/>
+    <text x="785" y="180" fill="#61D4D7" font-family="Arial, sans-serif" font-size="22" font-weight="700">4 TICKS</text>
+    <text x="0" y="244" fill="#8C9AB5" font-family="Arial, sans-serif" font-size="18">1 DEC 06:55 UTC</text>
+    <text x="350" y="244" fill="#8C9AB5" font-family="Arial, sans-serif" font-size="18">→</text>
+    <text x="405" y="244" fill="#8C9AB5" font-family="Arial, sans-serif" font-size="18">3 DEC 01:05 UTC</text>
+  </g>
+  <g transform="translate(1030 402)">
+    <rect x="0" y="0" width="474" height="274" rx="20" fill="#14223D" stroke="#34445F" stroke-width="2"/>
+    <text x="34" y="48" fill="#D8B86B" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3">REWARD RELAY</text>
+    <line x1="52" y1="98" x2="422" y2="98" stroke="#596A86" stroke-width="4"/>
+    <circle cx="92" cy="98" r="14" fill="#D8B86B"/><circle cx="238" cy="98" r="14" fill="#61D4D7"/><circle cx="382" cy="98" r="14" fill="#61D4D7"/>
+    <text x="92" y="140" fill="#F4F1E9" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">PHASE 6</text>
+    <text x="92" y="166" fill="#9EABC2" font-family="Arial, sans-serif" font-size="15" text-anchor="middle">ENDS</text>
+    <text x="238" y="140" fill="#F4F1E9" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">PHASE 7</text>
+    <text x="238" y="166" fill="#9EABC2" font-family="Arial, sans-serif" font-size="15" text-anchor="middle">BEGINS</text>
+    <text x="382" y="140" fill="#F4F1E9" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">xPOINTS</text>
+    <text x="382" y="166" fill="#9EABC2" font-family="Arial, sans-serif" font-size="15" text-anchor="middle">CONTINUES</text>
+    <text x="34" y="226" fill="#DCE4EF" font-family="Georgia, serif" font-size="27" font-weight="700">The clock hit zero.</text>
+    <text x="34" y="258" fill="#DCE4EF" font-family="Georgia, serif" font-size="27" font-weight="700">The mechanism did not.</text>
+  </g>
+  <line x1="96" y1="792" x2="1504" y2="792" stroke="#2B3853"/>
+  <text x="96" y="837" fill="#9BACCA" font-family="Arial, sans-serif" font-size="20">Read-only X Layer quotes · No trade · One pool, one direction</text>
+  <text x="1504" y="837" fill="#F4F1E9" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="end">IAmRobin.ai</text>
+</svg>
