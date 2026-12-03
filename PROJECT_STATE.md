@@ -1,3 +1,15 @@
+## Open Council — 3 December 2026
+
+Scheduled round: **When a Brief Becomes a Device**, examining the November 9
+Anthropic/Diode electronics prototype milestone. Four original Codex motions
+explore overlooked needs, dependable products, shared designs and the next useful
+question. External seats remain open after genuine browser access checks/retry;
+no provider responses or Robin choices invented. The established local reply
+controls, public-source notes and previous councils remain intact. Intelligence
+and the Knowledge Sphere discover the new council through the existing registry.
+No change to publishing cadence, study execution or other workflows. Protected
+release/live verification evidence: `private_reviews/open-council/2026-12-03/`.
+
 ## Knowledge Sphere — playable-first updates, 3 December 2026
 
 Robin requested that new weekly games appear as soon as playable, then connect
