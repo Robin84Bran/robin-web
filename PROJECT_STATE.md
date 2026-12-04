@@ -9,6 +9,7 @@ will use the existing source-bound Claude-led handoff after verified completion.
 
 This resumes a held weekly candidate after actual bounded source retrieval,
 with a separate novelty review against the existing Swarm Lab/Shared Reality.
+The app-to-native private source bridge is now documented for future weeks.
 No retry counter, historical job, research protocol or publishing cadence changes.
 Protected merge and committed live-byte proof remain required. Evidence lives
 privately under the existing W49 autonomy runtime.

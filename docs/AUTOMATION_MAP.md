@@ -56,6 +56,15 @@ gaps can move the actual delivery to Tuesday or later. The verified live finish
 receipt determines when it was published. The Research handoff begins after
 that finish, so an unpublished toy never becomes an empirical result.
 
+### Work-discussion handoff
+
+When supported chat tools are available in the app but absent from the native
+publisher, the app can pass genuine, hash-bound current-week work-message
+samples through the existing private weekly job folder. The worker retains the
+sample limits and rechecks the candidate before publishing. A source-access
+recovery leaves earlier failures and retry limits intact; it creates no new
+worker or schedule. Private conversations stay outside the website and GitHub.
+
 ### Other website-connected work
 
 - **Meaning Diary:** its former daily 13:00 automation is paused. Owner-requested
