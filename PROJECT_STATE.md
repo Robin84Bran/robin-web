@@ -1,3 +1,18 @@
+## W49 playable evidence lab — 4 December 2026
+
+**One Strong Clue or Many?** asks when independent weaker clues beat one shared
+expert, and when a challenge threshold helps or harms. The original scripted
+model, 256 seeds and eight regimes remain frozen. A matching Kid chapter and
+both hubs use the existing catalogue; the Knowledge Sphere's normal build
+discovers the new game before any empirical study. Research is upcoming and
+will use the existing source-bound Claude-led handoff after verified completion.
+
+This resumes a held weekly candidate after actual bounded source retrieval,
+with a separate novelty review against the existing Swarm Lab/Shared Reality.
+No retry counter, historical job, research protocol or publishing cadence changes.
+Protected merge and committed live-byte proof remain required. Evidence lives
+privately under the existing W49 autonomy runtime.
+
 ## Ouroboros daily edition — 5 December 2026
 
 The dated Daily Briefing, Daily Action Flow and Action Item are prepared in four
@@ -19,6 +34,7 @@ drafts remain private and unposted. Autonomous Specials and downstream
 Intelligence/Binary selection stay with their existing worker. Private evidence:
 `daily_briefing/202612/20261205/` and
 `private_reviews/native-editorial/2026-12-05/action-signal-5/`.
+
 
 ## Open Council — 3 December 2026
 

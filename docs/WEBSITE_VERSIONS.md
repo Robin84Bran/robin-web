@@ -326,3 +326,17 @@ layout changes. This is release integration, not another research increment.
 - Prior councils, games, studies, schedules and publication workflows preserved.
 - Protected release and exact live proof recorded privately under the dated council
   review folder; this source checkpoint does not itself claim deployment.
+
+## 2026-12-04 — W49 evidence game and learning path
+
+- Adds One Strong Clue or Many?, a seeded playable world about source quality,
+  independent clues and the threshold for challenging an expert.
+- Preserves the original 2,048 matched worlds /8,192 outcomes and source package;
+  a verified empirical study remains upcoming.
+- Ships a matching Kid chapter and both hub links through the existing shared
+  catalogues. Normal builds add the playable game to the Knowledge Sphere.
+- The existing source-bound Research handoff follows verified game completion;
+  weekly cadence, Claude leadership, budgets, protocols and release gates stay.
+- Earlier content and source files remain intact. Private source/release proof
+  stays in the existing W49 job runtime; deployment is claimed only after live
+  verification through the protected publication workflow.
