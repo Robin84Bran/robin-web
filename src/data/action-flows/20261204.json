@@ -1,0 +1,548 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "signalCount": 8,
+  "briefingPath": "/ouroboros/202612/20261204/",
+  "actionItemPath": "/ouroboros/202612/20261204/action_item/",
+  "hero": "/daily-briefing/20261204/hero.webp",
+  "ogImage": "/daily-briefing/20261204/og.webp",
+  "actionHero": "/action-item/20261204/hero.webp",
+  "actions": [
+    {
+      "signal": 1,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "2026-12-02",
+      "visualLabel": "The release notes describe availability and approval boundaries; they provide no measured human-time savings per completed task.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ]
+    },
+    {
+      "signal": 2,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-01",
+      "visualLabel": "The published rate covers specific test periods and does not establish full-shift output, paid human labor per parcel, or a per-robot fleet total.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.logisticsmanager.com/chinapost-confirms-longest-running-large-scale-humanoid-robot-deployment/"
+        }
+      ]
+    },
+    {
+      "signal": 3,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-02",
+      "visualLabel": "ETF creations and redemptions do not identify ultimate buyers or establish recovery in onchain activity.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://farside.co.uk/bitcoin-etf-flow-all-data/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://farside.co.uk/ethereum-etf-flow-all-data/"
+        }
+      ]
+    },
+    {
+      "signal": 4,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "2026-12-02",
+      "visualLabel": "The work advances pilot readiness; issuance still depends on legislation and a later Governing Council decision.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/progress/html/ecb.depro261202.en.html"
+        }
+      ]
+    },
+    {
+      "signal": 5,
+      "deepDiveAvailable": true,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "2026-12-04",
+      "visualLabel": "The SEC staff report describes market structure and aggregate activity; it does not assign every buyer motive or transfer trading gains directly to GameStop.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.sec.gov/files/staff-report-equity-options-market-struction-conditions-early-2021.pdf"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://investor.gamestop.com/news-releases/news-details/2021/GameStop-Completes-At-The-Market-Equity-Offering-Program-06-22-2021/default.aspx"
+        }
+      ]
+    },
+    {
+      "signal": 6,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "2026-12-03",
+      "visualLabel": "Reserved power is a queue claim rather than energized load; the high consumption scenario assumes every identified project proceeds at announced capacity.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.lemonde.fr/en/les-decodeurs/article/2026/12/03/how-france-s-future-data-centers-could-monopolize-electricity-and-water-resources_6794086_8.html"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.rte-france.com/bases-electricite/consommation-electricite/essor-data-centers-france"
+        }
+      ]
+    },
+    {
+      "signal": 7,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-03",
+      "visualLabel": "Revenue, renewal rate, preference terms, allocation of proceeds, deployment labor and any Robin-accessible allocation remain undisclosed.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.method.security/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.axios.com/pro/enterprise-software-deals/2026/12/03/method-security-thrive-elad-gil"
+        }
+      ]
+    },
+    {
+      "signal": 8,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-03",
+      "visualLabel": "The continuation recommendation reveals no treatment effect, hazard ratio, confidence interval, or comparative safety result.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.biontech.com/us/en/home/mediaroom/news/statements/2026/12/PRESERVE-003-Phase-3-Clinical-Trial-of-Gotistobart-Advances-to-Second-Pre-Specified-Interim-Analysis.html"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://clinicaltrials.gov/study/NCT05671510"
+        }
+      ]
+    }
+  ],
+  "editions": {
+    "en": {
+      "title": "Daily Action Flow, December 4, 2026",
+      "description": "Eight bounded actions separate what is live, tested, reserved and still sealed.",
+      "centralJudgment": "Follow the evidence to the real operating boundary: permission, paid human time, broad demand, issuance, energized load, renewal or disclosed survival data.",
+      "fieldLine": "Eight signals. Signal 5 follows GameStop attention from secondary trading to company cash.",
+      "reopen": "Reopen the cited primary or authoritative source and preserve the stated evidence limit before acting.",
+      "done": "A dated artifact records the evidence, denominator, result and unresolved gap; otherwise keep this item WATCHING.",
+      "inLanguage": "en",
+      "languageSlug": "",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "Frontier agents",
+          "title": "Frontier agents: Dot can sign in and show its work",
+          "why": "The useful change is continuity across a login boundary while a person keeps control of permission. OpenAI describes the features and rollout. It supplies no task-level measure of time saved. For RobinOS, completed delivery and interruption count are more revealing than the number of steps in a demo.",
+          "steps": [
+            "Reopen the cited primary or authoritative source and preserve the stated evidence limit before acting.",
+            "Give Dot one login-required assignment that ends with a quote draft. Record each interruption, the permission involved, and whether the final draft is usable as delivered."
+          ],
+          "done": "A dated artifact records the evidence, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI: China Post’s 45 robots remain on the floor",
+          "why": "A launch demo shows that a robot can move. Continued customer use reveals whether it stayed after procurement. Forty-five units still onsite offer stronger operating evidence. The economic picture needs a full shift that includes replenishment, exception handling, maintenance, downtime, and paid human labor.",
+          "steps": [
+            "Reopen the cited primary or authoritative source and preserve the stated evidence limit before acting.",
+            "Wait for parcels processed per paid human hour over a complete shift. Put replenishment, remote help, exception handling, and maintenance into the same denominator."
+          ],
+          "done": "A dated artifact records the evidence, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto flows",
+          "title": "Crypto flows: Bitcoin ETFs turned positive as buying narrowed",
+          "why": "The headline changed from outflow to inflow while demand became more concentrated. That structure carries more information than the total alone. ETF creations and redemptions identify neither the ultimate buyer nor the health of onchain payments, lending, and user activity.",
+          "steps": [
+            "Reopen the cited primary or authoritative source and preserve the stated evidence limit before acting.",
+            "On the next complete daily table, calculate IBIT and the rest of the Bitcoin funds separately. Positive flow on both sides would show broader fund-channel demand."
+          ],
+          "done": "A dated artifact records the evidence, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 4,
+          "domain": "Payment rails",
+          "title": "Payment rails: The digital euro is building its platform",
+          "why": "Payment networks start with quiet layers: connections, messages, and shared rules. Reusing existing standards can reduce the changes required from banks and payment firms. The revealing test is whether different institutions can use one rail while retaining their customer relationships and services.",
+          "steps": [
+            "Reopen the cited primary or authoritative source and preserve the stated evidence limit before acting.",
+            "Choose one payment service provider in the 2027 pilot. Track which new interfaces it must build and which card or account systems it can reuse."
+          ],
+          "done": "A dated artifact records the evidence, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai",
+          "title": "iamrobin.ai: The moment GameStop actually received the money",
+          "why": "“Capital follows attention” has two distinct scenes. One belongs to traders. The other begins when the company issues shares. Separating retail buyers, short sellers, and GameStop reveals who paid, who received cash, and which transaction created capital the business could spend.",
+          "steps": [
+            "Reopen the cited primary or authoritative source and preserve the stated evidence limit before acting.",
+            "Write “When GameStop Turned Attention Into Cash.” Open at a physical game store and explain stock borrowing with a familiar lending example. Reconstruct the January covering window, read SEC Figure 6, and finish at the June 22 offering. Keep one question at the center: after a stock price rises, when does money reach the company? Use the SEC report, GameStop’s offering release, and company filings as primary material. GPT-6 Astra writes the original article; GPT-6 Sol prepares the background and performs the separate factual check; Codex verifies public sources and the release. Archive a LinkedIn question card asking, “When a stock rises tenfold, how much cash reaches the company?” Robin retains control of any external-platform posting."
+          ],
+          "done": "A dated artifact records the evidence, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 6,
+          "domain": "AI infrastructure",
+          "title": "AI infrastructure: France reserved 17.2 GW before the meters started",
+          "why": "Reserved capacity resembles tables booked in a restaurant. A reservation says nothing about how many guests arrived and ordered dinner. A project can hold a grid position while land, financing, equipment, permits, and customers remain in progress. Treating 17.2 GW as live load would overstate engineering progress and revenue together.",
+          "steps": [
+            "Reopen the cited primary or authoritative source and preserve the stated evidence limit before acting.",
+            "Pick one campus from the map and place it only as far along as the evidence supports: capacity reserved, power contracted, energized, servers installed, or paying load active."
+          ],
+          "done": "A dated artifact records the evidence, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 7,
+          "domain": "Late-stage private markets",
+          "title": "Late-stage private markets: Method Security’s valuation needs renewals",
+          "why": "Renewal separates durable product value from an impressive first deployment. Forward-deployed engineers can make autonomous security work inside a customer’s real systems, and their labor shapes the software margin. Lower engineering effort in year two alongside a renewal would support scalability.",
+          "steps": [
+            "Reopen the cited primary or authoritative source and preserve the stated evidence limit before acting.",
+            "Seek one renewed customer deployment that reports how delivery-engineering hours and response outcomes changed in the second year."
+          ],
+          "done": "A dated artifact records the evidence, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 8,
+          "domain": "Public equities and life sciences",
+          "title": "Public equities and life sciences: BioNTech’s trial continues with the answer sealed",
+          "why": "This trial asks whether patients live longer. Continuation means the prespecified monitoring process allowed the study to reach its next stop. The efficacy answer remains sealed. A share-price move can show investor belief, while blinded survival data require their planned disclosure.",
+          "steps": [
+            "Reopen the cited primary or authoritative source and preserve the stated evidence limit before acting.",
+            "Wait for the next prespecified analysis to disclose the overall-survival hazard ratio, confidence interval, and safety profile before changing the clinical or valuation view."
+          ],
+          "done": "A dated artifact records the evidence, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "每日行动流，2026年12月4日",
+      "description": "八项有边界的行动，分清已上线、已测试、已预留与仍封存的状态。",
+      "centralJudgment": "沿证据走到真正的运营边界：权限、付费人工、需求宽度、发行、送电、续约或公开的生存数据。",
+      "fieldLine": "八个信号。信号5沿着二级市场交易，追到真正进入 GameStop 的公司现金。",
+      "reopen": "行动前重新打开所引一手或权威来源，并保留已说明的证据限制。",
+      "done": "带日期的产物记录证据、分母、结果与未解缺口；否则保持 WATCHING。",
+      "inLanguage": "zh-Hans",
+      "languageSlug": "zh-hans",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型与智能体",
+          "title": "前沿模型与智能体：Dot 能自己登录，也让人看见它在忙什么",
+          "why": "真正有价值的变化，是智能体能在需要登录的地方继续向前，同时把权限边界留给人。OpenAI 公布了功能和开放范围，尚未给出一次完整任务能节省多少人工时间。对 RobinOS，最值得量的是交付结果与被打断次数，而不是演示中走了多少步。",
+          "steps": [
+            "行动前重新打开所引一手或权威来源，并保留已说明的证据限制。",
+            "给 Dot 一项需要登录、最后只交付报价草稿的任务。记录它完成任务前叫 Robin 回来几次、每次为哪项权限，以及最终稿是否可直接使用。"
+          ],
+          "done": "带日期的产物记录证据、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "实体 AI 与机器人",
+          "title": "实体 AI 与机器人：中国邮政的 45 台机器人仍在杭州现场",
+          "why": "发布会展示的是机器人会不会动，客户持续使用回答的是采购以后有没有留下。45 台仍在现场，是一个更接近真实运营的证据。经济账仍需要完整班次、人工补件、清障、维护和停机时间，才看得出机器替人省了什么。",
+          "steps": [
+            "行动前重新打开所引一手或权威来源，并保留已说明的证据限制。",
+            "等客户披露完整班次的“每个付费人工小时处理件数”。把补件、异常处理、远程协助和维护的人都计入同一个分母。"
+          ],
+          "done": "带日期的产物记录证据、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "加密资金流",
+          "title": "加密资金流：比特币 ETF 转正，买盘却集中在 IBIT",
+          "why": "标题从流出变成流入，资金宽度却收窄了。这个结构比一个总数更有用：它提示需求集中在一只产品。ETF 申购赎回无法识别最终买家，也无法说明链上支付、借贷或用户活动是否复苏。",
+          "steps": [
+            "行动前重新打开所引一手或权威来源，并保留已说明的证据限制。",
+            "等下一张完整日表，分别计算 IBIT 与其余比特币基金的净流量。两边同时为正，才是更宽的基金渠道需求。"
+          ],
+          "done": "带日期的产物记录证据、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "稳定币与支付轨道",
+          "title": "稳定币与支付轨道：数字欧元开始搭平台，发行决定仍在后面",
+          "why": "支付网络往往先从看不见的连接、消息和规则开始。复用现有标准可以减少银行和支付公司的改造量。真正值得观察的是，试点能否让不同机构用同一套轨道完成付款，同时保留各自面向客户的品牌与服务。",
+          "steps": [
+            "行动前重新打开所引一手或权威来源，并保留已说明的证据限制。",
+            "从 2027 试点名单里选一家支付服务商，追踪它需要新增哪些接口，哪些现有卡或账户系统可以直接复用。"
+          ],
+          "done": "带日期的产物记录证据、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 编辑台",
+          "title": "iamrobin.ai 编辑台：GameStop 真正收到钱的那一幕",
+          "why": "“资本追随注意力”需要分成两段。第一段发生在交易者之间，第二段发生在公司发行股票时。把散户、空头与公司拆开，故事才会看见谁付钱、谁拿到钱，以及哪一笔钱能被公司用于转型。",
+          "steps": [
+            "行动前重新打开所引一手或权威来源，并保留已说明的证据限制。",
+            "英文正题 “When GameStop Turned Attention Into Cash”；中文工作题 《GameStop 如何把围观变成现金》。文章从一家实体游戏店和“借股票卖出”的简单比喻开始，随后重建 2021 年 1 月回补时段，读 SEC Figure 6，最后走到 6 月 22 日的发行交割。论点只回答一个问题：股价上涨以后，什么时候钱真正进入公司？原始材料使用 SEC 报告、GameStop 发行公告与公司文件。GPT-6 Astra 执笔，GPT-6 Sol 准备背景并单独核查事实，Codex 负责公开来源与发布验证。首发衍生是一张 LinkedIn 提问卡：“股价涨十倍，公司到账多少？”外部平台发布仍由 Robin 决定。"
+          ],
+          "done": "带日期的产物记录证据、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基建",
+          "title": "AI 基建：法国预留了 17.2 GW，电表尚未因此转起来",
+          "why": "17.2 GW 像餐厅里被订下的座位，不等于每张桌子已经坐满并开始点餐。项目可以占用接网队列，却仍在等待土地、融资、设备、许可和客户。把预留容量写成已用电负载，会同时夸大收入与工程进度。",
+          "steps": [
+            "行动前重新打开所引一手或权威来源，并保留已说明的证据限制。",
+            "从地图挑一个园区，只把它推进到证据支持的阶段：预留容量、签订购电、实际送电、安装服务器，或已有付费负载。"
+          ],
+          "done": "带日期的产物记录证据、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "后期私募",
+          "title": "后期私募：Method Security 的 14 亿美元估值，要靠续约来解释",
+          "why": "自主网络安全的价值来自持续交付，而续约会把产品价值与一次性试用分开。前线工程师能帮助系统落地，也会影响软件业务的毛利。第二年需要更少工程师工时，同时客户愿意续约，才更像可扩张的产品。",
+          "steps": [
+            "行动前重新打开所引一手或权威来源，并保留已说明的证据限制。",
+            "下一次尽调只追一个证据：一位已续约客户在第二年完成同类部署时，工程师工时与响应效果分别怎样变化。"
+          ],
+          "done": "带日期的产物记录证据、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "公开市场与生命科学",
+          "title": "公开市场与生命科学：BioNTech 的肺癌试验继续，答案仍封存在盲态里",
+          "why": "这个试验直接问患者是否活得更久。继续试验说明预设的监察流程允许研究走到下一站，疗效结论仍在封存。市场价格可以反映投资者的猜测，却无法解开盲态数据。",
+          "steps": [
+            "行动前重新打开所引一手或权威来源，并保留已说明的证据限制。",
+            "等下一次预设分析公开总生存期的风险比、置信区间与安全性，再更新临床与估值判断。"
+          ],
+          "done": "带日期的产物记录证据、分母、结果与未解缺口；否则保持 WATCHING。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "每日行動流，2026年12月4日",
+      "description": "八項有邊界的行動，分清已上線、已測試、已預留與仍封存的狀態。",
+      "centralJudgment": "沿證據走到真正的營運邊界：權限、付費人工、需求寬度、發行、送電、續約或公開的生存資料。",
+      "fieldLine": "八個訊號。訊號5沿著次級市場交易，追到真正進入 GameStop 的公司現金。",
+      "reopen": "行動前重新開啟所引一手或權威來源，並保留已說明的證據限制。",
+      "done": "帶日期的產物記錄證據、分母、結果與未解缺口；否則保持 WATCHING。",
+      "inLanguage": "zh-Hant",
+      "languageSlug": "zh-hant",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型與智慧體",
+          "title": "前沿模型與智慧體：Dot 能自己登入，也讓人看見它在忙什麼",
+          "why": "真正有價值的變化，是智慧體能在需要登入的地方繼續向前，同時把許可權邊界留給人。OpenAI 公佈了功能和開放範圍，尚未給出一次完整任務能節省多少人工時間。對 RobinOS，最值得量的是交付結果與被打斷次數，而不是演示中走了多少步。",
+          "steps": [
+            "行動前重新開啟所引一手或權威來源，並保留已說明的證據限制。",
+            "給 Dot 一項需要登入、最後只交付報價草稿的任務。記錄它完成任務前叫 Robin 回來幾次、每次為哪項許可權，以及最終稿是否可直接使用。"
+          ],
+          "done": "帶日期的產物記錄證據、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "實體 AI 與機器人",
+          "title": "實體 AI 與機器人：中國郵政的 45 臺機器人仍在杭州現場",
+          "why": "釋出會展示的是機器人會不會動，客戶持續使用回答的是採購以後有沒有留下。45 臺仍在現場，是一個更接近真實運營的證據。經濟賬仍需要完整班次、人工補件、清障、維護和停機時間，才看得出機器替人省了什麼。",
+          "steps": [
+            "行動前重新開啟所引一手或權威來源，並保留已說明的證據限制。",
+            "等客戶披露完整班次的“每個付費人工小時處理件數”。把補件、異常處理、遠端協助和維護的人都計入同一個分母。"
+          ],
+          "done": "帶日期的產物記錄證據、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "加密資金流",
+          "title": "加密資金流：比特幣 ETF 轉正，買盤卻集中在 IBIT",
+          "why": "標題從流出變成流入，資金寬度卻收窄了。這個結構比一個總數更有用：它提示需求集中在一隻產品。ETF 申購贖回無法識別最終買家，也無法說明鏈上支付、借貸或使用者活動是否復甦。",
+          "steps": [
+            "行動前重新開啟所引一手或權威來源，並保留已說明的證據限制。",
+            "等下一張完整日表，分別計算 IBIT 與其餘比特幣基金的淨流量。兩邊同時為正，才是更寬的基金渠道需求。"
+          ],
+          "done": "帶日期的產物記錄證據、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "穩定幣與支付軌道",
+          "title": "穩定幣與支付軌道：數字歐元開始搭平臺，發行決定仍在後面",
+          "why": "支付網路往往先從看不見的連線、訊息和規則開始。複用現有標準可以減少銀行和支付公司的改造量。真正值得觀察的是，試點能否讓不同機構用同一套軌道完成付款，同時保留各自面向客戶的品牌與服務。",
+          "steps": [
+            "行動前重新開啟所引一手或權威來源，並保留已說明的證據限制。",
+            "從 2027 試點名單裡選一家支付服務商，追蹤它需要新增哪些介面，哪些現有卡或賬戶系統可以直接複用。"
+          ],
+          "done": "帶日期的產物記錄證據、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 編輯臺",
+          "title": "iamrobin.ai 編輯臺：GameStop 真正收到錢的那一幕",
+          "why": "“資本追隨注意力”需要分成兩段。第一段發生在交易者之間，第二段發生在公司發行股票時。把散戶、空頭與公司拆開，故事才會看見誰付錢、誰拿到錢，以及哪一筆錢能被公司用於轉型。",
+          "steps": [
+            "行動前重新開啟所引一手或權威來源，並保留已說明的證據限制。",
+            "英文正題 “When GameStop Turned Attention Into Cash”；中文工作題 《GameStop 如何把圍觀變成現金》。文章從一家實體遊戲店和“借股票賣出”的簡單比喻開始，隨後重建 2021 年 1 月回補時段，讀 SEC Figure 6，最後走到 6 月 22 日的發行交割。論點只回答一個問題：股價上漲以後，什麼時候錢真正進入公司？原始材料使用 SEC 報告、GameStop 發行公告與公司檔案。GPT-6 Astra 執筆，GPT-6 Sol 準備背景並單獨核查事實，Codex 負責公開來源與釋出驗證。首發衍生是一張 LinkedIn 提問卡：“股價漲十倍，公司到賬多少？”外部平臺釋出仍由 Robin 決定。"
+          ],
+          "done": "帶日期的產物記錄證據、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基建",
+          "title": "AI 基建：法國預留了 17.2 GW，電錶尚未因此轉起來",
+          "why": "17.2 GW 像餐廳裡被訂下的座位，不等於每張桌子已經坐滿並開始點餐。專案可以佔用接網佇列，卻仍在等待土地、融資、裝置、許可和客戶。把預留容量寫成已用電負載，會同時誇大收入與工程進度。",
+          "steps": [
+            "行動前重新開啟所引一手或權威來源，並保留已說明的證據限制。",
+            "從地圖挑一個園區，只把它推進到證據支援的階段：預留容量、簽訂購電、實際送電、安裝伺服器，或已有付費負載。"
+          ],
+          "done": "帶日期的產物記錄證據、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "後期私募",
+          "title": "後期私募：Method Security 的 14 億美元估值，要靠續約來解釋",
+          "why": "自主網路安全的價值來自持續交付，而續約會把產品價值與一次性試用分開。前線工程師能幫助系統落地，也會影響軟體業務的毛利。第二年需要更少工程師工時，同時客戶願意續約，才更像可擴張的產品。",
+          "steps": [
+            "行動前重新開啟所引一手或權威來源，並保留已說明的證據限制。",
+            "下一次盡調只追一個證據：一位已續約客戶在第二年完成同類部署時，工程師工時與響應效果分別怎樣變化。"
+          ],
+          "done": "帶日期的產物記錄證據、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "公開市場與生命科學",
+          "title": "公開市場與生命科學：BioNTech 的肺癌試驗繼續，答案仍封存在盲態裡",
+          "why": "這個試驗直接問患者是否活得更久。繼續試驗說明預設的監察流程允許研究走到下一站，療效結論仍在封存。市場價格可以反映投資者的猜測，卻無法解開盲態資料。",
+          "steps": [
+            "行動前重新開啟所引一手或權威來源，並保留已說明的證據限制。",
+            "等下一次預設分析公開總生存期的風險比、置信區間與安全性，再更新臨床與估值判斷。"
+          ],
+          "done": "帶日期的產物記錄證據、分母、結果與未解缺口；否則保持 WATCHING。"
+        }
+      ]
+    },
+    "ja": {
+      "title": "デイリー・アクション・フロー、2026年12月4日",
+      "description": "八つの限定行動で、稼働、試験、予約、封印中の状態を分ける。",
+      "centralJudgment": "権限、有給労働、需要の広がり、新株発行、通電、契約更新、開示された生存データという実際の境界まで証拠を追う。",
+      "fieldLine": "八つのシグナル。シグナル5は流通市場の取引からGameStopへ届いた会社資金までをたどる。",
+      "reopen": "行動前に引用した一次資料または権威ある資料を開き直し、明示された限界を保つ。",
+      "done": "日付入り成果物に証拠、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。",
+      "inLanguage": "ja",
+      "languageSlug": "ja",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "最先端エージェント",
+          "title": "最先端エージェント：Dotはログインし、作業を見せる",
+          "why": "価値の中心は、ログインが必要な場面でも仕事を継続し、権限の判断を人に残せることだ。OpenAIは機能と提供範囲を説明しているが、完了タスク当たりの時間短縮は示していない。RobinOSでは、デモの歩数より、完成した成果と中断回数を測る方が役に立つ。",
+          "steps": [
+            "行動前に引用した一次資料または権威ある資料を開き直し、明示された限界を保つ。",
+            "ログインを必要とし、見積もり案の提出で終わる仕事を一件Dotに任せる。中断回数、求められた権限、納品物をそのまま使えたかを記録する。"
+          ],
+          "done": "日付入り成果物に証拠、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 2,
+          "domain": "フィジカルAI",
+          "title": "フィジカルAI：中国郵政の45台は現場に残った",
+          "why": "発表会はロボットが動くことを示す。顧客による継続利用は、調達後も価値が残ったかを示す。45台が現場に残っている事実は、運用に近い証拠だ。経済性の判断には、補充、例外対応、保守、停止時間、人件費を含む完全な勤務データが要る。",
+          "steps": [
+            "行動前に引用した一次資料または権威ある資料を開き直し、明示された限界を保つ。",
+            "一勤務全体の「有給労働1時間当たり処理個数」を待つ。補充、遠隔支援、例外対応、保守を同じ分母に入れる。"
+          ],
+          "done": "日付入り成果物に証拠、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 3,
+          "domain": "暗号資産フロー",
+          "title": "暗号資産フロー：Bitcoin ETFはプラスでも買いはIBITに集中",
+          "why": "見出しは流出から流入へ変わった一方、需要の幅は狭くなった。この構造は合計値以上の情報を持つ。ETFの設定・解約だけでは最終購入者も、オンチェーンの決済、融資、利用者活動の健全性も特定できない。",
+          "steps": [
+            "行動前に引用した一次資料または権威ある資料を開き直し、明示された限界を保つ。",
+            "次の確定日次表で、IBITとその他のBitcoin ETFを分けて計算する。両方がプラスなら、ファンド経由の需要が広がった証拠になる。"
+          ],
+          "done": "日付入り成果物に証拠、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 4,
+          "domain": "決済レール",
+          "title": "決済レール：デジタルユーロは基盤づくりに入った",
+          "why": "決済網は、接続、メッセージ、共通ルールという見えにくい層から始まる。既存標準の再利用は、銀行や決済会社の改修を軽くできる。異なる機関が一つのレールを使いながら、顧客関係とサービスを維持できるかが重要な試験になる。",
+          "steps": [
+            "行動前に引用した一次資料または権威ある資料を開き直し、明示された限界を保つ。",
+            "2027年試行に参加する決済事業者を一社選び、新設するインターフェースと再利用できるカード・口座システムを追う。"
+          ],
+          "done": "日付入り成果物に証拠、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai",
+          "title": "iamrobin.ai：GameStopに現金が届いた瞬間",
+          "why": "「資本は注目を追う」には二つの場面がある。最初はトレーダーの取引、次は会社の株式発行だ。個人投資家、空売り投資家、GameStopを分けると、誰が払い、誰が受け取り、どの取引が会社の使える資本を作ったかが見える。",
+          "steps": [
+            "行動前に引用した一次資料または権威ある資料を開き直し、明示された限界を保つ。",
+            "「When GameStop Turned Attention Into Cash」を書く。実店舗から始め、株の借り入れを身近な貸し借りで説明する。1月の買い戻し、SEC Figure 6、6月22日の増資へ進み、「株価上昇後、いつ会社に現金が届くのか」という一問を追う。一次資料はSEC報告書、GameStop発表、会社提出書類。GPT-6 Astraが原稿を書き、GPT-6 Solが背景を作り、別工程で事実を確認する。Codexが公開資料とリリースを検証する。LinkedIn用には「株価が10倍になったとき、会社にいくら届くか」という質問カードを保管し、外部投稿はRobinが決める。"
+          ],
+          "done": "日付入り成果物に証拠、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 6,
+          "domain": "AIインフラ",
+          "title": "AIインフラ：フランスはメーターが回る前に17.2 GWを予約した",
+          "why": "予約容量はレストランで押さえた席に似ている。予約だけでは、客が来て注文したとは分からない。送電の列を確保していても、土地、資金、機器、許認可、顧客が進行中の案件はある。17.2 GWを稼働負荷として扱うと、工程と売上を同時に大きく見せる。",
+          "steps": [
+            "行動前に引用した一次資料または権威ある資料を開き直し、明示された限界を保つ。",
+            "地図から一つのキャンパスを選び、証拠が示す段階だけを記録する。容量予約、電力契約、通電、サーバー設置、有料負荷の稼働を分ける。"
+          ],
+          "done": "日付入り成果物に証拠、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 7,
+          "domain": "レイトステージ市場",
+          "title": "レイトステージ市場：Method Securityの評価額は更新契約で説明する",
+          "why": "更新契約は、持続する製品価値と印象的な初回導入を分ける。現場エンジニアは顧客の実システムで自律型セキュリティを動かす一方、その工数はソフトウェアの利益率を左右する。2年目の工数が減り、顧客が更新するなら、拡張性の証拠になる。",
+          "steps": [
+            "行動前に引用した一次資料または権威ある資料を開き直し、明示された限界を保つ。",
+            "更新済み顧客を一社追い、2年目に導入エンジニア工数と対応成果がどう変わったかを確認する。"
+          ],
+          "done": "日付入り成果物に証拠、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 8,
+          "domain": "公開市場と生命科学",
+          "title": "公開市場と生命科学：BioNTechの試験は続き、答えは封印中",
+          "why": "この試験は患者が長く生きるかを問う。継続勧告は、事前規定の監視手順が次の節目まで試験を進めたことを示す。薬効の答えは封印されたままだ。株価は投資家の期待を示しても、盲検の生存データを開くことはできない。",
+          "steps": [
+            "行動前に引用した一次資料または権威ある資料を開き直し、明示された限界を保つ。",
+            "次の事前規定解析で全生存期間のハザード比、信頼区間、安全性が公表されてから、臨床と評価の見方を更新する。"
+          ],
+          "done": "日付入り成果物に証拠、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        }
+      ]
+    }
+  }
+}
