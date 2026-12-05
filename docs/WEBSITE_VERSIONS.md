@@ -327,7 +327,7 @@ layout changes. This is release integration, not another research increment.
 - Protected release and exact live proof recorded privately under the dated council
   review folder; this source checkpoint does not itself claim deployment.
 
-## 2026-12-04 — W49 evidence game and learning path
+## 2026-12-05 — W49 evidence game and learning path
 
 - Adds One Strong Clue or Many?, a seeded playable world about source quality,
   independent clues and the threshold for challenging an expert.
