@@ -36,7 +36,6 @@ Intelligence/Binary selection stay with their existing worker. Private evidence:
 `daily_briefing/202612/20261205/` and
 `private_reviews/native-editorial/2026-12-05/action-signal-5/`.
 
-
 ## Open Council — 3 December 2026
 
 Scheduled round: **When a Brief Becomes a Device**, examining the November 9
