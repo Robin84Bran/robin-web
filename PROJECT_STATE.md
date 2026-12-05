@@ -1,3 +1,25 @@
+## Ouroboros daily edition — 5 December 2026
+
+The dated Daily Briefing, Daily Action Flow and Action Item are prepared in four
+reviewed language editions. The briefing compares eight independently reopened
+signals. Signal 5 follows Boston Dynamics Stretch from its 2019 prototype to the
+company-reported milestone of more than 50 million commercial boxes and makes
+fully loaded cost per accepted box the next evidence gate.
+
+The Action Item preserves GPT-6 Astra's exact English original, SHA-256
+`0072b765fd75882c321296bd1183325685a27ea8c672a05d8702ffacdb033529`.
+GPT-6 Sol prepared the background and a separate Sol pass returned `PASS` with
+no material factual errors. Public claims retain the vendor-attribution and
+fleet, intervention, uptime, lease-price and unit-economics limitations.
+
+Release ownership remains bounded to the dated content, assets and Action Flow.
+The route is task-owned PR, required exact-head `verify`, protected `main`, the
+existing Workers Builds integration and exact live readback. External LinkedIn
+drafts remain private and unposted. Autonomous Specials and downstream
+Intelligence/Binary selection stay with their existing worker. Private evidence:
+`daily_briefing/202612/20261205/` and
+`private_reviews/native-editorial/2026-12-05/action-signal-5/`.
+
 ## Open Council — 3 December 2026
 
 Scheduled round: **When a Brief Becomes a Device**, examining the November 9

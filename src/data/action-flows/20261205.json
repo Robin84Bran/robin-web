@@ -1,0 +1,564 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "updated": "2026-12-05",
+  "signalCount": 8,
+  "briefingPath": "/ouroboros/202612/20261205/",
+  "actionItemPath": "/ouroboros/202612/20261205/action_item/",
+  "hero": "/daily-briefing/20261205/hero.webp",
+  "ogImage": "/daily-briefing/20261205/og.webp",
+  "actionHero": "/action-item/20261205/hero.webp",
+  "actions": [
+    {
+      "signal": 1,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "2026-12-04",
+      "visualLabel": "Z.ai documents the live integration and quota, but supplies no independent completion rate, accepted-delivery rate, or human-intervention count for comparable tasks.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://autoclaw.z.ai/en/blog/news/use-glm-5-4-in-autoclaw/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://z.ai/blog/glm-5.4?lang=en"
+        }
+      ]
+    },
+    {
+      "signal": 2,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "2026-12-02",
+      "visualLabel": "The 50-million total and weekly rate are company-reported aggregate milestones; fleet size, comparable uptime, intervention labor, and fully loaded cost per box are not disclosed.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://bostondynamics.com/news/boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.xyzrobotics.com/news/truck-unloading-china-tobacco"
+        }
+      ]
+    },
+    {
+      "signal": 3,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-03",
+      "visualLabel": "The December 3 table records fund creations and redemptions, not ultimate holder identity or motive; the December 4 row remained incomplete at cutoff and is not treated as zero.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://farside.co.uk/bitcoin-etf-flow-all-data/"
+        }
+      ]
+    },
+    {
+      "signal": 4,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-03",
+      "visualLabel": "The announcement establishes institutional network roles and mechanics, while weekend depth, redemption volume, spreads, settlement failures, and ordinary-user access remain undisclosed.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://alpaca.markets/blog/wintermute-joins-alpacas-instant-tokenization-network-to-expand-liquidity-for-tokenized-us-equities/"
+        }
+      ]
+    },
+    {
+      "signal": 5,
+      "deepDiveAvailable": true,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "2026-12-05",
+      "visualLabel": "The public record supports the development and deployment chronology, but does not disclose a comparable fleet denominator, uptime distribution, intervention labor, lease price, or fully loaded cost per box.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://bostondynamics.com/news/boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://bostondynamics.com/blog/what-it-takes-to-pick-a-million-boxes/"
+        },
+        {
+          "label": "Source 3",
+          "url": "https://bostondynamics.com/blog/a-million-milestones-2023-in-review/"
+        },
+        {
+          "label": "Source 4",
+          "url": "https://bostondynamics.com/news/dhl-signs-mou-for-additional-1000-robot-deployment/"
+        },
+        {
+          "label": "Source 5",
+          "url": "https://bostondynamics.com/case-studies/stretch-at-dhl/"
+        },
+        {
+          "label": "Source 6",
+          "url": "https://bostondynamics.com/products/stretch/"
+        }
+      ]
+    },
+    {
+      "signal": 6,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "2026-12-02",
+      "visualLabel": "The figures compare median spread changes in Reuters' 110-bond sample; they are not coupon changes, do not describe every issuer, and do not establish which individual campus will be completed.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://whtc.com/2026/12/02/analysis-ai-debt-selloff-exposes-growing-divide-financing-its-growth/"
+        }
+      ]
+    },
+    {
+      "signal": 7,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-02",
+      "visualLabel": "The financing and trial plans are public; valuation, preference terms, accessible allocation, and clinical benefit in randomized Phase 2b studies remain undisclosed or unproven.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.catalym.com/press-release/catalym-closes-e140-8-million-series-e-financing-to-advance-visugromab-through-multiple-phase-2b-clinical-trials-in-cancer-and-cancer-cachexia/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://clinicaltrials.gov/study/NCT07112196"
+        }
+      ]
+    },
+    {
+      "signal": 8,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-04",
+      "visualLabel": "The price comparison is exact for the cited closes, while news coverage describes investor concern rather than a measured cancellation of Nvidia orders or a revision to company guidance.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://apnews.com/article/stocks-markets-bitcoin-rates-oil-241e864d287230b0b68d809d508db46d"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
+        }
+      ]
+    }
+  ],
+  "editions": {
+    "en": {
+      "title": "Daily Action Flow, December 5, 2026",
+      "description": "Eight bounded actions move from capability claims to accepted work, complete operating cost and verified evidence.",
+      "centralJudgment": "Measure the complete outcome: accepted delivery, full-shift cost, settled data, redeemable depth, project risk, randomized evidence and operating guidance.",
+      "fieldLine": "Eight signals. Signal 5 follows Stretch from its 2019 prototype to the missing fully loaded cost per accepted box.",
+      "reopen": "Reopen the cited primary or authoritative source and preserve its evidence limit before acting.",
+      "done": "A dated artifact records the evidence, denominator, result and unresolved gap; otherwise keep this item WATCHING.",
+      "inLanguage": "en",
+      "languageSlug": "",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "Frontier agents",
+          "title": "Frontier agents: AutoClaw can read the image itself",
+          "why": "RobinOS gains value when evidence can cross images, files, and execution steps into an accepted outcome, rather than when a model merely sees more pixels.",
+          "steps": [
+            "Reopen the cited primary or authoritative source and preserve its evidence limit before acting.",
+            "Run one matched screenshot-and-file task with GLM-5.4 and the current baseline. Record elapsed time, interventions, corrections, and final acceptance."
+          ],
+          "done": "A dated artifact records the evidence, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI: Stretch has unloaded more than 50 million boxes",
+          "why": "Scale makes the robotics story more credible and the economics more important. The next contest may be less about who can grasp a box and more about who can deliver the lowest complete cost reliably.",
+          "steps": [
+            "Reopen the cited primary or authoritative source and preserve its evidence limit before acting.",
+            "Compare warehouse robots with one denominator: full-shift boxes divided by every machine, onsite worker, remote intervention, maintenance cost, and hour of downtime."
+          ],
+          "done": "A dated artifact records the evidence, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto flows",
+          "title": "Crypto flows: Bitcoin ETFs lost $715.6 million in one session",
+          "why": "Complete and incomplete tables require different claims. Turning delayed data into zero invents a trend; turning a fund flow into investor intent also outruns the evidence.",
+          "steps": [
+            "Reopen the cited primary or authoritative source and preserve its evidence limit before acting.",
+            "Wait for the December 4 row to become complete, then calculate the two-day total and fund breadth. Keep every blank `UNKNOWN` until the source fills it."
+          ],
+          "done": "A dated artifact records the evidence, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 4,
+          "domain": "Tokenized securities",
+          "title": "Tokenized securities: Wintermute joins a 24/7 mint-and-redeem network",
+          "why": "“24/7” describes network availability, not identical depth or exit price at every hour. Separating roles, inventory, and settlement reveals who carries the weekend risk.",
+          "steps": [
+            "Reopen the cited primary or authoritative source and preserve its evidence limit before acting.",
+            "Observe one weekend window: visible spread, executable depth, redemption availability, and price convergence after the underlying market opens on Monday."
+          ],
+          "done": "A dated artifact records the evidence, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai",
+          "title": "iamrobin.ai: Fifty million boxes changed the robot question",
+          "why": "This is a clean movement from technical feasibility to operating value. It can celebrate engineering progress while placing the next evidence gate where a reader can see it.",
+          "steps": [
+            "Reopen the cited primary or authoritative source and preserve its evidence limit before acting.",
+            "Write “Fifty Million Boxes Changed the Robot Question.” Begin with the 2019 prototype, then follow 2023 customer shipments, DHL’s expansion, and the 2026 milestone. Keep one question at the center: over a full shift, what is the cost per box after onsite labor, remote help, maintenance, downtime, and financing? GPT-6 Sol prepares the background, GPT-6 Astra writes the original, and a separate GPT-6 Sol pass checks facts and context without rewriting. Codex verifies original-text integrity, translations, public sources, and release. Archive the LinkedIn derivative for Robin’s review; do not post it automatically."
+          ],
+          "done": "A dated artifact records the evidence, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 6,
+          "domain": "AI infrastructure finance",
+          "title": "AI infrastructure finance: Data-centre debt repriced fastest",
+          "why": "AI spending no longer has one price. Project debt must absorb construction, customer-concentration, refinancing, and residual-value risk, changing the minimum return a campus needs.",
+          "steps": [
+            "Reopen the cited primary or authoritative source and preserve its evidence limit before acting.",
+            "For any AI campus financing, separate parent-company cloud spreads from project-debt spreads. Compare returns only after leases, completion support, and refinancing dates are visible."
+          ],
+          "done": "A dated artifact records the evidence, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 7,
+          "domain": "Late-stage private markets",
+          "title": "Late-stage private markets: CatalYm raises €140.8 million for Phase 2 trials",
+          "why": "The useful map for a late-stage round is the uncertainty the money is meant to remove. Research can continue while valuation and access remain `UNKNOWN`; a capital conclusion cannot.",
+          "steps": [
+            "Reopen the cited primary or authoritative source and preserve its evidence limit before acting.",
+            "List the primary endpoint, expected readout, and minimum decision-changing result for each Phase 2 study. Make no allocation assumption before randomized data and terms are public."
+          ],
+          "done": "A dated artifact records the evidence, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 8,
+          "domain": "Public markets",
+          "title": "Public markets: Nvidia fell much more than QQQ",
+          "why": "Price is a timely signal, not a complete operating record. Separating relative return, company guidance, and future order evidence keeps the judgment legible during volatility.",
+          "steps": [
+            "Reopen the cited primary or authoritative source and preserve its evidence limit before acting.",
+            "Build the next review card around three changes: revenue guidance, customer capital spending, and delivery lead times. If none has new evidence, record only the price signal."
+          ],
+          "done": "A dated artifact records the evidence, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "每日行动流，2026年12月5日",
+      "description": "八项有边界的行动，把能力主张推进到合格成果、完整运营成本与已验证证据。",
+      "centralJudgment": "测量完整结果：验收交付、全班次成本、完整日表、可赎回深度、项目风险、随机证据与运营指引。",
+      "fieldLine": "八个信号。信号5从2019年原型追到Stretch仍缺的每个合格箱子完整成本。",
+      "reopen": "行动前重新打开所引一手或权威来源，并保留已说明的证据限制。",
+      "done": "带日期的产物记录证据、分母、结果与未解缺口；否则保持 WATCHING。",
+      "inLanguage": "zh-Hans",
+      "languageSlug": "zh-hans",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型与智能体",
+          "title": "前沿模型与智能体：AutoClaw 现在可以直接读图",
+          "why": "直接读图可以省掉“人先把截图解释成文字”的一步。它是否真的提高生产力，要看同一任务能否更快交付、少叫人回来，而且最终产物通过检查。",
+          "steps": [
+            "行动前重新打开所引一手或权威来源，并保留已说明的证据限制。",
+            "用同一份截图和文件跑一次 GLM-5.4 与现有基线。记录总时间、人工介入次数、修正次数与最终验收结果。"
+          ],
+          "done": "带日期的产物记录证据、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "实体 AI 与机器人",
+          "title": "实体 AI 与机器人：Stretch 已经卸下超过 5,000 万箱",
+          "why": "5,000 万箱说明任务已经从演示走进反复发生的生产流程。它仍没有回答每台机器的利用率、清障人工、停机分布与每箱完整成本。",
+          "steps": [
+            "行动前重新打开所引一手或权威来源，并保留已说明的证据限制。",
+            "以后比较仓库机器人时，只接受同一个分母：完整班次内的总箱数，除以机器、现场人工、远程协助、维护与停机的全部成本。"
+          ],
+          "done": "带日期的产物记录证据、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "加密资金流",
+          "title": "加密资金流：比特币 ETF 单日净流出 7.156 亿美元",
+          "why": "单日总额很大，而且流出横跨多只基金。它记录的是基金份额申购赎回，不能识别最终持有人、出售原因或链上用途。",
+          "steps": [
+            "行动前重新打开所引一手或权威来源，并保留已说明的证据限制。",
+            "等 12 月 4 日一行完整后，再计算两日总额与基金宽度；保留所有空白为 `UNKNOWN`，直到来源补齐。"
+          ],
+          "done": "带日期的产物记录证据、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "代币化证券",
+          "title": "代币化证券：Wintermute 加入 24/7 铸造与赎回网络",
+          "why": "代币层可以全天交换，底层股票与现金的运营时钟却没有消失。真正的韧性取决于库存、对冲与赎回在两个时钟交界处怎样工作。",
+          "steps": [
+            "行动前重新打开所引一手或权威来源，并保留已说明的证据限制。",
+            "追踪一个周末窗口，记录可见点差、可成交深度、赎回是否开放，以及周一底层市场开盘后的价格收敛。"
+          ],
+          "done": "带日期的产物记录证据、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 编辑台",
+          "title": "iamrobin.ai 编辑台：五千万箱以后，机器人要回答经济账",
+          "why": "里程碑改变了问题。现在不必反复问机器人能否卸车，而要问它在真实货物、破损地面、灰尘、湿度与异常处理下，能否降低每箱完整成本。",
+          "steps": [
+            "行动前重新打开所引一手或权威来源，并保留已说明的证据限制。",
+            "英文正题 “Fifty Million Boxes Changed the Robot Question”；中文工作题 《五千万箱以后，机器人要回答什么》。从 2019 年原型开场，沿 2023 年客户发货、DHL 扩展与 2026 年里程碑推进。核心问题只有一个：在完整班次里，把现场人工、远程协助、维护、停机与融资都算上，每箱成本是多少？GPT-6 Sol 准备背景，GPT-6 Astra 写原文，另一轮 GPT-6 Sol 只做事实与语境核查；Codex 负责原文一致性、翻译、公开来源与发布验证。LinkedIn 衍生稿只存档供 Robin 审阅，不自动对外发布。"
+          ],
+          "done": "带日期的产物记录证据、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基建融资",
+          "title": "AI 基建融资：数据中心债券的风险溢价拉开了",
+          "why": "市场正在区分两类 AI 风险：有多元现金流的公司资产负债表，与依赖单个项目按时完工、出租并产生收入的融资工具。",
+          "steps": [
+            "行动前重新打开所引一手或权威来源，并保留已说明的证据限制。",
+            "对任何 AI 园区融资，把云公司母体利差与项目债利差分开；只有在租约、完工保障与再融资期限可见后，才比较回报。"
+          ],
+          "done": "带日期的产物记录证据、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "后期私募与生命科学",
+          "title": "后期私募与生命科学：CatalYm 获得 1.408 亿欧元推进二期试验",
+          "why": "这笔钱购买的是一组更严格问题的答案，不是临床成功本身。恶病质项目尤其需要把体重或生物标志物变化与力量、功能、生活质量和生存分开。",
+          "steps": [
+            "行动前重新打开所引一手或权威来源，并保留已说明的证据限制。",
+            "为每项二期研究列出主要终点、读出时间与能改变判断的最小结果；在随机数据与条款公开前，不做配置假设。"
+          ],
+          "done": "带日期的产物记录证据、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "公开市场",
+          "title": "公开市场：Nvidia 跌幅显著超过 QQQ",
+          "why": "相对跌幅说明市场对 Nvidia 的重新定价强于大盘科技股，却不能单独证明订单取消、收入下修或长期需求转折。",
+          "steps": [
+            "行动前重新打开所引一手或权威来源，并保留已说明的证据限制。",
+            "建立下一次复核卡：收入指引是否变化、客户资本开支是否变化、交付周期是否变化。三项都没有新证据时，只记录价格信号。"
+          ],
+          "done": "带日期的产物记录证据、分母、结果与未解缺口；否则保持 WATCHING。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "每日行動流，2026年12月5日",
+      "description": "八項有邊界的行動，把能力主張推進到合格成果、完整營運成本與已驗證證據。",
+      "centralJudgment": "測量完整結果：驗收交付、全班次成本、完整日表、可贖回深度、項目風險、隨機證據與營運指引。",
+      "fieldLine": "八個訊號。訊號5從2019年原型追到Stretch仍缺的每個合格箱子完整成本。",
+      "reopen": "行動前重新開啟所引一手或權威來源，並保留已說明的證據限制。",
+      "done": "帶日期的產物記錄證據、分母、結果與未解缺口；否則保持 WATCHING。",
+      "inLanguage": "zh-Hant",
+      "languageSlug": "zh-hant",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型與智能體",
+          "title": "前沿模型與智能體：AutoClaw 現在可以直接讀圖",
+          "why": "直接讀圖可以省掉“人先把截圖解釋成文字”的一步。它是否真的提高生產力，要看同一任務能否更快交付、少叫人回來，而且最終產物通過檢查。",
+          "steps": [
+            "行動前重新開啟所引一手或權威來源，並保留已說明的證據限制。",
+            "用同一份截圖和文件跑一次 GLM-5.4 與現有基線。記錄總時間、人工介入次數、修正次數與最終驗收結果。"
+          ],
+          "done": "帶日期的產物記錄證據、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "實體 AI 與機器人",
+          "title": "實體 AI 與機器人：Stretch 已經卸下超過 5,000 萬箱",
+          "why": "5,000 萬箱說明任務已經從演示走進反覆發生的生產流程。它仍沒有回答每臺機器的利用率、清障人工、停機分佈與每箱完整成本。",
+          "steps": [
+            "行動前重新開啟所引一手或權威來源，並保留已說明的證據限制。",
+            "以後比較倉庫機器人時，只接受同一個分母：完整班次內的總箱數，除以機器、現場人工、遠程協助、維護與停機的全部成本。"
+          ],
+          "done": "帶日期的產物記錄證據、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "加密資金流",
+          "title": "加密資金流：比特幣 ETF 單日淨流出 7.156 億美元",
+          "why": "單日總額很大，而且流出橫跨多隻基金。它記錄的是基金份額申購贖回，不能識別最終持有人、出售原因或鏈上用途。",
+          "steps": [
+            "行動前重新開啟所引一手或權威來源，並保留已說明的證據限制。",
+            "等 12 月 4 日一行完整後，再計算兩日總額與基金寬度；保留所有空白為 `UNKNOWN`，直到來源補齊。"
+          ],
+          "done": "帶日期的產物記錄證據、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "代幣化證券",
+          "title": "代幣化證券：Wintermute 加入 24/7 鑄造與贖回網絡",
+          "why": "代幣層可以全天交換，底層股票與現金的運營時鐘卻沒有消失。真正的韌性取決於庫存、對沖與贖回在兩個時鐘交界處怎樣工作。",
+          "steps": [
+            "行動前重新開啟所引一手或權威來源，並保留已說明的證據限制。",
+            "追蹤一個週末窗口，記錄可見點差、可成交深度、贖回是否開放，以及週一底層市場開盤後的價格收斂。"
+          ],
+          "done": "帶日期的產物記錄證據、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 編輯臺",
+          "title": "iamrobin.ai 編輯臺：五千萬箱以後，機器人要回答經濟賬",
+          "why": "里程碑改變了問題。現在不必反覆問機器人能否卸車，而要問它在真實貨物、破損地面、灰塵、溼度與異常處理下，能否降低每箱完整成本。",
+          "steps": [
+            "行動前重新開啟所引一手或權威來源，並保留已說明的證據限制。",
+            "英文正題 “Fifty Million Boxes Changed the Robot Question”；中文工作題 《五千萬箱以後，機器人要回答什麼》。從 2019 年原型開場，沿 2023 年客戶發貨、DHL 擴展與 2026 年裡程碑推進。核心問題只有一個：在完整班次裡，把現場人工、遠程協助、維護、停機與融資都算上，每箱成本是多少？GPT-6 Sol 準備背景，GPT-6 Astra 寫原文，另一輪 GPT-6 Sol 只做事實與語境核查；Codex 負責原文一致性、翻譯、公開來源與發佈驗證。LinkedIn 衍生稿只存檔供 Robin 審閱，不自動對外發布。"
+          ],
+          "done": "帶日期的產物記錄證據、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基建融資",
+          "title": "AI 基建融資：數據中心債券的風險溢價拉開了",
+          "why": "市場正在區分兩類 AI 風險：有多元現金流的公司資產負債表，與依賴單個項目按時完工、出租併產生收入的融資工具。",
+          "steps": [
+            "行動前重新開啟所引一手或權威來源，並保留已說明的證據限制。",
+            "對任何 AI 園區融資，把雲公司母體利差與項目債利差分開；只有在租約、完工保障與再融資期限可見後，才比較回報。"
+          ],
+          "done": "帶日期的產物記錄證據、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "後期私募與生命科學",
+          "title": "後期私募與生命科學：CatalYm 獲得 1.408 億歐元推進二期試驗",
+          "why": "這筆錢購買的是一組更嚴格問題的答案，不是臨床成功本身。惡病質項目尤其需要把體重或生物標誌物變化與力量、功能、生活質量和生存分開。",
+          "steps": [
+            "行動前重新開啟所引一手或權威來源，並保留已說明的證據限制。",
+            "為每項二期研究列出主要終點、讀出時間與能改變判斷的最小結果；在隨機數據與條款公開前，不做配置假設。"
+          ],
+          "done": "帶日期的產物記錄證據、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "公開市場",
+          "title": "公開市場：Nvidia 跌幅顯著超過 QQQ",
+          "why": "相對跌幅說明市場對 Nvidia 的重新定價強於大盤科技股，卻不能單獨證明訂單取消、收入下修或長期需求轉折。",
+          "steps": [
+            "行動前重新開啟所引一手或權威來源，並保留已說明的證據限制。",
+            "建立下一次複核卡：收入指引是否變化、客戶資本開支是否變化、交付週期是否變化。三項都沒有新證據時，只記錄價格信號。"
+          ],
+          "done": "帶日期的產物記錄證據、分母、結果與未解缺口；否則保持 WATCHING。"
+        }
+      ]
+    },
+    "ja": {
+      "title": "デイリー・アクション・フロー、2026年12月5日",
+      "description": "八つの限定行動で、能力の主張を受入成果、完全運用原価、検証済み証拠へ進める。",
+      "centralJudgment": "受入納品、フルシフト原価、完成済みデータ、償還可能な深さ、プロジェクトリスク、無作為化証拠、事業見通しという完全な成果を測る。",
+      "fieldLine": "八つのシグナル。シグナル5は2019年の試作機から、Stretchに残る受入箱一つの完全原価までを追う。",
+      "reopen": "行動前に引用した一次資料または権威ある資料を開き直し、明示された限界を保つ。",
+      "done": "日付入り成果物に証拠、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。",
+      "inLanguage": "ja",
+      "languageSlug": "ja",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "フロンティア・エージェント",
+          "title": "フロンティア・エージェント：AutoClawが画像を直接読めるようになった",
+          "why": "RobinOS の価値は、モデルが多くの画素を見ることより、証拠が画像、ファイル、実行工程を越えて受け入れ可能な成果になるときに生まれる。",
+          "steps": [
+            "行動前に引用した一次資料または権威ある資料を開き直し、明示された限界を保つ。",
+            "同じスクリーンショットとファイルを使い、GLM-5.4 と現在の基準系で一度ずつ実行する。所要時間、介入、修正、最終受入を記録する。"
+          ],
+          "done": "日付入り成果物に証拠、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI：Stretchが5,000万箱以上を荷下ろしした",
+          "why": "規模はロボティクスの物語を確かなものにし、経済性をさらに重要にする。次の競争は、箱をつかめる企業より、完全原価を低く安定して届けられる企業の間で起きるかもしれない。",
+          "steps": [
+            "行動前に引用した一次資料または権威ある資料を開き直し、明示された限界を保つ。",
+            "倉庫ロボットを一つの分母で比べる。フルシフトの箱数を、機械、現場要員、遠隔介入、保守費、停止時間の全費用で割る。"
+          ],
+          "done": "日付入り成果物に証拠、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 3,
+          "domain": "暗号資産フロー",
+          "title": "暗号資産フロー：ビットコインETFから一日で7億1,560万ドルが流出",
+          "why": "完成した表と未完成の表では、言えることが違う。遅延データをゼロに変えれば存在しない傾向を作り、ファンドフローを投資家の意図に変えれば証拠を越える。",
+          "steps": [
+            "行動前に引用した一次資料または権威ある資料を開き直し、明示された限界を保つ。",
+            "12月4日の行が完成してから、二日間の合計とファンドの広がりを計算する。情報源が埋めるまで、すべての空欄を `UNKNOWN` に保つ。"
+          ],
+          "done": "日付入り成果物に証拠、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 4,
+          "domain": "トークン化証券",
+          "title": "トークン化証券：Wintermuteが24時間365日の発行・償還網に参加",
+          "why": "「24時間365日」はネットワークの利用可能性を表し、全時間帯で同じ深さや出口価格を保証する表現ではない。役割、在庫、決済を分ければ、週末リスクの担い手が見える。",
+          "steps": [
+            "行動前に引用した一次資料または権威ある資料を開き直し、明示された限界を保つ。",
+            "一つの週末について、見えるスプレッド、約定可能な深さ、償還の可否、月曜の裏付け市場開始後の価格収束を記録する。"
+          ],
+          "done": "日付入り成果物に証拠、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai",
+          "title": "iamrobin.ai：5,000万箱がロボットへの問いを変えた",
+          "why": "技術的実現性から運用価値への明快な移動だ。工学の進歩を称えながら、次の証拠の門を読者に見える場所へ置ける。",
+          "steps": [
+            "行動前に引用した一次資料または権威ある資料を開き直し、明示された限界を保つ。",
+            "「Fifty Million Boxes Changed the Robot Question」を書く。2019年の試作機から始め、2023年の顧客出荷、DHLの拡張、2026年の節目をたどる。中心の問いは一つ。フルシフトで、現場労働、遠隔支援、保守、停止、資金調達を含む一箱当たり費用はいくらか。GPT-6 Sol が背景を準備し、GPT-6 Astra が原文を書き、別の GPT-6 Sol が文章を書き換えず事実と文脈を検査する。Codex は原文一致、翻訳、公開資料、公開工程を検証する。LinkedIn派生稿はRobinの確認用に保管し、自動投稿しない。"
+          ],
+          "done": "日付入り成果物に証拠、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 6,
+          "domain": "AIインフラ金融",
+          "title": "AIインフラ金融：データセンター債の再評価が最も大きい",
+          "why": "AI支出には複数の価格がある。プロジェクト債は建設、顧客集中、借換え、残存価値のリスクを吸収するため、キャンパスに必要な最低リターンを変える。",
+          "steps": [
+            "行動前に引用した一次資料または権威ある資料を開き直し、明示された限界を保つ。",
+            "AIキャンパスの資金調達では、クラウド親会社のスプレッドとプロジェクト債のスプレッドを分ける。賃貸契約、完成保証、借換日が見えてからリターンを比較する。"
+          ],
+          "done": "日付入り成果物に証拠、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 7,
+          "domain": "後期未公開市場",
+          "title": "後期未公開市場：CatalYmが第2相試験へ1億4,080万ユーロを調達",
+          "why": "後期ラウンドで役立つ地図は、資金がどの不確実性を取り除くかだ。評価額とアクセスが `UNKNOWN` のままでも研究は続けられるが、資本判断は進められない。",
+          "steps": [
+            "行動前に引用した一次資料または権威ある資料を開き直し、明示された限界を保つ。",
+            "各第2相試験について、主要評価項目、予想読出し時期、判断を変える最小結果を一覧にする。無作為化データと条件が公開されるまで、配分を仮定しない。"
+          ],
+          "done": "日付入り成果物に証拠、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 8,
+          "domain": "公開市場",
+          "title": "公開市場：Nvidiaの下落はQQQを大きく上回った",
+          "why": "価格は早いシグナルであり、完全な事業記録ではない。相対リターン、会社見通し、将来の注文証拠を分ければ、変動時も判断を読みやすく保てる。",
+          "steps": [
+            "行動前に引用した一次資料または権威ある資料を開き直し、明示された限界を保つ。",
+            "次の確認カードを三つの変化で作る。売上見通し、顧客の設備投資、納期だ。新しい証拠がなければ、価格シグナルだけを記録する。"
+          ],
+          "done": "日付入り成果物に証拠、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        }
+      ]
+    }
+  }
+}
