@@ -1,3 +1,66 @@
+# Current editorial authority — 6 December 2026
+
+Robin appoints **Teddy (ChatGPT Chat)** as the editorial author of new Ouroboros
+Daily Action Items and Daily Specials. This supersedes every earlier author,
+provider relay and fallback instruction below. The purpose is discovery, insight
+and intellectual enjoyment. Tell the discovery story in an inspiring, positive,
+sharp and elegant voice. Technical agents must never rewrite approved prose.
+PR #427 is the owner-selected editorial reference.
+
+Codex retrieves evidence, checks facts separately, reviews translation fidelity,
+implements artwork and pages, tests, merges and verifies deployment. Preserve
+Teddy's title, body, rhythm and ending verbatim. A material factual issue holds
+release and returns to Teddy as a precise correction request. Keep earlier
+originals and each genuine author revision. Translate faithfully; do not turn
+translations into a technical rewrite. Internal audit labels stay private.
+
+## The simple handoff
+
+1. The existing date owner prepares a concise, publicly cleared fact/source packet.
+2. Teddy writes in the existing authorized ChatGPT conversation, or provides a
+   manuscript PR as in #427. Use supported app send/read tools only when they
+   actually return the requested Chat response; record the genuine response and
+   visible mode, or `unknown` when unavailable. A native Codex model or an API
+   model is not Teddy Chat. Never fabricate participation or silently fall back.
+3. Save the original manuscript, source receipt, facts and separate Codex factual
+   and translation review privately. Register with `teddy_editorial.py capture`
+   and check the unchanged public English body before release. Source receipts
+   identify the actual Chat response or exact PR revision and original file hash.
+4. Use the same four-language, privacy, build, SEO, mobile, protected PR/verify,
+   main/Workers Builds and exact live-byte checks. No new schedule or daemon.
+
+Connection check on 6 December: list/read returned the actual Teddy conversation.
+The send tool accepted one bounded test, but no corresponding response was
+retrieved. The wait tool treated the ID as a Codex chat and could not resolve it;
+the supported browser helper could not start. **Automatic Chat invocation is
+unverified.** Do not call that test a successful connection or resend an uncertain
+request. The simplest working conversational alternative is Teddy's manuscript
+PR, followed by Codex's existing release flow. A human can ask Teddy in Chat;
+Codex can retrieve the actual supplied response and handle all remaining work.
+An independently built conversational agent would need its own identity and is
+not a substitute for Teddy without Robin's new decision.
+
+If Teddy text is unavailable, record the real access gap and HOLD the article
+using existing retry/delay reporting; continue independent permitted work.
+Preserve 08:30 start, 09:00 reference cutoff, 13:00 delivery target, existing date
+locks, cadence and completion receipts. Do not reopen historical DONE editions.
+The explicit correction in PR #427 is authorized separately. Research, weekly
+experiments, Open Council, Diary and financial execution authority are unchanged.
+
+Private operational commands (from the canonical website):
+```
+python3 daily_briefing/bin/teddy_editorial.py capture --date YYYY-MM-DD --run PRIVATE_NEW_REVISION --original ORIGINAL.md --facts FACTS.md --source SOURCE.json --audit AUDIT.json
+python3 daily_briefing/bin/native_editorial.py check --date YYYY-MM-DD --run PRIVATE_NEW_REVISION --article PUBLIC_ARTICLE.md --require-publish
+```
+The native helper retains historical verification but refuses new native article
+creation after this cutover. Capture does not invoke a model, publish, or assert
+that an operator's provenance claim independently proves a provider response.
+The operator must first inspect the actual source. Keep originals/receipts private.
+
+---
+
+# Historical editorial contracts (superseded for new writing)
+
 # Daily Action and Daily Special — human-readable editorial relay
 
 3 December 2026: public prose follows `PUBLIC_EDITORIAL_VOICE.md`. Tell the

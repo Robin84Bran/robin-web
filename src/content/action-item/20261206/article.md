@@ -1,5 +1,5 @@
 ---
-title: "The Receipt Comes Before the Victory Lap"
+title: "When Bitcoin Finally Entered the Zone"
 date: 2026-12-06
 updated: 2026-12-06
 section: Ouroboros
@@ -24,88 +24,56 @@ keywords:
   - source verification
 author: https://iamrobin.ai/#person
 sourceAction: "2026-12-06 Daily Briefing, item 5"
-visualHeadline: "THE FORECAST RECEIPT"
-visualSubhead: "WORDS · TIME · RULE · OBSERVATION · SCORE"
-visualFooter: "The price can arrive today. Forecast credit waits for the dated original."
-visualNodes: "WORDS|TIME|RULE|OBSERVATION|SCORE"
-thesis: "A market price can be verified immediately, while forecast credit requires the original words, timestamp and scoring rule."
-excerpt: "Reuters supplied a dated Bitcoin price. The earlier forecast claim remains open until its original public receipt can be reopened."
+visualHeadline: "BTC: THE FIRST VISIT"
+visualSubhead: "2021 · 2022 · 2025 · 2026"
+visualFooter: "Range entered. Cycle bottom remains open."
+visualNodes: "2021|2022|2025|2026|WATCH"
+thesis: "A reported price inside the published range is a milestone, not proof of the cycle bottom."
+excerpt: "A question I began exploring in 2021 became a public retracement hypothesis in 2022 and a $39,000–$42,000 test in 2026. The market has now entered that range."
 canonical: "https://iamrobin.ai/ouroboros/202612/20261206/action_item/"
 inLanguage: en
 ---
 
-# The Receipt Comes Before the Victory Lap
+# When Bitcoin Finally Entered the Zone
 
-At 13:05 GMT on December 5, 2026, Reuters recorded Bitcoin at $41,399.77, down 13.8%. Bitcoin, the digital asset traded around the world, had supplied a striking market headline. Reuters, the news organization reporting the price, supplied something more precise: a dollar value attached to a particular moment. Investing.com carried the report with a timestamp of 8:05 AM EST that day.
+On December 5, while I was on vacation, Bitcoin finally entered a price range I had been watching for months. Reuters reported $41,399.77 at 13:05 GMT. My working zone was $39,000–$42,000.
 
-For anyone following a market forecast, a sharp move brings an immediate question: did someone see this coming?
+For me, the interesting part was not the red candle. It was the long road that led to that particular patch of the chart.
 
-In this case, an earlier forecast had been attributed to Robin. Assessing that claim required two pieces of history to meet: the market observation and the original prediction. One records what happened to the price. The other establishes what someone said beforehand, in words readers can examine for themselves.
+## A question that began in 2021
 
-By the December 6 cutoff, the dated original wording and publication time remained unavailable to reopen in the reviewed public archive. That leaves an open question about the earlier statement. It also sets the scope of the finding: the review describes what was recoverable from that archive by that date, with the possibility of material elsewhere remaining open.
+In May 2021, I published two essays on Bitcoin: [Three Bitcoin Valuation Methods: A Literature Review](https://iamrobin-ai.medium.com/three-bitcoin-valuation-methods-a-literature-review-fa21b27fa40) and [Is the Bitcoin Bullish Run Over?](https://iamrobin-ai.medium.com/is-the-bitcoin-bullish-run-over-c159c6e17049). I was trying to understand how to think about value and cycles in an asset whose price history looked nothing like a conventional business.
 
-The Reuters observation stands as a dated price report. Assessment of the forecast awaits its original wording and publication time.
+By February 1, 2022, the question had become much more specific. In [Ballparking Bitcoin Bottom](https://iamrobin-ai.medium.com/ballparking-bitcoin-bottom-251eaebbc8db), I published an early 78.6% retracement chart. The original [weekly logarithmic chart](https://iamrobin.ai/asymmetry/btc-cycle-hypothesis/assets/weekly-log-2022.png) and [forward projection](https://iamrobin.ai/asymmetry/btc-cycle-hypothesis/assets/forward-projection-2022.png) are preserved in my research archive.
 
-That small gap between a price and a prediction is where this story becomes interesting. A dramatic market move creates an occasion to look back. Giving a forecast credit requires a dependable way to look back accurately.
+That was the beginning of the public hypothesis, not a prediction of the exact 2026 price.
 
-## What a forecast receipt preserves
+## From a shape to a hypothesis
 
-Think of a prediction written on a card and sealed in an envelope before a race. After the finish, everyone can open the envelope and read exactly which runner was chosen, for which race, and under what conditions. The envelope makes the prediction assessable because it preserves the statement made before the result.
+What fascinated me was where Bitcoin came back down after each great ascent. The rallies differed enormously, yet the retracements I studied seemed to revisit a familiar neighborhood.
 
-A public forecast needs the digital equivalent of that envelope.
+In March 2025, I returned to the question systematically. By August, my thesis used the preceding cycle's low as the origin and explored a retracement near 0.786. My August 20 chart, for example, used a $15,551 origin and a hypothetical $158,078 peak. The linear-dollar calculation, displayed on a logarithmic chart, gave approximately $46,052. That was a conditional scenario, not the final forecast.
 
-Its most valuable contents are the original words and their publication time. Together, they allow readers to establish what was claimed and when it entered the public record. A summary written after a market move serves a different purpose: it tells readers how someone now describes the earlier claim. Returning to the original lets readers judge its meaning directly.
+As the cycle developed, I refined the working zone. By November 28, 2026, my [BTC Cycle Hypothesis](https://iamrobin.ai/asymmetry/btc-cycle-hypothesis/) was public, with the original charts, the $39,000–$42,000 range and a simple commitment: record the first visit and watch how weekly candle bodies behave around it.
 
-This matters because ordinary language carries very different levels of commitment. A writer might describe a possibility, offer a central expectation, or make a conditional prediction. Those distinctions belong to the forecast. A fair assessment preserves them.
+The earlier charts show how the idea evolved. The November publication shows what I was watching before the December event.
 
-Timing carries equal weight. A publication date, time and timezone help establish the sequence between a statement and a market event. Markets trade across timezones, while readers encounter articles at different hours. A complete timestamp gives everyone a common clock.
+## The market finally arrived
 
-For the claim attributed to Robin, recovering those original details is the next meaningful step. Every claimed forecast field awaits assessment. The Reuters price supplies evidence about the market at 13:05 GMT; the original statement would supply the basis for deciding which comparison, if any, is appropriate.
+The December 5 Reuters observation sits inside that published zone. It is a satisfying milestone for a line of inquiry that began in 2021 and acquired its first public retracement chart in 2022.
 
-## How one prediction becomes several questions
+But a visit to a neighborhood is not the same thing as deciding to live there.
 
-Once a dated original is available, scoring becomes more useful when it separates the parts of a claim.
+The hypothesis concerns a cycle low. A single reported market price cannot tell us whether that low has formed, whether the weekly candle bodies will establish a floor, or whether Bitcoin will fall further. Those are questions for the market to answer over time, using the same chart convention and cycle boundaries.
 
-First comes the target: the price or range the writer actually specified. Then comes the time window: the period in which the writer expected the event to occur. A forecast also benefits from an invalidation rule, meaning a stated condition that would count against it or end its applicability.
+My next step is simply to record this observed range entry and continue watching the weekly chart. The cycle low remains an open question.
 
-These details should come from the original statement. Where its language leaves a condition open, the assessment should preserve that ambiguity. Adding precision after the event would change the claim being judged.
+That is what I enjoy about research: an idea can spend years on paper before reality finally gives it something new to say. The best part of this story may still be ahead.
 
-The later market observation belongs in its own field. It records the observed value, the time and the chosen data source. Keeping it separate from the prediction makes the direction of reasoning clear: start with the preserved statement, then examine the subsequent evidence.
+## Reading trail
 
-Even a simple price forecast can raise three distinct questions. Did the price enter the stated range? Did it arrive during the stated time window? Did the eventual cycle low occur there?
+- [BTC Cycle Hypothesis: dated charts, methodology and November 28 working range](https://iamrobin.ai/asymmetry/btc-cycle-hypothesis/)
+- [Ballparking Bitcoin Bottom, February 1, 2022](https://iamrobin-ai.medium.com/ballparking-bitcoin-bottom-251eaebbc8db)
+- [Reuters report, December 5, 2026](https://www.investing.com/news/forex-news/bitcoin-down-138-at-41399-5068949)
 
-Each asks something different. A range entry concerns whether a price level was reached. A time-window result concerns whether it arrived when expected. A cycle-low claim concerns the lowest price across a defined market cycle, which requires examining a broader period and specifying its boundaries.
-
-These are general questions a forecast ledger can support. Applying them to the claim attributed to Robin depends on recovering the dated original.
-
-The same care applies to the Reuters report. Its $41,399.77 figure describes the price Reuters recorded at a particular time. Establishing a daily low would require evidence covering the day. Establishing a cycle low would require evidence covering the defined cycle. The report’s contribution here is precise and useful: one dated market observation.
-
-## A public record that can grow
-
-The constructive opportunity is a public forecast ledger: a record that keeps each prediction beside the evidence needed to assess it.
-
-Such a ledger could make a writer’s thinking easier to follow over time. Readers could see the original statement, understand its conditions, and return later for an assessment. A writer could explain a change of view through a new dated entry while preserving the earlier version.
-
-That arrangement gives revisions a clear place in the story. Forecasts concern an unfolding world, and new information can justify a different expectation. Preserving both versions allows readers to distinguish the earlier judgment from the later one.
-
-It also gives recovered evidence a clear place. If the original Robin statement becomes available later, a new entry can record its recovery, reproduce its wording and establish its publication time. An assessment can then compare its actual terms with the relevant observations. The December 6 entry would continue to describe what was available at that cutoff.
-
-This is how a public record becomes more informative as evidence arrives. Each entry has a date, each claim has its own terms, and each judgment points back to something readers can inspect.
-
-There is a hopeful quality to that discipline. A forecast that earns credit gains strength from a visible record. An ambiguous statement can receive a correspondingly limited assessment. A prediction that fails can still leave a useful account of the reasoning and the conditions that defeated it.
-
-For now, the story rests on a clear sequence. Reuters reported a sharp Bitcoin decline on December 5. An earlier forecast was attributed to Robin. By December 6, its dated original wording and publication time remained unavailable to reopen in the reviewed public archive. The market observation is available; the forecast assessment remains open.
-
-Before the next market move, a compact evidence card can give that future assessment a firmer starting point.
-
-**Forecast evidence card**
-
-- **Original words:** Preserve the statement verbatim and link to its public record.
-- **Publication time:** Record the date, time and timezone.
-- **Target or range:** Copy the price claim exactly as stated.
-- **Time window:** Preserve the period specified in the original.
-- **Invalidation rule:** Record the stated condition that would count against the forecast.
-- **Observation:** Name the chosen data source, then append later values with timestamps.
-- **Final outcome:** Date the assessment and distinguish range entry, timing and any cycle-low claim. Preserve ambiguity where the original leaves a field open.
-
-Source: [Reuters report syndicated by Investing.com](https://www.investing.com/news/forex-news/bitcoin-down-138-at-41399-5068949)
+*Editorial correction, December 6: the original edition overlooked the existing November 28 public research page. This version restores that evidence and distinguishes the reported range entry from an eventual cycle-bottom result.*

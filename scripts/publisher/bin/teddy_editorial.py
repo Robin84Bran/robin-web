@@ -1,0 +1,100 @@
+#!/usr/bin/env python3
+"""Register a real Teddy manuscript; verify it without rewriting or invoking a model."""
+import argparse
+import datetime
+import hashlib
+import json
+import os
+import re
+from pathlib import Path
+
+AUTHOR = 'Teddy / ChatGPT Chat'
+CUTOVER = '2026-12-06'
+
+
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def body(text):
+    return re.sub(r'\A---\r?\n.*?\r?\n---\r?\n', '', text, flags=re.S).strip()
+
+
+def save(path, data):
+    with path.open('x', encoding='utf-8') as stream:
+        os.chmod(path, 0o600)
+        stream.write(data)
+
+
+def check(root, day, article=None):
+    root = Path(root)
+    meta = json.loads((root / 'teddy-receipt.json').read_text())
+    if meta['date'] != day or meta['author'] != AUTHOR:
+        raise ValueError('Wrong edition or editorial author')
+    for name, expected in meta['hashes'].items():
+        if digest((root / name).read_bytes()) != expected:
+            raise ValueError('Changed editorial evidence: ' + name)
+    source = json.loads((root / 'source.json').read_text())
+    original = body((root / 'original.md').read_text())
+    if source.get('author') != AUTHOR or source.get('kind') not in ('github-pr', 'chatgpt-response'):
+        raise ValueError('Actual Teddy Chat response or Teddy PR required')
+    if not source.get('reference') or not source.get('retrievedAt'):
+        raise ValueError('Source reference and actual retrieval time required')
+    if source.get('original_sha256') != digest((root / 'original.md').read_bytes()):
+        raise ValueError('Original manuscript differs from recorded source')
+    audit = json.loads((root / 'audit.json').read_text())
+    if (audit.get('verdict') != 'PASS' or audit.get('material_errors') != []
+            or audit.get('background_complete') is not True or not audit.get('reviewer')
+            or not audit.get('sources_checked') or not audit.get('translation_review')):
+        raise ValueError('Separate factual and translation review required')
+    if (audit.get('article_sha256') != digest(original.encode())
+            or audit.get('facts_sha256') != digest((root / 'facts.md').read_bytes())):
+        raise ValueError('Review must cover this exact manuscript and factual packet')
+    if audit['translation_review'] != {'zh-hans': 'PASS', 'zh-hant': 'PASS', 'ja': 'PASS'}:
+        raise ValueError('All three translations require a fidelity review')
+    if not 0 < len(original.split()) <= 3000:
+        raise ValueError('English body must be nonempty and at most 3000 words')
+    if article is not None and body(Path(article).read_text()) != original:
+        raise ValueError('Approved Teddy body changed; return corrections to Teddy')
+    return {'ok': True, 'date': day, 'author': AUTHOR,
+            'article_sha256': digest(original.encode()), 'words': len(original.split())}
+
+
+def capture(root, day, original, facts, source, audit):
+    datetime.date.fromisoformat(day)
+    root = Path(root)
+    if root.exists():
+        raise ValueError('Preserve existing run; use a distinct revision')
+    root.mkdir(parents=True, mode=0o700)
+    inputs = {'original.md': Path(original), 'facts.md': Path(facts),
+              'source.json': Path(source), 'audit.json': Path(audit)}
+    hashes = {}
+    for name, source_path in inputs.items():
+        data = source_path.read_text()
+        save(root / name, data)
+        hashes[name] = digest((root / name).read_bytes())
+    save(root / 'teddy-receipt.json', json.dumps(
+        {'date': day, 'author': AUTHOR, 'hashes': hashes}, indent=2) + '\n')
+    return check(root, day)
+
+
+def main():
+    os.umask(0o077)
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('command', choices=('capture', 'check'))
+    parser.add_argument('--date', required=True)
+    parser.add_argument('--run', required=True)
+    for name in ('original', 'facts', 'source', 'audit', 'article'):
+        parser.add_argument('--' + name)
+    args = parser.parse_args()
+    if args.command == 'capture':
+        if not all((args.original, args.facts, args.source, args.audit)):
+            parser.error('capture requires --original --facts --source --audit')
+        result = capture(args.run, args.date, args.original, args.facts, args.source, args.audit)
+    else:
+        result = check(args.run, args.date, args.article)
+    print(json.dumps(result, indent=2))
+
+
+if __name__ == '__main__':
+    main()

@@ -340,3 +340,19 @@ layout changes. This is release integration, not another research increment.
 - Earlier content and source files remain intact. Private source/release proof
   stays in the existing W49 job runtime; deployment is claimed only after live
   verification through the protected publication workflow.
+
+## 2026-12-06.1 — Teddy editorial correction and authority
+
+Owner authorized completion and deployment of Teddy PR #427. All four approved
+Action Item bodies remain byte-for-byte unchanged from revision 239ff15; Signal 5
+and Action Flow use the restored public hypothesis history. Updated hero/OG art
+is a symbolic paper-and-gold illustration with no embedded claims or labels.
+
+Teddy Chat owns new Action Item and Special prose; Codex retains independent
+facts, translation fidelity, implementation and protected releases. Original-hash
+and separate-review checks reject rewrites, changed facts, missing translation
+reviews and native-model substitution. Existing schedules and completed editions
+are preserved. Automatic Chat invocation remains unverified; a genuine Teddy
+manuscript PR is the supported working handoff. Private source and deployment
+receipts remain outside public Git. Release requires exact-head verify, protected
+main, Workers Builds and matching live four-language pages/assets.
