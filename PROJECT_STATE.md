@@ -1,3 +1,19 @@
+## W49 playable evidence lab — 6 December 2026
+
+**One Strong Clue or Many?** asks when independent weaker clues beat one shared
+expert, and when a challenge threshold helps or harms. The original scripted
+model, 256 seeds and eight regimes remain frozen. A matching Kid chapter and
+both hubs use the existing catalogue; the Knowledge Sphere's normal build
+discovers the new game before any empirical study. Research is upcoming and
+will use the existing source-bound Claude-led handoff after verified completion.
+
+This resumes a held weekly candidate after actual bounded source retrieval,
+with a separate novelty review against the existing Swarm Lab/Shared Reality.
+The app-to-native private source bridge is now documented for future weeks.
+No retry counter, historical job, research protocol or publishing cadence changes.
+Protected merge and committed live-byte proof remain required. Evidence lives
+privately under the existing W49 autonomy runtime.
+
 ## Binary story — protected release, 6 December 2026
 
 Owner-authorized Binary job `binary:2026-12-06:f5d2327371f1ef7b1b04fb7298a9793e43a52fc860e3f618bae2cc3064080957`
