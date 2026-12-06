@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">The Window Got Bigger. The Question Became Retrieval.</title>
+  <desc id="desc">A million-token field flows through three memory layers and one selective-read layer, repeated ten times, toward a direct read of up to 2,048 positions.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071125"/>
+      <stop offset="1" stop-color="#14213c"/>
+    </linearGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2b4c"/>
+      <stop offset="1" stop-color="#111d36"/>
+    </linearGradient>
+    <pattern id="tokens" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="2.2" fill="#8fa2c4" opacity="0.42"/>
+      <circle cx="18" cy="15" r="1.5" fill="#61d4d7" opacity="0.36"/>
+    </pattern>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9" fill="none" stroke="#61d4d7" stroke-width="1.6"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="1420" cy="80" r="290" fill="#61d4d7" opacity="0.045"/>
+  <circle cx="1400" cy="850" r="330" fill="#d8b86b" opacity="0.04"/>
+
+  <text x="88" y="78" fill="#61d4d7" font-family="Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="5">BINARY / BUILD</text>
+  <text x="88" y="166" fill="#f4f1e9" font-family="Georgia, serif" font-size="62" font-weight="700">The window got bigger.</text>
+  <text x="88" y="238" fill="#f4f1e9" font-family="Georgia, serif" font-size="62" font-weight="700">The question became retrieval.</text>
+  <text x="92" y="290" fill="#aebbd1" font-family="Arial, sans-serif" font-size="25">A million tokens can enter. The work depends on what returns.</text>
+
+  <g transform="translate(88 352)">
+    <rect width="620" height="330" rx="18" fill="url(#field)" stroke="#344766" stroke-width="2"/>
+    <rect x="24" y="72" width="572" height="226" rx="10" fill="url(#tokens)"/>
+    <text x="28" y="42" fill="#8fa2c4" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3">NATIVE CONTEXT WINDOW</text>
+    <text x="310" y="190" text-anchor="middle" fill="#f4f1e9" font-family="Georgia, serif" font-size="62" font-weight="700">1,048,576</text>
+    <text x="310" y="232" text-anchor="middle" fill="#bac5d8" font-family="Arial, sans-serif" font-size="21">text · images · video</text>
+  </g>
+
+  <path d="M726 517 C780 517 790 517 842 517" fill="none" stroke="#61d4d7" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <g transform="translate(862 350)">
+    <text x="0" y="0" fill="#8fa2c4" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3">FOUR-LAYER RHYTHM × 10</text>
+    <g transform="translate(0 34)">
+      <rect x="0" y="0" width="116" height="104" rx="12" fill="#243452"/>
+      <rect x="126" y="0" width="116" height="104" rx="12" fill="#243452"/>
+      <rect x="252" y="0" width="116" height="104" rx="12" fill="#243452"/>
+      <rect x="378" y="0" width="154" height="104" rx="12" fill="#0f6f78"/>
+      <text x="58" y="48" text-anchor="middle" fill="#f4f1e9" font-family="Arial, sans-serif" font-size="28" font-weight="700">MEM</text>
+      <text x="184" y="48" text-anchor="middle" fill="#f4f1e9" font-family="Arial, sans-serif" font-size="28" font-weight="700">MEM</text>
+      <text x="310" y="48" text-anchor="middle" fill="#f4f1e9" font-family="Arial, sans-serif" font-size="28" font-weight="700">MEM</text>
+      <text x="455" y="48" text-anchor="middle" fill="#f4f1e9" font-family="Arial, sans-serif" font-size="24" font-weight="700">READ</text>
+      <text x="58" y="77" text-anchor="middle" fill="#9facbf" font-family="Arial, sans-serif" font-size="15">1</text>
+      <text x="184" y="77" text-anchor="middle" fill="#9facbf" font-family="Arial, sans-serif" font-size="15">2</text>
+      <text x="310" y="77" text-anchor="middle" fill="#9facbf" font-family="Arial, sans-serif" font-size="15">3</text>
+      <text x="455" y="77" text-anchor="middle" fill="#9fe4e2" font-family="Arial, sans-serif" font-size="15">SELECTIVE</text>
+    </g>
+    <text x="0" y="180" fill="#d8b86b" font-family="Georgia, serif" font-size="31" font-weight="700">30 layers carry compressed history.</text>
+    <text x="0" y="222" fill="#61d4d7" font-family="Georgia, serif" font-size="31" font-weight="700">10 layers return to chosen details.</text>
+    <g transform="translate(0 256)">
+      <rect width="532" height="88" rx="12" fill="#192944" stroke="#3e5575"/>
+      <text x="24" y="35" fill="#8fa2c4" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2">ONE DIRECT READ</text>
+      <text x="24" y="69" fill="#f4f1e9" font-family="Arial, sans-serif" font-size="25" font-weight="700">up to 2,048 selected positions</text>
+    </g>
+  </g>
+
+  <line x1="88" y1="776" x2="1512" y2="776" stroke="#2c3d59"/>
+  <text x="88" y="824" fill="#d8b86b" font-family="Georgia, serif" font-size="29" font-weight="700">Capacity opens the room. Retrieval decides whether the right page returns.</text>
+  <text x="1512" y="824" fill="#f4f1e9" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="end">IAmRobin.ai</text>
+  <text x="88" y="857" fill="#8292ae" font-family="Arial, sans-serif" font-size="16">Architecture map · not a measured workflow result</text>
+</svg>
