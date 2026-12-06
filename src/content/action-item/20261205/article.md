@@ -62,7 +62,7 @@ Boston Dynamics advertises handling capacity of up to 50 pounds (about 23 kilogr
 
 In May 2025, DHL and Boston Dynamics announced plans for more than 1,000 additional robot deployments across DHL divisions. The agreement was a memorandum of understanding, not evidence that all those machines had already been installed. DHL also reported investing more than €1 billion in automation over the preceding three years.
 
-By December 2026, Boston Dynamics named customers including DHL, Gap, Maersk, NFI, Otto Group, Performance Team, Rhenus and UNFI.
+By December 2026, Boston Dynamics named customers including DHL, Gap, Maersk, NFI, Otto Group, Arvato and DSV.
 
 That is a more interesting commercial story than a spectacular demonstration. A customer has an actual job to be done; the machine enters an existing operation; the supplier must make the technology work in somebody else's building.
 
