@@ -1,4 +1,4 @@
-## W49 playable evidence lab — 5 December 2026
+## W49 playable evidence lab — 6 December 2026
 
 **One Strong Clue or Many?** asks when independent weaker clues beat one shared
 expert, and when a challenge threshold helps or harms. The original scripted
