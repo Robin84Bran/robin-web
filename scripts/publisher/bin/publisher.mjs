@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 
 import { createHash } from 'node:crypto';
+import { execFileSync } from 'node:child_process';
 import { actionLengthOK, effectiveDate } from './editorial-relay.mjs';
 import { existsSync, mkdirSync, readFileSync, writeFileSync, copyFileSync, renameSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
@@ -1265,6 +1266,19 @@ async function verifyActionPublic(date) {
 }
 
 const date = options.date ?? currentDate();
+
+// Check the actual Teddy manuscript before any publication state or file mutation.
+if (command === 'action-ingest' && date >= '2026-12-06') {
+  try {
+    if (!options['editorial-run']) throw new Error('Teddy editorial evidence required: --editorial-run');
+    execFileSync('python3', [join(here, 'teddy_editorial.py'), 'check', '--date', date,
+      '--run', String(options['editorial-run']), '--article', actionPathsFor(date).article], {encoding: 'utf8'});
+  } catch (error) {
+    console.error('Teddy editorial publication hold:', error.message);
+    process.exit(1);
+  }
+}
+
 
 try {
   if (command === 'ingest') {

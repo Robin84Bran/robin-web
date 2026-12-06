@@ -1,3 +1,27 @@
+## Teddy editorial authority and December 6 correction
+
+Owner-authorized PR #427 preserves Teddy's four Action Item manuscripts verbatim,
+corrects Signal 5 context, and replaces the outdated hero/OG with a text-free
+illustration of patient inquiry. English body SHA-256:
+`44a39f3cc579938f4a96e9ddb7f91bbec8ead783234f9f1314d01e19b29e228c`.
+The November 28 public hypothesis, original charts, Reuters observation and
+retracement arithmetic were checked separately; range entry remains distinct
+from a cycle-bottom result. Direct Medium full text was unavailable.
+
+Teddy (ChatGPT Chat) now owns new Daily Action Item and Daily Special prose.
+Codex owns facts, translation fidelity, engineering and release. The existing
+native writer refuses new authoring; registered Teddy originals retain their
+hashes and separate factual/translation review. Old completed editions and
+verification remain intact. `docs/DAILY_EDITORIAL_RELAY.md` is the current contract.
+
+Automatic Chat invocation is unverified: the app send test returned an acknowledgement
+but no retrieved response; wait could not resolve a ChatGPT ID and the supported
+browser helper could not start. Use a real Teddy manuscript/PR handoff, never a
+technical-model impersonation. Existing schedules, locks and safeguards stay.
+Private originals, access observations and release evidence remain in the
+canonical website's private Teddy editorial review folder. Protected merge,
+Workers Builds and exact live-source verification are required before completion.
+
 ## W49 playable evidence lab — 6 December 2026
 
 **One Strong Clue or Many?** asks when independent weaker clues beat one shared
