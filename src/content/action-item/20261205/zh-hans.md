@@ -65,7 +65,7 @@ translationReview: PASS
 
 2025年5月，DHL与波士顿动力宣布，计划在DHL各部门新增部署超过1,000台机器人。这是一份谅解备忘录，不意味着这些机器已经全部安装。DHL还表示，过去三年在自动化方面投入超过10亿欧元。
 
-截至2026年12月，波士顿动力列出的客户包括DHL、Gap、Maersk、NFI、Otto Group、Performance Team、Rhenus和UNFI。
+截至2026年12月，波士顿动力列出的客户包括DHL、Gap、Maersk、NFI、Otto Group、Arvato、DSV。
 
 比起精彩的演示，这才是更有趣的商业故事：客户有实际工作需要完成，机器进入既有运营体系，供应商必须让技术在别人的建筑里真正运转。
 
