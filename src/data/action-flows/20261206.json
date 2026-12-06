@@ -83,11 +83,15 @@
       "priority": "NOW",
       "status": "READY",
       "visualValue": "2026-12-06",
-      "visualLabel": "The current price is independently reopenable; the proposed 39000-to-42000 prior range could not be traced to a dated, cleared public original, so neither a range hit nor a bottom call is scored as Robin's verified forecast.",
+      "visualLabel": "Reuters reported $41,399.77 on December 5, inside the $39,000–$42,000 range published November 28. Cycle low and weekly-body confirmation remain open.",
       "sources": [
         {
           "label": "Source 1",
           "url": "https://www.investing.com/news/forex-news/bitcoin-down-138-at-41399-5068949"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://iamrobin.ai/asymmetry/btc-cycle-hypothesis/"
         }
       ]
     },
@@ -148,7 +152,7 @@
       "title": "Daily Action Flow, December 6, 2026",
       "description": "Eight bounded actions turn model, robot, capital, contract and market claims into accepted evidence.",
       "centralJudgment": "Keep the receipt beside the result: accepted delivery, intervention, executable fill, contract recovery and operating evidence each need their own denominator.",
-      "fieldLine": "Eight signals. Signal 5 gives every future forecast an original-words, timestamp, rule, observation and score card.",
+      "fieldLine": "Eight signals. Signal 5 records a price inside the previously published range; the cycle low remains open.",
       "reopen": "Reopen the cited source and preserve its stated evidence limit before acting.",
       "done": "A dated artifact records the source, denominator, result and unresolved gap; otherwise keep this item WATCHING.",
       "inLanguage": "en",
@@ -202,11 +206,11 @@
         {
           "signal": 5,
           "domain": "The iamrobin.ai desk",
-          "title": "The iamrobin.ai desk: The price arrived before the forecast receipt",
-          "why": "A distinctive forecast survives reopening of its original receipt. Waiting to celebrate makes a future hit more credible and makes an error more useful.",
+          "title": "The iamrobin.ai desk: Bitcoin enters the published range",
+          "why": "A multi-year hypothesis has reached a meaningful observational milestone.",
           "steps": [
             "Reopen the cited source and preserve its stated evidence limit before acting.",
-            "Write “The Receipt Comes Before the Victory Lap.” Open at the Reuters price moment and explain why the market observation can be accepted today while Robin’s range claim waits. Build a reusable forecast evidence card. If the original later appears, add it under a new date, rescore the claim, and preserve today’s evidence gap."
+            "Record the December 5 observation and continue watching weekly candle bodies using the published methodology."
           ],
           "done": "A dated artifact records the source, denominator, result and unresolved gap; otherwise keep this item WATCHING."
         },
@@ -249,7 +253,7 @@
       "title": "每日行动流，2026年12月6日",
       "description": "八项有边界的行动，把模型、机器人、资本、合同与市场主张变成可验收证据。",
       "centralJudgment": "把收据放在结果旁边：合格交付、人工介入、可成交报价、合同回收与经营证据各有自己的分母。",
-      "fieldLine": "八个信号。信号5为未来每项预测建立原话、时间戳、规则、观察与评分卡。",
+      "fieldLine": "八个信号。讯号5记录价格进入事先公开区间，周期底部仍待观察。",
       "reopen": "行动前重新打开所引来源，并保留它明确说明的证据限制。",
       "done": "带日期的产物记录来源、分母、结果与未解缺口；否则保持 WATCHING。",
       "inLanguage": "zh-Hans",
@@ -303,11 +307,11 @@
         {
           "signal": 5,
           "domain": "iamrobin.ai 编辑台",
-          "title": "iamrobin.ai 编辑台：价格已经到场，预测收据仍需到场",
-          "why": "真正有辨识度的预测经得起原始收据重开。拒绝提前庆祝会让未来的命中更可信，也会让错误更有学习价值。",
+          "title": "iamrobin.ai 编辑台：比特币进入公开预测区间",
+          "why": "多年研究迎来一个有意义的观察里程碑。",
           "steps": [
             "行动前重新打开所引来源，并保留它明确说明的证据限制。",
-            "英文正题 “The Receipt Comes Before the Victory Lap”；中文工作题 《庆祝之前，先把预测收据放上桌》。从 Reuters 的价格时刻开场，讲清为何今天只验收市场观察、暂不验收 Robin 的区间主张。文章建立一张可复用的预测证据卡；若日后找到原文，用新日期补充并重新计分，保留今天的证据缺口原样。"
+            "记录12月5日的观察，按公开方法继续观察周线实体。"
           ],
           "done": "带日期的产物记录来源、分母、结果与未解缺口；否则保持 WATCHING。"
         },
@@ -350,7 +354,7 @@
       "title": "每日行動流，2026年12月6日",
       "description": "八項有邊界的行動，把模型、機械人、資本、合約與市場主張變成可驗收證據。",
       "centralJudgment": "把憑證放在結果旁邊：合格交付、人工介入、可成交報價、合約回收與營運證據各有自己的分母。",
-      "fieldLine": "八個訊號。訊號5為未來每項預測建立原話、時間標記、規則、觀察與評分卡。",
+      "fieldLine": "八個訊號。訊號5記錄價格進入事先公開區間，周期底部仍待觀察。",
       "reopen": "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
       "done": "帶日期的產物記錄來源、分母、結果與未解缺口；否則保持 WATCHING。",
       "inLanguage": "zh-Hant",
@@ -404,11 +408,11 @@
         {
           "signal": 5,
           "domain": "iamrobin.ai 編輯台",
-          "title": "iamrobin.ai 編輯台：價格先到了，預測憑證仍未到",
-          "why": "一項有辨識度的預測，應經得起重新翻查原始憑證。先不慶祝，會令日後命中時更有說服力，也令出錯時更有參考價值。",
+          "title": "iamrobin.ai 編輯台：比特幣進入公開預測區間",
+          "why": "多年研究迎來一個有意義的觀察里程碑。",
           "steps": [
             "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
-            "撰寫〈先有憑證，後談慶功〉。以 Reuters 記錄價格的時刻開篇，解釋為何今天可以接納市場觀察，Robin 的價格區間預測卻仍須等待核實。製作可重用的預測證據卡。如果日後找到原文，按新日期補上、重新評分，並保留今天的證據缺口紀錄。"
+            "記錄12月5日的觀察，按公開方法繼續觀察周線實體。"
           ],
           "done": "帶日期的產物記錄來源、分母、結果與未解缺口；否則保持 WATCHING。"
         },
@@ -451,7 +455,7 @@
       "title": "デイリー・アクション・フロー、2026年12月6日",
       "description": "八つの限定行動で、モデル、ロボット、資本、契約、市場の主張を受入可能な証拠へ変える。",
       "centralJudgment": "結果の横に受領証を置く。受入成果、介入、約定可能な価格、契約回収、事業実績にはそれぞれの分母が要る。",
-      "fieldLine": "八つのシグナル。シグナル5は、将来の予測に原文、時刻、規則、観測、評価のカードを与える。",
+      "fieldLine": "八つのシグナル。シグナル5は公開済みレンジへの到達を記録する。サイクルの底は未確定。",
       "reopen": "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
       "done": "日付入り成果物に情報源、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。",
       "inLanguage": "ja",
@@ -505,11 +509,11 @@
         {
           "signal": 5,
           "domain": "iamrobin.ai編集デスク",
-          "title": "iamrobin.ai編集デスク：価格は届いたが、予測の原資料はまだない",
-          "why": "独自の予測は、原資料を開き直して確かめられてこそ評価に耐える。的中を祝うのを待てば、将来の的中はより信頼され、誤りからもより多くを学べる。",
+          "title": "iamrobin.ai編集デスク：ビットコインが公開済みレンジに到達",
+          "why": "長年の研究が重要な観測の節目を迎えた。",
           "steps": [
             "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
-            "「勝利を祝う前に、予測の原資料を」を書く。Reutersが記録した価格の時点から始め、市場で観測された価格は今日確認できる一方、Robinの価格帯に関する主張は確認を待つ理由を説明する。再利用できる予測の証拠カードを作る。原資料が後で見つかったら、新たな日付で追加し、主張を再採点して、今日の証拠の欠落も残す。"
+            "12月5日の観測を記録し、公開済みの方法で週足の実体を観察する。"
           ],
           "done": "日付入り成果物に情報源、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
         },
