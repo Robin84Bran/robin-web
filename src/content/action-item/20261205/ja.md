@@ -65,7 +65,7 @@ Boston Dynamicsは2019年にStretchの試作を始めた。倉庫で広く行わ
 
 2025年5月、DHLとBoston Dynamicsは、DHLの各部門に1,000台を超えるロボットを追加導入する計画を発表した。これは覚書であり、すべての設置が完了した証拠ではない。DHLは直前の3年間で自動化に10億ユーロ以上を投資したとも報告した。
 
-2026年12月までにBoston Dynamicsが挙げた顧客には、DHL、Gap、Maersk、NFI、Otto Group、Performance Team、Rhenus、UNFIが含まれる。
+2026年12月までにBoston Dynamicsが挙げた顧客には、DHL、Gap、Maersk、NFI、Otto Group、Arvato、DSVが含まれる。
 
 華麗なデモよりも面白い商業の物語だ。顧客には実際の仕事があり、機械は既存の業務に入り、供給元は他社の施設で技術を機能させなければならない。
 
