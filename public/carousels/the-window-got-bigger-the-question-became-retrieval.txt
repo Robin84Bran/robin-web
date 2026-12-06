@@ -1,0 +1,13 @@
+The window got bigger. The question became retrieval.
+
+Qwen4-35B-A3B can accept a native context of 1,048,576 tokens across text, images and video. Inside that room, thirty Gated DeltaNet layers carry a fixed-size memory while ten sparse-attention layers make selective direct reads. Each sparse query can choose up to 512 groups, or 2,048 token positions.
+
+At the full limit, that direct selection is 0.1953125% of the window. That is not a quality score. It is a map of where the engineering question moved: from “Will the file fit?” to “Will the right detail return when the work needs it?”
+
+The release makes that question buildable. The next step is a matched long-file and image task with frozen inputs, a fixed acceptance rubric, and measurements for retrieval, citations, memory, time and human correction.
+
+Qwen4 was not run in this source study. The architecture is public; the workflow result is still open.
+
+Full story and sources: https://iamrobin.ai/binary/stories/the-window-got-bigger-the-question-became-retrieval/
+
+#Qwen4 #LongContext #SparseAttention #OpenWeights #AIEngineering

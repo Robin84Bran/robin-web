@@ -14,6 +14,23 @@ No retry counter, historical job, research protocol or publishing cadence change
 Protected merge and committed live-byte proof remain required. Evidence lives
 privately under the existing W49 autonomy runtime.
 
+## Binary story — protected release, 6 December 2026
+
+Owner-authorized Binary job `binary:2026-12-06:f5d2327371f1ef7b1b04fb7298a9793e43a52fc860e3f618bae2cc3064080957`
+publishes a four-language BUILD story and reviewed seven-page carousel from the
+6 December Daily Special. The story preserves Qwen4-35B-A3B's native
+1,048,576-token context, 30 memory layers, 10 selective-read layers and the exact
+2,048 / 1,048,576 = 0.1953125% illustration. It explains that this percentage is
+one sparse query's direct selection, not a model-quality score.
+
+The model was not downloaded or run. The public story turns that boundary into a
+matched long-file and image experiment with retrieval, citations, memory, time,
+corrections and final acceptance as the useful evidence. Release ownership is
+limited to the task content, assets, tests, protected PR, existing Workers Builds
+and exact live readback. No scheduler, account setting, binding, route, secret,
+Git identity or social account is changed; private evidence and the final receipt
+remain under the job's claimed autonomy runtime.
+
 ## Ouroboros daily edition — 5 December 2026
 
 The dated Daily Briefing, Daily Action Flow and Action Item are prepared in four
