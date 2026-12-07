@@ -1,5 +1,6 @@
 ---
 import Layout from '../../../components/StonkPortfolioLayout.astro';
+import PortfolioVisual from '../../../components/StonkPortfolioVisual.astro';
 import portfolio from '../../../data/stonk-portfolio.json';
 const path = '/asymmetry/stonk-lab/';
 const title = 'Stonk Lab | Building a better financial experiment';
@@ -28,6 +29,7 @@ const directory: Record<string, { maturity: string; summary: string; evidence?: 
   </section>
   <figure><picture><source media="(max-width: 40rem)" srcset="/asymmetry/stonk-lab/evidence-flow-mobile.png" width="700" height="1120"/><img src="/asymmetry/stonk-lab/evidence-flow.png" width="1600" height="640" alt="Observations pass through validation and a durable evidence record before human review; software validation and economic validation remain separate."/></picture><figcaption>A high-level product pattern across the lab. The execution rules and operating systems remain private.</figcaption></figure>
   <section><h2>The instrument became part of the discovery</h2><p>An early comparison observation could occupy the capacity needed by a real event. We repaired the measurement and added a durable invariant: changing the presence or order of comparisons must never change admission or tracking of the events being studied.</p><p>The revised Stonk study completed 20 valid sessions, with 62 measurable primary stock-days and 58 usable matched comparisons. It did not establish a repeatable advantage sufficient to promote the mechanical rule. That result changed the product decision: preserve the evidence and pause the research.</p><p>A completed experiment is useful even when it does not justify an investment. The software has to make that distinction visible.</p></section>
+  <PortfolioVisual kind="study" />
   <section><h2>What each kind of evidence means</h2><div class="table-scroll"><table><thead><tr><th scope="col">Evidence layer</th><th scope="col">What it can establish</th><th scope="col">What it does not establish</th></tr></thead><tbody>
   <tr><th scope="row">Historical analysis / backtesting</th><td>Behavior under a specified historical sample and model.</td><td>Decisions made prospectively or future performance.</td></tr>
   <tr><th scope="row">Forward shadow observation</th><td>Decisions and hypothetical outcomes recorded as new data arrived.</td><td>Broker fills, executable shorting or account returns.</td></tr>

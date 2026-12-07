@@ -1,5 +1,6 @@
 ---
 import Layout from '../../../components/StonkPortfolioLayout.astro';
+import PortfolioVisual from '../../../components/StonkPortfolioVisual.astro';
 import portfolio from '../../../data/stonk-portfolio.json';
 export function getStaticPaths() { return portfolio.projects.map(project => ({ params: { slug: project.slug }, props: { project } })); }
 const { project } = Astro.props;
@@ -12,6 +13,8 @@ const description = project.question;
   {project.metrics.length>0 && <dl class="metrics">{project.metrics.map(metric=><div><dt>{metric.label}</dt><dd>{metric.value}</dd></div>)}</dl>}
   <section><h2>The financial problem</h2><p>{project.problem}</p><h3>Product objective</h3><p>{project.objective}</p></section>
   <section><h2>How the product works</h2><p>{project.architecture}</p><h3>Research method</h3><p>{project.method}</p></section>
+  {project.slug === 'ipo-research' && <PortfolioVisual kind="ipo" />}
+  {project.slug === 'covered-call-support' && <PortfolioVisual kind="tesla" />}
   <section><h2>What was validated</h2><ul>{project.milestones.map(milestone=><li>{milestone}</li>)}</ul><p>{project.evidence}</p><p>These milestones describe implementation, data work and research measurement. They do not establish investment performance.</p></section>
   <section><h2>Where it stands</h2><p>{project.deployment}</p><h3>Limits of the evidence</h3><p>{project.limitations}</p></section>
   <section><h2>Product ownership</h2><p>{project.role}</p></section>
