@@ -1,22 +1,32 @@
 ## Ouroboros daily release checkpoint — 7 December 2026
 
-The Daily Briefing and Daily Action Flow are `DONE / CONFIRMED` in English,
-Simplified Chinese, Traditional Chinese and Japanese. PR #435 passed exact-head
-`verify`, merged to protected `main` at
-`a35f274eeafdcf5e0761de54ab08eff8df57b982`, and managed Workers Build
-`3ec7edaf-ed44-4f5f-b6f8-ec2510d920b0` succeeded. Eight live pages matched the
-tested build byte for byte after removing only Cloudflare's one analytics
-injection per page; Telegram receipts are message IDs 1944 and 1945. The Blog
-lane is `NO_ISSUE` because no approved BUILD calendar entry exists.
+The Daily Briefing, Daily Action Flow and Daily Action Item are now
+`DONE / CONFIRMED` in English, Simplified Chinese, Traditional Chinese and
+Japanese. The Blog lane is `NO_ISSUE`: no approved BUILD calendar entry exists,
+and the final archive sync was an idempotent no-op. Core PR #435 and Action Item
+PR #443 each passed exact-head and protected-`main` verification. Their managed
+Workers Builds `3ec7edaf-ed44-4f5f-b6f8-ec2510d920b0` and
+`953c2259-872c-43e0-988c-c0ea0175906b` succeeded; no direct deployment or
+protection bypass was used.
 
-Daily Action Item No. 5 is `UNKNOWN / HOLD`, not published. The genuine Teddy
-request and fact packet are preserved privately with hashes, but no actual Teddy
-response exists: native app send/read tools were unavailable to the date owner,
-the exact Safari Chat was verified but its send requires action-time
-confirmation, and no approved project API credential existed. No technical
-model substituted as writer. Signal 5/6 downstream routing remains deferred
-because the runbook requires every daily branch to be `DONE` or `NO_ISSUE`.
-Private checkpoint: `daily_briefing/202612/20261207/release-receipt.json`.
+Teddy's genuine existing-Chat response is the Action Item manuscript. Raw body
+SHA-256 `12bfc88ec156dedc90ac82a835c99eb161a24de6481cc9a18a1dfebbd1f0c06d`
+became public body SHA-256
+`4be880983d9339e5f67213d24bcf00a334cedc0ffc0568f54ca62a184bfb778c`
+through exactly four rich-link transport conversions and four escaped-period
+repairs, with no prose change. Separate factual review found no material error;
+all three translations passed full fidelity review. The owner-authorized API
+fallback was not used, and no technical model substituted as writer.
+
+All twelve dated publication pages matched the tested builds after removing
+only Cloudflare's one analytics injection per page. Both Action Item images
+matched exactly; desktop and 390-pixel mobile renders were clean with zero
+console warnings or errors. The Sunday crawl returned HTTP 200 for all 1,594
+sitemap-listed Ouroboros archive routes. Telegram receipts are message IDs
+1944, 1945 and 1948. Signal 5 entered the unscheduled INVEST candidate pool;
+Signal 6 entered private evidence intake with public status
+`HOLD_RESEARCH_REQUIRED`. Private checkpoint:
+`daily_briefing/202612/20261207/release-receipt.json`.
 
 ## GameStop visual correction — 7 December 2026
 
