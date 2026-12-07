@@ -52,6 +52,7 @@
     nest: 'M2 12c3 1 6 2 10 2s7-1 10-2c-1 6-4 9-10 9S3 18 2 12z M7 12C6 7 10 2 12 2s6 5 5 10 M5 16l11 4m-7 0 10-5',
     sun: 'M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0z M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2',
     heart: 'M12 21 3 12C-2 4 8-1 12 6c5-7 15-2 9 6z',
+    belt: 'M3 14h15l3 2-2 4H5l-3-2z M5 17h12 M9 14l4-9h4',
     dash: 'm13 2-9 12h7l-1 8 10-13h-8z',
   };
   const icon = (key) =>
@@ -64,7 +65,10 @@
     'Enter the gravity rift. The invincible Aegis Dragon lies dormant beyond its relays.',
   ];
   const biomeArt = ['vector-outpost', 'helios-forge', 'eventide-rift'];
-  const rarities = ['Common', 'Uncommon', 'Rare'];
+  const rarities = ['Common', 'Uncommon', 'Rare', 'Epic', 'Legendary'];
+  let chosenCourse = 0,
+    launchingBelt = false,
+    activeBeltId = null;
   const tabs = {
     base: ['compass', 'Command'],
     guide: ['book', 'Codex'],
@@ -110,11 +114,13 @@
           return null;
         }
       });
-      const future = parsed.some(
-        (value) => Number.isInteger(value?.version) && value.version > E.VERSION,
-      );
+      const future = parsed.some((value) => Number.isInteger(value?.version) && value.version > E.VERSION);
       const good = parsed.findIndex(
-        (value) => (value?.version === 1 || value?.version === E.VERSION) && Array.isArray(value.flocks),
+        (value) =>
+          Number.isInteger(value?.version) &&
+          value.version >= 1 &&
+          value.version <= E.VERSION &&
+          Array.isArray(value.flocks),
       );
       if (future) {
         protectedSave = true;
@@ -280,7 +286,7 @@
     '</div>';
   function stats(v) {
     return `<div class="hud"><div class="stat"><span class="stat-icon">${icon('shell')}</span><div><span class="mono">Shell balance</span><strong data-live="shells">${v.shells}</strong></div></div>
-      <div class="stat"><span class="stat-icon cyan">${icon('egg')}</span><div><span class="mono">Species</span><strong>${v.collectionCount}<small> / 9</small></strong></div></div></div>`;
+      <div class="stat"><span class="stat-icon cyan">${icon('egg')}</span><div><span class="mono">Species</span><strong>${v.collectionCount}<small> / ${E.SPECIES.length}</small></strong></div></div></div>`;
   }
   const nestProgress = (e) =>
     '<div class="progress-box"><div class="bar-line"><span>' +
@@ -327,6 +333,60 @@
     return `<section class="trial-strip"><div class="trial-crest" aria-hidden="true">⬡</div><div><span class="kicker">Apex contract</span><h3>Godspeed Trial</h3><p>${v.trialWon ? 'Trial cleared. Return to fly it again.' : v.trialUnlocked ? 'Bring the apex egg through all three relays and back to base.' : 'Hatch both apex species to unlock a three-relay extraction.'}</p><div class="target-list">${targets}</div></div>
       ${btn(v.trialUnlocked ? 'Enter trial' : 'View contract', 'trial', v.trialUnlocked ? 'gold' : 'soft', v.trialUnlocked ? 'dash' : 'lock')}</section>`;
   }
+  const medalNames = ['Unranked', 'Bronze', 'Silver', 'Gold'];
+  const courseTime = (ms) => (ms ? (ms / 1000).toFixed(1) + ' s' : '—');
+  function circuit(v) {
+    const { level, speed, courses } = v.belt;
+    const course = courses[chosenCourse];
+    const specimen = E.SPECIES.find((p) => p.id === course.speciesId);
+    const upgrade = v.upgrades.treadmill;
+    const golds = courses.filter((c) => c.medal === 3).length;
+    const ticks = Array.from(
+      { length: upgrade.max },
+      (_, i) => '<i class="' + (i < level ? 'lit' : '') + '"></i>',
+    ).join('');
+    const trackButtons = courses
+      .map(
+        (
+          c,
+          i,
+        ) => `<button class="route-tab rank-${c.rarity}" data-act="course:${i}" aria-pressed="${i === chosenCourse}">
+        <span class="course-num">${String(i + 1).padStart(2, '0')}</span><span><strong>${html(c.name)}</strong><small>${rarities[c.rarity]} · ${c.clears ? medalNames[c.medal] : c.unlocked ? 'Open' : 'Locked'}</small></span>${icon(c.unlocked ? 'chev' : 'lock')}</button>`,
+      )
+      .join('');
+    return (
+      pageIntro(
+        'Orbital Division / Drive lab',
+        'Slipstream Circuit',
+        'Pilot the virtual treadmill. Catch the egg courier, then carry its egg through the docking gate.',
+        v,
+        true,
+      ) +
+      (v.belt.delivery
+        ? `<div class="cargo-call"><span><strong>Docked cargo</strong> · ${rarities[v.belt.delivery.rarity]} egg waiting for a bay.</span>${v.eggs.length < v.capacity ? btn('Load egg', 'belt-claim', 'gold', 'egg') : btn('Free a bay', 'nursery', 'soft', 'egg')}</div>`
+        : '') +
+      `<div class="drive-grid"><section class="drive-machine"><div class="machine-photo">${img('slipstream-circuit', 'Magnetic treadmill lanes inside the orbital station')}</div>
+        <div class="machine-info"><div class="kicker">${icon('dash')} Virtual treadmill</div><h2>Slipstream <span>Mk ${level}</span></h2>
+        <div class="drive-stats"><div><b>${speed.toFixed(2)}×</b><small>Drive speed</small></div><div><b>${v.ratePerMinute}</b><small>Shells / min from pets</small></div></div><div class="motor-ticks" aria-label="Motor upgrade ${level} of ${upgrade.max}">${ticks}</div>
+        <p>${upgrade.cost === null ? 'Motor fully tuned. Race for faster times and gold medals.' : 'The next motor adds speed on the treadmill and out on a rover hunt.'}</p>
+        <button class="btn gold" data-act="buy:treadmill" ${upgrade.canBuy ? '' : 'disabled'}>${icon('tool')}${upgrade.cost === null ? 'Motor maxed' : 'Upgrade motor · ' + upgrade.cost.toLocaleString() + ' Shells'}</button>
+        ${upgrade.cost !== null && !upgrade.canBuy ? '<small class="drive-balance">Need <span data-live="motor-gap">' + (upgrade.cost - v.shells).toLocaleString() + '</span> more Shells</small>' : ''}</div></section>
+        <section class="course-console"><div class="console-heading"><h2>Course select</h2><span class="badge">${golds} / 5 gold</span></div>
+        <div class="route-list" aria-label="Treadmill courses">${trackButtons}</div><p class="crown-line">${icon('star')} ${v.belt.crownWon ? 'Circuit Crown earned' : 'Win five gold medals for the Circuit Crown · 750 Shells'}</p></section></div>
+        <section class="course-brief rank-${course.rarity}"><div class="course-spec">${img(specimen.id, specimen.name)}</div><div class="course-body"><span class="kicker">${rarities[course.rarity]} egg · ${html(course.name)}</span><h2>${html(specimen.name)}</h2><p>${html(specimen.description)}</p><div class="course-facts"><span>${icon('shell')}${specimen.ratePerMinute} Shells/min once hatched</span><span>${icon('star')}Best: ${courseTime(course.bestMs)} · ${medalNames[course.medal]}</span></div><p class="course-par">Gold target · No hits, two charge strips, ${courseTime(window.EggBelt.parMs(chosenCourse))} or faster.</p>${course.unlocked ? '' : '<p class="lock-reason">' + icon('lock') + html(course.reason) + '</p>'}</div>
+        <div class="course-launch"><button class="btn gold" data-act="belt-start" ${course.unlocked && !v.belt.delivery && v.eggs.length < v.capacity ? '' : 'disabled'}>${icon(course.unlocked ? 'dash' : 'lock')}${course.unlocked ? 'Race this course' : 'Course locked'}</button>
+        ${v.eggs.length >= v.capacity ? btn('Open full incubator', 'nursery', 'soft', 'egg') : btn('Open incubator', 'nursery', 'soft', 'egg')}</div></section>`
+    );
+  }
+
+  function circuitBanner(v) {
+    const next =
+      v.belt.courses.find((c) => c.unlocked && !c.clears) || v.belt.courses.filter((c) => c.unlocked).at(-1);
+    return `<section class="circuit-banner">${img('slipstream-circuit', 'Virtual treadmill at the orbital station')}
+      <div class="circuit-overlay"><div class="kicker">${icon('belt')} Virtual treadmill · Mk ${v.belt.level}</div><h2>Slipstream Circuit</h2>
+        <p>Catch egg couriers at speed. Your pets earn the Shells that power your next motor.</p>
+        <div class="banner-actions">${btn('Enter circuit', 'circuit', 'gold', 'dash')}<span>${html(next.name)} · ${v.belt.speed.toFixed(2)}× speed</span></div></div></section>`;
+  }
   function base(v) {
     const atlas = E.BIOMES.map(
       (name, i) => `<button class="trail ${i === selected ? 'selected' : ''}" data-act="trail:${i}">
@@ -341,11 +401,11 @@
         v,
         true,
       ) +
-      `<div class="dashboard"><section class="hero">${img(biomeArt[selected], E.BIOMES[selected] + ' mission landscape')}
+      `${v.won ? circuitBanner(v) : ''}<div class="dashboard"><section class="hero">${img(biomeArt[selected], E.BIOMES[selected] + ' mission landscape')}
       <span class="flag mono"><i></i> Mission selected</span><div class="hero-content"><div class="kicker"><span class="sector-rule"></span> Sector 0${selected + 1} / 03</div>
       <h2>${E.BIOMES[selected]}</h2><p>${bios[selected]}</p><button class="btn gold" id="start-hunt" data-act="start">
       ${icon('compass')} Launch hunt ${icon('arrow')}</button></div></section>${signalRack(v)}</div>
-      ${incubatorStrip(v)}<div class="section-head"><h2>Sector map</h2><span class="badge">${v.biomeCount} / 3 open</span></div>
+      ${v.won ? '' : circuitBanner(v)}${incubatorStrip(v)}<div class="section-head"><h2>Sector map</h2><span class="badge">${v.biomeCount} / 3 open</span></div>
       <div class="trails">${atlas}</div>${trialCard(v)}
       <div class="camp-strip">${img('mosskip', 'Vector Drake')}<div><b>Fleet income</b><p>${v.petCount} on station · ${v.ratePerMinute} Shells per minute, including time away.</p></div>${link('Open codex', 'guide')}</div>`
     );
@@ -354,7 +414,9 @@
     const cards = E.SPECIES.map((p) => {
       const found = v.pets.find((pet) => pet.speciesId === p.id);
       return (
-        '<article class="species"><div class="spec-art region' +
+        '<article class="species rank-' +
+        p.rarity +
+        '"><div class="spec-art region' +
         p.biome +
         '">' +
         img(p.id, found ? p.name : 'Unclassified specimen', found ? '' : 'silhouette') +
@@ -366,13 +428,12 @@
         (found ? p.name : 'Unclassified') +
         '</h3><p>' +
         (found
-          ? p.description +
-            ' ' +
-            found.count +
-            ' in fleet · ' +
-            found.totalRatePerMinute +
-            ' Shells/min.'
-          : 'Carry a ' + rarities[p.rarity].toLowerCase() + ' egg back from this sector.') +
+          ? p.description + ' ' + found.count + ' in fleet · ' + found.totalRatePerMinute + ' Shells/min.'
+          : p.rarity >= 3
+            ? 'Dock its egg on ' +
+              E.COURSES.find((c) => c.speciesId === p.id).name +
+              ' in the Slipstream Circuit.'
+            : 'Carry a ' + rarities[p.rarity].toLowerCase() + ' egg back from this sector.') +
         '</p></article>'
       );
     }).join('');
@@ -380,20 +441,25 @@
       pageIntro(
         'Orbital Division / Archive',
         'Species codex',
-        v.won
-          ? 'All nine species discovered. You earned the Empire Star!'
-          : 'Discover all nine species to earn the Empire Star.',
+        v.fleetWon
+          ? 'All eleven species discovered. Your Slipstream fleet is complete!'
+          : v.won
+            ? 'Empire Star earned. Chase the Epic and Legendary eggs in Slipstream Circuit.'
+            : 'Discover the nine sector species for an Empire Star and two more on the treadmill.',
         v,
         true,
       ) +
       '<div class="section-head subhead"><h2>Specimen archive</h2><span class="badge">' +
       v.collectionCount +
-      ' / 9 discovered</span></div><div class="species-grid">' +
+      ' / ' +
+      E.SPECIES.length +
+      ' discovered</span></div><div class="species-grid">' +
       cards +
       '</div>'
     );
   }
   const shops = {
+    treadmill: ['belt', 'Virtual treadmill', 'region2'],
     trail: ['map', 'Sector permits', 'region1'],
     habitat: ['nest', 'Incubator slots', ''],
     training: ['boot', 'Rover tuning', 'region2'],
@@ -436,11 +502,15 @@
       pageIntro(
         'Orbital Division / Engineering',
         'Hangar',
-        'Put your fleet’s Shells into new sectors, reactor slots, and a faster rover.',
+        'Spend your pets’ Shells on a faster treadmill, new sectors and reactor slots.',
         v,
         true,
       ) +
-      '<div class="shops">' +
+      '<div class="section-head"><p class="sub">' +
+      v.ratePerMinute +
+      ' Shells/min from your fleet</p>' +
+      btn('Enter circuit', 'circuit', 'soft', 'belt') +
+      '</div><div class="shops">' +
       cards +
       '</div>'
     );
@@ -507,9 +577,7 @@
           ' m</b> since connection.</p>';
     const actions = measuring
       ? linked
-        ? btn('Refresh reading', 'refresh', 'soft', 'walk') +
-          ' ' +
-          btn('Disconnect', 'disconnect', 'soft')
+        ? btn('Refresh reading', 'refresh', 'soft', 'walk') + ' ' + btn('Disconnect', 'disconnect', 'soft')
         : btn('Connect Apple Health', 'connect', 'gold', 'walk')
       : '<p>Movement sync is available in the iPhone edition. You can play every trail and hatch every species here.</p>';
     return (
@@ -571,7 +639,12 @@
       v.trainingRank,
       v.walkMeters,
       v.eggs.map((e) => e.id + e.ready).join(),
+      v.belt.level,
+      v.belt.delivery?.runId,
+      v.belt.courses.map((c) => c.clears + '/' + c.medal + '/' + c.bestMs).join(),
+      chosenCourse,
       screen === 'shop' ? v.shells : '',
+      v.upgrades.treadmill.canBuy,
       v.signal?.id,
       v.learning.math.level,
       v.learning.science.level,
@@ -583,7 +656,7 @@
     ].join('|');
   }
   function render(force = false) {
-    if (screen === 'hunt') return;
+    if (screen === 'hunt' || screen === 'belt') return;
     const v = status(),
       key = liveKey(v);
     if (force || key !== paintedKey) {
@@ -592,7 +665,7 @@
         ? [focused.dataset.act ? 'act' : 'nav', focused.dataset.act || focused.dataset.nav]
         : null;
       main.className = '';
-      const view = { base, guide, shop: workshop, nursery, move: movementView }[screen];
+      const view = { base, guide, shop: workshop, circuit, nursery, move: movementView }[screen];
       main.innerHTML = view(v);
       if (persistentNotice || !storageOK) {
         const banner = document.createElement('p');
@@ -609,6 +682,9 @@
           ?.focus({ preventScroll: true });
     }
     main.querySelectorAll('[data-live="shells"]').forEach((el) => (el.textContent = v.shells));
+    main.querySelectorAll('[data-live="motor-gap"]').forEach((el) => {
+      el.textContent = Math.max(0, v.upgrades.treadmill.cost - v.shells).toLocaleString();
+    });
     for (const e of v.eggs) {
       main
         .querySelectorAll('[data-seconds="' + e.id + '"]')
@@ -620,7 +696,7 @@
     showSaveStatus();
   }
   function navBar() {
-    const active = screen === 'nursery' || screen === 'hunt' ? 'base' : screen;
+    const active = ['nursery', 'hunt', 'circuit', 'belt'].includes(screen) ? 'base' : screen;
     by('nav').innerHTML = Object.entries(tabs)
       .map(
         ([key, [glyph, title]]) =>
@@ -636,6 +712,13 @@
       .join('');
   }
   function stopHunt() {
+    if (activeBeltId !== null) {
+      const abandoned = activeBeltId;
+      activeBeltId = null;
+      transaction((camp, t) => E.cancelBelt(camp, abandoned, t)).catch(() =>
+        notice('Could not close the treadmill ticket.'),
+      );
+    }
     if (hunt) hunt.stop();
     hunt = null;
     cancelAnimationFrame(frame);
@@ -647,7 +730,8 @@
     screen = dest;
     navBar();
     render(true);
-    document.title = 'Egg Empire IRL · ' + (tabs[dest]?.[1] || 'Incubator');
+    document.title =
+      'Egg Empire IRL · ' + (tabs[dest]?.[1] || (dest === 'circuit' ? 'Slipstream Circuit' : 'Incubator'));
     window.scrollTo(0, 0);
     presentPending();
   }
@@ -668,8 +752,7 @@
     dialog.setAttribute('aria-labelledby', 'modal-title');
     if (!dialog.open) dialog.showModal();
     (
-      by('dialog-body').querySelector('.dialog-actions .btn') ||
-      by('dialog-body').querySelector('button')
+      by('dialog-body').querySelector('.dialog-actions .btn') || by('dialog-body').querySelector('button')
     ).focus({ preventScroll: true });
   }
   function closeModal() {
@@ -683,6 +766,10 @@
       return;
     }
     closeModal();
+    if (kind === 'belt-result') {
+      go('circuit');
+      return;
+    }
     if (kind === 'win' || kind === 'lose') {
       go('base');
       return;
@@ -698,11 +785,14 @@
   dialog.addEventListener('click', (e) => {
     if (e.target === dialog) {
       const b = dialog.getBoundingClientRect();
-      if (e.clientX < b.left || e.clientX > b.right || e.clientY < b.top || e.clientY > b.bottom)
-        dismiss();
+      if (e.clientX < b.left || e.clientX > b.right || e.clientY < b.top || e.clientY > b.bottom) dismiss();
     }
   });
   function pauseForSafety() {
+    if (screen === 'belt' && hunt) {
+      if (['chase', 'escape'].includes(hunt.info().phase)) hunt.input('pause', true);
+      return;
+    }
     if (hunt && ['hunt', 'escape'].includes(hunt.state().phase)) {
       hunt.input('pause', true);
       refreshHuntHud();
@@ -712,7 +802,7 @@
     pauseForSafety();
     openModal(
       'Flight manual',
-      '<ol class="help-list"><li>Launch a hunt. Tap an egg to drive to it, or steer with the arrow keys or WASD and press Space to grab it.</li><li>Return to BASE before the guardian catches you. Dash with Space or tap Dash to break free of a slow field.</li><li>Hatch eggs in the incubator. Every species earns Shells, including up to eight hours away.</li><li>Buy permits in the Hangar. Hatch the Vermilion Phoenix and Aegis Dragon to unlock the Godspeed Trial.</li><li>Math and science signals arrive between missions. A correct answer adds up to 60 seconds of heat to each warming egg, or pays 10 Shells if none need heat. You can skip any signal.</li></ol><p class="sub">The chase takes place on screen. Play while stationary.</p>',
+      '<ol class="help-list"><li>Launch a hunt. Tap an egg to drive to it, or steer with the arrow keys or WASD and press Space to grab it.</li><li>Return to BASE before the guardian catches you. Dash with Space or tap Dash to break free of a slow field.</li><li>Hatch eggs in the incubator. Every species earns Shells, including up to eight hours away.</li><li>Enter the Slipstream Circuit for a virtual treadmill hunt. Steer into boost pads, catch the egg courier, then reach the docking lane. Spend your fleet’s Shells on a faster motor to reach Epic and Legendary eggs.</li><li>Buy permits in the Hangar. Hatch the Vermilion Phoenix and Aegis Dragon to unlock the Godspeed Trial.</li><li>Math and science signals arrive between missions. A correct answer adds up to 60 seconds of heat to each warming egg, or pays 10 Shells if none need heat. You can skip any signal.</li></ol><p class="sub">The chase takes place on screen. Play while stationary.</p>',
       btn('Return', 'dismiss', 'gold'),
     );
   }
@@ -815,9 +905,7 @@
     if (screen !== 'hunt') return;
     if (result.trial && result.win) {
       const cleared = status().trialWon;
-      const r = cleared
-        ? { ok: true, reward: 0 }
-        : await transaction((camp, t) => E.completeTrial(camp, t));
+      const r = cleared ? { ok: true, reward: 0 } : await transaction((camp, t) => E.completeTrial(camp, t));
       if (!r.ok) {
         go('base');
         notice(r.message);
@@ -868,6 +956,126 @@
       );
     }
   }
+  function refreshBeltHud(data) {
+    if (screen !== 'belt' || !by('belt-hint')) return;
+    const info = data || hunt?.info();
+    if (!info) return;
+    by('belt-hint').textContent = info.hint;
+    by('belt-stage').textContent =
+      {
+        ready: 'On the grid',
+        chase: 'Catch the courier',
+        escape: 'Dock the egg',
+        paused: 'Paused',
+        won: 'Docked',
+        lost: 'Run ended',
+      }[info.phase] || '';
+    by('pause-game').textContent = info.phase === 'paused' ? 'Resume' : 'Pause';
+    const boost = by('belt-boost');
+    if (boost) {
+      boost.disabled = !info.boostReady || info.phase === 'paused';
+      boost.textContent = info.boostActive ? 'Boosting' : info.boostReady ? 'Boost' : 'Charging';
+    }
+  }
+
+  async function startBelt() {
+    if (launchingBelt || (screen !== 'circuit' && !(screen === 'belt' && modalKind === 'belt-result')))
+      return;
+    launchingBelt = true;
+    const course = chosenCourse;
+    const launchScreen = screen;
+    try {
+      const ticket = await transaction((camp, t) => E.startBelt(camp, course, t));
+      if (!ticket.ok) {
+        notice(ticket.message);
+        render(true);
+        return;
+      }
+      if (screen !== launchScreen || chosenCourse !== course) {
+        await transaction((camp, t) => E.cancelBelt(camp, ticket.runId, t));
+        return;
+      }
+      closeModal();
+      stopHunt();
+      screen = 'belt';
+      navBar();
+      const v = status();
+      const race = v.belt.courses[course];
+      document.title = 'Egg Empire IRL · ' + race.name;
+      main.className = 'hunt-page';
+      main.innerHTML = `<div class="hunt-wrap"><div class="line hunt-title"><div><div class="kicker">Slipstream · <span id="belt-stage">On the grid</span></div><h1>${html(race.name)}</h1></div><div class="hunt-tools">${btn('Pause', 'pause', 'soft', 'pause').replace('<button', '<button id="pause-game"')}${btn('Exit', 'leave', 'soft', 'home')}</div></div>
+      <div class="hunt-frame belt-frame"><canvas id="belt-track" width="900" height="520" tabindex="0" aria-label="Three-lane virtual treadmill. Steer with left and right, or tap a lane. Space boosts."></canvas></div>
+      <div class="belt-bar"><div><p id="belt-hint"></p><span class="key-guide">Tap a lane or use ← → to steer. Space boosts. P pauses.</span></div><div class="belt-controls">${btn('←', 'lane:left', 'soft').replace('<button', '<button aria-label="Move left"')}${btn('Boost', 'lane:boost', 'gold').replace('<button', '<button id="belt-boost"')}${btn('→', 'lane:right', 'soft').replace('<button', '<button aria-label="Move right"')}</div></div></div>`;
+      const canvas = by('belt-track');
+      const run = window.EggBelt.create({
+        canvas,
+        course,
+        speed: v.belt.speed,
+        onUpdate: refreshBeltHud,
+        onSound: tone,
+        onFinish: (result) =>
+          finishBeltRace(run, ticket, course, result).catch(() => notice('Race result could not be saved.')),
+      });
+      hunt = run;
+      activeBeltId = ticket.runId;
+      canvas.addEventListener('pointerdown', (e) => {
+        const rect = canvas.getBoundingClientRect();
+        canvas.focus({ preventScroll: true });
+        run.point((e.clientX - rect.left) / rect.width, (e.clientY - rect.top) / rect.height);
+      });
+      run.start();
+      canvas.focus({ preventScroll: true });
+      window.scrollTo(0, 0);
+      animateRun();
+    } finally {
+      launchingBelt = false;
+    }
+  }
+
+  async function finishBeltRace(run, ticket, course, result) {
+    if (hunt !== run) return;
+    if (!result.win) {
+      await transaction((camp, t) => E.cancelBelt(camp, ticket.runId, t));
+      if (hunt !== run) return;
+      activeBeltId = null;
+      openModal(
+        'Courier escaped',
+        '<p>Your fleet and Shells are safe. Watch the next gate and save a boost for a clear lane.</p>',
+        btn('Race again', 'belt-start', 'gold', 'dash') + btn('Return to circuit', 'circuit'),
+        'belt-result',
+      );
+      return;
+    }
+    const earned = await transaction((camp, t) => E.finishBelt(camp, course, ticket.runId, result, t));
+    if (hunt !== run) return;
+    activeBeltId = null;
+    if (!earned.ok) {
+      go('circuit');
+      notice(earned.message);
+      return;
+    }
+    const c = E.COURSES[course];
+    openModal(
+      'Cargo docked!',
+      `<div class="center race-reward rank-${c.rarity}">${img('core-egg', 'Docked egg', 'reward-art')}<div class="kicker">${rarities[c.rarity]} egg · ${html(c.name)}</div><h2>${medalNames[result.medal]} · ${courseTime(result.timeMs)}</h2><p>${earned.pending ? 'Cargo is safe at the dock. Free an incubator bay, then load the egg from the circuit.' : 'Your egg is in the incubator.'}${earned.newBest ? ' New personal best!' : ''}</p>${earned.pending ? '' : '<span class="reward">' + icon('shell') + ' +' + earned.reward + ' Shells</span>'}${earned.crownNow ? '<p class="crown-line">' + icon('star') + ' Circuit Crown earned! +' + earned.crownReward + ' Shells</p>' : ''}</div>`,
+      btn('Visit incubator', 'nursery', 'gold', 'egg') + btn('Return to circuit', 'circuit'),
+      'belt-result',
+    );
+  }
+
+  function animateRun() {
+    const run = hunt;
+    lastFrame = performance.now();
+    const animate = (t) => {
+      if (!run || hunt !== run) return;
+      run.step(Math.min(0.08, Math.max(0, (t - lastFrame) / 1000)));
+      run.draw();
+      lastFrame = t;
+      if (hunt === run) frame = requestAnimationFrame(animate);
+    };
+    frame = requestAnimationFrame(animate);
+  }
+
   function startHunt(trial = false) {
     closeModal();
     const v = status();
@@ -916,26 +1124,22 @@
     hunt.start();
     canvas.focus({ preventScroll: true });
     window.scrollTo(0, 0);
-    lastFrame = performance.now();
-    const animate = (t) => {
-      if (!hunt || screen !== 'hunt') return;
-      hunt.step(Math.min(0.08, Math.max(0, (t - lastFrame) / 1000)));
-      hunt.draw();
-      lastFrame = t;
-      frame = requestAnimationFrame(animate);
-    };
-    frame = requestAnimationFrame(animate);
+    animateRun();
   }
   function askLeave(dest) {
-    if (!hunt || !['hunt', 'escape', 'paused'].includes(hunt.state().phase)) {
+    const phase = screen === 'belt' ? hunt?.info().phase : hunt?.state().phase;
+    if (!hunt || !['hunt', 'chase', 'escape', 'paused', 'ready'].includes(phase)) {
       go(dest);
       return;
     }
     pauseForSafety();
     openModal(
-      'Leave this hunt?',
-      '<p>Leave this sector and return to base. Any egg on board stays behind.</p>',
-      btn('Stay in sector', 'resume', 'gold') + btn('Leave hunt', 'goto:' + dest),
+      screen === 'belt' ? 'Leave this race?' : 'Leave this hunt?',
+      screen === 'belt'
+        ? '<p>Your fleet is safe. Finish at the dock to keep this race’s egg and medal.</p>'
+        : '<p>Your fleet is safe. Any egg still on board stays behind.</p>',
+      btn(screen === 'belt' ? 'Keep racing' : 'Stay in sector', 'resume', 'gold') +
+        btn(screen === 'belt' ? 'Leave race' : 'Leave hunt', 'goto:' + dest),
       'leave',
     );
   }
@@ -965,11 +1169,14 @@
     if (!key) return;
     if (e.key === ' ' && document.activeElement?.tagName === 'BUTTON') return;
     e.preventDefault();
-    if (!e.repeat || !['action', 'pause'].includes(key)) hunt.input(key, true);
+    if (screen === 'belt') {
+      if (!e.repeat && ['left', 'right', 'action', 'pause'].includes(key))
+        hunt.input(key === 'action' ? 'boost' : key, true);
+    } else if (!e.repeat || !['action', 'pause'].includes(key)) hunt.input(key, true);
   });
   document.addEventListener('keyup', (e) => {
     const key = keys[e.key] || keys[e.key.toLowerCase()];
-    if (hunt && key && !dialog.open) hunt.input(key, false);
+    if (hunt && key && !dialog.open) hunt.input(screen === 'belt' && key === 'action' ? 'boost' : key, false);
   });
   function postMotion(action) {
     try {
@@ -1002,6 +1209,41 @@
   };
   async function act(name) {
     const [action, arg] = name.split(':');
+    if (action === 'belt-claim') {
+      const r = await transaction((camp, t) => E.claimBelt(camp, t));
+      if (r.ok) {
+        go('nursery');
+        notice('Docked egg loaded into your incubator.');
+      } else {
+        render(true);
+        notice(r.message);
+      }
+      return;
+    }
+    if (action === 'circuit') {
+      go('circuit');
+      return;
+    }
+    if (action === 'course') {
+      const n = Number(arg);
+      if (Number.isInteger(n) && E.COURSES[n]) {
+        chosenCourse = n;
+        render(true);
+      }
+      return;
+    }
+    if (action === 'belt-start') {
+      await startBelt();
+      return;
+    }
+    if (action === 'lane') {
+      if (screen === 'belt') {
+        hunt?.input(arg, true);
+        hunt?.input(arg, false);
+        by('belt-track')?.focus({ preventScroll: true });
+      }
+      return;
+    }
     if (action === 'signal') {
       const r = await transaction((camp, t) => E.requestSignal(camp, arg, t));
       if (r.ok) showSignal(r.signal);
@@ -1045,7 +1287,7 @@
       return;
     }
     if (action === 'leave') {
-      askLeave('base');
+      askLeave(screen === 'belt' ? 'circuit' : 'base');
       return;
     }
     if (action === 'pause') {
@@ -1054,8 +1296,9 @@
     }
     if (action === 'resume') {
       closeModal();
-      if (hunt?.state().phase === 'paused') hunt.input('pause', true);
-      by('trail')?.focus({ preventScroll: true });
+      if ((screen === 'belt' ? hunt?.info().phase : hunt?.state().phase) === 'paused')
+        hunt.input('pause', true);
+      by(screen === 'belt' ? 'belt-track' : 'trail')?.focus({ preventScroll: true });
       return;
     }
     if (action === 'action') {
@@ -1102,7 +1345,13 @@
       }
       tone('hatch');
       openModal(
-        r.wonNow ? 'Empire Star earned!' : r.isNew ? 'Specimen unlocked' : 'New wingmate',
+        r.fleetWonNow
+          ? 'Slipstream fleet complete!'
+          : r.wonNow
+            ? 'Empire Star earned!'
+            : r.isNew
+              ? 'Specimen unlocked'
+              : 'New wingmate',
         '<div class="center">' +
           img(r.speciesId, r.species.name, 'reward-art') +
           '<div class="kicker" style="justify-content:center">' +
@@ -1216,7 +1465,9 @@
       speedBonus: v.speedBonus,
       deviceMotion: motion.status,
       persistence: protectedSave ? 'protected' : storageOK ? 'local' : 'session',
-      hunt: hunt?.state() || null,
+      belt: v.belt,
+      beltRun: screen === 'belt' ? hunt?.info() || null : null,
+      hunt: screen === 'hunt' ? hunt?.state() || null : null,
     });
   };
   navBar();
