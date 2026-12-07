@@ -1,5 +1,12 @@
 # IAmRobin.ai Content & Distribution — One Action
 
+Retired on 7 December 2026 at Robin's request. The shared Telegram bot no
+longer schedules this prompt or accepts its feedback commands. Robin gives
+editorial feedback in the Codex/ChatGPT app. Publication notifications continue
+through the existing bot, and historical check-in records are preserved.
+
+The rest of this document describes the previous operation.
+
 Robin's daily loop: at 20:30 Asia/Hong_Kong, the existing private Telegram bot
 asks whether she completed one content or distribution action. It offers one
 small step grounded in a due, published AI article. Tap **Done** or **Carry

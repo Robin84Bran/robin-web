@@ -77,6 +77,20 @@ class SpecialTest(unittest.TestCase):
         atomic(self.website.parent / "blogs/202609/20260923/actions/publish-state.json", {"status": "DONE", "gates": {"public200": False}})
         self.feature.tick(self.bot, NOW)
         self.assertEqual(self.bot.calls, [])
+
+    def test_prepared_special_waits_for_broker_before_retrying(self):
+        day = "2026-09-23"
+        atomic(self.feature.path, {"version": 1, "updates": {}, "days": {day: {
+            "status": "QUEUED", "selection": 6, "attempts": 1, "reason": "AWAITING_TEDDY",
+        }}})
+        packet = self.website / "daily_briefing/202609/20260923/work/teddy-broker/ouroboros-20260923-special-signal-6-r1"
+        atomic(packet / "request.json", {"requestId": packet.name})
+        self.feature.tick(self.bot, NOW)
+        self.assertEqual(self.launched, [])
+        self.assertEqual(self.state()["days"][day]["attempts"], 1)
+        (packet / "response.md").write_text("Fixture manuscript")
+        self.feature.tick(self.bot, NOW)
+        self.assertEqual(self.launched, [day])
     def test_no_response_expires_no_job(self):
         self.feature.tick(self.bot, NOW)
         self.feature.tick(self.bot, NOW + timedelta(days=1))
