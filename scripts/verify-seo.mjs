@@ -13,6 +13,8 @@ const identityAliases = ['Bin Xie', 'Bin “Robin” Xie', 'Bin Robin Xie', 'Xie
 const proofAnchors = ['engineering-record', 'payments-record', 'tidebit-record'];
 const portfolioDisclaimer = 'An attention field — subjects I study, not a record of affiliations or holdings.';
 const indexableRoutes = new Set([
+  '/asymmetry/stonk-lab/',
+  ...JSON.parse(readFileSync(join(root, 'src/data/stonk-portfolio.json'), 'utf8')).projects.map(p => `/asymmetry/stonk-lab/${p.slug}/`),
   '/workflow/',
   '/binary/coevolution/',
   '/asymmetry/btc-cycle-hypothesis/',
@@ -147,7 +149,8 @@ if (existsSync(dist)) {
   for (const route of [...publicationRoutes, ...diaryRoutes]) indexableRoutes.add(route);
   const supplyChainArchives = ['/intelligence/supply-chain-map/historical/20260817/', '/intelligence/supply-chain-map/historical/20261201/'];
   for (const route of supplyChainArchives) check(routes.has(route), `missing supply-chain archive: ${route}`);
-  check(routes.size === 90 + supplyChainArchives.length + publicationRoutes.length + diaryRoutes.length + arcadeRoutes.length + agentSwarmRoutes.length, `expected ${90 + supplyChainArchives.length + publicationRoutes.length + diaryRoutes.length + arcadeRoutes.length + agentSwarmRoutes.length} HTML routes, found ${routes.size}.`);
+  const stonkRoutes = 1 + JSON.parse(readFileSync(join(root, 'src/data/stonk-portfolio.json'), 'utf8')).projects.length;
+  check(routes.size === 90 + stonkRoutes + supplyChainArchives.length + publicationRoutes.length + diaryRoutes.length + arcadeRoutes.length + agentSwarmRoutes.length, `expected ${90 + stonkRoutes + supplyChainArchives.length + publicationRoutes.length + diaryRoutes.length + arcadeRoutes.length + agentSwarmRoutes.length} HTML routes, found ${routes.size}.`);
   for (const route of agentSwarmRoutes) check(routes.has(route), `missing Agent Swarm route: ${route}`);
 
   for (const route of arcadeRoutes) check(routes.has(route), `missing arcade route: ${route}`);

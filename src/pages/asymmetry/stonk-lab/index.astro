@@ -1,0 +1,48 @@
+---
+import Layout from '../../../components/StonkPortfolioLayout.astro';
+import portfolio from '../../../data/stonk-portfolio.json';
+const path = '/asymmetry/stonk-lab/';
+const title = 'Stonk Lab | Building a better financial experiment';
+const description = 'Six financial research products: what was built, how the evidence was checked, and why a working system is different from a profitable strategy.';
+const directory: Record<string, { maturity: string; summary: string; evidence?: string }> = {
+  'ignition-shadow': { maturity: 'Forward study complete · Paused', summary: 'Tested whether morning price moves offered a useful entry, using new market observations without placing orders.' },
+  'covered-call-support': { maturity: 'Manual decision support', summary: 'Put covered-call income, obligations and quote quality in one decision record for human review.' },
+  'ipo-research': { maturity: 'Historical study', summary: 'Separated first-day stock returns from what a retail applicant could earn after allocation.' },
+  'equity-watchlist': { maturity: 'Monitoring tool · Dated QA', summary: 'Tracked companies and source freshness without turning alerts into trading instructions.' },
+  'equity-research': { maturity: 'Research tooling', summary: 'Separated retrospective descriptions from tests of a selection process.', evidence: 'Reproducible analysis and validation tooling' },
+  'research-continuity': { maturity: 'Workflow prototype', summary: 'Preserved the question, evidence and next checkpoint after a research conversation ended.', evidence: 'Dated questions and evidence checkpoints' },
+};
+---
+<Layout {path} {title} {description}>
+  <header><a href="/asymmetry/">← Asymmetry</a><p class="eyebrow">Product portfolio · December 7, 2026</p><h1>Stonk Lab</h1><p class="lead">Six financial research products I built with AI agents to test ideas, check data and support human decisions.</p></header>
+  <section aria-labelledby="products"><h2 id="products">Six products</h2>
+    <div class="project-list">{portfolio.projects.map(project => {
+      const item = directory[project.slug];
+      return <article>
+        <p class="maturity">{item.maturity}</p>
+        <h3><a href={`${path}${project.slug}/`}>{project.name}</a></h3>
+        <p>{item.summary}</p>
+        {project.metrics.length ? <dl class="directory-evidence">{project.metrics.map(metric => <div><dt>{metric.label}</dt><dd>{metric.value}</dd></div>)}</dl> : <p class="directory-evidence">{item.evidence}</p>}
+      </article>;
+    })}</div>
+  </section>
+  <figure><picture><source media="(max-width: 40rem)" srcset="/asymmetry/stonk-lab/evidence-flow-mobile.png" width="700" height="1120"/><img src="/asymmetry/stonk-lab/evidence-flow.png" width="1600" height="640" alt="Observations pass through validation and a durable evidence record before human review; software validation and economic validation remain separate."/></picture><figcaption>A high-level product pattern across the lab. The execution rules and operating systems remain private.</figcaption></figure>
+  <section><h2>The instrument became part of the discovery</h2><p>An early comparison observation could occupy the capacity needed by a real event. We repaired the measurement and added a durable invariant: changing the presence or order of comparisons must never change admission or tracking of the events being studied.</p><p>The revised Stonk study completed 20 valid sessions, with 62 measurable primary stock-days and 58 usable matched comparisons. It did not establish a repeatable advantage sufficient to promote the mechanical rule. That result changed the product decision: preserve the evidence and pause the research.</p><p>A completed experiment is useful even when it does not justify an investment. The software has to make that distinction visible.</p></section>
+  <section><h2>What each kind of evidence means</h2><div class="table-scroll"><table><thead><tr><th scope="col">Evidence layer</th><th scope="col">What it can establish</th><th scope="col">What it does not establish</th></tr></thead><tbody>
+  <tr><th scope="row">Historical analysis / backtesting</th><td>Behavior under a specified historical sample and model.</td><td>Decisions made prospectively or future performance.</td></tr>
+  <tr><th scope="row">Forward shadow observation</th><td>Decisions and hypothetical outcomes recorded as new data arrived.</td><td>Broker fills, executable shorting or account returns.</td></tr>
+  <tr><th scope="row">Operational deployment</th><td>Software installed and reports or alerts delivered under a defined boundary.</td><td>Continuous fresh data or an economic edge.</td></tr>
+  <tr><th scope="row">Live execution</th><td>Actual investment orders and confirmed fills, where separately authorized.</td><td>No such execution is claimed for the products on this page.</td></tr>
+  <tr><th scope="row">Realized profitability</th><td>Reconciled closed results after applicable costs.</td><td>No realized profitability is established by these portfolio records.</td></tr>
+  </tbody></table></div></section>
+  <section><h2>My role</h2><p>I defined the financial questions, the product boundaries and the evidence needed to make a decision. I challenged misleading measurements, approved controlled revisions and chose when to stop. AI agents supported implementation, testing, diagnosis and documentation. Product ownership included refusing to turn functioning software into an unsupported trading claim.</p></section>
+  <footer><p><a href="https://github.com/Robin84Bran/robin-web/blob/main/docs/portfolio/stonk-lab/README.md">Public GitHub documentation</a> · <a href="/asymmetry/flash-crash-lab/">Flash Crash Lab</a> · <a href="/asymmetry/hkipoblindbox/">Separate IPO forecasting companion</a></p><p>This account publishes aggregate implementation evidence. Private decision rules, individual observations and account information are withheld.</p></footer>
+</Layout>
+<style>
+  .project-list .maturity{font-size:.84rem;color:var(--muted);margin:0;line-height:1.4;}
+  .project-list h3 + p{margin:.5rem 0 1rem;}
+  .directory-evidence{border-top:1px solid var(--line);padding-top:.6rem;margin:0;}
+  .project-list p.directory-evidence{font-size:.9rem;color:var(--muted);}
+  .directory-evidence div{display:flex;justify-content:space-between;align-items:baseline;gap:.75rem;}
+  .directory-evidence dd{font-size:1rem;font-weight:650;margin:.12rem 0;}
+</style>
