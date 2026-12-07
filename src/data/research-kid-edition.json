@@ -1,5 +1,15 @@
 [
   {
+    "id": "work-or-mend",
+    "title": "Work or Mend?",
+    "direction": "memory",
+    "play": "/intelligence/work-or-mend/",
+    "imagine": "Your class has three little printers making cards for a school fair. Printing wears them down, and a bump can hurt one. Every turn, you may print one card or stop to mend one printer. When is the pause worth it?",
+    "question": "When does a repair earn back the work it delays?",
+    "finding": "In the scripted default workshop, protecting one spare printer made about 124 deliveries on average, versus about 118 for always working or mending on a schedule. But care was not always best. In the quiet workshop, scheduled mending lost 26 delivery turns. When a broken printer took only one turn to repair, keep-working led; when it took four turns, protecting a spare led by much more. These are results from rules we wrote, not a test of real machines or AI.",
+    "wonder": "What warning would make you stop a machine now so the whole workshop can keep going later?"
+  },
+  {
     "id": "one-strong-clue-or-many",
     "title": "One Strong Clue or Many?",
     "direction": "evidence",
