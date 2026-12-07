@@ -24,15 +24,15 @@ const graph = buildKnowledgeGraph({ experiments:programme.experiments, studies:p
 ] });
 ---
 <section id="explore" class="knowledge-atlas shell" aria-labelledby="atlas-title" data-knowledge-sphere data-state="static">
+  <span id="atlas-new-tab" data-atlas-copy="newTab" hidden>{words.newTab}</span>
   <header class="atlas-heading"><div><p class="eyebrow" data-atlas-copy="eyebrow">{words.eyebrow}</p><h2 id="atlas-title" data-atlas-copy="title">{words.title}</h2></div><p data-atlas-copy="intro">{words.intro}</p></header>
   <div class="atlas-frame">
     <div class="atlas-tools" data-enhanced hidden>
-      <span id="atlas-door-target" data-atlas-copy="newTab" hidden>{words.newTab}</span>
       <label class="atlas-search"><span aria-hidden="true">⌕</span><input type="search" autocomplete="off" aria-label={words.searchLabel} placeholder={words.search} /></label>
       <div class="atlas-domains" role="group" aria-label={words.all}>
         <button type="button" data-domain="all" aria-pressed="true" class="atlas-all"><span data-atlas-copy="all">{words.all}</span><span aria-hidden="true">↗</span></button>
         {sphereDomains.map(([id,letter,label,,color]) => (
-          <a href={`/${id}/`} target="_blank" rel="noopener" data-domain={id} aria-describedby="atlas-door-target" style={`--domain-color:${color}`}>
+          <a href={`/${id}/`} target="_blank" rel="noopener" data-domain={id} aria-describedby="atlas-new-tab" style={`--domain-color:${color}`}>
             <span class="atlas-door-letter" aria-hidden="true">{letter}</span>
             <span>{label}</span><span class="atlas-door-arrow" aria-hidden="true">↗</span>
           </a>
@@ -50,7 +50,7 @@ const graph = buildKnowledgeGraph({ experiments:programme.experiments, studies:p
     <aside class="atlas-inspector" aria-live="polite" aria-atomic="true" data-enhanced hidden>
       <p class="atlas-selection-kind" data-selected-kind>{words.selected}</p><span class="atlas-inspector-rule" aria-hidden="true"></span>
       <h3 data-selected-title>{words.overviewTitle}</h3><p data-selected-description>{words.overview}</p>
-      <a class="atlas-open" data-open-page href="/research/" hidden><span data-atlas-copy="open">{words.open}</span><span aria-hidden="true"> ↗</span></a>
+      <a class="atlas-open" data-open-page href="/research/" target="_blank" rel="noopener" aria-describedby="atlas-new-tab" hidden><span data-atlas-copy="open">{words.open}</span><span aria-hidden="true"> ↗</span></a>
       <div class="atlas-related"><p data-atlas-copy="connected">{words.connected}</p><div data-related></div></div>
     </aside>
     <div class="atlas-controls" data-enhanced hidden>
