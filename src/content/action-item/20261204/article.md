@@ -1,11 +1,11 @@
 ---
 title: "GameStop: The Revolution Will Be Memed"
 date: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-07
 section: Ouroboros
 series: Daily Action Item
-hero: /action-item/20261204/hero.webp
-ogImage: /action-item/20261204/og.webp
+hero: /action-item/20261204/hero-teddy.webp
+ogImage: /action-item/20261204/og-teddy.webp
 ledgerId: GAMESTOP-ATTENTION-CAPITAL-20261204
 draft: false
 categories:

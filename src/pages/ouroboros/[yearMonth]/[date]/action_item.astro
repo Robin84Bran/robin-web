@@ -1,6 +1,7 @@
 ---
 import { flagshipHeadlines } from '../../../../lib/flagshipLinks';
 import { getCollection, render, type CollectionEntry } from 'astro:content';
+import GameStopExplorer from '../../../../components/GameStopExplorer.astro';
 import OuroborosPublication from '../../../../components/OuroborosPublication.astro';
 import { createArticleSchemas } from '../../../../lib/seo';
 
@@ -48,4 +49,5 @@ const displayDate = entry.data.date.toLocaleDateString('en-US', { timeZone: 'UTC
   {contentHasH1}
 >
   <Content />
+  <Fragment slot="explorer">{compactDate === '20261204' && <GameStopExplorer language="en" />}</Fragment>
 </OuroborosPublication>
