@@ -243,6 +243,10 @@ its business consequence. Keep audit records with the underlying research.
 
 Robin approved this game for Bran Lab. Meaning and the Curiosity Arcade link to the [playable adventure](/public/meaning/Bran_lab/basecamp-steal-an-egg-adventure/index.html). The kid-friendly address [iamrobin.ai/egg](https://iamrobin.ai/egg) redirects to the original game and opens the same camp. The site hosts the reviewed Orbital Division game and its fonts and artwork from the same origin. Progress and math/science history stay in the player's browser. A new site save starts independently of an earlier offline file. The protected PR records the release, Workers Build and public play checks.
 
+## Bran Lab · Slipstream Circuit · 7 December 2026
+
+[Basecamp steal an egg adventure](https://iamrobin.ai/egg) adds five virtual treadmill courses, five pet-funded motor upgrades, an Epic Tempest Manticore and a Legendary Singularity Wyvern. Existing camps migrate at the same address. Race records, medals and the Circuit Crown save on the player’s device.
+
 ## A Seat for Warren — owner-approved Diary release, 2 December 2026
 
 Robin approved the illustrated private draft, then requested two sentence edits,
