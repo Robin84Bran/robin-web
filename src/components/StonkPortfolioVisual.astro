@@ -1,0 +1,125 @@
+---
+import portfolio from '../data/stonk-portfolio.json';
+import { committedReturn } from '../lib/ipo-allocation.mjs';
+const { kind } = Astro.props;
+const ignition = portfolio.projects.find(project => project.slug === 'ignition-shadow')!;
+const [sessions, stockDays, comparisons] = ignition.metrics.map(metric => Number(metric.value));
+const coverage = comparisons / stockDays * 100;
+const stock = 40;
+const allocation = 10;
+---
+{kind === 'study' && <figure class="portfolio-visual" aria-labelledby="forward-study-title">
+  <h3 id="forward-study-title">Stonk Ignition · Forward Shadow Study</h3>
+  <p class="secondary">Completed prospective research cohort</p>
+  <dl class="headline-values">
+    <div><dt>Valid study sessions</dt><dd>{sessions}</dd></div>
+    <div><dt>Usable comparison coverage</dt><dd>{coverage.toFixed(1)}%</dd></div>
+  </dl>
+  <div class="comparison-rows">
+    <div><span>Measurable primary stock-days</span><strong>{stockDays}</strong>
+      <div class="track" aria-hidden="true"><span class="baseline" style="width:100%"></span></div></div>
+    <div><span>Usable matched comparisons</span><strong>{comparisons}</strong>
+      <div class="track" aria-hidden="true"><span style={`width:${coverage}%`}></span></div></div>
+  </div>
+  <p class="decision"><strong>Research decision: Pause</strong><br />The completed study did not establish enough evidence to promote the mechanical rule.</p>
+  <figcaption>Comparison coverage = {comparisons}/{stockDays}. It measures usable research observations, not trading success or profitability.</figcaption>
+</figure>}
+
+{kind === 'ipo' && <figure class="portfolio-visual" aria-labelledby="allocation-title" data-ipo-example>
+  <h3 id="allocation-title">The IPO Allocation Illusion</h3>
+  <p class="secondary">Educational example · Hypothetical inputs</p>
+  <fieldset data-inputs disabled>
+    <legend class="screen-reader">Hypothetical inputs</legend>
+    <div class="range-row"><label for="stock-move">First-day stock return</label><span data-stock-value>{stock}%</span>
+      <input id="stock-move" data-stock type="range" min="-100" max="100" step="1" value={stock} aria-valuetext={`${stock}%`} /></div>
+    <div class="range-row"><label for="capital-allocation">Capital allocated to shares</label><span data-allocation-value>{allocation}%</span>
+      <input id="capital-allocation" data-allocation type="range" min="0" max="100" step="1" value={allocation} aria-valuetext={`${allocation}%`} /></div>
+  </fieldset>
+  <dl class="headline-values">
+    <div><dt>First-day stock return</dt><dd data-stock-result>+{stock}%</dd></div>
+    <div><dt>Return on committed capital</dt><dd><output for="stock-move capital-allocation" data-committed-result>+{committedReturn(stock, allocation).toFixed(2)}%</output></dd></div>
+  </dl>
+  <div class="allocation-chart">
+    <p>Committed capital: 100%</p>
+    <div class="track" aria-hidden="true"><span data-allocation-bar style={`width:${allocation}%`}></span></div>
+    <div class="chart-legend">
+      <span><i aria-hidden="true"></i>Allocated <b data-allocated>{allocation}%</b></span>
+      <span><i aria-hidden="true"></i>Unallocated <b data-unallocated>{100 - allocation}%</b></span>
+    </div>
+  </div>
+  <figcaption>Only allocated capital earns the stock return in this example. The calculation excludes fees, financing costs, and the time value of reserved capital. This is not an actual IPO result.</figcaption>
+</figure>}
+
+{kind === 'tesla' && <figure class="portfolio-visual" aria-labelledby="demo-card-title">
+  <h3 id="demo-card-title">Covered-call Decision Card</h3>
+  <p class="secondary">Synthetic demo · Fictitious underlying · No market data</p>
+  <p class="card-contract"><strong>Example $110 call</strong><span>30 days to expiry</span></p>
+  <dl class="card-fields">
+    <div><dt>Example stock price</dt><dd>$100.00</dd></div>
+    <div><dt>Distance out of the money</dt><dd>10.0%</dd></div>
+    <div><dt>Illustrative bid</dt><dd>$1.25</dd></div>
+    <div><dt>Gross premium per contract</dt><dd>$125</dd></div>
+    <div><dt>Income</dt><dd>Illustrative bid only</dd></div>
+    <div><dt>Assignment preference</dt><dd>Owner input not supplied</dd></div>
+    <div><dt>Risk context</dt><dd>Event timing not supplied</dd></div>
+  </dl>
+  <p class="decision"><strong>Decision: Not evaluated</strong><br />Manual review only. No order or recommendation.</p>
+  <figcaption>A sanitized recreation of the card format, not a historical quote, actual position, strategy verdict, or fill. No decision rules are run.</figcaption>
+</figure>}
+
+<script>
+  import { committedReturn } from '../lib/ipo-allocation.mjs';
+  const signed = (value: number, digits = 0) => `${Number(value.toFixed(digits)) > 0 ? '+' : ''}${value === 0 ? (0).toFixed(digits) : value.toFixed(digits)}%`;
+  document.querySelectorAll<HTMLElement>('[data-ipo-example]').forEach((example) => {
+    const fields = example.querySelector<HTMLFieldSetElement>('[data-inputs]')!;
+    const stock = example.querySelector<HTMLInputElement>('[data-stock]')!;
+    const allocation = example.querySelector<HTMLInputElement>('[data-allocation]')!;
+    const bar = example.querySelector<HTMLElement>('[data-allocation-bar]')!;
+    const write = (key: string, value: string) => { example.querySelector(`[data-${key}]`)!.textContent = value; };
+    function update() {
+      const move = stock.valueAsNumber;
+      const share = allocation.valueAsNumber;
+      stock.setAttribute('aria-valuetext', `${move}%`);
+      allocation.setAttribute('aria-valuetext', `${share}%`);
+      write('stock-value', `${move}%`);
+      write('allocation-value', `${share}%`);
+      write('stock-result', signed(move));
+      write('committed-result', signed(committedReturn(move, share), 2));
+      write('allocated', `${share}%`);
+      write('unallocated', `${100 - share}%`);
+      bar.style.width = `${share}%`;
+    }
+    fields.addEventListener('input', update);
+    fields.disabled = false;
+    update();
+  });
+</script>
+
+<style>
+  figure.portfolio-visual{--allocated:#358977;--baseline:#577d9c;border:1px solid var(--line);border-radius:8px;padding:clamp(1rem,4%,1.75rem);margin:1.5rem 0 2rem;}
+  .portfolio-visual h3{margin:0;}
+  .portfolio-visual .secondary,.portfolio-visual figcaption{color:var(--muted);font-size:.9rem;}
+  .headline-values,.card-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.2rem 0;}
+  .headline-values > div{display:flex;flex-direction:column;}
+  .headline-values dd,.card-fields dd,.comparison-rows strong{margin:0;font-variant-numeric:tabular-nums;}
+  .portfolio-visual .headline-values dd{font-size:1.7rem;font-weight:650;margin-top:auto;}
+  .comparison-rows{margin:1rem 0;display:grid;gap:.85rem;}
+  .comparison-rows > div,.range-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.3rem 1rem;align-items:baseline;}
+  .comparison-rows strong,.range-row > span{font-weight:650;}
+  .track{grid-column:1/-1;height:1rem;background:var(--line);border-radius:4px;overflow:hidden;}
+  .track span{display:block;height:100%;background:var(--allocated);}
+  .track .baseline{background:var(--baseline);}
+  .portfolio-visual .decision{border-top:1px solid var(--line);padding-top:.8rem;margin:1rem 0 .5rem;}
+  .portfolio-visual fieldset{padding:0;border:0;margin:1rem 0;min-inline-size:0;display:grid;gap:.65rem;}
+  .range-row input{grid-column:1/-1;width:100%;margin:0;min-height:32px;accent-color:var(--allocated);}
+  .range-row input:focus-visible{outline:2px solid var(--gold-dark);outline-offset:2px;}
+  .allocation-chart p{margin:.35rem 0;}
+  .chart-legend{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;margin-top:.65rem;font-size:.9rem;}
+  .chart-legend i{display:inline-block;width:.7rem;height:.7rem;border-radius:2px;margin-right:.3rem;background:var(--allocated);}
+  .chart-legend span + span i{background:var(--line);outline:1px solid var(--muted);}
+  .screen-reader{position:absolute;width:1px;height:1px;padding:0;clip-path:inset(50%);overflow:hidden;white-space:nowrap;}
+  .card-contract{border-block:1px solid var(--line);padding:.65rem 0;display:flex;flex-wrap:wrap;gap:.3rem 1rem;}
+  .card-contract span{color:var(--muted);}
+  .portfolio-visual .card-fields dd{font-size:1rem;line-height:1.45;font-weight:600;margin:0;}
+  .portfolio-visual .card-fields div:nth-child(-n+4) dd{font-size:1.25rem;}
+</style>
