@@ -1,5 +1,9 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import BitfireFigure from '../../components/BitfireFigure.astro';
+import { Content as Opening } from '../../content/bitfire-story-1.md';
+import { Content as Research } from '../../content/bitfire-story-2.md';
+import { Content as Closing } from '../../content/bitfire-story-3.md';
 
 const path = '/asymmetry/bitfire-bitcoin-overlay-lab/';
 const title = 'Bitfire Bitcoin Overlay Lab';
@@ -20,8 +24,9 @@ const schema = {
       <a href="/asymmetry/">← Asymmetry</a>
       <p class="eyebrow">Bitcoin treasury research · December 2026</p>
       <h1>{title}</h1>
-      <p class="standfirst">What does a Bitcoin treasury give up to earn option income?</p>
-      <nav aria-label="Case study"><a href="#design">Design</a><a href="#evidence">Evidence</a><a href="#ownership">Product ownership</a></nav>
+      <p class="standfirst">The Art of Renting Bitcoin Without Selling Its Future</p>
+      <p>An experiment in treasury management, options research, and AI-native financial intelligence.</p>
+      <nav aria-label="Case study"><a href="#payoff">Payoff</a><a href="#heatmap">Decision heatmap</a><a href="#workflow">Decision workflow</a></nav>
     </header>
 
     <dl class="metrics" aria-label="Research and validation coverage">
@@ -30,27 +35,13 @@ const schema = {
       <div><dt>Public option books replayed offline in one archive test</dt><dd>1,402</dd></div>
     </dl>
 
-    <section id="design">
-      <h2>The price of earning a premium</h2>
-      <p>A covered call brings in a premium in exchange for giving up some of Bitcoin’s upside. The premium also offers only limited protection when Bitcoin falls. Bitfire asks whether that exchange improves on simply holding Bitcoin once costs and the work of managing a position are included.</p>
-      <p>The lab preserves public market observations for replay, uses a separate simulator to track hypothetical trades, and gives the owner a read-only view for reviewing candidates and reconciling a trade’s full lifecycle. Each layer answers a different question: what the market showed, what the model assumed, and what actually happened.</p>
-    </section>
-
-    <section id="evidence">
-      <h2>What the lab could verify</h2>
-      <dl>
-        <div><dt>Historical screening</dt><dd>A two-year study used roughly 1.53 million sampled option trade records. It froze the comparison design and carried selected alternatives into an untouched second year. No challenger passed the full promotion criteria. Sampled prints left exact fill prices and roll paths unverified.</dd></div>
-        <div><dt>Walk-forward research</dt><dd>A separate study used strictly earlier observations as its comparison baseline. About 24% of 3,288 scheduled scans could be evaluated under the primary method. The study measured opportunities visible in the research record. Historical execution and capital occupancy remained inconclusive.</dd></div>
-        <div><dt>Forward simulation and replay</dt><dd>The paper book records simulated outcomes separately from real trades. One dated archive test captured and reconstructed 1,402 public option books offline. That test verified the replay for one capture. Continuous coverage remains unverified.</dd></div>
-        <div><dt>Production deployment and live execution</dt><dd>As of the December 7 checkpoint, the production tool was operating as read-only decision support. In an earlier bounded pilot, Robin manually executed one documented round trip. The lab reconciled that cycle against exchange records, including fees. One reconciled cycle leaves repeatable realized profitability unestablished.</dd></div>
-      </dl>
-      <a href={notes}>Technical notes on GitHub →</a>
-    </section>
-
-    <section id="ownership">
-      <h2>Robin’s role</h2>
-      <p>Robin Xie defined the Bitcoin treasury objective, designed the research questions, challenged strategy assumptions, and directed the progression from historical screening to forward paper simulation and production decision support. As product owner, she retained authority over capital allocation and manual execution while coordinating AI collaborators across research, engineering, validation, and reconciliation.</p>
-    </section>
+    <div class="story"><Opening /></div>
+    <BitfireFigure kind="payoff" />
+    <div class="story" id="evidence"><Research /></div>
+    <BitfireFigure kind="heatmap" />
+    <BitfireFigure kind="workflow" />
+    <div class="story" id="ownership"><Closing /></div>
+    <footer><a href={notes}>Technical notes on GitHub →</a></footer>
   </article>
 </BaseLayout>
 
@@ -59,13 +50,14 @@ const schema = {
   header { padding: 1rem 0; }
   a { color: var(--gold-dark); text-underline-offset: .2em; }
   .eyebrow { color: var(--muted); font-size: .85rem; margin-top: 1.5rem; }
-  h1, h2, .standfirst { font-family: var(--serif); font-weight: 500; }
+  h1, .standfirst, .story :global(h2) { font-family: var(--serif); font-weight: 500; }
   h1 { font-size: 3.7rem; line-height: 1.08; margin: .5rem 0; }
-  h2 { font-size: 2rem; line-height: 1.2; margin: 0 0 1rem; }
+  .story :global(h2) { font-size: 2rem; line-height: 1.2; margin: 2.1rem 0 1rem; }
   .standfirst { font-size: 1.3rem; color: var(--muted); }
   nav { display: flex; flex-wrap: wrap; gap: .6rem 1.4rem; }
-  section { border-top: 1px solid var(--line); padding-top: 1.5rem; margin-top: 1.75rem; }
-  section p, dd { max-width: 48rem; line-height: 1.7; }
+  .story, footer { max-width: 44rem; margin-inline: auto; line-height: 1.75; }
+  .story :global(p) { margin: .9rem 0; }
+  .story :global(ul) { padding-left: 1.25rem; list-style: disc; }
   dl { margin: 0 0 1rem; }
   dl div { padding: .9rem 0; border-bottom: 1px solid var(--line); }
   dt { font-weight: 650; }
