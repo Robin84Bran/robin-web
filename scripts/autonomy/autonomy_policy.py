@@ -38,9 +38,14 @@ def special_due(policy, days, day):
     weekday = date.fromisoformat(day).weekday()
     count = len(completed_specials(days, day))
     target = policy["specialsPerWeek"]
-    # Base cadence Mon/Tue/Thu/Sat; catch up on spare days after a failed run.
+    # A pending issue reserves a slot without counting as a verified release.
+    reserved = sum(1 for key, entry in days.items()
+                   if key < day and week_key(key) == week_key(day)
+                   and entry.get("status") in {"QUEUED", "RUNNING"})
+    occupied = count + reserved
     expected_before_today = sum(1 for scheduled in policy["specialWeekdays"] if scheduled < weekday)
-    return count < target and (weekday in policy["specialWeekdays"] or count < min(target, expected_before_today))
+    return occupied < target and (weekday in policy["specialWeekdays"]
+                                  or occupied < min(target, expected_before_today))
 
 
 def rank_options(options, policy, days, day):

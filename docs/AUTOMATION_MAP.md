@@ -9,7 +9,7 @@ protected GitHub and Cloudflare builds. A due job is not a completed publication
 flowchart TD
     D[Daily start · 08:30 HKT] --> S[Verify eight public-source signals]
     S --> O[Ouroboros: Briefing + Action Flow + Signal 5]
-    O --> X[Daily Special · at least four verified issues per week]
+    O --> X[Daily Special · two verified issues per week]
     X --> B[Distinct BUILD / INVEST / JOY story + reviewed PDF]
     M[Monday BUILD · Wednesday INVEST · Friday JOY] --> A[Approved editorial queue and due archive promotion]
     A --> O
@@ -35,7 +35,7 @@ flowchart TD
 | Workflow | Trigger in HKT | What it produces / boundary |
 | --- | --- | --- |
 | Daily Ouroboros | Every day 08:30; reference cutoff 09:00; core delivery deadline 13:00 | Eight-signal Briefing, Action Flow and Signal 5 deep dive. Same-date ChatGPT reference is a lead when actually retrieved; public primary sources remain decisive. |
-| Daily Specials | After the verified daily core; baseline Mon/Tue/Thu/Sat, with catch-up | At least four verified Specials per ISO week is the target. Each completed Special opens one distinct story/PDF job. |
+| Daily Specials | After the verified daily core, normally Monday and Thursday | Two verified Specials per Hong Kong ISO week, with catch-up for missed slots. Each completed Special opens one distinct story/PDF job. |
 | BUILD / INVEST / JOY | Mon / Wed / Fri editorial slots; the daily owner promotes due approved issues | The approved queue and evidence decide publication; `NO_ISSUE` is legitimate. These slots are separate from the additional Special-derived stories. Layout now lives in Ouroboros; stable article URLs and sources remain. |
 | Special-derived story and carousel | Event: a Special is verified COMPLETE | One source-keyed BUILD, INVEST or JOY story, reviewed 6–12-page PDF and caption. Website delivery does not authorize social posting. |
 | Weekly Intelligence | New ISO week, first eligible reconciliation on Monday | One new playable experiment, reproducible source/results, controls, limitations, Kid chapter and connected hub links. Runs after daily/Special priority, with existing retries. |

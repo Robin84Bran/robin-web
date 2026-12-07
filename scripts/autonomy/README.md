@@ -126,14 +126,14 @@ approved M/W/F issues without overwriting them. Binary stories from Specials
 are additional, under stable slug routes, not replacements for owner articles.
 Run signals:route. Downstream work never reopens a confirmed daily release.
 
-## Daily Special: autonomous, at least four verified issues per ISO week
+## Daily Special: two verified issues per Hong Kong ISO week
 
 The existing bot's Special tick selects from Signals 1–4 and 6–8 after the
-three daily outputs are verified DONE. No selection prompt. Mon/Tue/Thu/Sat
-are baseline days; spare days recover failed/missed slots. Only actual COMPLETE
-receipts count. Partial first weeks and exhausted failures remain explicit
-shortfalls, never fabricated success. The selector's vocabulary rank is a hint,
-not editorial judgment: the worker reopens sources and checks novelty/value.
+three daily outputs are verified DONE. No selection prompt. Monday and Thursday
+are the usual days. Spare days cover missed slots, and an issue still under
+way holds its slot. Actual COMPLETE receipts count toward verified publication.
+The selector's vocabulary rank is a starting point. The worker reopens sources
+and checks novelty and value.
 
 Current taste: swarms, emergence, iSunTV/OPC experiments, financial
 infrastructure and Web3/Web4. Prefer a small useful question and a surprising

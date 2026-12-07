@@ -45,6 +45,20 @@ class PolicyTest(unittest.TestCase):
         self.assertTrue(special_due(POLICY, days, "2026-09-30"))
         self.assertEqual(len(completed_specials(days, "2026-09-30")), 1)
 
+    def test_live_policy_spaces_issues_and_counts_in_flight_slots(self):
+        policy = json.loads(Path(__file__).with_name('policy.json').read_text())
+        self.assertEqual((policy['specialsPerWeek'], policy['specialWeekdays']), (2, [0, 3]))
+        monday, tuesday, thursday, friday = '2026-12-07', '2026-12-08', '2026-12-10', '2026-12-11'
+        self.assertTrue(special_due(policy, {}, monday))
+        days = {monday: {'status': 'RUNNING'}}
+        self.assertFalse(special_due(policy, days, tuesday))
+        self.assertEqual(completed_specials(days, tuesday), [])
+        self.assertTrue(special_due(policy, days, thursday))
+        days[thursday] = {'status': 'QUEUED'}
+        self.assertFalse(special_due(policy, days, friday))
+        days[thursday]['status'] = 'BLOCKED'
+        self.assertTrue(special_due(policy, days, friday))
+
     def test_no_duplicate_and_no_receipt_no_completion(self):
         days = {"2026-09-28": {"status": "COMPLETE"}}
         self.assertFalse(special_due(POLICY, days, "2026-09-28"))
