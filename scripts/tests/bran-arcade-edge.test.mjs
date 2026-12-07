@@ -2,23 +2,24 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import worker from '../../public/_worker.js';
 
-let rewrites = 0;
-globalThis.HTMLRewriter = class {
-  on() { return this; }
-  transform(response) { rewrites++; return response; }
-};
-const env = { ASSETS: { fetch: async () => new Response('<html><body>Play</body></html>', { headers: { 'Content-Type': 'text/html' } }) } };
-test('arcade pages avoid the external beacon; other site pages retain it', async () => {
+const body = '<html><body>Play</body></html>';
+const env = { ASSETS: { fetch: async () => new Response(body, {
+  headers: { 'Content-Type': 'text/html', 'Cache-Control': 'public, max-age=0' },
+}) } };
+test('arcade pages opt out of automatic analytics without rewriting HTML', async () => {
   for (const path of ['/meaning/Bran_lab/', '/meaning/Bran_lab/SuperRun/', '/meaning/Bran_lab/StarboundMath/', '/meaning/Bran_lab/basecamp-steal-an-egg-adventure/']) {
-    rewrites = 0;
     const response = await worker.fetch(new Request('https://iamrobin.ai' + path), env);
     assert.equal(response.status, 200);
-    assert.equal(rewrites, 0);
+    assert.equal(await response.text(), body);
+    assert.match(response.headers.get('Cache-Control'), /\bno-transform\b/);
+    assert.match(response.headers.get('Cache-Control'), /\bmax-age=0\b/);
     assert.match(response.headers.get('Content-Security-Policy'), /default-src 'self'/);
+    assert.doesNotMatch(response.headers.get('Content-Security-Policy'), /static\.cloudflareinsights\.com/);
   }
-  rewrites = 0;
-  await worker.fetch(new Request('https://iamrobin.ai/meaning/'), env);
-  assert.equal(rewrites, 1);
+  const response = await worker.fetch(new Request('https://iamrobin.ai/meaning/'), env);
+  assert.equal(await response.text(), body);
+  assert.equal(response.headers.get('Cache-Control'), 'public, max-age=0');
+  assert.match(response.headers.get('Content-Security-Policy'), /static\.cloudflareinsights\.com/);
 });
 
 test('arcade casing aliases preserve game paths and query parameters', async () => {

@@ -22,10 +22,12 @@ outside the observability contract.
 
 ## Production mechanism
 
-- `public/_worker.js` adds the existing Cloudflare Web Analytics beacon to every
-  HTML response, including static HTML that does not use the Astro layout.
-- The Content Security Policy allows only Cloudflare's beacon host and its RUM
-  collection endpoint in addition to same-origin resources.
+- Cloudflare automatically injects the Web Analytics beacon on public HTML.
+  The Worker leaves the response body intact. The beacon submits to
+  `https://iamrobin.ai/cdn-cgi/rum`.
+- The Content Security Policy permits Cloudflare's script host and same-origin
+  collection. Arcade HTML opts out of edge injection with `no-transform` and
+  excludes the beacon script host from its policy.
 - `wrangler.jsonc` leaves Worker error logging available while disabling
   request-by-request invocation logs.
 - AI Crawl Control remains the crawler source of truth. No second crawler log,
@@ -53,8 +55,10 @@ logs, absence of visitor-identifier collection code, the production build, SEO,
 robots.txt, sitemap, and structured data. Public release verification must also
 confirm:
 
-- HTML contains exactly one `cf-web-analytics` beacon.
-- CSP permits the beacon script and collection endpoint.
+- A normal browser receives exactly one Cloudflare beacon on eligible pages
+  and none in the arcade.
+- A normal page visit sends a same-origin RUM POST and receives HTTP 204.
+  For aggregate counts, verify the separate Cloudflare Web Analytics view.
 - `/robots.txt` returns 200 with the declared content signals.
 - Cloudflare AI Crawl Control exposes crawler and path metrics plus robots
   health/violations.

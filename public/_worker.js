@@ -1,5 +1,4 @@
 const canonicalHost = 'iamrobin.ai';
-const cloudflareWebAnalyticsToken = 'efadc722a7644992b696edf324783531';
 const robotWelcomeHeaders = {
   'Content-Signal': 'search=yes, ai-input=yes, ai-train=yes, use=reference',
   Link: '<https://iamrobin.ai/llms.txt>; rel="describedby"',
@@ -7,7 +6,7 @@ const robotWelcomeHeaders = {
 
 const securityHeaders = {
   'Content-Security-Policy':
-    "default-src 'self'; img-src 'self' data: https:; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com https://cdn.gtranslate.net; style-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self' https://cloudflareinsights.com https://translate-pa.googleapis.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests",
+    "default-src 'self'; img-src 'self' data: https:; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com https://cdn.gtranslate.net; style-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self' https://translate-pa.googleapis.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests",
   'Cross-Origin-Opener-Policy': 'same-origin',
   'Permissions-Policy': 'camera=(), geolocation=(), microphone=()',
   'Referrer-Policy': 'strict-origin-when-cross-origin',
@@ -24,15 +23,6 @@ const embeddedMapSecurityHeaders = {
   ),
   'X-Frame-Options': 'SAMEORIGIN',
 };
-
-class CloudflareWebAnalytics {
-  element(element) {
-    element.append(
-      `<script id="cf-web-analytics" type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"${cloudflareWebAnalyticsToken}"}'></script>`,
-      { html: true },
-    );
-  }
-}
 
 function redirect(url, status) {
   return new Response(null, {
@@ -144,24 +134,21 @@ export default {
       headers.set('Content-Type', 'text/plain; charset=utf-8');
     }
     const contentType = headers.get('Content-Type') ?? '';
+    if (/^text\/html/i.test(contentType) && /^\/meaning\/Bran_lab(?:\/|$)/.test(url.pathname)) {
+      // Keep Cloudflare's automatic Web Analytics injection out of the arcade.
+      headers.append('Cache-Control', 'no-transform');
+      headers.set('Content-Security-Policy', securityHeaders['Content-Security-Policy']
+        .replace(' https://static.cloudflareinsights.com', ''));
+    }
     if (/^(?:text\/html|text\/markdown|text\/plain)/i.test(contentType)) {
       for (const [name, value] of Object.entries(robotWelcomeHeaders)) headers.set(name, value);
     }
 
-    const securedResponse = new Response(response.body, {
+    return new Response(response.body, {
       status: response.status,
       statusText: response.statusText,
       headers,
     });
 
-    // The children's arcade runs without the external analytics beacon.
-    const isBranArcade = url.pathname.startsWith('/meaning/Bran_lab/');
-    if (request.method === 'GET' && /^text\/html/i.test(contentType) && response.body && !isBranArcade) {
-      return new HTMLRewriter()
-        .on('body', new CloudflareWebAnalytics())
-        .transform(securedResponse);
-    }
-
-    return securedResponse;
   },
 };
