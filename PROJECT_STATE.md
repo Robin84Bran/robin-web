@@ -1,3 +1,12 @@
+## GameStop visual correction — 7 December 2026
+
+PR429 merged at `425d0c89b0eb37d64245c632100dc51f742b88f6` after its
+exact-head verify passed. Final visual inspection found an undefined SVG surface
+color, making flywheel labels dark on black. The small follow-up uses the shared
+Day/Night surface token; it changes no manuscripts or publishing workflows.
+Release completion still requires protected checks, Workers Builds and exact
+live-source verification of the corrected visual companion.
+
 ## Teddy releases and working Chat connection — 7 December 2026
 
 PR #428 is merged at `e9c4c348a623a076f20b2fbc3b9b79683f0629e1`.

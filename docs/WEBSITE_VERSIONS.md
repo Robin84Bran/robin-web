@@ -373,3 +373,10 @@ uses direct Chat, Safari, then the authorized chat-latest API fallback, preservi
 actual provider identity and immutable originals. API provenance tests use
 explicit fixtures; no real API response or inherited Chat memory is claimed.
 Existing schedules, protected verify/main/Workers Builds and live-byte gates stay.
+
+## 2026-12-07.2 — GameStop diagram contrast
+
+The final phone screenshot exposed an undefined background color in the new
+flywheel nodes. Reuse the existing Day/Night surface token so labels remain
+readable in both modes. Article manuscripts, translations and workflows stay
+unchanged. This correction follows the same protected checks and release route.
