@@ -5,6 +5,7 @@
     {"id":"memory","title":"Memory, adaptation and resilience","question":"What should a system retain or simplify as its circumstances change?","shortQuestion":"What should survive change?","image":"coordination.webp"}
   ],
   "experiments": [
+    {"id":"work-or-mend","week":"2026-W50","title":"Work or Mend?","question":"When does a repair earn back the work it delays?","direction":"memory","maturity":"Playable seed"},
     {"id":"one-strong-clue-or-many","week":"2026-W49","title":"One Strong Clue or Many?","question":"When should a team repeat one strong source, and when should it seek independent clues?","direction":"evidence","maturity":"Playable seed"},
     {"id":"your-queue-or-mine","week":"2026-W48","title":"Your Queue or Mine?","question":"When should an idle worker take a job from somebody else's queue?","direction":"coordination","maturity":"Empirical study","href":"/research/your-queue-or-mine/","studyNumber":13},
     {"id":"checkpoint-or-restart","week":"2026-W47","title":"Checkpoint or Restart?","question":"When urgent work arrives, should a worker finish, restart, or save its place?","direction":"coordination","maturity":"Empirical study","href":"/research/checkpoint-or-restart/","studyNumber":12},
