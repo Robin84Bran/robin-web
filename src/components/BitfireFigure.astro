@@ -1,0 +1,121 @@
+---
+const { kind } = Astro.props as { kind: 'payoff' | 'heatmap' | 'workflow' };
+const spot = 100;
+const strike = 120;
+const premium = 8;
+const crossing = strike + premium;
+const x = (s: number) => 44 + (s - 60) * 3.4;
+const y = (pnl: number) => 166 - pnl * 2.1;
+const hold = (s: number) => s - spot;
+const covered = (s: number) => hold(s) + premium - Math.max(s - strike, 0);
+const line = (prices: number[], payoff: (s: number) => number) =>
+  prices.map(s => `${x(s)},${y(payoff(s))}`).join(' ');
+const asset = '/asymmetry/bitfire-bitcoin-overlay-lab/';
+---
+
+{kind === 'payoff' && (
+  <figure id="payoff">
+    <h2>The economics of renting Bitcoin</h2>
+      <svg viewBox="0 0 424 285" role="img" aria-labelledby="payoff-title payoff-desc">
+      <title id="payoff-title">Illustrative Bitcoin and covered-call profit and loss at expiry</title>
+      <desc id="payoff-desc">Starting spot 100, strike 120, premium 8. Holding gains one unit per price point. The covered call adds 8 below the strike and caps profit at 28. The two lines cross at 128.</desc>
+      <path class="axis" d="M44 29V252H384" />
+      <path class="guide" d="M44 166H384" />
+      <path class="guide" d={`M${x(strike)} ${y(covered(strike))}V252 M${x(crossing)} ${y(hold(crossing))}V252`} />
+      <polygon class="upside" points={line([crossing,160],hold) + ' ' + line([160],covered)} />
+      <polyline class="hold" points={line([60,160],hold)} />
+      <polyline class="call" points={line([60,strike,160],covered)} />
+      <path class="call" d={`M${x(70)} ${y(hold(70))}V${y(covered(70))}`} />
+      <circle cx={x(crossing)} cy={y(hold(crossing))} r="4" />
+      <text x="44" y="19">P&amp;L</text><text x="25" y="170">0</text>
+      <text class="blue" x="330" y="37">Hold BTC</text>
+      <text class="green" x="300" y="129">Covered call</text>
+      <text x="73" y="187">Premium cushion</text>
+      <text x="297" y="88">Upside gap</text>
+      <text x="240" y="218" text-anchor="end">Strike 120</text>
+      <text x="281" y="241">Crosses at 128</text>
+      <text x="213" y="274" text-anchor="middle">Bitcoin price at expiry (normalized)</text>
+    </svg>
+    <figcaption>Hypothetical price units. Starting price 100, strike 120, premium 8. The covered call caps expiry P&amp;L at 28. Holding catches up at 128. Fees and rolling are excluded.</figcaption>
+  </figure>
+)}
+
+{kind === 'heatmap' && (
+  <figure id="heatmap">
+    <h2>The Decision Heatmap</h2>
+    <picture>
+      <source media="(max-width: 40rem)" srcset={asset + 'heatmap-mobile.png'} width="380" height="769" />
+      <img src={asset + 'heatmap-wide.png'} width="1080" height="513" loading="lazy" alt="Bitfire’s two option matrices show inverse and linear calls by relative strike and expiry. Review, watch, reject, unavailable and not-listed cells are distinguished." />
+    </picture>
+    <figcaption>Captured from the Bitfire heatmap renderer with a frozen synthetic chain. Lettered expiries and relative strikes replace market identifiers. Cell states are examples. Executable quotes and strategy settings are omitted.</figcaption>
+    <details>
+      <summary title="Example rejection: quote unavailable for review">Example rejection</summary>
+      <p>Expiry B, strike K1 in the inverse panel. The example quote is unavailable for review.</p>
+    </details>
+  </figure>
+)}
+
+{kind === 'workflow' && (
+  <figure id="workflow">
+    <h2>From market observation to human judgment</h2>
+    <div class="workflow">
+      <ol class="flow" aria-label="Bitfire evidence and decision flow">
+        <li class="shared-input"><strong>Public market observations</strong><span>Options market data</span></li>
+        <li class="research-lane"><strong>Independent research</strong><span>Archive and offline replay</span><span>Separate forward paper ledger</span></li>
+        <li class="operator-lane"><strong>Read-only assessment</strong><span>Candidate review</span></li>
+        <li class="operator-lane"><strong>Decision surfaces</strong><span>Heatmap and Telegram summaries</span></li>
+        <li class="operator-lane decision"><strong>Human decision</strong><span>Act manually or wait</span></li>
+      </ol>
+      <div class="chat" aria-label="Sanitized Telegram demonstration">
+        <div class="chat-title"><strong>BTC Overlay</strong><span>Telegram demonstration</span></div>
+        <p class="message">Scheduled market refresh</p>
+        <p class="message"><strong>Heatmap ready</strong><br />Public market observation complete.</p>
+        <p class="message"><strong>Deribit CALL Watchlist</strong><br />Watchlist #1 | GREEN | Score n/a | Expiry C / K4<br />Inverse BTC CALL<br /><small>Score is diagnostic, not trade permission.</small></p>
+      </div>
+    </div>
+    <figcaption>Conceptual workflow and synthetic Telegram messages adapted from Bitfire’s watchlist and heatmap-ready output. The paper ledger is a separate research record. Any exchange action is a separate human decision.</figcaption>
+  </figure>
+)}
+
+<style>
+  figure { margin: 2.6rem 0; border-top: 1px solid var(--line); padding-top: 1.25rem; }
+  h2 { font: 500 1.8rem/1.2 var(--serif); margin: 0 0 1rem; }
+  figcaption { font-size: .9rem; color: var(--muted); line-height: 1.6; margin-top: .8rem; max-width: 52rem; }
+  svg { display: block; width: min(100%, 43rem); height: auto; color: var(--ink); }
+  svg text { fill: currentColor; font-size: 13px; }
+  svg .blue, .upside { fill: #1764a3; }
+  svg .green { fill: #08785c; }
+  .axis, .guide, .hold, .call { fill: none; }
+  .axis, .guide { stroke: currentColor; opacity: .5; }
+  .guide { stroke-dasharray: 4 4; }
+  .hold { stroke: #1764a3; stroke-width: 3; stroke-dasharray: 7 3; }
+  .call { stroke: #08785c; stroke-width: 3; }
+  .upside { opacity: .14; }
+  :global(html[data-site-tone="night"]) .hold { stroke: #86bffa; }
+  :global(html[data-site-tone="night"]) .call { stroke: #70d7b4; }
+  :global(html[data-site-tone="night"]) :is(.blue, .upside) { fill: #86bffa; }
+  :global(html[data-site-tone="night"]) .green { fill: #70d7b4; }
+  circle { fill: currentColor; }
+  picture, img { display: block; width: 100%; height: auto; }
+  img { border: 1px solid var(--line); }
+  details { padding: .7rem 0; }
+  summary { cursor: pointer; color: var(--gold-dark); width: fit-content; }
+  details p { margin: .45rem 0; }
+  .workflow { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; align-items: start; }
+  .flow { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem .75rem; align-items: start; }
+  .flow li, .chat { border: 1px solid var(--line); border-radius: 6px; }
+  .flow li { position: relative; padding: .65rem .8rem; }
+  .shared-input { grid-column: 1 / -1; }
+  .operator-lane { grid-column: 2; }
+  .flow .shared-input::before, .flow .shared-input::after, .flow .operator-lane:not(:last-child)::after { content: '↓'; position: absolute; left: 50%; top: 100%; line-height: 1rem; color: var(--muted); }
+  .flow .shared-input::before { left: 24%; }
+  .flow .shared-input::after { left: 75%; }
+  .flow strong, .chat-title strong { display: block; }
+  .flow span, .chat-title span { color: var(--muted); font-size: .85rem; }
+  .research-lane span { display: block; margin-top: .3rem; }
+  .decision { border-color: var(--gold-dark) !important; }
+  .chat { padding: .85rem; background: color-mix(in srgb, #3685aa 10%, transparent); }
+  .chat-title { border-bottom: 1px solid var(--line); padding-bottom: .65rem; }
+  .message { background: color-mix(in srgb, #3685aa 12%, transparent); border: 1px solid var(--line); border-radius: 6px; padding: .65rem .75rem; margin: .75rem 0 0; font-size: .9rem; line-height: 1.5; }
+  @media (max-width: 44rem) { .workflow { grid-template-columns: 1fr; } }
+</style>
