@@ -89,6 +89,8 @@ test('built homepages have valid public graph targets, fragments and accessible 
     for(const game of expected.nodes.filter(n=>n.id.startsWith('play-')))assert.ok(graph.nodes.some(n=>n.id===game.id&&n.url===game.url),`${route}: current playable window must reach the built homepage`);
     for(const pair of expected.edges.filter(e=>e.kind==='playable_seed'))assert.ok(graph.edges.some(e=>e.kind===pair.kind&&e.source===pair.source&&e.target===pair.target),`${route}: published study/game connection must reach the built homepage`);
     assert.match(home,/class="atlas-directory" open/);assert.match(home,/class="home-reading shell"/);
+    const links=[...home.matchAll(/<a href="(\/[^"]+\/)" target="_blank" rel="noopener" data-domain="([^"]+)"/g)];
+    assert.deepEqual(links.map(([,url,id])=>[id,url]),sphereDomains.map(([id])=>[id,`/${id}/`]),route);
     for(const node of graph.nodes){
       const url=new URL(node.url,'https://iamrobin.ai');
       const file=new URL('../../dist'+url.pathname.replace(/\/$/,'/index.html'),import.meta.url);
