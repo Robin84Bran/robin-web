@@ -206,19 +206,24 @@ export function mountKnowledgeSphere(root:HTMLElement) {
   }
 
   buttons.forEach((button,id)=>button.addEventListener('click',()=>selectNode(id)));
-  root.querySelectorAll<HTMLButtonElement>('[data-domain]').forEach(button=>button.addEventListener('click',()=>{
-    filter=button.dataset.domain!;
-    root.querySelectorAll('[data-domain]').forEach(item=>item.setAttribute('aria-pressed',String(item===button)));
-    if(filter==='all')clearSelection();else selectNode(filter,true);
+  const allDoors=root.querySelector<HTMLButtonElement>('button[data-domain="all"]')!;
+  const doorLinks=root.querySelectorAll<HTMLAnchorElement>('a[data-domain]');
+  function showDomain(domain:string){
+    filter=domain;
+    allDoors.setAttribute('aria-pressed',String(domain==='all'));
+    doorLinks.forEach(link=>link.toggleAttribute('data-active',link.dataset.domain===domain));
+    if(domain==='all')clearSelection();else selectNode(domain,true);
     updateFilter();
+  }
+  allDoors.addEventListener('click',()=>showDomain('all'));
+  doorLinks.forEach(link=>link.addEventListener('click',event=>{
+    if(!event.ctrlKey&&!event.metaKey&&!event.shiftKey&&!event.altKey) showDomain(link.dataset.domain!);
   }));
   search.addEventListener('input',()=>{query=search.value.trim().toLowerCase();updateFilter();});
   search.addEventListener('keydown',event=>{if(event.key==='Enter'){const first=graph.nodes.find(matches);if(first)selectNode(first.id,true);}});
   root.querySelector('[data-action=motion]')!.addEventListener('click',()=>{paused=!paused;if(!paused){hover=false;focused=false;}motionCopy();last=0;requestPaint();});
   root.querySelector('[data-action=reset]')!.addEventListener('click',()=>{
-    yaw=-.34;pitch=.05;zoom=1;filter='all';query='';search.value='';clearSelection();
-    root.querySelectorAll('[data-domain]').forEach(button=>button.setAttribute('aria-pressed',String((button as HTMLElement).dataset.domain==='all')));
-    updateFilter();
+    yaw=-.34;pitch=.05;zoom=1;query='';search.value='';showDomain('all');
     root.querySelector('.atlas-domains')!.scrollLeft=0;
   });
   for(const [action,amount] of [['zoom-in',.1],['zoom-out',-.1]] as const) root.querySelector(`[data-action=${action}]`)!.addEventListener('click',()=>{zoom=Math.max(.75,Math.min(1.3,zoom+amount));requestPaint();});
