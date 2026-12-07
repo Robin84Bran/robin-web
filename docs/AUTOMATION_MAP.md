@@ -120,3 +120,6 @@ unattended worker dependency or a claim that CLI authentication works.
 
 Update this map when a verified schedule or handoff changes. Preserve past
 receipts and workflow ownership; page rearrangement does not change cadence.
+
+
+Editorial routing, 7 December 2026: the app-to-Teddy Chat round trip is verified. Use the existing Chat first, Safari in that conversation second, and owner-authorized chat-latest API third. The app can broker a dated private fact/response handoff for the existing native date owner; it never races that owner’s public branches. API fallback retains distinct provider identity and does not inherit Chat memory. See DAILY_EDITORIAL_RELAY.md. No schedule or service was added.

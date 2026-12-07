@@ -482,8 +482,8 @@ main {
   overflow: hidden;
   margin: 10px 0 8px;
   background:
-    linear-gradient(#38515c33 1px, transparent 1px),
-    linear-gradient(90deg, #38515c33 1px, transparent 1px), #0c181f;
+    linear-gradient(#38515c33 1px, transparent 1px), linear-gradient(90deg, #38515c33 1px, transparent 1px),
+    #0c181f;
   background-size: 18px 18px;
   border: 1px solid #293e48;
   border-radius: 3px;
@@ -516,12 +516,7 @@ main {
   height: 128px;
 }
 .radar-rings {
-  background: repeating-radial-gradient(
-    circle,
-    transparent 0 16px,
-    #5c9b9470 17px,
-    transparent 18px 19px
-  );
+  background: repeating-radial-gradient(circle, transparent 0 16px, #5c9b9470 17px, transparent 18px 19px);
 }
 .radar-beam {
   background: conic-gradient(
@@ -1507,4 +1502,358 @@ footer i {
     transition: none !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* Slipstream Circuit shares the station's display type and instrument palette. */
+.circuit-banner {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border: 1px solid #4a6269;
+  border-radius: 7px;
+  margin: 16px 0;
+  background: #101920;
+}
+.circuit-banner > img,
+.machine-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.circuit-banner > img {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  object-position: 72% center;
+}
+.circuit-banner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(90deg, rgba(6, 13, 19, 0.97), rgba(8, 17, 23, 0.84) 28%, rgba(8, 14, 20, 0.18) 76%),
+    linear-gradient(0deg, #07101bc2, transparent 45%);
+}
+.circuit-overlay {
+  max-width: 610px;
+  padding: 24px 30px;
+}
+.circuit-overlay h2 {
+  text-transform: uppercase;
+  font-size: clamp(36px, 4vw, 60px);
+  margin: 6px 0;
+}
+.circuit-overlay p {
+  color: #d7e3e6;
+  max-width: 47ch;
+}
+.banner-actions,
+.course-facts,
+.console-heading,
+.belt-bar,
+.belt-controls,
+.drive-stats {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.banner-actions {
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+.banner-actions > span,
+.course-facts span,
+.course-num,
+.drive-balance {
+  font: 600 11px var(--mono);
+  color: var(--muted);
+}
+.drive-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 16px;
+}
+.drive-machine,
+.course-console,
+.course-brief {
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--panel);
+}
+.drive-machine {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  min-height: 340px;
+}
+.machine-photo {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+.machine-photo img {
+  object-position: 72% center;
+}
+.machine-photo::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(0deg, #071016 6%, #0a1419cf 51%, #0d151855 78%),
+    linear-gradient(90deg, #0c1822aa, transparent);
+}
+.machine-info {
+  padding: 24px;
+  width: 100%;
+}
+.machine-info h2 {
+  font-size: 46px;
+  text-transform: uppercase;
+  margin: 6px 0 12px;
+}
+.machine-info h2 span {
+  color: var(--lime);
+}
+.machine-info p {
+  color: #c1cfd7;
+  max-width: 49ch;
+  margin: 10px 0 12px;
+}
+.drive-stats {
+  gap: 28px;
+}
+.drive-stats b {
+  font: 700 27px var(--display);
+  display: block;
+}
+.drive-stats small,
+.course-brief .course-facts {
+  color: var(--muted);
+}
+.motor-ticks {
+  display: flex;
+  gap: 4px;
+  width: 120px;
+  margin-top: 12px;
+}
+.motor-ticks i {
+  height: 4px;
+  background: #40515a;
+  flex: 1;
+  transform: skewX(-18deg);
+}
+.motor-ticks i.lit {
+  background: var(--lime);
+}
+.drive-balance {
+  display: inline-block;
+  margin-left: 8px;
+}
+.course-console {
+  padding: 18px;
+}
+.console-heading {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.console-heading h2 {
+  font-size: 29px;
+}
+.route-list {
+  display: grid;
+  gap: 5px;
+}
+.route-tab {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  text-align: left;
+  padding: 8px 12px;
+  width: 100%;
+  border: 1px solid var(--line);
+  background: #0d171e;
+  border-radius: 4px;
+}
+.route-tab > span:nth-child(2) {
+  flex: 1;
+}
+.route-tab strong,
+.route-tab small {
+  display: block;
+}
+.route-tab strong {
+  font: 700 19px var(--display);
+}
+.route-tab small {
+  font: 500 10px var(--mono);
+  color: var(--muted);
+  margin-top: 3px;
+}
+.route-tab .ico {
+  width: 15px;
+}
+.route-tab[aria-pressed='true'] {
+  background: #1b3034;
+  border-color: var(--tier, var(--cyan));
+}
+.route-tab[aria-pressed='true'] .course-num {
+  color: var(--tier, var(--cyan));
+}
+.rank-3 {
+  --tier: #ce99ff;
+}
+.rank-4 {
+  --tier: #ffc45b;
+}
+.course-brief {
+  margin-top: 16px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border-left: 3px solid var(--tier, var(--cyan));
+}
+.course-spec {
+  width: 128px;
+  height: 118px;
+  flex: none;
+  background: radial-gradient(ellipse at center, #263c4a 0, transparent 70%);
+}
+.course-spec img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.course-body {
+  flex: 1;
+  min-width: 0;
+}
+.course-body h2 {
+  margin: 5px 0;
+  font-size: 35px;
+}
+.course-body > p {
+  color: var(--muted);
+}
+.course-facts {
+  margin-top: 9px;
+  flex-wrap: wrap;
+}
+.course-facts span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.course-facts .ico,
+.lock-reason .ico {
+  width: 13px;
+  height: 13px;
+}
+.course-brief .kicker,
+.race-reward .kicker,
+.species.rank-3 .mono,
+.species.rank-4 .mono {
+  color: var(--tier, var(--cyan));
+}
+.course-launch {
+  display: grid;
+  gap: 6px;
+}
+.course-body .lock-reason {
+  color: var(--amber);
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+}
+.belt-frame canvas {
+  aspect-ratio: auto;
+}
+.belt-bar {
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-top: 10px;
+}
+.belt-bar p {
+  font-weight: 680;
+}
+.belt-controls {
+  gap: 6px;
+}
+.belt-controls .btn {
+  min-width: 52px;
+  min-height: 44px;
+  justify-content: center;
+}
+.race-reward .kicker {
+  justify-content: center;
+}
+.cargo-call {
+  margin: 12px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid var(--amber);
+  border-radius: 5px;
+}
+@media (max-width: 760px) {
+  .drive-grid {
+    grid-template-columns: 1fr;
+  }
+  .drive-machine {
+    min-height: 245px;
+  }
+  .course-brief {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .course-launch {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+  .course-spec {
+    width: 86px;
+    height: 90px;
+  }
+  .circuit-overlay {
+    padding: 18px;
+  }
+  .drive-balance {
+    margin: 6px 0 0;
+  }
+  .belt-bar {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .belt-controls {
+    width: 100%;
+  }
+  .belt-controls .btn {
+    flex: 1;
+  }
+}
+.crown-line {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--amber);
+  font-size: 12px;
+  margin-top: 12px;
+}
+.crown-line .ico {
+  width: 15px;
+  height: 15px;
+}
+.course-body .course-par {
+  margin-top: 8px;
+  font-size: 12px;
 }

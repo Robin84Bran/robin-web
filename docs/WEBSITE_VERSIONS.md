@@ -356,3 +356,27 @@ are preserved. Automatic Chat invocation remains unverified; a genuine Teddy
 manuscript PR is the supported working handoff. Private source and deployment
 receipts remain outside public Git. Release requires exact-head verify, protected
 main, Workers Builds and matching live four-language pages/assets.
+
+## 2026-12-07.1 — Teddy Stretch and GameStop editions
+
+Owner authorized PR428/429 releases, preserving approved prose. PR428's four
+manuscript bodies are unchanged and its protected release/live verification completed.
+Correction metadata records December7, preserving original publication dates.
+PR429 adds complete faithful Chinese/Japanese editions, new text-free artwork,
+localized diagrams outside the unchanged English manuscript and a small gross
+short-position illustration. Selected closes versus intraday high remain explicit;
+the conceptual flywheel is distinct from a calibrated pricing model. Signal5
+reading references match the new title; existing source/eight-slot order remains.
+
+A real Teddy Chat send/read round trip now works in the app. The current contract
+uses direct Chat, Safari, then the authorized chat-latest API fallback, preserving
+actual provider identity and immutable originals. API provenance tests use
+explicit fixtures; no real API response or inherited Chat memory is claimed.
+Existing schedules, protected verify/main/Workers Builds and live-byte gates stay.
+
+## 2026-12-07.2 — GameStop diagram contrast
+
+The final phone screenshot exposed an undefined background color in the new
+flywheel nodes. Reuse the existing Day/Night surface token so labels remain
+readable in both modes. Article manuscripts, translations and workflows stay
+unchanged. This correction follows the same protected checks and release route.

@@ -78,6 +78,35 @@ class TeddyIntegrityTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Actual Teddy Chat'):
             self.capture()
 
+    def api_source(self):
+        source = json.loads(self.source.read_text())
+        source.update(author=m.API_AUTHOR, kind='openai-api-response', requestedModel='chat-latest',
+            pendingRequestReconciled=True,
+            fallbackAttempts=[{'route': route, 'reason': 'Unit test fixture: unavailable', 'timestamp': '2026-12-07'} for route in ('direct-chat', 'safari')],
+            response={'id': 'fixture-response-not-a-real-call', 'model': 'fixture-chat-model', 'status': 'completed',
+                'output': [{'type': 'message', 'role': 'assistant', 'content': [{'type': 'output_text', 'text': self.original.read_text()}]}]})
+        self.source.write_text(json.dumps(source))
+
+    def test_authorized_api_fixture_keeps_distinct_identity(self):
+        self.api_source()
+        self.assertEqual(self.capture()['author'], m.API_AUTHOR)
+
+    def test_api_body_cannot_be_rewritten(self):
+        self.api_source()
+        source = json.loads(self.source.read_text())
+        source['response']['output'][0]['content'][0]['text'] = 'A different response.'
+        self.source.write_text(json.dumps(source))
+        with self.assertRaisesRegex(ValueError, 'completed chat-latest'):
+            self.capture()
+
+    def test_unreconciled_request_does_not_trigger_api_fallback(self):
+        self.api_source()
+        source = json.loads(self.source.read_text())
+        source['pendingRequestReconciled'] = False
+        self.source.write_text(json.dumps(source))
+        with self.assertRaisesRegex(ValueError, 'reconciled fallback'):
+            self.capture()
+
     def test_duplicate_registration_does_not_overwrite(self):
         self.capture()
         with self.assertRaisesRegex(ValueError, 'Preserve existing run'):

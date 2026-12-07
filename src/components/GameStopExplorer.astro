@@ -1,0 +1,99 @@
+---
+const { language = 'en' } = Astro.props;
+const editions = {
+  en: { title: 'Explore the story', intro: 'Three small pictures of the forces behind the headline.', rally: 'Four moments in the rally', dates: ['Jan 12', 'Jan 13', 'Jan 27', 'Jan 28'], close: 'Close', high: 'Intraday high', prices: 'Selected SEC staff observations, before the 2022 split. The final bar is an intraday high; these are not a daily price series.', short: 'The other side of a short', premise: 'An illustration: 1,000 shares sold short at $20 each.', price: 'Price when buying back', result: 'Gross profit / loss', limit: 'Before fees. Collateral can force an earlier exit. The slider ends at $500; potential short losses have no ceiling.', loop: 'The memetic capital flywheel', nodes: ['Narrative', 'Memes', 'Community', 'Capital', 'Price action', 'Attention'], loopNote: 'A conceptual loop, not a pricing model. Attention can gather capital; the same loop can unwind.', currency: 'en-US' },
+  'zh-Hans': { title: '把故事看清楚', intro: '三张小图，看看标题背后的力量。', rally: '上涨过程中的四个时刻', dates: ['1月12日', '1月13日', '1月27日', '1月28日'], close: '收盘', high: '盘中高点', prices: '选取自SEC工作人员报告，按2022年拆股前口径。最后一柱是盘中高点；这里并非完整的每日价格序列。', short: '站在空头的另一边', premise: '一个示例：以每股20美元卖空1,000股。', price: '买回时的股价', result: '费用前盈亏', limit: '尚未计入费用。抵押品要求可能迫使提前平仓。滑杆止于500美元，空头潜在损失却没有上限。', loop: '迷因资本飞轮', nodes: ['叙事', '梗', '社群', '资本', '价格变化', '关注'], loopNote: '这是一套概念框架，而非定价模型。关注可以吸引资本，循环也可能倒转。', currency: 'zh-CN' },
+  'zh-Hant': { title: '把故事看清楚', intro: '三張小圖，看看標題背後的力量。', rally: '上漲過程中的四個時刻', dates: ['1月12日', '1月13日', '1月27日', '1月28日'], close: '收盤', high: '盤中高點', prices: '選取自SEC工作人員報告，按2022年拆股前口徑。最後一柱是盤中高點；這裏並非完整的每日價格序列。', short: '站在空頭的另一邊', premise: '一個示例：以每股20美元賣空1,000股。', price: '買回時的股價', result: '費用前盈虧', limit: '尚未計入費用。抵押品要求可能迫使提前平倉。滑桿止於500美元，空頭潛在損失卻沒有上限。', loop: '迷因資本飛輪', nodes: ['敘事', '梗', '社群', '資本', '價格變化', '關注'], loopNote: '這是一套概念框架，而非定價模型。關注可以吸引資本，循環也可能倒轉。', currency: 'zh-TW' },
+  ja: { title: '物語の仕組みを眺める', intro: '見出しの背後にある力を、三つの小さな図で。', rally: '上昇の四つの瞬間', dates: ['1月12日', '1月13日', '1月27日', '1月28日'], close: '終値', high: '取引中高値', prices: 'SECスタッフ報告から選んだ、2022年の株式分割前の観測値。最後の棒は取引時間中の高値で、日次価格の全系列ではありません。', short: '空売りの反対側に立つ', premise: '例として、1株20ドルで1,000株を空売りした場合。', price: '買い戻すときの株価', result: '費用を差し引く前の損益', limit: '費用は含みません。担保要件で早い決済を迫られることもあります。スライダーは500ドルまでですが、空売りの潜在損失に上限はありません。', loop: 'ミーム資本のフライホイール', nodes: ['物語', 'ミーム', '共同体', '資本', '値動き', '注目'], loopNote: '価格モデルではなく、考え方の図です。注目が資本を呼ぶことも、循環が逆回転することもあります。', currency: 'ja-JP' },
+};
+const copy = editions[language as keyof typeof editions] ?? editions.en;
+const observations = [19.95, 31.40, 347.51, 483.00];
+const positions = [[20,20],[225,20],[430,20],[430,175],[225,175],[20,175]];
+const marker = `gme-arrow-${language}`;
+---
+
+<section class="story-explorer" id="gamestop-explorer" aria-labelledby="gme-explorer-title" data-gamestop-explorer data-locale={copy.currency}>
+  <p class="eyebrow">GameStop · 2021</p>
+  <h2 id="gme-explorer-title">{copy.title}</h2>
+  <p class="lead">{copy.intro}</p>
+  <details open>
+    <summary><span>01</span> {copy.rally}</summary>
+    <figure>
+      <svg viewBox="0 0 600 270" role="img" aria-label={copy.rally} class="price-chart">
+        <path d="M38 35V195H580" class="axis" />
+        <text x="7" y="31" class="axis-label">$500</text><text x="17" y="199" class="axis-label">$0</text>
+        {observations.map((price, i) => {
+          const x = 65 + i * 138;
+          const height = price / 500 * 150;
+          return <g>
+            <rect x={x} y={195-height} width="70" height={height} class:list={['price-bar', { 'price-bar--high': i === 3 }]} />
+            <text x={x+35} y={184-height} text-anchor="middle" class="price-value">${price.toFixed(2)}</text>
+            <text x={x+35} y="221" text-anchor="middle" class="date-label">{copy.dates[i]}</text>
+            <text x={x+35} y="242" text-anchor="middle" class="point-kind">{i === 3 ? copy.high : copy.close}</text>
+          </g>;
+        })}
+      </svg>
+      <figcaption>{copy.prices}</figcaption>
+    </figure>
+  </details>
+  <details>
+    <summary><span>02</span> {copy.short}</summary>
+    <div class="short-example">
+      <p>{copy.premise}</p>
+      <label for={`gme-cover-${language}`}>{copy.price}: <output data-cover-price>$100</output></label>
+      <input id={`gme-cover-${language}`} data-cover-input disabled type="range" min="0" max="500" step="5" value="100" />
+      <p class="profit-label">{copy.result}</p>
+      <output class="profit" data-gross-profit aria-live="polite">−$80,000</output>
+      <p class="formula">1,000 × ($20 − <span data-formula-price>$100</span>)</p>
+      <p class="note">{copy.limit}</p>
+    </div>
+  </details>
+  <details>
+    <summary><span>03</span> {copy.loop}</summary>
+    <figure>
+      <svg viewBox="0 0 600 265" role="img" aria-label={copy.loop} class="flywheel">
+        <defs><marker id={marker} viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="currentColor" /></marker></defs>
+        <path d="M170 52H215M375 52H420M505 84V165M430 207H385M225 207H180M95 175V94" class="flow" marker-end={`url(#${marker})`} />
+        {positions.map(([x,y], i) => <g>
+          <rect x={x} y={y} width="150" height="64" rx="4" class="node" />
+          <text x={x+75} y={y+38} text-anchor="middle" class="node-label">{copy.nodes[i]}</text>
+        </g>)}
+      </svg>
+      <figcaption>{copy.loopNote}</figcaption>
+    </figure>
+  </details>
+</section>
+
+<script>
+  for (const root of document.querySelectorAll<HTMLElement>('[data-gamestop-explorer]')) {
+    const slider = root.querySelector<HTMLInputElement>('[data-cover-input]');
+    const price = root.querySelector<HTMLOutputElement>('[data-cover-price]');
+    const profit = root.querySelector<HTMLOutputElement>('[data-gross-profit]');
+    const formula = root.querySelector<HTMLElement>('[data-formula-price]');
+    if (!slider || !price || !profit || !formula) continue;
+    const currency = new Intl.NumberFormat(root.dataset.locale, { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+    const signed = new Intl.NumberFormat(root.dataset.locale, { style: 'currency', currency: 'USD', maximumFractionDigits: 0, signDisplay: 'always' });
+    const render = () => {
+      const exit = Number(slider.value);
+      price.textContent = currency.format(exit);
+      formula.textContent = currency.format(exit);
+      profit.textContent = signed.format(1000 * (20 - exit));
+    };
+    slider.disabled = false;
+    slider.addEventListener('input', render);
+    render();
+  }
+</script>
+
+<style>
+  .story-explorer{width:min(100%,47rem);margin:5rem auto;padding:2.5rem 0;border-top:1px solid var(--line);font:1rem/1.7 var(--sans);color:var(--ink)}
+  .eyebrow{font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-dark)}
+  h2{font:400 clamp(1.7rem,4vw,2.4rem)/1.2 var(--serif);margin:.6rem 0 1rem}.lead{color:var(--muted);margin-bottom:2rem}
+  details{border-bottom:1px solid var(--line);padding:1rem 0}summary{cursor:pointer;min-height:44px;align-content:center;font-size:.94rem}summary span{color:var(--gold-dark);font-size:.7rem;margin-right:.7rem}
+  figure{margin:1.5rem 0 .8rem}svg{width:100%;height:auto;display:block;overflow:visible}.axis{stroke:var(--line);fill:none}.axis-label{font-size:11px;fill:var(--muted)}
+  .price-bar{fill:var(--gold);opacity:.78}.price-bar--high{fill:var(--sakura)}.price-value{font:17px var(--sans);fill:var(--ink)}.date-label{font:14px var(--sans);fill:var(--ink)}.point-kind{font:11px var(--sans);fill:var(--muted)}
+  figcaption,.note{font-size:.78rem;line-height:1.7;color:var(--muted)}.short-example{padding:1.2rem 0}.short-example label{display:block;margin:1rem 0;font-size:.9rem}input{display:block;width:100%;min-height:44px;accent-color:var(--gold-dark)}
+  .profit-label{margin:1.5rem 0 .3rem;font-size:.72rem;color:var(--muted)}.profit{display:block;font:400 clamp(2rem,7vw,3.5rem)/1.25 var(--serif);font-variant-numeric:tabular-nums}.formula{font-size:.8rem;color:var(--muted);margin:.6rem 0 1.5rem}
+  .flow{fill:none;stroke:var(--gold-dark);stroke-width:1.4}.node{fill:var(--moon);stroke:var(--line)}.node-label{font:16px var(--sans);fill:var(--ink)}
+  @media(max-width:480px){.story-explorer{margin-top:3rem}.price-value{font-size:24px}.date-label{font-size:22px}.point-kind{font-size:20px}.axis-label{font-size:20px}.node-label{font-size:22px}}
+</style>
