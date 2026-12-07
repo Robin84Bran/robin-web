@@ -18,10 +18,11 @@ privately. Do not reopen historical completed editions or change release gates.
 ## Active contract from 2026-09-25
 
 Read `../autonomy/README.md`. Robin authorized autonomous selection and
-publication: at least four verified Specials per ISO week, without a Telegram
+publication: two verified Specials per Hong Kong ISO week, without a Telegram
 choice or per-issue approval. The existing bot selects a sourced Signal 1–4 or
-6–8 after the three core outputs pass; Mon/Tue/Thu/Sat are baseline days and
-spare days recover shortfalls. Only verified artifact receipts count.
+6–8 after the three core outputs pass. Monday and Thursday are the usual days.
+Spare days cover missed slots; an issue in progress holds its slot.
+Only verified artifact receipts count as published.
 Each completed Special feeds a distinct Binary story and 6–12-page Robin
 carousel job. Release/verify/finish instructions below remain current;
 opt-in and no-response descriptions are historical for September 23–24 only.

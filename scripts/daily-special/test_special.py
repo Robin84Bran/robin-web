@@ -91,6 +91,20 @@ class SpecialTest(unittest.TestCase):
         (packet / "response.md").write_text("Fixture manuscript")
         self.feature.tick(self.bot, NOW)
         self.assertEqual(self.launched, [day])
+
+    def test_existing_special_can_resume_on_a_non_selection_day(self):
+        monday = "2026-12-07"
+        tuesday = "2026-12-08"
+        atomic(self.website / "autonomy/policy.json", {
+            "effectiveDate": monday, "specialsPerWeek": 2, "specialWeekdays": [0, 3],
+        })
+        atomic(self.feature.path, {"version": 1, "updates": {}, "days": {monday: {
+            "status": "QUEUED", "selection": 6, "attempts": 1,
+        }}})
+        with patch.object(self.feature, "release_ready", return_value=True):
+            self.feature.tick(self.bot, datetime.fromisoformat(tuesday).replace(tzinfo=HKT))
+        self.assertEqual(self.launched, [monday])
+        self.assertNotIn(tuesday, self.state()["days"])
     def test_no_response_expires_no_job(self):
         self.feature.tick(self.bot, NOW)
         self.feature.tick(self.bot, NOW + timedelta(days=1))

@@ -157,7 +157,8 @@ class DailySpecial:
             previous = state["days"].get(day, {})
             if policy and previous.get("status") == "OFFERED":
                 state.setdefault("legacyOffers", {})[day] = state["days"].pop(day)
-            if day not in state["days"] and self.release_ready(day):
+            can_select = not policy or special_due(policy, state["days"], day)
+            if day not in state["days"] and can_select and self.release_ready(day):
                 flow = self.flow(day)
                 chapters = flow.get("editions", {}).get("en", {}).get("actions", [])
                 options = {str(a["signal"]): {"title": c["title"], "sources": a.get("sources", []),
@@ -166,8 +167,6 @@ class DailySpecial:
                 if set(options) != {str(n) for n in SIGNALS}:
                     return "INCOMPLETE_FLOW"
                 if policy:
-                    if not special_due(policy, state["days"], day):
-                        return "WEEKLY_CADENCE_SATISFIED"
                     selected = rank_options(options, policy, state["days"], day)
                     if selected is None:
                         return "NO_SOURCED_CANDIDATE"
@@ -317,6 +316,8 @@ class DailySpecial:
                        "For new work with no genuine manuscript, prepare the cleared request and facts using "
                        "daily_briefing/bin/teddy_broker.py prepare --id ouroboros-YYYYMMDD-special-signal-N-r1 "
                        "--request REQUEST.md --facts FACTS.md from the website root, substituting the date and selected signal. "
+                       "Choose one consequential question and give Teddy the verified background, strongest "
+                       "counterexample or alternative explanation, and relevant uncertainty so the story can go deeper. "
                        "The existing 08:30 app heartbeat automatically relays it. Preserve the packet across retries, "
                        "and after preparing it wait for response.md from the broker within this worker's existing runtime. "
                        "Do not ask Robin to relay it or send a second request yourself. Use the received raw evidence in "
