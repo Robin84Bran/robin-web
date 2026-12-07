@@ -1,3 +1,63 @@
+# Direct Teddy connection and ordered fallbacks — 7 December 2026
+
+Robin authorized this order for Daily Action Items and Daily Specials:
+**existing Teddy Chat → Safari in the same Chat → OpenAI `chat-latest` API**.
+This supersedes yesterday's connection-unknown finding and blanket API-fallback
+prohibition. Editorial prose stays with the conversational writer; Codex handles
+public evidence, separate factual review, faithful translation and release.
+
+A real app send/read round trip succeeded on December 7: Teddy returned the
+unique requested receipt and confirmed receiving it in the existing conversation.
+The exact request and assistant reply are preserved privately. Delivery had
+also been confirmed by Robin. Use the existing supported app send/read tools;
+`wait_threads` is a Codex-task wait, not proof of a ChatGPT reply. Read the actual
+assistant response after a bounded interval, matching the request, date and topic.
+Do not confuse a send acknowledgement, old message or summary with a new reply.
+
+## Keep the existing publisher moving
+
+- The date-owned worker prepares the verified public fact packet. The app caller
+  can broker the conversational authoring while monitoring that worker: it does
+  not independently research, ingest, release or race the owned daily branches.
+  If the native worker cannot use app tools, it records the exact request/facts
+  path and hash in its existing private dated work/status. The app sends that
+  packet to Teddy and saves the genuine response into the agreed private handoff
+  path. One writer per request/response path; the worker resumes existing checks.
+  Use the existing date owner and private artifacts, not another queue service,
+  scheduler or daemon. An app-bound connection is not automatically a headless
+  CLI connection: the standalone MCP probe returned an app-pipe error; no global
+  MCP setting or account permission was changed.
+- Ask Teddy simply to tell the story from the verified packet, with an English
+  body of at most 3000 words. Keep the shared conversation context. A concise
+  topic/request identifier stays in the private envelope, outside the article.
+  Preserve the actual complete manuscript. If retrieval truncates it, use a
+  complete Teddy manuscript PR or supported complete copy; never reconstruct it.
+- For a missing reply, inspect the actual Chat/session and reconcile a pending
+  send before retrying. Safari is the first fallback and should nudge the same
+  conversation, preserving its context and unrelated tabs. Current Safari was
+  running, but native control returned AppleEvent errors and the CUA helper
+  could not start. That fallback is not yet proven in this session; do not alter
+  browser security/account settings to force it.
+- If both Chat routes fail, Robin authorizes `chat-latest` through the official
+  OpenAI Responses API. This is an **API editorial fallback**, not a claim to
+  inherit Teddy's Chat memory. Supply the public fact packet and approved public
+  examples (#427–429), not private transcripts or invented shared history.
+  Use an existing approved project credential; new credential provisioning is
+  a real access gate. No usable key was found in this session and no API request
+  or charge was made because the direct Chat round trip succeeded. Do not report
+  the API route as tested. Preserve the raw API response, requested and returned
+  model, actual usage, fallback attempts and unchanged manuscript privately.
+- Reuse a completed response on release retries. An uncertain send/timeout is
+  reconciled before another paid or conversational request. Technical agents
+  never silently replace the writer or rewrite approved prose. A material fact
+  error goes back to the writer; factual review and existing release gates stay.
+
+The current app connection works. Historical source gaps and failed probes stay
+recorded honestly. Preserve all schedules, locks, historical DONE, publication
+safeguards, financial boundaries and the separate Research/Council workflows.
+
+---
+
 # Current editorial authority — 6 December 2026
 
 Robin appoints **Teddy (ChatGPT Chat)** as the editorial author of new Ouroboros

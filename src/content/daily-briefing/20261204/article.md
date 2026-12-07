@@ -1,7 +1,7 @@
 ---
 title: "🏹 Robin’s Daily Signal Brief, December 4, 2026"
 date: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-07
 section: Ouroboros
 series: Daily Briefing
 tags:
@@ -67,7 +67,7 @@ Date: December 2.
 
 **One Action:** Choose one payment service provider in the 2027 pilot. Track which new interfaces it must build and which card or account systems it can reuse.
 
-## 5. iamrobin.ai: The moment GameStop actually received the money
+## 5. iamrobin.ai · GameStop: The Revolution Will Be Memed
 
 Date: Selected December 4; records dated June 22 and October 18, 2021.
 
@@ -75,7 +75,7 @@ Date: Selected December 4; records dated June 22 and October 18, 2021.
 
 **Why Robin should care:** “Capital follows attention” has two distinct scenes. One belongs to traders. The other begins when the company issues shares. Separating retail buyers, short sellers, and GameStop reveals who paid, who received cash, and which transaction created capital the business could spend.
 
-**One Action:** Write “When GameStop Turned Attention Into Cash.” Open at a physical game store and explain stock borrowing with a familiar lending example. Reconstruct the January covering window, read SEC Figure 6, and finish at the June 22 offering. Keep one question at the center: after a stock price rises, when does money reach the company? Use the SEC report, GameStop’s offering release, and company filings as primary material. GPT-6 Astra writes the original article; GPT-6 Sol prepares the background and performs the separate factual check; Codex verifies public sources and the release. Archive a LinkedIn question card asking, “When a stock rises tenfold, how much cash reaches the company?” Robin retains control of any external-platform posting.
+**One Action:** Read “GameStop: The Revolution Will Be Memed.” Follow Keith Gill, WallStreetBets and the collision of business, finance and internet culture. The story traces how shared attention helped create a financing opportunity, and how issuing new shares turned it into company cash.
 
 ## 6. AI infrastructure: France reserved 17.2 GW before the meters started
 

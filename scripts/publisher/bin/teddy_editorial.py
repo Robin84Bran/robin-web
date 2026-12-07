@@ -9,6 +9,7 @@ import re
 from pathlib import Path
 
 AUTHOR = 'Teddy / ChatGPT Chat'
+API_AUTHOR = 'Chat Latest API (authorized fallback)'
 CUTOVER = '2026-12-06'
 
 
@@ -29,15 +30,29 @@ def save(path, data):
 def check(root, day, article=None):
     root = Path(root)
     meta = json.loads((root / 'teddy-receipt.json').read_text())
-    if meta['date'] != day or meta['author'] != AUTHOR:
+    if meta['date'] != day or meta['author'] not in (AUTHOR, API_AUTHOR):
         raise ValueError('Wrong edition or editorial author')
     for name, expected in meta['hashes'].items():
         if digest((root / name).read_bytes()) != expected:
             raise ValueError('Changed editorial evidence: ' + name)
     source = json.loads((root / 'source.json').read_text())
     original = body((root / 'original.md').read_text())
-    if source.get('author') != AUTHOR or source.get('kind') not in ('github-pr', 'chatgpt-response'):
-        raise ValueError('Actual Teddy Chat response or Teddy PR required')
+    if source.get('author') != meta['author']:
+        raise ValueError('Recorded author differs from actual source')
+    if source.get('kind') == 'openai-api-response':
+        response = source.get('response', {})
+        output = '\n'.join(part.get('text', '') for item in response.get('output', [])
+                           if item.get('type') == 'message' and item.get('role') == 'assistant'
+                           for part in item.get('content', []) if part.get('type') == 'output_text')
+        attempts = source.get('fallbackAttempts', [])
+        if (source['author'] != API_AUTHOR or source.get('requestedModel') != 'chat-latest'
+                or not response.get('id') or not response.get('model') or response.get('status') != 'completed'
+                or body(output) != original or source.get('pendingRequestReconciled') is not True
+                or not all(any(a.get('route') == route and a.get('reason') and a.get('timestamp')
+                               for a in attempts) for route in ('direct-chat', 'safari'))):
+            raise ValueError('Actual completed chat-latest response and reconciled fallback evidence required')
+    elif source.get('author') != AUTHOR or source.get('kind') not in ('github-pr', 'chatgpt-response'):
+        raise ValueError('Actual Teddy Chat response, Teddy PR or authorized API fallback required')
     if not source.get('reference') or not source.get('retrievedAt'):
         raise ValueError('Source reference and actual retrieval time required')
     if source.get('original_sha256') != digest((root / 'original.md').read_bytes()):
@@ -56,7 +71,7 @@ def check(root, day, article=None):
         raise ValueError('English body must be nonempty and at most 3000 words')
     if article is not None and body(Path(article).read_text()) != original:
         raise ValueError('Approved Teddy body changed; return corrections to Teddy')
-    return {'ok': True, 'date': day, 'author': AUTHOR,
+    return {'ok': True, 'date': day, 'author': meta['author'],
             'article_sha256': digest(original.encode()), 'words': len(original.split())}
 
 
@@ -73,8 +88,9 @@ def capture(root, day, original, facts, source, audit):
         data = source_path.read_text()
         save(root / name, data)
         hashes[name] = digest((root / name).read_bytes())
+    author = json.loads((root / 'source.json').read_text()).get('author')
     save(root / 'teddy-receipt.json', json.dumps(
-        {'date': day, 'author': AUTHOR, 'hashes': hashes}, indent=2) + '\n')
+        {'date': day, 'author': author, 'hashes': hashes}, indent=2) + '\n')
     return check(root, day)
 
 

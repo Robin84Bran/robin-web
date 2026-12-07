@@ -1,7 +1,7 @@
 ---
 title: "五千万箱がロボットへの問いを変えた"
 date: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-07
 section: Ouroboros
 series: Daily Action Item
 hero: /action-item/20261205/hero.webp
