@@ -401,14 +401,15 @@
     }
     function courier(c) {
       if(r.egg)return;
-      const z=clamp(r.gap,1.1,100),p=project(r.courierPosition,z),s=p.scale*.89;
+      const z=clamp(r.gap,1.1,122),p=project(r.courierPosition,z),s=p.scale*1.08;
       const bob=4*Math.sin(r.t*4);
-      c.save();c.translate(p.x,p.y);c.scale(s,s);
-      if(z>10) {
-        const marker=1/Math.max(.5,s);
-        c.save();c.scale(marker,marker);poly(c,[[-4,-47],[4,-47],[0,-42]],'#ffdd94');
-        path(c,[[-10,-49],[-17,-49],[-17,-43]],'#f5d598',1.5);path(c,[[10,-49],[17,-49],[17,-43]],'#f5d598',1.5);c.restore();
+      if(z>8) {
+        const y=p.y-(84-bob)*s-6;
+        c.save();c.translate(p.x,y);
+        poly(c,[[-25,-19],[24,-19],[28,-14],[24,0],[5,0],[0,5],[-5,0],[-24,0],[-28,-5]],'#243242','#ffd28e',1.5);
+        label(c,'EGG',0,-4,15,'#fff0c9','center');c.restore();
       }
+      c.save();c.translate(p.x,p.y);c.scale(s,s);
       oval(c,0,0,49,8,'#101a2685');c.translate(0,-15+bob);
       for(const sign of [-1,1]){
         poly(c,[[sign*9,-46],[sign*28,-54],[sign*64,-43],[sign*51,-37],[sign*22,-38],[sign*15,-21]],'#294452','#b7dcdf',2.3);
