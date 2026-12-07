@@ -1,3 +1,23 @@
+## Ouroboros daily release checkpoint — 7 December 2026
+
+The Daily Briefing and Daily Action Flow are `DONE / CONFIRMED` in English,
+Simplified Chinese, Traditional Chinese and Japanese. PR #435 passed exact-head
+`verify`, merged to protected `main` at
+`a35f274eeafdcf5e0761de54ab08eff8df57b982`, and managed Workers Build
+`3ec7edaf-ed44-4f5f-b6f8-ec2510d920b0` succeeded. Eight live pages matched the
+tested build byte for byte after removing only Cloudflare's one analytics
+injection per page; Telegram receipts are message IDs 1944 and 1945. The Blog
+lane is `NO_ISSUE` because no approved BUILD calendar entry exists.
+
+Daily Action Item No. 5 is `UNKNOWN / HOLD`, not published. The genuine Teddy
+request and fact packet are preserved privately with hashes, but no actual Teddy
+response exists: native app send/read tools were unavailable to the date owner,
+the exact Safari Chat was verified but its send requires action-time
+confirmation, and no approved project API credential existed. No technical
+model substituted as writer. Signal 5/6 downstream routing remains deferred
+because the runbook requires every daily branch to be `DONE` or `NO_ISSUE`.
+Private checkpoint: `daily_briefing/202612/20261207/release-receipt.json`.
+
 ## GameStop visual correction — 7 December 2026
 
 PR429 merged at `425d0c89b0eb37d64245c632100dc51f742b88f6` after its
