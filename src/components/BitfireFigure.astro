@@ -60,11 +60,11 @@ const asset = '/asymmetry/bitfire-bitcoin-overlay-lab/';
     <h2>From market observation to human judgment</h2>
     <div class="workflow">
       <ol class="flow" aria-label="Bitfire evidence and decision flow">
-        <li><strong>Public market observations</strong><span>Options market data</span></li>
-        <li class="branch"><strong>Independent evidence</strong><span>Archive and offline replay</span><span>Separate forward paper ledger</span></li>
-        <li><strong>Read-only assessment</strong><span>Candidate review</span></li>
-        <li class="branch"><strong>Decision surfaces</strong><span>Heatmap</span><span>Telegram summaries</span></li>
-        <li class="decision"><strong>Human decision</strong><span>Act manually or wait</span></li>
+        <li class="shared-input"><strong>Public market observations</strong><span>Options market data</span></li>
+        <li class="research-lane"><strong>Independent research</strong><span>Archive and offline replay</span><span>Separate forward paper ledger</span></li>
+        <li class="operator-lane"><strong>Read-only assessment</strong><span>Candidate review</span></li>
+        <li class="operator-lane"><strong>Decision surfaces</strong><span>Heatmap and Telegram summaries</span></li>
+        <li class="operator-lane decision"><strong>Human decision</strong><span>Act manually or wait</span></li>
       </ol>
       <div class="chat" aria-label="Sanitized Telegram demonstration">
         <div class="chat-title"><strong>BTC Overlay</strong><span>Telegram demonstration</span></div>
@@ -102,14 +102,17 @@ const asset = '/asymmetry/bitfire-bitcoin-overlay-lab/';
   summary { cursor: pointer; color: var(--gold-dark); width: fit-content; }
   details p { margin: .45rem 0; }
   .workflow { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; align-items: start; }
-  .flow { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
+  .flow { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem .75rem; align-items: start; }
   .flow li, .chat { border: 1px solid var(--line); border-radius: 6px; }
   .flow li { position: relative; padding: .65rem .8rem; }
-  .flow li:not(:last-child)::after { content: '↓'; position: absolute; left: 50%; top: 100%; line-height: 1rem; color: var(--muted); }
+  .shared-input { grid-column: 1 / -1; }
+  .operator-lane { grid-column: 2; }
+  .flow .shared-input::before, .flow .shared-input::after, .flow .operator-lane:not(:last-child)::after { content: '↓'; position: absolute; left: 50%; top: 100%; line-height: 1rem; color: var(--muted); }
+  .flow .shared-input::before { left: 24%; }
+  .flow .shared-input::after { left: 75%; }
   .flow strong, .chat-title strong { display: block; }
   .flow span, .chat-title span { color: var(--muted); font-size: .85rem; }
-  .branch { display: grid; grid-template-columns: 1fr 1fr; gap: .3rem .65rem; }
-  .branch strong { grid-column: 1 / -1; }
+  .research-lane span { display: block; margin-top: .3rem; }
   .decision { border-color: var(--gold-dark) !important; }
   .chat { padding: .85rem; background: color-mix(in srgb, #3685aa 10%, transparent); }
   .chat-title { border-bottom: 1px solid var(--line); padding-bottom: .65rem; }
