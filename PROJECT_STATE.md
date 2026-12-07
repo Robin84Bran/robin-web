@@ -1,3 +1,7 @@
+## Bran Lab · Slipstream Circuit · 7 December 2026
+
+[Basecamp steal an egg adventure](https://iamrobin.ai/egg) adds five virtual treadmill courses, five pet-funded motor upgrades, an Epic Tempest Manticore and a Legendary Singularity Wyvern. Existing camps migrate at the same address. Race records, medals and the Circuit Crown save on the player’s device.
+
 ## Teddy editorial authority and December 6 correction
 
 Owner-authorized PR #427 preserves Teddy's four Action Item manuscripts verbatim,
