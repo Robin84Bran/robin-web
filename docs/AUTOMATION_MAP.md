@@ -45,7 +45,6 @@ flowchart TD
 | AI Infrastructure review | First of month 14:30, reviewing the previous complete month | Evidence-led field note when the material clears source/privacy/editorial gates; no filler publication. |
 | Publishing performance review | First of month 09:00 | Existing manual-first metrics request and append-only review; missing metrics stay unavailable. The older duplicate is paused. |
 | Website recovery backup | Final day of March/June/September/December, 23:00 | Verified public-source recovery package through the existing backup workflow. |
-| Content & Distribution check-in | Daily 20:30 window, existing bot | Personal one-action follow-through, independent of the automatically published Action article. |
 
 ### Weekly Intelligence has a due day, not a promised release hour
 
@@ -122,4 +121,9 @@ Update this map when a verified schedule or handoff changes. Preserve past
 receipts and workflow ownership; page rearrangement does not change cadence.
 
 
-Editorial routing, 7 December 2026: the app-to-Teddy Chat round trip is verified. Use the existing Chat first, Safari in that conversation second, and owner-authorized chat-latest API third. The app can broker a dated private fact/response handoff for the existing native date owner; it never races that owner’s public branches. API fallback retains distinct provider identity and does not inherit Chat memory. See DAILY_EDITORIAL_RELAY.md. No schedule or service was added.
+Editorial routing, 7 December 2026: the existing morning app run automatically
+passes verified Action Item and Special packets to Teddy's Chat. Codex checks
+the facts, handles formatting locally, and publishes through the established
+checks. See [the editorial relay](DAILY_EDITORIAL_RELAY.md). Robin gives
+editorial feedback in the app. Telegram continues to deliver publication
+notifications, and the former evening feedback prompt is retired.

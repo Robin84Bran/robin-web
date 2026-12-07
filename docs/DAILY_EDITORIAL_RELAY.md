@@ -14,6 +14,41 @@ also been confirmed by Robin. Use the existing supported app send/read tools;
 assistant response after a bounded interval, matching the request, date and topic.
 Do not confuse a send acknowledgement, old message or summary with a new reply.
 
+## Automatic Teddy handoff — 7 December 2026
+
+The existing 08:30 app heartbeat relays Daily Action Item and Daily Special
+requests to the existing Teddy Chat. Robin does not have to pass messages
+between the publisher and Teddy. The publisher workers keep sole ownership of
+facts, selection, translation, release and their existing locks.
+
+- When a worker has verified and cleared its fact packet for Chat, run
+  `python3 daily_briefing/bin/teddy_broker.py prepare --id REQUEST_ID --request REQUEST.md --facts FACTS.md`
+  from the website root. Use `ouroboros-YYYYMMDD-action-signal-5-r1` or
+  `ouroboros-YYYYMMDD-special-signal-N-r1`. Use the same ID and exact files on
+  retries. Use a new revision only for substantive author corrections.
+  Request a complete English Markdown article with an H1 and a source list.
+  The command returns the request ID and hash. The artifact lives at
+  `daily_briefing/YYYYMM/YYYYMMDD/work/teddy-broker/REQUEST_ID/`.
+- The app heartbeat services outstanding packets while the daily worker and,
+  when due, the downstream Special work. Use the existing supported app send
+  and read tools. View the Chat first and reconcile any matching request.
+  Reserve a send only once, after verifying public clearance and confirming no
+  matching request is present and the Chat is idle. Send the exact prompt
+  returned by the helper. Repeated reservations require readback instead of
+  another send. A completed matching turn is captured into the same folder
+  as `response.md` and a private raw evidence envelope. An acknowledgement,
+  an unrelated reply, or potentially clipped text does not satisfy the gate.
+- The existing worker waits or resumes from the private `response.md`.
+  It verifies the receipt, audits facts separately, normalizes formatting
+  locally, translates and uses the established publication checks. For a
+  temporarily unavailable app, leave the request in place and use the
+  existing retry and delay handling. Do not substitute a technical writer.
+  Use the existing fallback order only within its prior authority.
+- Preserve the existing schedule, date and Special ownership, historic
+  publications and attempts. Keep all handoff artifacts private. No new
+  recurring service, chat, schedule, or approval step.
+
+
 ## Formatting normalization — 7 December 2026
 
 Codex makes deterministic formatting fixes locally. Never return an article to

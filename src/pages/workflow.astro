@@ -21,7 +21,6 @@ const rhythms = [
   ['Thursday', '16:20 HKT', 'Open Council gathers independent voices and leaves room for Robin’s next question.', '/intelligence/#open-council'],
   ['Each month', 'Review and learn', 'Taste review; publishing performance review on the 1st at 09:00; AI Infrastructure review on the 1st at 14:30.', '/intelligence/hardware/'],
   ['Quarter end', '23:00 HKT on the final day', 'March, June, September and December: preserve a verified website recovery package.', '#quiet-work'],
-  ['Each evening', '20:30 HKT', 'A separate personal check-in returns the day to one action Robin chooses.', '#quiet-work'],
 ];
 const schema = [
   { '@context': 'https://schema.org', '@type': 'AboutPage', name: 'Workflow — How this website grows', url: `https://iamrobin.ai${path}`, description, inLanguage: 'en', about: { '@type': 'WebSite', url: 'https://iamrobin.ai/' } },
@@ -72,7 +71,7 @@ const schema = [
           <h2 id="stories-title">Some ideas ask us to stay.</h2>
           <p>A signal with a worthwhile question can grow into a Daily Special. Then a different story may emerge: something to build, an economic mechanism to examine, or a piece of curiosity worth enjoying. The target is at least four verified Specials each week.</p>
           <p>The writing has another rhythm too: Monday BUILD, Wednesday INVEST, Friday JOY, following the approved editorial queue. Special-derived stories join that rhythm without replacing the owner’s work.</p>
-          <p>Teddy leads the longer Action and Special essays, telling the discovery story in our ongoing conversation. Codex brings verified sources, checks the facts separately and preserves the approved voice and ending. The English story then travels into faithful Simplified Chinese, Traditional Chinese and Japanese editions.</p>
+          <p>Teddy writes the longer Action and Special essays in our ongoing conversation. The daily workflow sends the verified facts and sources directly to Teddy. Codex checks the article, prepares it for the web and preserves its wording. The English story then travels into faithful Simplified Chinese, Traditional Chinese and Japanese editions.</p>
           <p>Every finished story that grows from a Special travels with a reviewed, six-to-twelve-page PDF. A compact reading object: the idea, a visual explanation, the evidence and the question that remains.</p>
         </div>
       </section>
@@ -130,7 +129,7 @@ const schema = [
         <div class="chapter-body">
           <h2 id="quiet-title">Care for the loop.</h2>
           <p>Monthly reviews ask what became useful: the questions we return to, the writing people read, the infrastructure evidence that accumulated. Quarterly backups preserve the work. Tests and live checks keep a finished process tied to an actual published result.</p>
-          <p>At 20:30, a separate personal check-in brings the day back to one human choice. The website can carry an idea forward. Robin decides where to put the next hour.</p>
+          <p>Telegram delivers publication notices. Robin gives editorial feedback in the app, where the conversation can pick up from the work itself.</p>
           <details class="rhythm-details"><summary>See the rhythms and operating notes</summary>
             <dl class="rhythm-list">{rhythms.map(([cadence,time,text,href]) => <div><dt>{cadence}<small>{time}</small></dt><dd>{text} <a href={href}>Explore ↗</a></dd></div>)}</dl>
             <div class="operating-notes"><p>The daily, weekly game and Open Council workflows keep their existing cadence. Research moves through the existing programme’s agreement, evidence, review and budget gates; a drafted protocol alone remains a beginning.</p><p>Meaning Diary’s recurring publisher is paused. The Supply Chain map remains available; a dedicated monthly refresh trigger and a recurring Second Hand trigger were not established in the 30 November 2026 audit.</p><p>Source changes pass a task-owned pull request, required verification, protected main, Cloudflare’s existing production build and live page/artifact checks. Private conversations, credentials and runtime records stay private.</p></div>

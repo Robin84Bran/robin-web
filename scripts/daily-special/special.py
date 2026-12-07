@@ -100,6 +100,17 @@ class DailySpecial:
     def flow(self, day):
         return read(self.site() / "src/data/action-flows" / (day.replace("-", "") + ".json"), {})
 
+    def waiting_for_teddy(self, day, selected):
+        compact = day.replace("-", "")
+        queue = self.website / f"daily_briefing/{compact[:6]}/{compact}/work/teddy-broker"
+        requests = [path.parent for path in queue.glob(
+            f"ouroboros-{compact}-special-signal-{selected}-r*/request.json")
+            if path.parent.name.rsplit("-r", 1)[-1].isdigit()]
+        if not requests:
+            return False
+        latest = max(requests, key=lambda folder: int(folder.name.rsplit("-r", 1)[-1]))
+        return not (latest / "response.md").is_file()
+
     def expire(self, state, day):
         for date, entry in state["days"].items():
             if date < day and entry["status"] == "OFFERED":
@@ -176,6 +187,8 @@ class DailySpecial:
             # already authorized job. Never auto-select an unanswered prompt.
             for date, entry in state["days"].items():
                 if entry["status"] in {"QUEUED", "RUNNING"} and not alive(entry.get("pid")):
+                    if self.waiting_for_teddy(date, entry.get("selection")):
+                        continue
                     if entry.get("nextAttemptAt", "") > now.isoformat():
                         continue
                     if entry.get("attempts", 0) >= 3:
@@ -301,7 +314,14 @@ class DailySpecial:
                        "Codex retrieves evidence, audits facts separately, translates faithfully and releases; never rewrite approved Teddy prose. "
                        "Use a genuine Teddy manuscript PR or supported actual Chat response and teddy_editorial.py capture/check. "
                        "Technical Astra/Codex writer substitution is forbidden; the December 7 contract authorizes chat-latest only as the final conversational API fallback, with honest provenance. An unverified send is not a response: retain UNKNOWN, HOLD the article and report the actual access gap through existing retries. "
-                       "Preserve all existing schedules, ownership and release gates.")
+                       "For new work with no genuine manuscript, prepare the cleared request and facts using "
+                       "daily_briefing/bin/teddy_broker.py prepare --id ouroboros-YYYYMMDD-special-signal-N-r1 "
+                       "--request REQUEST.md --facts FACTS.md from the website root, substituting the date and selected signal. "
+                       "The existing 08:30 app heartbeat automatically relays it. Preserve the packet across retries, "
+                       "and after preparing it wait for response.md from the broker within this worker's existing runtime. "
+                       "Do not ask Robin to relay it or send a second request yourself. Use the received raw evidence in "
+                       "the existing factual and translation gates. Codex handles deterministic formatting locally "
+                       "without asking Teddy to edit formatting. Preserve all existing schedules, ownership and release gates.")
         try:
             with (folder / "execution.jsonl").open("a") as log:
                 os.chmod(log.name, 0o600)
@@ -314,6 +334,9 @@ class DailySpecial:
         with self.locked() as state:
             entry = state["days"][day]
             if entry["status"] not in {"COMPLETE", "BLOCKED"}:
+                if self.waiting_for_teddy(day, selected):
+                    entry["attempts"] = max(0, entry.get("attempts", 1) - 1)
+                    reason = "AWAITING_TEDDY"
                 entry.update(status="QUEUED", pid=None, reason=reason,
                              nextAttemptAt=(datetime.now(HKT) + timedelta(minutes=10)).isoformat())
 
