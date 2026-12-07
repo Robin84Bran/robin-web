@@ -22,8 +22,8 @@ function adaptSheet(sheet,target){
   return [...rules].map(rule=>{
     if(rule.selectorText&&rule.style){
       // The globe is a night-sky illustration in either reading mode. The new
-      // masthead and control chrome have explicit palettes in the shared CSS.
-      if(/atlas-|sphere-node|knowledge-atlas|home-stage|home-masthead|home-name|home-portrait/.test(rule.selectorText))return '';
+      // masthead, controls and Flash Crash timeline define their own palettes.
+      if(/atlas-|sphere-node|knowledge-atlas|home-stage|home-masthead|home-name|home-portrait|\.timeline-player\b/.test(rule.selectorText))return '';
       // A shorthand containing var() reports empty longhands in CSSOM. Include
       // the actual shorthand too, so its literal gradient colors are adapted.
       const properties=new Set([...rule.style,'background','border','border-top','border-right','border-bottom','border-left','outline']);
