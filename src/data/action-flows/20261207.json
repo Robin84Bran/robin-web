@@ -1,0 +1,548 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "updated": "2026-12-07",
+  "signalCount": 8,
+  "briefingPath": "/ouroboros/202612/20261207/",
+  "actionItemPath": "/ouroboros/202612/20261207/action_item/",
+  "hero": "/daily-briefing/20261207/hero.webp",
+  "ogImage": "/daily-briefing/20261207/og.webp",
+  "actionHero": "/daily-briefing/20261207/hero.webp",
+  "actions": [
+    {
+      "signal": 1,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "2026-12-01",
+      "visualLabel": "AWS establishes preview availability and the coordinator retry behavior; it does not establish RobinOS accepted-delivery improvement, intervention savings, or production reliability, and create requests are non-idempotent.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock-limitations.html"
+        }
+      ]
+    },
+    {
+      "signal": 2,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "2026-11-30",
+      "visualLabel": "Sereact reports the first stations in live returns operations and describes 25 as planned; independent throughput, overturn rate, intervention burden, station count installed, and fully loaded economics are unavailable.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://sereact.ai/posts/ms-direct-and-bestsecret-start-live-operations"
+        }
+      ]
+    },
+    {
+      "signal": 3,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-04",
+      "visualLabel": "The fund tables establish creations and redemptions, not final-holder motive, leverage, stablecoin liquidity, or a causal explanation for the change in daily average.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://farside.co.uk/btc/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://farside.co.uk/eth/"
+        }
+      ]
+    },
+    {
+      "signal": 4,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-03",
+      "visualLabel": "The documentation establishes the fallback mechanism; it does not establish realized loss, settlement frequency, oracle behavior under stress, borrower reaction, or secondary-market impact.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://blog.lido.fi/presenting-lido-lend-security-first-lending/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://docs.lido.fi/lend/"
+        }
+      ]
+    },
+    {
+      "signal": 5,
+      "deepDiveAvailable": false,
+      "priority": "NOW",
+      "status": "WATCHING",
+      "visualValue": "2026-12-07",
+      "visualLabel": "The audit supports only that a later search did not locate the alleged recommendation or rationale; it proves neither that the recommendation never occurred nor that the remembered choice was validated.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/architectural-decision-records/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://learn.microsoft.com/en-us/azure/well-architected/architect-role/architecture-decision-record"
+        },
+        {
+          "label": "Source 3",
+          "url": "https://martinfowler.com/bliki/ArchitectureDecisionRecord.html"
+        }
+      ]
+    },
+    {
+      "signal": 6,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "2026-12-01",
+      "visualLabel": "The throughput figure is Amazon's Ergo result in a limited preview; accepted-task quality, comparable model settings, end-to-end latency, energy, price, utilization, and cost per useful answer are unavailable.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
+        }
+      ]
+    },
+    {
+      "signal": 7,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-03",
+      "visualLabel": "Baseten reports its valuation and growth metrics while TechCrunch reports two valuation tranches; audited revenue, preference terms, gross margin after reserved compute, delivery-engineering cost, and cash burn are unavailable.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.baseten.co/blog/announcing-our-series-g/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
+        }
+      ]
+    },
+    {
+      "signal": 8,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-03",
+      "visualLabel": "Nasdaq establishes the inclusion timing and SIP bars establish the price comparison; the window includes other information and does not measure how much of ANT's move came from index demand.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december"
+        }
+      ]
+    }
+  ],
+  "editions": {
+    "en": {
+      "title": "Daily Action Flow, December 7, 2026",
+      "description": "Eight bounded actions test autonomy, physical work, capital flows, exit mechanics, decision continuity, infrastructure economics and public-market events.",
+      "centralJudgment": "Preserve the reason beside the result: permission, intervention, retry, acceptance, cost and the next disconfirming test belong in the same receipt.",
+      "fieldLine": "Eight signals. Signal 5 gives the next colleague context, options, the decision, its reason and the next test.",
+      "reopen": "Reopen the cited source and preserve its stated evidence limit before acting.",
+      "done": "A dated artifact records the source, denominator, result and unresolved gap; otherwise keep this item WATCHING.",
+      "inLanguage": "en",
+      "languageSlug": "",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "Frontier models and agents",
+          "title": "Frontier models and agents: AWS agents can wait and resume",
+          "why": "RobinOS needs resumable autonomy that avoids duplicate work, duplicate publication, and duplicate spending. This release exposes a mechanism that can be tested directly.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Run one delayed, read-only task in one session. Record permissions, waiting states, resumes, interventions, duplicate resources, full cost, and final acceptance. Reconcile any uncertain create request before retrying it."
+          ],
+          "done": "A dated artifact records the source, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI: Dual-arm robots enter a live fashion-returns process",
+          "why": "Physical AI creates value by completing work with economic consequences. Fast folding is one step. Correct assessment, safe handling, and less rework make the productivity durable.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Ask the next operating card to report pieces per hour, takeover minutes, decision overturns, rework, damage, downtime, and complete cost per item, with installed stations separated from planned stations."
+          ],
+          "done": "A dated artifact records the source, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto capital",
+          "title": "Crypto capital: $2.1637 billion left while the daily pace slowed",
+          "why": "Capital flows need matching windows and denominators. Comparing a five-day total directly with a four-day total turns a calendar difference into a false acceleration story.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Keep total flow, session count, and daily average together next week, with Bitcoin and Ether separated. Promote the move into a persistent flow signal only after comparable windows point in the same direction."
+          ],
+          "done": "A dated artifact records the source, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 4,
+          "domain": "Programmable finance",
+          "title": "Programmable finance: Lido adds a fallback exit from a lending pool",
+          "why": "Payments and credit products often look similar on calm days. Their difference appears when liquidity tightens. Exit price, priority, and incentives determine who carries the friction.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Reopen the first mainnet settlement and record debt, supply, oracle price, collateral received, gas, execution time, and the market price afterward. Until then, accept the mechanism and leave the risk outcome open."
+          ],
+          "done": "A dated artifact records the source, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 5,
+          "domain": "The iamrobin.ai desk",
+          "title": "The iamrobin.ai desk: Pass the reason to the next colleague",
+          "why": "Real continuity across agents means more than finding a file. The next worker needs to know why a choice won, what lost, and which evidence remains missing. Rationale is the smallest insurance against inheriting an error.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Create a five-field receipt for one active decision today: context, options, current decision, reason, and the next test that could overturn it. Link it from project state. Preserve the old receipt and add a superseding entry when the decision changes. Teddy will author the English feature in the existing Chat from the verified packet; the original response and sources will be preserved verbatim and audited separately."
+          ],
+          "done": "A dated artifact records the source, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 6,
+          "domain": "AI infrastructure",
+          "title": "AI infrastructure: Trainium3SR separates reading from answer generation",
+          "why": "Winning AI infrastructure converts throughput into lower cost for useful work. Specialized chips add performance opportunity and also add scheduling complexity and lock-in.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Wait for comparable models, quality settings, and public prices, then compare complete cost per accepted task rather than peak token speed."
+          ],
+          "done": "A dated artifact records the source, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 7,
+          "domain": "Late-stage private markets",
+          "title": "Late-stage private markets: Baseten raises $3 billion across two valuation layers",
+          "why": "An inference platform sits between models, chips, and enterprise delivery. Its moat has to preserve margin through changing compute prices and turn customer expansion into cash.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Build a reverse valuation table for both $26 billion and $30 billion layers: known capital, unknown rights, company growth claims, and the missing gross margin, compute commitments, delivery labor, and free cash flow."
+          ],
+          "done": "A dated artifact records the source, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 8,
+          "domain": "Public markets",
+          "title": "Public markets: Anthropic enters the Nasdaq-100 after outrunning QQQ",
+          "why": "Public-market events become more useful when the event clock and comparison group are preserved. Separating the measured window from the explanation lets the evidence keep teaching after inclusion becomes effective.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Freeze three windows: the session before the announcement, the session after it, and five sessions after effective inclusion. Compare ANT with QQQ and an equal-weight MU/AMD/NVDA basket, and record volume separately from price."
+          ],
+          "done": "A dated artifact records the source, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "每日行动流，2026年12月7日",
+      "description": "八项有边界的行动，检验自主性、实体工作、资本流、退出机制、决策连续性、基建经济与公开市场事件。",
+      "centralJudgment": "把理由放在结果旁边：权限、介入、重试、验收、成本与下一项反证测试应写在同一张收据上。",
+      "fieldLine": "八个信号。信号5把背景、备选项、决定、理由与下一项测试交给下一位同事。",
+      "reopen": "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+      "done": "带日期的产物记录来源、分母、结果与未解缺口；否则保持 WATCHING。",
+      "inLanguage": "zh-Hans",
+      "languageSlug": "zh-hans",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型与智能体",
+          "title": "前沿模型与智能体：AWS 的智能体会等待子任务并自行恢复",
+          "why": "RobinOS 的自主执行需要在失败后恢复，同时避免重复任务、重复发布或重复花费。这里出现了一个可直接验收的机制边界。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "选一项有延迟步骤的只读任务，用一个会话运行一次。记录权限、等待状态、恢复次数、人工介入、重复资源、总成本与最终验收；任何不确定创建请求先对账再重试。"
+          ],
+          "done": "带日期的产物记录来源、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "实体 AI",
+          "title": "实体 AI：双臂机器人进入真实服装退货流程",
+          "why": "Physical AI 的价值来自完成有经济后果的工作。折叠得快只是其中一步；正确判断商品状态、避免损坏并减少返工才形成可持续生产力。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "要求下一份运营卡同时报告每小时件数、人工接管分钟、判断推翻率、返工率、损坏率、停机时间与每件完整成本，并把已安装工作站与计划工作站分开。"
+          ],
+          "done": "带日期的产物记录来源、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "加密资本",
+          "title": "加密资本：二十一点六亿美元流出，但日均速度放缓",
+          "why": "资本流动需要同一窗口和同一分母。把五天总额直接同四天总额比较，会把日历差异误写成情绪加速。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "下一周继续同时记录总额、交易日数和日均值，并分开 BTC 与 ETH。只有在连续可比窗口里日均方向一致时，才把它升级为持续流量信号。"
+          ],
+          "done": "带日期的产物记录来源、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "可编程金融",
+          "title": "可编程金融：Lido 为贷款池设计了备用退出通道",
+          "why": "支付和信贷产品在平静日子看起来相似，差别常在资金紧张时出现。退出机制的价格、优先顺序与激励决定谁承担摩擦。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "等第一笔可重开的主网结算，记录债务、存款、预言机价格、收到的抵押品、Gas、执行时长和结算后市场价格；在此之前只验收机制，不验收风险结果。"
+          ],
+          "done": "带日期的产物记录来源、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 编辑台",
+          "title": "iamrobin.ai 编辑台：把理由也交给下一位同事",
+          "why": "多智能体协作的真正连续性，不只是找到文件，还要知道为什么选、放弃了什么、什么证据仍然缺失。理由是防止错误继承的最小保险。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "今天为一个仍在进行的决定写一张五字段收据：背景、备选项、当前决定、选择理由、下一项可能推翻它的测试。链接到项目状态；决定改变时保留旧收据并添加替代记录。英文正题由 Teddy 在现有 Chat 中根据已核验事实包撰写，原稿与来源将原样保存并另行事实审计。"
+          ],
+          "done": "带日期的产物记录来源、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基建",
+          "title": "AI 基建：Trainium3SR 把读提示与生成答案分给不同芯片阶段",
+          "why": "AI 基建的赢家会把更高吞吐变成更低的有效工作成本，而非只把 token 计数器转得更快。专用芯片增加了性能机会，也增加了锁定和调度复杂度。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "等同一模型、同一质量设置和公开价格可比较时，用每个合格任务的总成本复核，而不是比较峰值 token 速度。"
+          ],
+          "done": "带日期的产物记录来源、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "后期私募",
+          "title": "后期私募：Baseten 融资三十亿美元，估值分成两层",
+          "why": "推理平台处在模型、芯片与企业交付之间。真正的护城河需要在算力价格变化后仍保有毛利，并把客户扩张变成现金，而不只是更大的预留合同。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "建一张反向估值表：按 260 亿与 300 亿两层分别列出已知融资额、未知权利、公司增长主张，以及需要验证的毛利、算力承诺、交付人力和自由现金流。"
+          ],
+          "done": "带日期的产物记录来源、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "公开市场",
+          "title": "公开市场：Anthropic 进入 Nasdaq-100，股价窗口远超指数",
+          "why": "公开市场信号最有价值的地方是可以保留事件时刻和比较组。把事实窗口同因果解释分开，才能在纳入真正生效后继续学习。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "冻结公告前一个交易日、公告后一个交易日和生效后五个交易日三段窗口；同时比较 ANT、QQQ 与 MU/AMD/NVDA 等权篮子，并把成交量与价格分开记录。"
+          ],
+          "done": "带日期的产物记录来源、分母、结果与未解缺口；否则保持 WATCHING。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "每日行動流，2026年12月7日",
+      "description": "八項有邊界的行動，檢驗自主性、實體工作、資本流、退出機制、決策連續性、基建經濟與公開市場事件。",
+      "centralJudgment": "把理由放在結果旁邊：權限、介入、重試、驗收、成本與下一項反證測試應寫在同一份紀錄。",
+      "fieldLine": "八個訊號。訊號5把背景、選項、決定、理由與下一項測試交給下一位同事。",
+      "reopen": "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+      "done": "帶日期的產物記錄來源、分母、結果與未解缺口；否則保持 WATCHING。",
+      "inLanguage": "zh-Hant",
+      "languageSlug": "zh-hant",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型與代理程式",
+          "title": "前沿模型與代理程式：AWS 代理程式可以等待並恢復工作",
+          "why": "RobinOS 需要可恢復運行的自主能力，同時避免重複工作、重複發布和重複支出。這次發布提供了一個可以直接測試的機制。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "在單一工作階段執行一項延遲完成、唯讀的任務。記錄權限、等待狀態、恢復執行、人工介入、重複資源、完整成本，以及最終驗收情況。若建立請求的結果不確定，先核對清楚才重試。"
+          ],
+          "done": "帶日期的產物記錄來源、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "實體 AI",
+          "title": "實體 AI：雙臂機械人進入實際運作的時裝退貨流程",
+          "why": "實體 AI 透過完成有經濟後果的工作創造價值。快速摺疊只是其中一步。準確評估、安全處理和減少返工，才能令生產力提升持續下去。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "要求下一份營運記錄列出每小時處理件數、人手接管分鐘數、被推翻的判斷、返工、損壞、停機時間，以及每件商品的完整成本，並把已安裝與計劃中的處理站分開列示。"
+          ],
+          "done": "帶日期的產物記錄來源、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "加密資本",
+          "title": "加密資本：流出 21.637 億美元，但每日流出速度放緩",
+          "why": "比較資金流向時，需要對齊時間窗口和分母。直接比較五日總額與四日總額，會把日曆差異誤寫成資金流出加速。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "下周繼續並列總資金流量、交易時段數目和每日平均值，並分開列示比特幣與以太幣。只有在可比的時間窗口都指向同一方向後，才把這次變動提升為持續性資金流訊號。"
+          ],
+          "done": "帶日期的產物記錄來源、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "可編程金融",
+          "title": "可編程金融：Lido 為借貸池加入後備退出途徑",
+          "why": "支付和信貸產品在市況平穩時往往看起來相似。流動性收緊時，差異才會顯現。退出價格、優先次序和誘因，決定誰承擔當中的阻力。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "重新查閱主網首次結算，記錄債務、存入資產、預言機價格、收到的抵押品、gas 費用、執行時間，以及之後的市場價格。在此之前，可以確認機制，但風險結果仍須保留待定。"
+          ],
+          "done": "帶日期的產物記錄來源、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 編輯台",
+          "title": "iamrobin.ai 編輯台：把理由交給下一位同事",
+          "why": "代理程式之間真正的工作延續，並不止於找到檔案。下一位接手者需要知道某個選擇為何勝出、哪些選項落選，以及哪些證據仍然欠缺。保存理據，是避免承接錯誤的最基本保障。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "今天為一項正在處理的決策建立一份包含五個欄位的紀錄：背景、選項、目前決定、理由，以及下一項可能推翻決定的測試。從項目狀態連結到這份紀錄。決定改變時，保留舊紀錄並新增一項取代它的紀錄。Teddy 會根據已核實的資料包，在現有 Chat 撰寫英文專題；原始回覆和來源會逐字保留，並另行審核。"
+          ],
+          "done": "帶日期的產物記錄來源、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基礎設施",
+          "title": "AI 基礎設施：Trainium3SR 把讀取與生成答案分開",
+          "why": "成功的 AI 基礎設施，能把吞吐量轉化為更低的有用工作成本。專用晶片帶來性能提升的機會，也增加了排程複雜度和供應商鎖定風險。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "等待可比較的模型、品質設定和公開價格，再比較每項獲接納任務的完整成本，而不是輸出 token 的峰值速度。"
+          ],
+          "done": "帶日期的產物記錄來源、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "後期私人市場",
+          "title": "後期私人市場：Baseten 以兩層估值籌集 30 億美元",
+          "why": "推理平台處於模型、晶片和企業交付之間。它的護城河必須能在算力價格變動時維持利潤率，並把客戶業務擴張轉化為現金。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "分別為 260 億和 300 億美元估值建立反推估值表：列出已知融資額、未知權利、公司的增長聲稱，以及尚欠的毛利率、算力承諾、交付人力成本和自由現金流數據。"
+          ],
+          "done": "帶日期的產物記錄來源、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "公開市場",
+          "title": "公開市場：Anthropic 跑贏 QQQ 後納入 Nasdaq-100",
+          "why": "保留事件時間點和比較組，能令公開市場事件更有分析價值。把量得的時間窗口與對它的解釋分開，納入指數正式生效後，證據仍能提供參考。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "固定三個時間窗口：公告前一個交易時段、公告後一個交易時段，以及正式納入後的五個交易時段。把 ANT 與 QQQ 及 MU／AMD／NVDA 等權組合比較，並把成交量與價格分開記錄。"
+          ],
+          "done": "帶日期的產物記錄來源、分母、結果與未解缺口；否則保持 WATCHING。"
+        }
+      ]
+    },
+    "ja": {
+      "title": "デイリー・アクション・フロー、2026年12月7日",
+      "description": "八つの限定行動で、自律性、実作業、資本フロー、退出機構、意思決定の連続性、インフラ経済、公開市場イベントを検証する。",
+      "centralJudgment": "結果の横に理由を残す。権限、介入、再試行、受入判定、費用、次の反証テストを同じ記録に置く。",
+      "fieldLine": "八つのシグナル。シグナル5は、背景、選択肢、決定、理由、次のテストを次の同僚へ渡す。",
+      "reopen": "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+      "done": "日付入り成果物に情報源、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。",
+      "inLanguage": "ja",
+      "languageSlug": "ja",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "フロンティアモデルとエージェント",
+          "title": "フロンティアモデルとエージェント：AWSのエージェントは待機し、再開できる",
+          "why": "RobinOSには、作業、公開、支出の重複を避ける、再開可能な自律性が必要だ。このリリースは、直接検証できる仕組みを示している。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "一つのセッションで、時間のかかる読み取り専用タスクを一つ実行する。権限、待機状態、再開、介入、重複したリソース、総費用、最終的な受け入れ判定を記録する。作成リクエストの成否が不確かな場合は、再試行する前に照合する。"
+          ],
+          "done": "日付入り成果物に情報源、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 2,
+          "domain": "フィジカルAI",
+          "title": "フィジカルAI：双腕ロボットが稼働中のファッション商品の返品処理に入る",
+          "why": "フィジカルAIは、経済的な結果を伴う仕事を完了することで価値を生む。素早く畳むことは、その一工程にすぎない。正しい評価、安全な取り扱い、手戻りの削減が、生産性を持続させる。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "次の運用カードには、時間当たりの処理点数、人が引き継いだ時間、判断が覆された件数、手戻り、破損、停止時間、品目当たりの総費用を記載し、設置済みのステーションと計画中のステーションを分けるよう求める。"
+          ],
+          "done": "日付入り成果物に情報源、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 3,
+          "domain": "暗号資産への資金配分",
+          "title": "暗号資産への資金配分：21億6,370万ドルが流出した一方、1日当たりのペースは鈍化",
+          "why": "資金フローは、期間と分母をそろえて比較する必要がある。5日間の合計と4日間の合計をそのまま比べれば、日数の違いを誤って流出加速の話にしてしまう。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "来週も資金フローの合計、取引日数、1日当たりの平均を一緒に示し、BitcoinとEtherを分ける。比較可能な期間が同じ方向を示してから、持続的な資金フローのシグナルとして扱う。"
+          ],
+          "done": "日付入り成果物に情報源、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 4,
+          "domain": "プログラム可能な金融",
+          "title": "プログラム可能な金融：Lidoがレンディングプールからの代替退出経路を追加",
+          "why": "決済商品と信用商品は、平穏な日には似て見えることが多い。違いが現れるのは流動性が逼迫したときだ。退出価格、優先順位、インセンティブが、誰が負担を引き受けるかを決める。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "メインネットで最初に行われた決済を再び確認し、債務、供給額、オラクル価格、受け取った担保、ガス代、実行時間、その後の市場価格を記録する。それまでは仕組みを確認済みとして扱い、リスク面の結果は未確定のままにする。"
+          ],
+          "done": "日付入り成果物に情報源、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.aiデスク",
+          "title": "iamrobin.aiデスク：次の同僚に理由を渡す",
+          "why": "エージェント間の真の継続性には、ファイルを見つける以上のことが必要だ。次の担当者は、なぜその選択が採用され、何が退けられ、どの証拠がまだ欠けているかを知る必要がある。理由の記録は、誤りを引き継ぐことに対する最小限の備えになる。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "今日、進行中の意思決定を一つ選び、背景、選択肢、現時点の決定、理由、それを覆し得る次の検証という5項目の記録を作る。プロジェクトの状態記録からリンクする。決定が変わった場合は古い記録を残し、それに代わる新しい項目を追加する。Teddyは検証済みの資料一式を基に、既存のChatで英語の特集記事を執筆する。元の回答と出典は原文のまま保存し、別途監査する。"
+          ],
+          "done": "日付入り成果物に情報源、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 6,
+          "domain": "AIインフラ",
+          "title": "AIインフラ：Trainium3SRが読み込みと回答生成を分離",
+          "why": "優れたAIインフラは、処理量を有用な仕事の費用削減につなげる。専用チップは性能向上の機会を生む一方、処理の割り振りを複雑にし、ロックインも生む。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "比較可能なモデル、品質設定、公開価格がそろうのを待ち、最大トークン速度ではなく、受け入れられたタスク1件当たりの総費用を比較する。"
+          ],
+          "done": "日付入り成果物に情報源、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 7,
+          "domain": "レイトステージの未公開市場",
+          "title": "レイトステージの未公開市場：Basetenが二つの評価額で30億ドルを調達",
+          "why": "推論プラットフォームは、モデル、チップ、企業向け提供の間に位置する。競争上の強みを示すには、計算資源の価格が変わっても利益率を維持し、顧客内での拡大を現金収入につなげる必要がある。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "260億ドルと300億ドルの両方について、評価額を逆算する表を作る。既知の調達額、不明な権利、企業側の成長に関する主張、そして欠けている粗利益率、計算資源の契約義務、提供にかかる人件費、フリーキャッシュフローを記載する。"
+          ],
+          "done": "日付入り成果物に情報源、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 8,
+          "domain": "公開市場",
+          "title": "公開市場：AnthropicがQQQを上回る上昇を見せ、Nasdaq-100に採用",
+          "why": "公開市場のイベントは、発生時点と比較対象を記録しておくほど役立つ。測定した期間とその説明を分ければ、採用が発効した後も証拠から学び続けられる。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "発表前の取引日、発表後の取引日、採用発効後の5取引日という三つの期間を確定する。ANTをQQQ、およびMU・AMD・NVDAの等ウェイトバスケットと比較し、出来高は価格と分けて記録する。"
+          ],
+          "done": "日付入り成果物に情報源、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        }
+      ]
+    }
+  }
+}
