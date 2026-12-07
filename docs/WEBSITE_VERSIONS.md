@@ -380,3 +380,9 @@ The final phone screenshot exposed an undefined background color in the new
 flywheel nodes. Reuse the existing Day/Night surface token so labels remain
 readable in both modes. Article manuscripts, translations and workflows stay
 unchanged. This correction follows the same protected checks and release route.
+
+## 2026-12-07.3 — Knowledge Sphere door links
+
+The eight doors beside the sphere open their section pages in new tabs. The
+original tab still focuses the selected part of the map, and All eight doors
+returns to the full map.

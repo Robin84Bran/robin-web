@@ -27,10 +27,16 @@ const graph = buildKnowledgeGraph({ experiments:programme.experiments, studies:p
   <header class="atlas-heading"><div><p class="eyebrow" data-atlas-copy="eyebrow">{words.eyebrow}</p><h2 id="atlas-title" data-atlas-copy="title">{words.title}</h2></div><p data-atlas-copy="intro">{words.intro}</p></header>
   <div class="atlas-frame">
     <div class="atlas-tools" data-enhanced hidden>
+      <span id="atlas-door-target" data-atlas-copy="newTab" hidden>{words.newTab}</span>
       <label class="atlas-search"><span aria-hidden="true">⌕</span><input type="search" autocomplete="off" aria-label={words.searchLabel} placeholder={words.search} /></label>
       <div class="atlas-domains" role="group" aria-label={words.all}>
         <button type="button" data-domain="all" aria-pressed="true" class="atlas-all"><span data-atlas-copy="all">{words.all}</span><span aria-hidden="true">↗</span></button>
-        {sphereDomains.map(([id,letter,label,,color],i)=><button type="button" data-domain={id} aria-pressed="false" style={`--domain-color:${color}`}><span class="atlas-door-letter">{letter}</span><span>{label}</span><small>{String(i+1).padStart(2,'0')}</small></button>)}
+        {sphereDomains.map(([id,letter,label,,color]) => (
+          <a href={`/${id}/`} target="_blank" rel="noopener" data-domain={id} aria-describedby="atlas-door-target" style={`--domain-color:${color}`}>
+            <span class="atlas-door-letter" aria-hidden="true">{letter}</span>
+            <span>{label}</span><span class="atlas-door-arrow" aria-hidden="true">↗</span>
+          </a>
+        ))}
       </div>
     </div>
     <div class="atlas-world" role="group" aria-label={words.map}>
@@ -99,9 +105,9 @@ const graph = buildKnowledgeGraph({ experiments:programme.experiments, studies:p
   .atlas-search input { width:100%; min-width:0; color:#f0ece3; background:transparent; border:0; padding:.3rem 0; font:400 .72rem var(--sans); outline-offset:5px; }
   .atlas-search input::placeholder { color:#a9adb1; opacity:1; }
   .atlas-domains { display:grid; gap:.55rem; }
-  .atlas-domains button { display:flex; align-items:center; gap:.7rem; border:0; border-bottom:1px solid transparent; padding:.45rem 0; color:#b1b6bb; background:none; cursor:pointer; text-align:left; font:400 .74rem var(--sans); transition:color .2s; }
-  .atlas-domains button:hover,.atlas-domains button[aria-pressed=true] { color:#f6e8ce; }
-  .atlas-domains button small { margin-left:auto; opacity:.35; font:.55rem var(--mono); }
+  .atlas-domains :is(button,a) { display:flex; align-items:center; gap:.7rem; border:0; border-bottom:1px solid transparent; padding:.45rem 0; color:#b1b6bb; background:none; cursor:pointer; text-align:left; text-decoration:none; font:400 .74rem var(--sans); transition:color .2s; }
+  .atlas-domains :is(button,a):hover,.atlas-domains :is([aria-pressed=true],[data-active]) { color:#f6e8ce; }
+  .atlas-door-arrow { margin-left:auto; color:#d7bc86; font:.66rem var(--sans); }
   .atlas-door-letter { font:1.35rem/1 var(--serif); color:var(--domain-color); width:1.1rem; }
   .atlas-domains .atlas-all { margin-bottom:.7rem; padding-bottom:.9rem; border-bottom:1px solid #ffffff17; color:#ddd3c3; font-size:.65rem; letter-spacing:.02em; }
   .atlas-all > span:last-child { margin-left:auto; }
@@ -165,7 +171,7 @@ const graph = buildKnowledgeGraph({ experiments:programme.experiments, studies:p
     .atlas-tools { left:1.5rem; width:9rem; }
     .atlas-inspector { right:1.5rem; width:11rem; }
     .atlas-inspector h3 { font-size:1.45rem; }
-    .atlas-domains button { font-size:.68rem; }
+    .atlas-domains :is(button,a) { font-size:.68rem; }
     .atlas-search input { font-size:.65rem; }
   }
   @media (max-width:52rem) {
@@ -177,9 +183,8 @@ const graph = buildKnowledgeGraph({ experiments:programme.experiments, studies:p
     .atlas-search { max-width:22rem; margin-bottom:.8rem; }
     .atlas-search input { font-size:.8rem; }
     .atlas-domains { display:flex; overflow-x:auto; gap:.4rem; padding-bottom:.5rem; scrollbar-width:thin; scrollbar-color:#a8a18b33 transparent; }
-    .atlas-domains button { flex-shrink:0; gap:.4rem; padding:.4rem .7rem; border:1px solid #ffffff16; font-size:.65rem; min-height:2.75rem; }
-    .atlas-domains button[aria-pressed=true] { border-color:#d1b68077; }
-    .atlas-domains button small { display:none; }
+    .atlas-domains :is(button,a) { flex-shrink:0; gap:.4rem; padding:.4rem .7rem; border:1px solid #ffffff16; font-size:.65rem; min-height:2.75rem; }
+    .atlas-domains :is([aria-pressed=true],[data-active]) { border-color:#d1b68077; }
     .atlas-domains .atlas-all { margin:0; padding:.4rem .7rem; border:1px solid #ffffff16; }
     .atlas-door-letter { font-size:1rem; width:.6rem; }
     .atlas-all > span:last-child { display:none; }
@@ -203,5 +208,5 @@ const graph = buildKnowledgeGraph({ experiments:programme.experiments, studies:p
     .atlas-caption > p { max-width:20rem; }
     .atlas-directory-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.5rem; }
   }
-  @media (prefers-reduced-motion:reduce) { .sphere-node,.atlas-domains button { transition:none; } }
+  @media (prefers-reduced-motion:reduce) { .sphere-node,.atlas-domains :is(button,a) { transition:none; } }
 </style>
