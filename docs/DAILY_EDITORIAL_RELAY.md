@@ -14,6 +14,18 @@ also been confirmed by Robin. Use the existing supported app send/read tools;
 assistant response after a bounded interval, matching the request, date and topic.
 Do not confuse a send acknowledgement, old message or summary with a new reply.
 
+## Formatting normalization — 7 December 2026
+
+Codex makes deterministic formatting fixes locally. Never return an article to
+Teddy for formatting alone. Preserve the original and the author's title, prose,
+meaning, emphasis, link labels, URLs and ending. For known Chat rendering
+artifacts, convert rich-link tokens to Markdown and remove serialization escapes
+before terminal periods. Record the before/after body hashes and replacement
+counts in the existing source receipt. `teddy_editorial.py` checks that the
+publishable body differs only by the recorded replacements. Send substantive
+factual or editorial changes back to Teddy.
+
+
 ## Keep the existing publisher moving
 
 - The date-owned worker prepares the verified public fact packet. The app caller

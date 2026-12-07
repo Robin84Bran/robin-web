@@ -47,6 +47,37 @@ class TeddyIntegrityTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Approved Teddy body changed'):
             m.check(self.run, '2026-12-06', public)
 
+    def test_chat_formatting_preserves_reviewed_prose_and_link_destination(self):
+        original = ('# A question worth following\n\n'
+                    'The evidence still matters **here**\\.\n\n'
+                    '- \ue200url\ue202Decision records\ue202https://example.org/source\ue201\\.')
+        formatted = ('# A question worth following\n\n'
+                     'The evidence still matters **here**.\n\n'
+                     '- [Decision records](https://example.org/source).')
+        self.original.write_text(original)
+        source = json.loads(self.source.read_text())
+        source.update(kind='chatgpt-response', reference='fixture-chat-response',
+                      original_sha256=m.digest(self.original.read_bytes()),
+                      publicationNormalization={
+                          'kind': 'chat-ui-markdown-normalization-v1',
+                          'originalBodySha256': m.digest(original.encode()),
+                          'publishedBodySha256': m.digest(formatted.encode()),
+                          'transformCounts': {'rich_link_tokens': 1, 'escaped_terminal_periods': 2},
+                      })
+        self.source.write_text(json.dumps(source))
+        self.review['article_sha256'] = m.digest(original.encode())
+        self.audit.write_text(json.dumps(self.review))
+        self.capture()
+        public = self.root / 'article.md'
+        public.write_text(formatted)
+        self.assertTrue(m.check(self.run, '2026-12-06', public)['ok'])
+        self.assertEqual((self.run / 'original.md').read_text(), original)
+        for changed in [formatted.replace('still matters', 'settles the question'),
+                        formatted.replace('example.org/source', 'example.org/other')]:
+            public.write_text(changed)
+            with self.assertRaisesRegex(ValueError, 'Approved Teddy body changed'):
+                m.check(self.run, '2026-12-06', public)
+
     def test_facts_cannot_change_after_review(self):
         self.capture()
         (self.run / 'facts.md').write_text('A different price and date.')
