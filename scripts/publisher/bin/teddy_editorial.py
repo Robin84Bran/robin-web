@@ -11,6 +11,8 @@ from pathlib import Path
 AUTHOR = 'Teddy / ChatGPT Chat'
 API_AUTHOR = 'Chat Latest API (authorized fallback)'
 CUTOVER = '2026-12-06'
+CHAT_RICH_LINK = re.compile(r'\ue200url\ue202([^\ue202\ue201\n]+)\ue202([^\ue202\ue201\n]+)\ue201')
+CHAT_ESCAPED_TERMINAL_PERIOD = re.compile(r'\\\.(?=\r?\n|$)')
 
 
 def digest(data):
@@ -19,6 +21,24 @@ def digest(data):
 
 def body(text):
     return re.sub(r'\A---\r?\n.*?\r?\n---\r?\n', '', text, flags=re.S).strip()
+
+
+def publication_body(original, source):
+    """Remove only recorded Chat UI serialization from an approved manuscript."""
+    spec = source.get('publicationNormalization')
+    if not spec:
+        return original, None
+    if (source.get('author') != AUTHOR or source.get('kind') != 'chatgpt-response'
+            or spec.get('kind') != 'chat-ui-markdown-normalization-v1'):
+        raise ValueError('Publishing normalization is limited to actual Teddy Chat responses')
+    normalized, links = CHAT_RICH_LINK.subn(r'[\1](\2)', original)
+    normalized, periods = CHAT_ESCAPED_TERMINAL_PERIOD.subn('.', normalized)
+    counts = {'rich_link_tokens': links, 'escaped_terminal_periods': periods}
+    if (counts != spec.get('transformCounts') or links + periods == 0
+            or spec.get('originalBodySha256') != digest(original.encode())
+            or spec.get('publishedBodySha256') != digest(normalized.encode())):
+        raise ValueError('Recorded Chat publishing normalization does not match the manuscript')
+    return normalized, counts
 
 
 def save(path, data):
@@ -57,6 +77,7 @@ def check(root, day, article=None):
         raise ValueError('Source reference and actual retrieval time required')
     if source.get('original_sha256') != digest((root / 'original.md').read_bytes()):
         raise ValueError('Original manuscript differs from recorded source')
+    published, normalization = publication_body(original, source)
     audit = json.loads((root / 'audit.json').read_text())
     if (audit.get('verdict') != 'PASS' or audit.get('material_errors') != []
             or audit.get('background_complete') is not True or not audit.get('reviewer')
@@ -69,10 +90,13 @@ def check(root, day, article=None):
         raise ValueError('All three translations require a fidelity review')
     if not 0 < len(original.split()) <= 3000:
         raise ValueError('English body must be nonempty and at most 3000 words')
-    if article is not None and body(Path(article).read_text()) != original:
+    if article is not None and body(Path(article).read_text()) != published:
         raise ValueError('Approved Teddy body changed; return corrections to Teddy')
     return {'ok': True, 'date': day, 'author': meta['author'],
-            'article_sha256': digest(original.encode()), 'words': len(original.split())}
+            'article_sha256': digest(published.encode()),
+            'original_sha256': digest(original.encode()),
+            'publication_normalization': normalization,
+            'words': len(published.split())}
 
 
 def capture(root, day, original, facts, source, audit):
