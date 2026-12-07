@@ -47,6 +47,7 @@ export function buildKnowledgeGraph(input: GraphInput): SphereGraph {
   add('black-friday', 'Black Friday Selloff', 'asymmetry', '/asymmetry/black-friday-selloff/', 'Which weekdays get the sharpest market moves?');
   add('btc-atlas', 'BTC Probability Atlas', 'asymmetry', '/asymmetry/btc_probability_atlas/', 'Explore scenarios instead of pretending to know the future.');
   add('flash-crash', 'Flash Crash Lab', 'asymmetry', '/asymmetry/flash-crash-lab/', 'What survives when the market stops behaving politely?');
+  add('stonk-lab', 'Stonk Lab', 'asymmetry', '/asymmetry/stonk-lab/', 'Six financial research products, and the difference between working software and a useful decision.');
   if (input.modelOlympicsPublic) add('model-olympics', 'Model Olympics', 'asymmetry', '/asymmetry/model-olympics/', 'Different computational minds meet the same frozen decisions.');
   add('bran-lab', 'Bran Lab', 'meaning', '/meaning/#bran-lab', 'Small worlds for a growing curiosity.');
   add('curiosity-arcade', 'Curiosity Arcade', 'meaning', '/meaning/Bran_lab/', 'Games for curious minds, made to be explored.', 'page', 'bran-lab');

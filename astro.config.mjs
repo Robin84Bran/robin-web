@@ -46,6 +46,7 @@ export default defineConfig({
           '/ja/', '/ja/about/', '/ja/network/',
           '/intelligence/attention_all_you_need/', '/intelligence/aidc101/', '/intelligence/aidc101/101-1/', '/portfolio/', '/books/', '/meaning/', '/ouroboros/', '/ouroboros/execution-ledger/', '/binary/', '/binary/coevolution/', '/asymmetry/hkipoblindbox/', '/asymmetry/black-friday-selloff/',
         ].includes(path)
+          || /^\/asymmetry\/stonk-lab\/(?:ignition-shadow\/|covered-call-support\/|ipo-research\/|equity-watchlist\/|equity-research\/|research-continuity\/)?$/.test(path)
           || (modelOlympicsPublic && path === '/asymmetry/model-olympics/')
           || /^\/intelligence\/swarm-lab\/(?:cell-city\/|self-assembly\/|mars-jar\/|memory-islands\/|known-trap\/|attention-windows\/|taste-drift\/|shared-channel\/|tuna-redux\/)?$/.test(path)
           || /^\/intelligence\/agent-swarm\/(?:roach-emergence\/|shared-reality\/|learn-forget-evolve\/|asteroid-button\/|ocean-swarm\/|minimum-intelligence\/)?$/.test(path)

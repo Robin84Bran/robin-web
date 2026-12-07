@@ -1,0 +1,19 @@
+---
+import Layout from '../../../components/StonkPortfolioLayout.astro';
+import portfolio from '../../../data/stonk-portfolio.json';
+export function getStaticPaths() { return portfolio.projects.map(project => ({ params: { slug: project.slug }, props: { project } })); }
+const { project } = Astro.props;
+const path = `/asymmetry/stonk-lab/${project.slug}/`;
+const title = `${project.name} | Stonk Lab`;
+const description = project.question;
+---
+<Layout {path} {title} {description}>
+  <header><a href="/asymmetry/stonk-lab/">← Stonk Lab</a><p class="eyebrow">{project.category} · Record reviewed December 7, 2026</p><h1>{project.name}</h1><p class="lead">{project.question}</p><p>{project.finding}</p></header>
+  {project.metrics.length>0 && <dl class="metrics">{project.metrics.map(metric=><div><dt>{metric.label}</dt><dd>{metric.value}</dd></div>)}</dl>}
+  <section><h2>The financial problem</h2><p>{project.problem}</p><h3>Product objective</h3><p>{project.objective}</p></section>
+  <section><h2>How the product works</h2><p>{project.architecture}</p><h3>Research method</h3><p>{project.method}</p></section>
+  <section><h2>What was validated</h2><ul>{project.milestones.map(milestone=><li>{milestone}</li>)}</ul><p>{project.evidence}</p><p>These milestones describe implementation, data work and research measurement. They do not establish investment performance.</p></section>
+  <section><h2>Where it stands</h2><p>{project.deployment}</p><h3>Limits of the evidence</h3><p>{project.limitations}</p></section>
+  <section><h2>Product ownership</h2><p>{project.role}</p></section>
+  <footer><p><a href={`https://github.com/Robin84Bran/robin-web/blob/main/docs/portfolio/stonk-lab/${project.slug}.md`}>Public GitHub product record</a> · <a href="/asymmetry/stonk-lab/">All six projects</a></p><p>Aggregate research and implementation evidence only. No trading controls are connected to this page.</p></footer>
+</Layout>
