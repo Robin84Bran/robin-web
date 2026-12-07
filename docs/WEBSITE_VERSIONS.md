@@ -386,3 +386,8 @@ unchanged. This correction follows the same protected checks and release route.
 The eight doors beside the sphere open their section pages in new tabs. The
 original tab still focuses the selected part of the map, and All eight doors
 returns to the full map.
+
+## 2026-12-07.4 — Knowledge Sphere exploration links
+
+Open this page and Keep exploring open their destinations in new tabs, so
+readers can keep their place in the sphere.
