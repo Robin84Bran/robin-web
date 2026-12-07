@@ -1,6 +1,32 @@
-## Bran Lab · Slipstream Circuit · 7 December 2026
+## Teddy releases and working Chat connection — 7 December 2026
 
-[Basecamp steal an egg adventure](https://iamrobin.ai/egg) adds five virtual treadmill courses, five pet-funded motor upgrades, an Epic Tempest Manticore and a Legendary Singularity Wyvern. Existing camps migrate at the same address. Race records, medals and the Circuit Crown save on the player’s device.
+PR #428 is merged at `e9c4c348a623a076f20b2fbc3b9b79683f0629e1`.
+Its four Stretch manuscript bodies remain identical to Teddy's originals. Required
+checks and Workers Builds passed; eighteen real live pages/sixteen assets and
+all four editions at desktop/iPhone sizes were verified against committed source.
+
+PR #429 preserves Teddy's complete nine-section English GameStop essay, body
+SHA-256 `07f022a498a4eb4eb7ec5a410b9fd28c4d8d7cf18a65d4792fea9d61d8ca6239`.
+Correction metadata records December7 while original publication dates remain.
+Full Simplified/Traditional Chinese and Japanese editions retain its sections,
+examples, tables, figures, qualifications, humor and source set. Text-free artwork
+and a separate localized visual companion illustrate selected price observations,
+the short-position arithmetic and the conceptual memetic-capital loop. Public
+Signal5 titles/reading prompts match the new article; unrelated signals stay.
+
+A genuine direct app send/read round trip with Teddy's existing Chat succeeded
+on December 7, superseding yesterday's UNKNOWN. Current order: direct existing
+Chat, Safari in that Chat, then owner-authorized `chat-latest` API. Standalone
+native MCP and Safari control failed their separate probes; no global settings
+were changed. The existing app can broker the native date owner's private fact
+packet/response handoff, leaving public research and release with that owner.
+No API call, credential creation, new scheduler or orchestration service ran.
+API fallback has distinct provenance and must never claim inherited Chat memory.
+
+Codex retains sources, separate fact review, translation fidelity, implementation
+and protected release. Private originals, actual replies, failures and receipts
+remain in the canonical website's private December7 editorial review folder.
+Existing schedules, locks, historical DONE and other workflows are preserved.
 
 ## Teddy editorial authority and December 6 correction
 
@@ -207,6 +233,10 @@ its business consequence. Keep audit records with the underlying research.
 ## Basecamp steal an egg adventure · 2 December 2026
 
 Robin approved this game for Bran Lab. Meaning and the Curiosity Arcade link to the [playable adventure](/public/meaning/Bran_lab/basecamp-steal-an-egg-adventure/index.html). The kid-friendly address [iamrobin.ai/egg](https://iamrobin.ai/egg) redirects to the original game and opens the same camp. The site hosts the reviewed Orbital Division game and its fonts and artwork from the same origin. Progress and math/science history stay in the player's browser. A new site save starts independently of an earlier offline file. The protected PR records the release, Workers Build and public play checks.
+
+## Bran Lab · Slipstream Circuit · 7 December 2026
+
+[Basecamp steal an egg adventure](https://iamrobin.ai/egg) adds five virtual treadmill courses, five pet-funded motor upgrades, an Epic Tempest Manticore and a Legendary Singularity Wyvern. Existing camps migrate at the same address. Race records, medals and the Circuit Crown save on the player’s device.
 
 ## A Seat for Warren — owner-approved Diary release, 2 December 2026
 

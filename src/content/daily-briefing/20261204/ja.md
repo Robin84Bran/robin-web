@@ -1,7 +1,7 @@
 ---
 title: "🏹 Robinのデイリー・シグナル・ブリーフ、2026年12月4日"
 date: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-07
 section: Ouroboros
 series: Daily Briefing
 tags:
@@ -70,7 +70,7 @@ sourceMode: autonomous_research
 
 **One Action：** 2027年試行に参加する決済事業者を一社選び、新設するインターフェースと再利用できるカード・口座システムを追う。
 
-## 5. iamrobin.ai：GameStopに現金が届いた瞬間
+## 5. iamrobin.ai · GameStop――革命はミームになる
 
 日付： 12月4日選定。資料日は2021年6月22日と10月18日。
 
@@ -78,7 +78,7 @@ sourceMode: autonomous_research
 
 **Robinにとっての意味：** 「資本は注目を追う」には二つの場面がある。最初はトレーダーの取引、次は会社の株式発行だ。個人投資家、空売り投資家、GameStopを分けると、誰が払い、誰が受け取り、どの取引が会社の使える資本を作ったかが見える。
 
-**One Action：** 「When GameStop Turned Attention Into Cash」を書く。実店舗から始め、株の借り入れを身近な貸し借りで説明する。1月の買い戻し、SEC Figure 6、6月22日の増資へ進み、「株価上昇後、いつ会社に現金が届くのか」という一問を追う。一次資料はSEC報告書、GameStop発表、会社提出書類。GPT-6 Astraが原稿を書き、GPT-6 Solが背景を作り、別工程で事実を確認する。Codexが公開資料とリリースを検証する。LinkedIn用には「株価が10倍になったとき、会社にいくら届くか」という質問カードを保管し、外部投稿はRobinが決める。
+**One Action：** 「GameStop――革命はミームになる」を読む。Keith GillとWallStreetBetsをたどり、事業、金融、ネット文化の交差を見る。共有された注目が資金調達の機会を作り、新株の発行がそれを会社の現金に変えた物語だ。
 
 ## 6. AIインフラ：フランスはメーターが回る前に17.2 GWを予約した
 
