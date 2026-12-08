@@ -1,3 +1,30 @@
+## Ouroboros daily release candidate — 8 December 2026
+
+The dated Daily Briefing, Daily Action Flow and Daily Action Item are prepared
+in English, Simplified Chinese, Traditional Chinese and Japanese. The Briefing
+uses independently reopened public sources under `autonomous_research`; the
+retrieved same-date editorial reference was used as a lead packet and all eight
+slots were compared in the dated preflight. The Blog lane is `NO_ISSUE` because
+Tuesday is outside the approved M/W/F rhythm.
+
+Signal 5's English feature is Teddy's genuine existing-Chat manuscript. Its raw
+body SHA-256 is
+`912c45db40130efd98ed4eb1f2e869bce95285bbfbd16e04ac5a50d5c7412ae7`;
+the public body SHA-256 is
+`68b509be1de998c0427373ef6fadfc1095a4fac80972ac9f60e53b5316937c8d`
+after five rich-link transport conversions and three escaped-terminal-period
+repairs, with no prose change. Separate factual review found no material error;
+all three translations preserve the hypothetical example, evidence limits and
+UNKNOWN-versus-zero boundary. The API fallback was not used and no technical
+model substituted as writer.
+
+This release candidate contains only the dated public content, Action Flow and
+four generated images. Private reference bytes, research captures, prompts,
+the Chat response envelope and audit receipts stay outside the repository.
+Publication remains pending the task-owned PR's exact-head `verify`, protected
+merge, managed Workers Build, public route/schema/hreflang readback and Telegram
+receipts. Direct deployment and protection bypass remain forbidden.
+
 ## Ouroboros daily release checkpoint — 7 December 2026
 
 The Daily Briefing, Daily Action Flow and Daily Action Item are now
