@@ -1,29 +1,40 @@
-## Ouroboros daily release candidate — 8 December 2026
+## Ouroboros daily release checkpoint — 8 December 2026
 
-The dated Daily Briefing, Daily Action Flow and Daily Action Item are prepared
-in English, Simplified Chinese, Traditional Chinese and Japanese. The Briefing
-uses independently reopened public sources under `autonomous_research`; the
-retrieved same-date editorial reference was used as a lead packet and all eight
-slots were compared in the dated preflight. The Blog lane is `NO_ISSUE` because
-Tuesday is outside the approved M/W/F rhythm.
+The Daily Briefing, Daily Action Flow and Daily Action Item are now
+`DONE / CONFIRMED` in English, Simplified Chinese, Traditional Chinese and
+Japanese. The Briefing used independently reopened public sources under
+`autonomous_research`; the retrieved same-date editorial reference was a lead
+packet, and all eight slots were compared in the dated preflight. Tuesday's Blog
+lane is `NO_ISSUE`, and the 24-entry archive was already synchronized with no
+pending status change.
 
-Signal 5's English feature is Teddy's genuine existing-Chat manuscript. Its raw
-body SHA-256 is
-`912c45db40130efd98ed4eb1f2e869bce95285bbfbd16e04ac5a50d5c7412ae7`;
-the public body SHA-256 is
+Signal 5's feature, *The Coding Agent That Makes Me Talk Less*, is Teddy's
+genuine existing-Chat manuscript. Raw body SHA-256
+`912c45db40130efd98ed4eb1f2e869bce95285bbfbd16e04ac5a50d5c7412ae7`
+became public body SHA-256
 `68b509be1de998c0427373ef6fadfc1095a4fac80972ac9f60e53b5316937c8d`
-after five rich-link transport conversions and three escaped-terminal-period
+through five rich-link transport conversions and three escaped-terminal-period
 repairs, with no prose change. Separate factual review found no material error;
-all three translations preserve the hypothetical example, evidence limits and
-UNKNOWN-versus-zero boundary. The API fallback was not used and no technical
+all translations preserve the hypothetical example, evidence limits and
+UNKNOWN-versus-zero boundary. The API fallback was not used, and no technical
 model substituted as writer.
 
-This release candidate contains only the dated public content, Action Flow and
-four generated images. Private reference bytes, research captures, prompts,
-the Chat response envelope and audit receipts stay outside the repository.
-Publication remains pending the task-owned PR's exact-head `verify`, protected
-merge, managed Workers Build, public route/schema/hreflang readback and Telegram
-receipts. Direct deployment and protection bypass remain forbidden.
+PR #452 passed exact-head `verify` and merged at
+`ee4eb1c3b47883f0aaaaf74a0d8b5497afbb350c`. A later protected merge advanced
+`main` to `7e2690b30c1d92bcf4963f791a9b7db9d8856ca5`, retaining the release; that
+revision passed GitHub run `47961079440` and managed Workers Build
+`560b8795-380a-4fd8-b08a-b6bdfe9d2431`. The earlier build record for the release
+commit remained non-terminal and is retained as superseded `UNKNOWN`, not
+reported as success. No direct deployment or protection bypass was used.
+
+All twelve dated pages and four images matched the tested build exactly, with
+zero Cloudflare analytics injections observed. Six canary routes and all 1,606
+sitemap-listed Ouroboros routes returned HTTP 200. Desktop and 390-pixel mobile
+renders had no horizontal overflow or console warnings. Telegram receipts are
+message IDs 1952, 1953 and 1954. Signal 5 entered the unscheduled candidate pool
+as `CANDIDATE / UNSELECTED`; Signal 6 entered private evidence intake as
+`UNVERIFIED_DAILY_SIGNAL / HOLD_RESEARCH_REQUIRED`. Private reference bytes,
+research captures, Chat provenance and audit receipts remain outside GitHub.
 
 ## Ouroboros daily release checkpoint — 7 December 2026
 
