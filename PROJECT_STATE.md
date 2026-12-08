@@ -1,3 +1,27 @@
+## Binary story — protected release, 8 December 2026
+
+Owner-authorized Binary job
+`binary:2026-12-08:9b596f20b73aee5e1623baace9a44f49e0cffe155184629b66f30e3e74da4f06`
+publishes *The machine became part of the show.* in English, Simplified
+Chinese, Traditional Chinese and Japanese. The story follows two doors into
+automation: BMW's customer-reported factory record and AGIBOT and Chimelong's
+visitor-facing deployment. It keeps Counterpoint's estimated shipment volume,
+the mixed 300-plus-robot park fleet, BMW's operating figures and any future
+repeat commitment as separate evidence layers.
+
+The reviewed seven-page carousel uses two value ledgers and a six-node customer
+path to show why visible activity is not yet a guest outcome, complete cost or
+repeat-order receipt. Its PDF SHA-256 is
+`b953ed26add6a4626cf21397302c6f2924d4fc60d512f204ff30e7fa5ca7b757`;
+all seven full-resolution pages and all seven 312-by-390 previews passed visual
+and semantic review. This revision changes only the four story editions, their
+three visual assets, the PDF/caption pair and this continuity note. It performs
+no robot purchase or deployment, trade, message or social publication. Release
+still flows through the required exact-head GitHub check, protected merge,
+existing Workers Builds and exact public readback; no direct deployment,
+account, DNS, route, binding, secret, Git identity, scheduler or poller change
+is used.
+
 ## Daily Special core release — 8 December 2026
 
 Owner-authorized autonomy selected Signal 2. The bounded study asks what early
