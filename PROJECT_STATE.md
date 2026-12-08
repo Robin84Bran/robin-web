@@ -23,11 +23,17 @@ The public release contains four authored language editions, the reusable
 research artifact and text-free evidence-ladder artwork. It does not claim that
 Chimelong's mixed fleet contains 300 humanoids, that a projected 1,000-unit
 expansion was ordered or delivered, or that BMW's reported work proves complete
-economics. Completion still requires the task branch's full local gates,
-protected PR `verify`, protected merge, existing Workers Builds, exact artifact
-and four-route public readback, a separately published verification receipt and
-the documented finish command. No direct deployment or protection bypass is
-authorized.
+economics. Core PR #455 passed exact-head `verify` and merged as
+`a084d225a48e2e999e84f13209efc3fe31a13b9d`. Post-merge guard run
+`47968894384` passed. Managed Workers Build
+`55650bf3-a1f0-45de-803e-e296769fd23c` succeeded through check
+`147152551433`; an earlier duplicate check for that same build remains
+non-terminal and is not counted as success. At 10:21 HKT, the artifact matched
+the exact GitHub source and deployed bytes, and all four public routes passed.
+This revision publishes that verification receipt for the next-brief continuity
+panel. The private finish command still rechecks the live receipt before the
+worker can mark research complete; no direct deployment or protection bypass is
+used.
 
 ## Ouroboros daily release checkpoint — 8 December 2026
 

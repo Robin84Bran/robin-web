@@ -108,7 +108,7 @@ Once core content is live, verify actual artifact bytes against the public
 download and exact GitHub source commit, plus all four public routes:
 
 ```sh
-python3 daily_special/special.py verify --date YYYY-MM-DD --commit FULL_SOURCE_COMMIT --artifact LOCAL_ARTIFACT
+python3 daily_special/special.py verify --date YYYY-MM-DD --commit FULL_SOURCE_COMMIT --artifact LOCAL_ARTIFACT --editorial-run PRIVATE_TEDDY_RUN --article PUBLIC_ARTICLE
 ```
 
 This records a **verification**, not completion. Copy only the resulting public
@@ -118,7 +118,7 @@ small receipt update via the same protected release path. The receipt endpoint
 and next-brief panel expose the proof. Then:
 
 ```sh
-python3 daily_special/special.py finish --date YYYY-MM-DD --commit FULL_SOURCE_COMMIT --artifact LOCAL_ARTIFACT
+python3 daily_special/special.py finish --date YYYY-MM-DD --commit FULL_SOURCE_COMMIT --artifact LOCAL_ARTIFACT --editorial-run PRIVATE_TEDDY_RUN --article PUBLIC_ARTICLE
 ```
 
 `finish` rechecks bytes, four live routes and the public follow-through receipt

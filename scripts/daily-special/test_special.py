@@ -212,6 +212,39 @@ class SpecialTest(unittest.TestCase):
             self.feature.finish("2026-09-23", "a"*40, artifact)
             self.assertEqual(self.state()["days"]["2026-09-23"]["status"], "COMPLETE")
 
+    def test_teddy_check_uses_article_while_public_proof_uses_artifact(self):
+        day = "2026-12-08"
+        with self.feature.locked() as state:
+            state["days"][day] = {"status": "QUEUED", "selection": 2}
+        artifact = self.website / "artifact.md"
+        artifact.write_text("# Public evidence\n")
+        article = self.website / "article.md"
+        article.write_text("# Approved Teddy manuscript\n")
+        run = self.website / "private_reviews/native-editorial/2026-12-08/special-signal-2/teddy-r1"
+        run.mkdir(parents=True)
+
+        class Response:
+            status = 200
+            def __init__(self, data): self.data = data
+            def __enter__(self): return self
+            def __exit__(self, *args): pass
+            def read(self): return self.data
+
+        def fetch(request, **kwargs):
+            if request.full_url.endswith("artifact.md"):
+                return Response(artifact.read_bytes())
+            locale = "zh-Hans" if "zh-hans" in request.full_url else "zh-Hant" if "zh-hant" in request.full_url else "ja" if request.full_url.endswith("ja/") else "en"
+            return Response((f'<html lang="{locale}">{request.full_url} application/ld+json Daily Special ' + 'rel="alternate" '*4).encode())
+
+        with self.assertRaisesRegex(ValueError, "--article"):
+            self.feature.finish(day, "a"*40, artifact, complete=False, editorial_run=run)
+        with patch("special.urlopen", side_effect=fetch), patch("special.subprocess.run") as editorial_check:
+            self.feature.finish(day, "a"*40, artifact, complete=False,
+                                editorial_run=run, article=article)
+        command = editorial_check.call_args.args[0]
+        self.assertEqual(command[command.index("--article") + 1], str(article))
+        self.assertNotIn(str(artifact), command)
+
 
 if __name__ == "__main__":
     unittest.main()

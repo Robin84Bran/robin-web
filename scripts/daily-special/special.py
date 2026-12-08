@@ -341,7 +341,7 @@ class DailySpecial:
                 entry.update(status="QUEUED", pid=None, reason=reason,
                              nextAttemptAt=(datetime.now(HKT) + timedelta(minutes=10)).isoformat())
 
-    def finish(self, day, commit, artifact, complete=True, editorial_run=None):
+    def finish(self, day, commit, artifact, complete=True, editorial_run=None, article=None):
         """A successful process is not evidence: verify Git source + public bytes."""
         valid_date(day)
         if not re.fullmatch(r"[a-f0-9]{40}", commit):
@@ -351,8 +351,8 @@ class DailySpecial:
             if entry.get("selection") not in SIGNALS or entry.get("status") not in {"RUNNING", "QUEUED", "COMPLETE"}:
                 raise ValueError("No active authenticated research selection")
         if day >= "2026-12-06" and entry.get("status") != "COMPLETE":
-            if not editorial_run:
-                raise ValueError("Genuine Teddy editorial evidence required: --editorial-run")
+            if not editorial_run or not article:
+                raise ValueError("Genuine Teddy editorial evidence required: --editorial-run and --article")
             run = Path(editorial_run).resolve()
             if not run.is_relative_to((self.website / "private_reviews/native-editorial").resolve()):
                 raise ValueError("Editorial evidence must remain in the private archive")
@@ -360,7 +360,7 @@ class DailySpecial:
             if not helper.exists():
                 helper = self.website / "scripts/publisher/bin/teddy_editorial.py"
             subprocess.run([sys.executable, str(helper), "check", "--date", day,
-                            "--run", str(run), "--article", str(artifact)], check=True,
+                            "--run", str(run), "--article", str(article)], check=True,
                            capture_output=True, text=True, timeout=30)
         compact = day.replace("-", "")
         path = f"/ouroboros/{compact[:6]}/{compact}/special/"
@@ -403,12 +403,13 @@ def main():
     parser.add_argument("--commit")
     parser.add_argument("--artifact")
     parser.add_argument("--editorial-run")
+    parser.add_argument("--article")
     args = parser.parse_args()
     feature = DailySpecial(args.website)
     if args.command == "worker":
         feature.worker(args.date)
     else:
-        print(json.dumps(feature.finish(args.date, args.commit or "", args.artifact or "", complete=args.command == "finish", editorial_run=args.editorial_run)))
+        print(json.dumps(feature.finish(args.date, args.commit or "", args.artifact or "", complete=args.command == "finish", editorial_run=args.editorial_run, article=args.article)))
 
 
 if __name__ == "__main__":
