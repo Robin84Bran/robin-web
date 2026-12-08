@@ -1,3 +1,34 @@
+## Daily Special core release — 8 December 2026
+
+Owner-authorized autonomy selected Signal 2. The bounded study asks what early
+humanoid customers may actually be buying when customer-facing service and
+guidance settings supply most of the latest estimated shipment growth. It keeps
+analyst-estimated shipments, named deployments, customer-reported operation and
+a repeat commercial commitment as four different evidence layers. The reusable
+artifact SHA-256 is
+`9b596f20b73aee5e1623baace9a44f49e0cffe155184629b66f30e3e74da4f06`.
+
+The English article is Teddy's genuine existing-Chat manuscript. Raw body
+SHA-256 `86f9df012ba1fc87b603a6e4c3080186bc01a1c35ac421fa499cac300da41d8f`
+became public body SHA-256
+`b9dfdc466572be8867959e4b43cd4d453d1514db9f45f5f29973fd5d63759c49`
+through five rich-link conversions and five escaped-terminal-period repairs,
+with no prose change. Separate factual review found no material error. The three
+translations preserve all six sections, five supplier-share rows, five sources,
+attributions, uncertainties and the distinction between research completion and
+any robot purchase or deployment decision. No API fallback or technical writer
+substitution was used.
+
+The public release contains four authored language editions, the reusable
+research artifact and text-free evidence-ladder artwork. It does not claim that
+Chimelong's mixed fleet contains 300 humanoids, that a projected 1,000-unit
+expansion was ordered or delivered, or that BMW's reported work proves complete
+economics. Completion still requires the task branch's full local gates,
+protected PR `verify`, protected merge, existing Workers Builds, exact artifact
+and four-route public readback, a separately published verification receipt and
+the documented finish command. No direct deployment or protection bypass is
+authorized.
+
 ## Ouroboros daily release checkpoint — 8 December 2026
 
 The Daily Briefing, Daily Action Flow and Daily Action Item are now
