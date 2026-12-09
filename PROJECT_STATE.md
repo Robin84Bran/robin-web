@@ -1,3 +1,39 @@
+## Ouroboros daily release checkpoint — 9 December 2026
+
+The Daily Briefing, Daily Action Flow and Daily Action Item are `DONE /
+CONFIRMED` in English, Simplified Chinese, Traditional Chinese and Japanese.
+The same-date supported-app reference was `READY`; its eight leads were treated
+as candidates and compared with independent public research. Nineteen selected
+source URLs were captured and hashed. Two Farside responses returned HTTP 403
+and remain recorded as coverage limitations rather than missing or zero.
+
+Signal 5's feature, *The Planet Was Hiding in Plain Sight*, is Teddy's genuine
+existing-Chat manuscript. Raw body SHA-256
+`4e905e1450d3e49ecc9169e281255d6e4744b187250ec8738853b5c6017e097a`
+became public body SHA-256
+`35cf772987afb302ccea361c95d04b34b323f197321caa793655fa2845aaebc7`
+through exactly three rich-link transport conversions and four
+escaped-terminal-period repairs, with no prose change. The incomplete first
+Chat attempt is preserved privately and was never published. Separate factual
+review found no material error; all three translations preserve the chronology,
+numbers, candidate status, source URLs and evidence limits. The API fallback was
+not used, and no technical model substituted as writer.
+
+PR #460 passed exact-head `verify` and merged as
+`c8144a0b68c6f7e0094001178c38f716dbdbc3c6`. Post-merge guard run
+`48201182648` passed, and managed Workers Build
+`93973cad-4dc7-4938-8f4d-b154d4662525` succeeded for that merge. All twelve
+dated language pages passed canonical, schema and reciprocal-hreflang readback;
+homepage, Ouroboros, Meaning, Binary, Portfolio and sitemap canaries returned
+HTTP 200. Telegram receipts are message IDs 1958, 1959 and 1960. No direct
+deployment or protection bypass was used.
+
+Wednesday's Blog lane is `SIGNAL_CONSTELLATION_REQUIRED`; the existing bot
+retains downstream selection ownership. Signal 5 entered the unscheduled pool
+as `CANDIDATE / UNSELECTED`. Signal 6 entered private evidence intake as
+`UNVERIFIED_DAILY_SIGNAL / HOLD_RESEARCH_REQUIRED`. Private reference bytes,
+source captures, Chat provenance and audit receipts remain outside GitHub.
+
 ## Binary story — protected release, 8 December 2026
 
 Owner-authorized Binary job
