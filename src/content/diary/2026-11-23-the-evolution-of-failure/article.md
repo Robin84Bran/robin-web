@@ -1,5 +1,5 @@
 ---
-title: "The Evolution of Failure"
+title: "🧬 The Evolution of Failure"
 date: "2026-11-23"
 updated: "2026-11-23"
 section: "Meaning"
