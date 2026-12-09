@@ -1,5 +1,5 @@
 ---
-title: "留给沃伦的一把椅子"
+title: "⭕️ 留给沃伦的一把椅子"
 date: "2026-12-02"
 updated: "2026-12-02"
 section: "Meaning"

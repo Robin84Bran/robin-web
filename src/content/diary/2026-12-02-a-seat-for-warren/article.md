@@ -1,5 +1,5 @@
 ---
-title: "A Seat for Warren"
+title: "⭕️ A Seat for Warren"
 date: "2026-12-02"
 updated: "2026-12-02"
 section: "Meaning"
