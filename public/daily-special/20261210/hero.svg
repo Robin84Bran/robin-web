@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">The honest data center clock</title>
+  <desc id="desc">Factory, site and grid timelines converge on customer-accepted load.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071018"/>
+      <stop offset="1" stop-color="#102b31"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e8b86d"/>
+      <stop offset="1" stop-color="#8bd8c8"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g opacity=".12" stroke="#d7efe9" stroke-width="1">
+    <path d="M0 150H1600M0 300H1600M0 450H1600M0 600H1600M0 750H1600"/>
+    <path d="M200 0V900M400 0V900M600 0V900M800 0V900M1000 0V900M1200 0V900M1400 0V900"/>
+  </g>
+  <text x="110" y="120" fill="#f4efe5" font-family="Georgia,serif" font-size="56">When does the clock start?</text>
+  <text x="112" y="168" fill="#9db7b7" font-family="Arial,sans-serif" font-size="22" letter-spacing="4">FACTORY-BUILT AI INFRASTRUCTURE · 10 DEC 2026</text>
+  <g font-family="Arial,sans-serif" font-size="25" fill="#dbe8e5">
+    <text x="130" y="300">FACTORY</text><text x="130" y="450">SITE</text><text x="130" y="600">GRID</text>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-width="18">
+    <path d="M300 290H1040L1210 450" stroke="#e8b86d" opacity=".9"/>
+    <path d="M300 440H1060L1210 450" stroke="#73b8c7" opacity=".9"/>
+    <path d="M300 590H1030L1210 450" stroke="#8bd8c8" opacity=".9"/>
+  </g>
+  <g fill="#071018" stroke="#f4efe5" stroke-width="3">
+    <circle cx="300" cy="290" r="16"/><circle cx="300" cy="440" r="16"/><circle cx="300" cy="590" r="16"/>
+  </g>
+  <circle cx="1210" cy="450" r="94" fill="#102b31" stroke="url(#line)" stroke-width="8" filter="url(#glow)"/>
+  <path d="M1210 450L1250 414" stroke="#f4efe5" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="1210" cy="450" r="10" fill="#f4efe5"/>
+  <text x="1335" y="432" fill="#f4efe5" font-family="Arial,sans-serif" font-size="25">CUSTOMER-</text>
+  <text x="1335" y="467" fill="#f4efe5" font-family="Arial,sans-serif" font-size="25">ACCEPTED LOAD</text>
+  <text x="110" y="808" fill="#d7e6e2" font-family="Georgia,serif" font-size="31">Three clocks can run in parallel.</text>
+  <text x="110" y="848" fill="#8fa8a8" font-family="Arial,sans-serif" font-size="22">The useful finish is when someone else can begin.</text>
+</svg>
