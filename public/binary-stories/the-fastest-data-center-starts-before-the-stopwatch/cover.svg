@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">The fastest data center starts before the stopwatch</title>
+  <desc id="desc">A prepared-land preface leads into parallel factory and site work, followed by three distinct finish lines: rack-ready, energized and customer-accepted load.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071125"/>
+      <stop offset="1" stop-color="#17223b"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#61d4d7"/>
+      <stop offset="1" stop-color="#0f6f78"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f1d58d"/>
+      <stop offset="1" stop-color="#b98b37"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10" fill="none" stroke="#61d4d7" stroke-width="1.7"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="1420" cy="120" r="330" fill="#61d4d7" opacity="0.055"/>
+  <circle cx="1330" cy="880" r="390" fill="#d8b86b" opacity="0.05"/>
+
+  <text x="88" y="72" fill="#61d4d7" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="5">BINARY / BUILD</text>
+  <text x="88" y="154" fill="#f4f1e9" font-family="Georgia, serif" font-size="61" font-weight="700">The fastest data center starts</text>
+  <text x="88" y="226" fill="#f4f1e9" font-family="Georgia, serif" font-size="61" font-weight="700">before the stopwatch.</text>
+  <text x="92" y="276" fill="#aebbd1" font-family="Arial, sans-serif" font-size="24">The real invention is not one faster task. It is a different dependency map.</text>
+
+  <g transform="translate(88 348)">
+    <rect x="0" y="0" width="310" height="334" rx="22" fill="#111d33" stroke="#3b4b68" stroke-width="2"/>
+    <text x="26" y="40" fill="#d8b86b" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">BEFORE THE CLOCK</text>
+    <text x="26" y="82" fill="#f4f1e9" font-family="Georgia, serif" font-size="30" font-weight="700">Prepared start</text>
+    <g transform="translate(26 118)" fill="none" stroke="#d8b86b" stroke-width="3">
+      <path d="M0 58 L129 0 L258 58"/>
+      <path d="M24 49 V135 H234 V49"/>
+      <path d="M92 135 V78 H166 V135"/>
+      <path d="M0 160 H258"/>
+    </g>
+    <text x="26" y="304" fill="#9daac1" font-family="Arial, sans-serif" font-size="18">Land · permits · power access</text>
+  </g>
+
+  <path d="M418 515 H492" fill="none" stroke="#61d4d7" stroke-width="4" marker-end="url(#arrow)"/>
+  <g transform="translate(510 348)">
+    <rect width="520" height="334" rx="22" fill="#0e2238" stroke="#2a7d88" stroke-width="2"/>
+    <text x="26" y="40" fill="#61d4d7" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">THE PROMISED INTERVAL</text>
+    <text x="26" y="82" fill="#f4f1e9" font-family="Georgia, serif" font-size="30" font-weight="700">Parallel work</text>
+    <g transform="translate(26 118)">
+      <rect x="0" y="0" width="468" height="72" rx="14" fill="#0a3d4d" stroke="#61d4d7"/>
+      <text x="24" y="29" fill="#a9e9e7" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2">FACTORY</text>
+      <text x="24" y="55" fill="#f4f1e9" font-family="Arial, sans-serif" font-size="20">Engineer · assemble · commission modules</text>
+      <rect x="0" y="96" width="468" height="72" rx="14" fill="#15253d" stroke="#526683"/>
+      <text x="24" y="125" fill="#aebbd1" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2">SITE</text>
+      <text x="24" y="151" fill="#f4f1e9" font-family="Arial, sans-serif" font-size="20">Civil work · feeds · grid upgrades</text>
+    </g>
+    <text x="26" y="304" fill="#9daac1" font-family="Arial, sans-serif" font-size="18">Less waiting between dependent tasks</text>
+  </g>
+
+  <path d="M1050 515 H1124" fill="none" stroke="#61d4d7" stroke-width="4" marker-end="url(#arrow)"/>
+  <g transform="translate(1142 348)">
+    <rect width="370" height="334" rx="22" fill="#111d33" stroke="#3b4b68" stroke-width="2"/>
+    <text x="26" y="40" fill="#d8b86b" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">THREE FINISH LINES</text>
+    <g transform="translate(26 78)">
+      <rect width="318" height="58" rx="12" fill="#172741" stroke="#526683"/>
+      <text x="20" y="37" fill="#f4f1e9" font-family="Arial, sans-serif" font-size="19" font-weight="700">1  RACK-READY</text>
+      <rect y="76" width="318" height="58" rx="12" fill="#0d3a4b" stroke="#61d4d7"/>
+      <text x="20" y="113" fill="#f4f1e9" font-family="Arial, sans-serif" font-size="19" font-weight="700">2  ENERGIZED</text>
+      <rect y="152" width="318" height="80" rx="12" fill="url(#gold)"/>
+      <text x="20" y="184" fill="#071125" font-family="Arial, sans-serif" font-size="17" font-weight="700">3  CUSTOMER-ACCEPTED</text>
+      <text x="20" y="210" fill="#071125" font-family="Arial, sans-serif" font-size="19" font-weight="700">LOAD + MW</text>
+    </g>
+  </g>
+
+  <line x1="88" y1="754" x2="1512" y2="754" stroke="#31425f"/>
+  <text x="88" y="810" fill="#d8b86b" font-family="Georgia, serif" font-size="31" font-weight="700">Speed comes from changing dependencies—not hiding the preface.</text>
+  <text x="1512" y="810" fill="#f4f1e9" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="end">IAmRobin.ai</text>
+  <text x="88" y="850" fill="#8292ae" font-family="Arial, sans-serif" font-size="16">Conceptual delivery map · Project Clay finish window still ahead at the 10 Dec 2026 cutoff</text>
+</svg>

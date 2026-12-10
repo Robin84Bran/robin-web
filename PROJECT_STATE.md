@@ -74,6 +74,34 @@ as `CANDIDATE / UNSELECTED`. Signal 6 entered private evidence intake as
 `UNVERIFIED_DAILY_SIGNAL / HOLD_RESEARCH_REQUIRED`. Private reference bytes,
 source captures, Chat provenance and audit receipts remain outside GitHub.
 
+## Binary story — protected release, 10 December 2026
+
+Owner-authorized Binary job
+`binary:2026-12-10:12a70fc7bb767a6a9477a80b6803f8db35a25e65290d561eefd5b27ab561c21d`
+publishes *The fastest data center starts before the stopwatch.* in English,
+Simplified Chinese, Traditional Chinese and Japanese. The BUILD story explains
+GigaBase as a dependency redesign: prepared land and power let factory and site
+work proceed in parallel. It keeps rack-ready, energized, service-ready, running
+and customer-accepted load as different milestones, and does not turn financing,
+a lease or equipment delivery into completed data-center capacity.
+
+The seven-page carousel separates an empty-parcel clock from a prepared-site
+clock, shows the two parallel work branches and keeps five infrastructure
+receipts distinct. Its PDF SHA-256 is
+`dde4b90751ecd20aa0a1fa28b78a970dc17c647d39d36e1a3adbc39b05ab94d2`;
+all seven full-resolution pages and all seven 312-by-390 previews passed visual
+and semantic review. Project Clay's stated 2027 finish window was still ahead at
+the research cutoff, so no energized-load or customer-acceptance result is
+invented.
+
+This revision changes only the four story editions, their three visual assets,
+the PDF/caption pair and this continuity note. It performs no equipment
+purchase, project contact, trade, payment, message or social publication.
+Release still flows through the required exact-head GitHub check, protected
+merge, existing Workers Builds and exact public readback; no direct deployment,
+account, DNS, route, binding, secret, Git identity, scheduler or poller change
+is used.
+
 ## Binary story — protected release, 8 December 2026
 
 Owner-authorized Binary job
