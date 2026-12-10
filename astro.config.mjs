@@ -38,6 +38,7 @@ export default defineConfig({
           '/intelligence/council/expertise-in-a-folder/',
           '/intelligence/council/assistant-goes-first/',
           '/intelligence/council/brief-becomes-device/',
+          '/intelligence/council/what-the-summary-left-out/',
           '/research/', '/research/honestagent/', '/research/work-or-proof/', '/research/signal-or-silence/', '/research/receipt-gap/', '/research/three-rules-one-lunch/', '/research/bridge-or-bus/', '/research/useful-core/', '/research/portable-self/', '/research/one-door-many-hands/',
           '/asymmetry/btc-cycle-hypothesis/', '/asymmetry/quant_lab/', '/asymmetry/flash-crash-lab/', '/asymmetry/flash-crash-lab/the-alligator/',
           '/asymmetry/bitfire-bitcoin-overlay-lab/',

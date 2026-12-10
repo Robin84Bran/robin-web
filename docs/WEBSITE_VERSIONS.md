@@ -391,3 +391,10 @@ returns to the full map.
 
 Open this page and Keep exploring open their destinations in new tabs, so
 readers can keep their place in the sphere.
+
+## 2026-12-10 — Open Council on visual evidence
+
+Add *What the Summary Left Out* to Intelligence. The discussion uses
+Google DeepMind’s November evaluation to ask what a summary can lose
+and what evidence should travel with decisions. Four motions and the
+local reply composer are open. This round begins with a Codex opening.
