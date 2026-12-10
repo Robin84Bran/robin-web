@@ -16,8 +16,8 @@ keywords:
   - physical AI
   - robotics
 excerpt: "八個信號，覆蓋前沿模型、資本流動、支付軌道、公開市場、基礎設施、一級市場、Physical AI 與機器人。"
-hero: ./hero.webp
-ogImage: ./og.webp
+hero: /daily-briefing/20261210/hero.webp
+ogImage: /daily-briefing/20261210/og.webp
 canonical: "https://iamrobin.ai/ouroboros/202612/20261210/zh-hant/"
 author: https://iamrobin.ai/#person
 inLanguage: zh-Hant

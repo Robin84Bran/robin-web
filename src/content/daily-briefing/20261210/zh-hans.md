@@ -16,8 +16,8 @@ keywords:
   - physical AI
   - robotics
 excerpt: "八个信号，覆盖前沿模型、资本流动、支付轨道、公开市场、基础设施、一级市场、Physical AI 与机器人。"
-hero: ./hero.webp
-ogImage: ./og.webp
+hero: /daily-briefing/20261210/hero.webp
+ogImage: /daily-briefing/20261210/og.webp
 canonical: "https://iamrobin.ai/ouroboros/202612/20261210/zh-hans/"
 author: https://iamrobin.ai/#person
 inLanguage: zh-Hans
