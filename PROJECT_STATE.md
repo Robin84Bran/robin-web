@@ -1,3 +1,43 @@
+## Ouroboros daily release checkpoint — 10 December 2026
+
+The Daily Briefing, Daily Action Flow and Daily Action Item are `DONE /
+CONFIRMED` in English, Simplified Chinese, Traditional Chinese and Japanese.
+The same-date supported-app reference was `READY`; its eight leads were treated
+as candidates and checked against independently reopened public sources.
+Fourteen selected source captures were hashed. Farside returned HTTP 403, one
+pre-release Action Item route returned HTTP 404 and PubMed returned HTTP 203;
+those limitations remain explicit rather than being converted to missing or
+zero. Thursday's Blog lane is `NO_ISSUE` under the existing M/W/F rhythm.
+
+Signal 5's feature, *My To-Do List Has a Diff*, is Teddy's genuine existing-Chat
+manuscript. Raw body SHA-256
+`e451123610c48cbc8eed2e806771c70f50761d030d695c99efa51abf4eb31d20`
+became public body SHA-256
+`ae62a1a3aa20845d32f1c86e706e4805d1bc154e3e06aebfd94e2161d5788de5`
+through exactly three rich-link transport conversions and five
+escaped-terminal-period repairs, with no prose change. Separate factual review
+found no material error; all three translations passed fidelity review. The API
+fallback was not used, and no technical model substituted as writer.
+
+Content PR #464 passed exact-head `verify` and merged as
+`0602ed0a204140809acc0fd0df7da1e58f963a38`. Live browser review then found a
+real relative hero-image 404 in three Daily Briefing editions. Follow-up PR
+#466 rebased over the intervening protected merge, passed exact-head `verify`
+and merged as `326e55cc33d73bc877f601fd2577f7c2c1fd9ac4`. Final post-merge guard run
+`48448355877` passed, and managed Workers Build
+`68e96a29-fa2c-46a1-806d-b47c6e67d1a1` succeeded for that revision. No direct
+deployment or protection bypass was used.
+
+All twelve dated pages and all four images match the final build byte for byte.
+Homepage, Ouroboros, Meaning, Binary, Portfolio and sitemap canaries return HTTP
+200. Desktop and 390-pixel mobile renders have one H1, no horizontal overflow
+and no console warning or error; both hero images report their expected 1,600
+pixel natural width. Telegram receipts are message IDs 1963, 1964 and 1965.
+Signal 5 entered the unscheduled pool as `CANDIDATE / UNSELECTED`. Signal 6
+entered private evidence intake as `UNVERIFIED_DAILY_SIGNAL /
+HOLD_RESEARCH_REQUIRED`. Private reference bytes, source captures, Chat
+provenance and audit receipts remain outside GitHub.
+
 ## Ouroboros daily release checkpoint — 9 December 2026
 
 The Daily Briefing, Daily Action Flow and Daily Action Item are `DONE /
