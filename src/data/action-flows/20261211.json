@@ -1,0 +1,556 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-11",
+  "updated": "2026-12-11",
+  "signalCount": 8,
+  "briefingPath": "/ouroboros/202612/20261211/",
+  "actionItemPath": "/ouroboros/202612/20261211/action_item/",
+  "hero": "/daily-briefing/20261211/hero.webp",
+  "ogImage": "/daily-briefing/20261211/og.webp",
+  "actionHero": "/action-item/20261211/hero.webp",
+  "actions": [
+    {
+      "signal": 1,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "2026-12-07",
+      "visualLabel": "The authors say the code and tasks will be released soon; the current preprint does not establish a universally superior memory design or independent replication.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://arxiv.org/abs/2612.10884"
+        }
+      ]
+    },
+    {
+      "signal": 2,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-10",
+      "visualLabel": "The announcement gives no transaction price, Audi unit count, shifts, intervention rate, production yield or payment evidence.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
+        }
+      ]
+    },
+    {
+      "signal": 3,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-09",
+      "visualLabel": "The December 10 rows were incomplete at cutoff and were not treated as zero or final; the positive BTC total remained concentrated in two funds.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://farside.co.uk/btc/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://farside.co.uk/eth/"
+        }
+      ]
+    },
+    {
+      "signal": 4,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "2026-12-09",
+      "visualLabel": "The rate is variable and not guaranteed, includes temporary incentives, and the announcement does not disclose subsidy share, retained assets or post-incentive yield.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://xstocks.com/news/earn-up-to-5-apy-on-spyx-qqqx-and-nvdax-on-kraken"
+        }
+      ]
+    },
+    {
+      "signal": 5,
+      "deepDiveAvailable": true,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "2026-12-09",
+      "visualLabel": "This was a 24-hour public-book snapshot and offline sweep simulation, not 1439 submitted or rejected live orders; displayed liquidity can move before execution and the aggregate report excludes fees.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.okx.com/docs-v5/en/#order-book-trading-market-data-get-full-order-book"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.okx.com/help/trading-fee-rules-faq"
+        },
+        {
+          "label": "Action Item",
+          "url": "https://iamrobin.ai/ouroboros/202612/20261211/action_item/"
+        }
+      ]
+    },
+    {
+      "signal": 6,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "2026-12-10",
+      "visualLabel": "Nscale expects financing in Q1 2027, but no closed financing amount was established; the evidence does not show that the Anthropic contracts were cancelled.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.fidelity.com/news/article/company-news/202612092023RTRSNEWSCOMBINED_KBN3XF051-OUSBS_1"
+        }
+      ]
+    },
+    {
+      "signal": 7,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-09",
+      "visualLabel": "Complete regressions are preclinical animal results; there are no human efficacy or survival data, and valuation, preference terms, revenue and owner-accessible allocation are undisclosed.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://enarabio.com/news/dec-2026"
+        }
+      ]
+    },
+    {
+      "signal": 8,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "2026-12-10",
+      "visualLabel": "Latitude is planned and subject to regulatory approval; the completed exercise was a simulation, not a live securities settlement or evidence of Asian-hours price leadership.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.nasdaq.com/press-release/nasdaq-launch-issuer-centric-venue-tokenized-equities-2026-12-10"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.payward.com/press-release/building-always-on-capital-markets-nasdaq-partnership"
+        },
+        {
+          "label": "Source 3",
+          "url": "https://www.nyse.com/publicdocs/nyse/markets/nyse-arca/rule-interpretations/2026/Extended_Hours_Trading_(Arca_Equities)_(11.10.2026).pdf"
+        }
+      ]
+    }
+  ],
+  "editions": {
+    "en": {
+      "title": "Daily Action Flow, December 11, 2026",
+      "description": "Eight bounded actions test memory expiry, factory output, ETF breadth, unsubsidized demand, executable depth, financed delivery, human clinical evidence and reusable settlement cash.",
+      "centralJudgment": "A large headline becomes useful only when its denominator survives: correct completion, accepted parts, broad flows, retained assets, complete fills, closed financing, human outcomes or reusable cash.",
+      "fieldLine": "Eight signals. Signal 5 asks whether a million-dollar order fits before anyone averages its cost.",
+      "deepDiveTitle": "The Million-Dollar Order That Never Fit",
+      "reopen": "Reopen the cited source and preserve its stated evidence limit before acting.",
+      "done": "A dated artifact records the source, denominator, result and unresolved gap; otherwise keep this item WATCHING.",
+      "inLanguage": "en",
+      "languageSlug": "",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "Frontier agents",
+          "title": "Frontier agents: Memory can reduce exploration without improving completion",
+          "why": "RobinOS is exposed to a subtler risk than forgetting history: carrying yesterday’s invalid rule into today’s work.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Retire one rule explicitly in the repository. Give two fresh sessions the same task—one with historical memory, one with only the current rule—and compare unaided correct completion."
+          ],
+          "done": "A dated artifact records the source, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI: The company behind FLUX bought hands already inside Audi",
+          "why": "A factory pays for stable output and fewer human interventions, not for a convincing demonstration alone.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Wait for Audi or a second customer to disclose acceptable parts and human interventions over a full shift, then test whether the integrated supplier lowers unit output cost."
+          ],
+          "done": "A dated artifact records the source, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto capital",
+          "title": "Crypto capital: BTC ETFs turned positive, but two funds still carried the breadth",
+          "why": "Two funds can hold up the total without showing that the broader institutional channel changed direction.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Over the next three complete sessions, total BTC ETF flows excluding IBIT and FBTC. Mark demand as broadening only if the remainder turns positive in aggregate."
+          ],
+          "done": "A dated artifact records the source, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 4,
+          "domain": "Financial innovation",
+          "title": "Financial innovation: Deposit NVDAx and accrue more NVDAx",
+          "why": "The same interface can hide two different businesses: a market paying for collateral, or a platform paying collateral to arrive.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "In the first post-incentive NVDAx vault report, record unsubsidized net yield and retained assets together. If both do not hold, do not treat 5% as a market price."
+          ],
+          "done": "A dated artifact records the source, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 5,
+          "domain": "The iamrobin.ai desk",
+          "title": "The iamrobin.ai desk: What is the average slippage on an order that never fit?",
+          "why": "Robin’s own research reveals the sharper stablecoin question: the ability to fill the required size comes before the cost of successful fills.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Ask Teddy to write The Million-Dollar Order That Never Fit for the [December 11 Action Item](https://iamrobin.ai/ouroboros/202612/20261211/action_item/). Open with 0/1,439, explain the simulated sweep, compare the matched USDC and USDT minute, separate depth, fees and stablecoin basis, and close with a reproducible method and one-day limit. Codex handles only independent fact review, faithful translation, implementation and release."
+          ],
+          "done": "A dated artifact records the source, denominator, result and unresolved gap; otherwise keep this item WATCHING.",
+          "deepDiveTitle": "The Million-Dollar Order That Never Fit"
+        },
+        {
+          "signal": 6,
+          "domain": "AI infrastructure",
+          "title": "AI infrastructure: A $44.6 billion contract could not finance the months before delivery",
+          "why": "Engineering and capital allocation meet in the party that pays for construction first and waits for customer acceptance last.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Bind the first Monarch tranche to one restart signal: closed financing sufficient to reach customer acceptance. A term sheet, contract ceiling or target quarter does not substitute for it."
+          ],
+          "done": "A dated artifact records the source, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 7,
+          "domain": "Late-stage private markets",
+          "title": "Late-stage private markets: Enara raised $117 million to take DARKFOX into humans",
+          "why": "The financing buys the crossing from mouse results to human evidence; it does not represent delivered therapeutic value.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "At the first human dose-escalation readout, pair severe toxicity with durable tumor responses at the same dose before considering an upgrade to INVESTIGATE."
+          ],
+          "done": "A dated artifact records the source, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 8,
+          "domain": "Public-market structure",
+          "title": "Public-market structure: You can trade over lunch in Hong Kong; when can the cash work again?",
+          "why": "Capital efficiency depends less on when the trade button works than when cash and securities can be deployed again.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "For Latitude’s first live issuer-sponsored transaction, record the actual minutes from execution to reusable seller cash and compare them with the public-market settlement process then in force."
+          ],
+          "done": "A dated artifact records the source, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "每日行动流，2026年12月11日",
+      "description": "八项有边界的行动，检验记忆失效、工厂产出、ETF广度、无补贴需求、可成交深度、融资交付、人体临床证据与可再用结算资金。",
+      "centralJudgment": "大标题只有经得起分母检验才有用：正确完成、合格件、广泛流入、留存资产、完整成交、已交割融资、人体结果或可再用现金。",
+      "fieldLine": "八个信号。信号5先问百万美元订单能否成交，再计算平均成本。",
+      "deepDiveTitle": "那张始终没能装下的百万美元订单",
+      "reopen": "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+      "done": "带日期的产物记录来源、分母、结果与未解缺口；否则保持 WATCHING。",
+      "inLanguage": "zh-Hans",
+      "languageSlug": "zh-hans",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿智能体",
+          "title": "前沿智能体：记忆减少摸索，不等于提高完成率",
+          "why": "RobinOS 的风险不是忘记所有历史，而是把一条已经过期的规则带进今天的工作。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "在仓库里明确废止一条旧规则，让两个新会话完成同一任务：一个读取历史记忆，一个只读当前规则。比较谁能在无人提醒下交出正确结果。"
+          ],
+          "done": "带日期的产物记录来源、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI：做 FLUX 的公司买下了已经进过奥迪工厂的手",
+          "why": "工厂不会为一个漂亮演示长期付费；它会为稳定产出和少一次人工接管付费。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "等奥迪或第二家客户披露一个完整班次的合格件数与人工接管次数，再判断整套供应商模式是否降低了单位产出成本。"
+          ],
+          "done": "带日期的产物记录来源、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "加密资本",
+          "title": "加密资本：BTC ETF 转正，买盘仍集中在两只基金",
+          "why": "两只基金可以托住总数，却不能代表整个机构渠道一起转向。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "用接下来三个完整交易日累计计算剔除 IBIT 与 FBTC 后的 BTC ETF 净流量；只有其余基金合计转正，才把买盘标为扩散。"
+          ],
+          "done": "带日期的产物记录来源、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "金融创新",
+          "title": "金融创新：把 NVDAx 存进去，收益也以 NVDAx 累积",
+          "why": "同一个界面可以隐藏两种不同生意：市场愿意为抵押物付钱，或平台花钱请抵押物进场。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "在首份补贴结束后的 NVDAx 金库报告中，同时记录无补贴净收益与留存资产；两者不能同时站住，就不把5%当作市场价格。"
+          ],
+          "done": "带日期的产物记录来源、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 编辑台",
+          "title": "iamrobin.ai 编辑台：一百万美元的单，平均滑点该写多少",
+          "why": "这是 Robin 自己的研究能讲出的故事：对稳定币使用者，能否按所需金额成交，先于费率高低。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "Teddy 出版任务。 请 Teddy 写 The Million-Dollar Order That Never Fit，中文工作题《一百万美元的单，为什么一次都凑不齐？》，发布到 [12月11日 Action Item](https://iamrobin.ai/ouroboros/202612/20261211/action_item/)。用0/1,439开场，解释模拟吃单，用同分钟的 USDC 与 USDT 卖盘展示分母，分开深度、费用与稳定币基差，并以可复算方法和单日局限收束。Codex 只做独立事实审计、忠实翻译、实现和发布。"
+          ],
+          "done": "带日期的产物记录来源、分母、结果与未解缺口；否则保持 WATCHING。",
+          "deepDiveTitle": "那张始终没能装下的百万美元订单"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基建",
+          "title": "AI 基建：446亿美元合同没能替工地解决交货前融资",
+          "why": "工程与资本配置在这里交汇：真正的风险由先付建设款、最后等客户验收的一方承担。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "把 Monarch 首批算力只绑定一个复工信号：已交割融资足以覆盖到首批客户验收。意向书、合同总额和目标季度不能代替它。"
+          ],
+          "done": "带日期的产物记录来源、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "后期私募",
+          "title": "后期私募：Enara 融了1.17亿美元，把 DARKFOX 带进人体试验",
+          "why": "这轮资金买的是从小鼠结果到人体证据的跨越，而不是已经兑现的治疗价值。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "WATCH。 首份人体剂量递增结果公布时，把同一剂量下的严重毒性与持续肿瘤反应放在一起读，再决定是否升级为 INVESTIGATE。"
+          ],
+          "done": "带日期的产物记录来源、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "公开市场结构",
+          "title": "公开市场结构：香港午饭能交易美股，资金何时真正可再用",
+          "why": "资本效率的关键不是按钮何时能按，而是成交后现金和证券何时重新可部署。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "# Robin’s Daily Signal Brief | Friday, December 11, 2026 · Hong Kong"
+          ],
+          "done": "带日期的产物记录来源、分母、结果与未解缺口；否则保持 WATCHING。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "每日行動流，2026年12月11日",
+      "description": "八項有邊界的行動，檢驗記憶失效、工廠產出、ETF廣度、無補貼需求、可成交深度、融資交付、人體臨牀證據與可再用結算資金。",
+      "centralJudgment": "大標題只有經得起分母檢驗才有用：正確完成、合格件、廣泛流入、留存資產、完整成交、已交割融資、人體結果或可再用現金。",
+      "fieldLine": "八個訊號。訊號5先問百萬美元訂單能否成交，再計算平均成本。",
+      "deepDiveTitle": "那張始終沒能裝下的百萬美元訂單",
+      "reopen": "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+      "done": "帶日期的產物記錄來源、分母、結果與未解缺口；否則保持 WATCHING。",
+      "inLanguage": "zh-Hant",
+      "languageSlug": "zh-hant",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿智能體",
+          "title": "前沿智能體：記憶減少摸索，不等於提高完成率",
+          "why": "RobinOS 的風險不是忘記所有歷史，而是把一條已經過期的規則帶進今天的工作。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "在倉庫裏明確廢止一條舊規則，讓兩個新會話完成同一任務：一個讀取歷史記憶，一個只讀當前規則。比較誰能在無人提醒下交出正確結果。"
+          ],
+          "done": "帶日期的產物記錄來源、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI：做 FLUX 的公司買下了已經進過奧迪工廠的手",
+          "why": "工廠不會為一個漂亮演示長期付費；它會為穩定產出和少一次人工接管付費。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "等奧迪或第二家客户披露一個完整班次的合格件數與人工接管次數，再判斷整套供應商模式是否降低了單位產出成本。"
+          ],
+          "done": "帶日期的產物記錄來源、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "加密資本",
+          "title": "加密資本：BTC ETF 轉正，買盤仍集中在兩隻基金",
+          "why": "兩隻基金可以托住總數，卻不能代表整個機構渠道一起轉向。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "用接下來三個完整交易日累計計算剔除 IBIT 與 FBTC 後的 BTC ETF 淨流量；只有其餘基金合計轉正，才把買盤標為擴散。"
+          ],
+          "done": "帶日期的產物記錄來源、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "金融創新",
+          "title": "金融創新：把 NVDAx 存進去，收益也以 NVDAx 累積",
+          "why": "同一個界面可以隱藏兩種不同生意：市場願意為抵押物付錢，或平台花錢請抵押物進場。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "在首份補貼結束後的 NVDAx 金庫報告中，同時記錄無補貼淨收益與留存資產；兩者不能同時站住，就不把5%當作市場價格。"
+          ],
+          "done": "帶日期的產物記錄來源、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 編輯台",
+          "title": "iamrobin.ai 編輯台：一百萬美元的單，平均滑點該寫多少",
+          "why": "這是 Robin 自己的研究能講出的故事：對穩定幣使用者，能否按所需金額成交，先於費率高低。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "Teddy 出版任務。 請 Teddy 寫 The Million-Dollar Order That Never Fit，中文工作題《一百萬美元的單，為什麼一次都湊不齊？》，發佈到 [12月11日 Action Item](https://iamrobin.ai/ouroboros/202612/20261211/action_item/)。用0/1,439開場，解釋模擬吃單，用同分鐘的 USDC 與 USDT 賣盤展示分母，分開深度、費用與穩定幣基差，並以可復算方法和單日侷限收束。Codex 只做獨立事實審計、忠實翻譯、實現和發佈。"
+          ],
+          "done": "帶日期的產物記錄來源、分母、結果與未解缺口；否則保持 WATCHING。",
+          "deepDiveTitle": "那張始終沒能裝下的百萬美元訂單"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基建",
+          "title": "AI 基建：446億美元合同沒能替工地解決交貨前融資",
+          "why": "工程與資本配置在這裏交匯：真正的風險由先付建設款、最後等客户驗收的一方承擔。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "把 Monarch 首批算力只綁定一個復工信號：已交割融資足以覆蓋到首批客户驗收。意向書、合同總額和目標季度不能代替它。"
+          ],
+          "done": "帶日期的產物記錄來源、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "後期私募",
+          "title": "後期私募：Enara 融了1.17億美元，把 DARKFOX 帶進人體試驗",
+          "why": "這輪資金買的是從小鼠結果到人體證據的跨越，而不是已經兑現的治療價值。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "WATCH。 首份人體劑量遞增結果公佈時，把同一劑量下的嚴重毒性與持續腫瘤反應放在一起讀，再決定是否升級為 INVESTIGATE。"
+          ],
+          "done": "帶日期的產物記錄來源、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "公開市場結構",
+          "title": "公開市場結構：香港午飯能交易美股，資金何時真正可再用",
+          "why": "資本效率的關鍵不是按鈕何時能按，而是成交後現金和證券何時重新可部署。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "# Robin’s Daily Signal Brief | Friday, December 11, 2026 · Hong Kong"
+          ],
+          "done": "帶日期的產物記錄來源、分母、結果與未解缺口；否則保持 WATCHING。"
+        }
+      ]
+    },
+    "ja": {
+      "title": "デイリー・アクション・フロー、2026年12月11日",
+      "description": "8つの限定行動で、記憶の失効、工場出力、ETFの広がり、補助なし需要、約定可能深度、資金調達済み納入、ヒト臨床証拠、再利用可能な決済資金を確かめる。",
+      "centralJudgment": "大きな見出しが役立つのは、その分母が残るときだ。正しい完遂、良品、広い流入、残存資産、完全約定、融資完了、ヒト結果、再利用可能な現金を追う。",
+      "fieldLine": "8つのシグナル。シグナル5は平均コストの前に、100万ドル注文が収まるかを問う。",
+      "deepDiveTitle": "収まりきらなかった100万ドル注文",
+      "reopen": "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+      "done": "日付入り成果物に情報源、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。",
+      "inLanguage": "ja",
+      "languageSlug": "ja",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "フロンティア・エージェント",
+          "title": "フロンティア・エージェント：記憶は探索を減らしても完遂率を上げないことがある",
+          "why": "RobinOSには、歴史を忘れることより微妙なリスクがある。昨日は有効だったが今日は無効なルールを持ち込むことだ。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "リポジトリ内で一つのルールを明示的に廃止する。新しい2つのセッションに同じタスクを与え、一方は過去の記憶を、もう一方は現行ルールだけを読み、助言なしの正答完遂率を比較する。"
+          ],
+          "done": "日付入り成果物に情報源、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI：FLUXを作る会社が、すでにAudi工場に入った「手」を買った",
+          "why": "工場が支払うのは、説得力のあるデモだけではなく、安定した生産量と人の介入削減に対してだ。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "Audiまたは2社目の顧客が、1シフト全体の良品数と人の介入回数を開示するまで待ち、統合型サプライヤーが単位生産コストを下げたかを検証する。"
+          ],
+          "done": "日付入り成果物に情報源、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 3,
+          "domain": "暗号資産の資本",
+          "title": "暗号資産の資本：BTC ETFはプラス転換したが、広がりはなお2本のファンド頼み",
+          "why": "2本のファンドが合計を支えても、機関投資家チャネル全体が方向転換したとは限らない。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "次の完全な3取引日について、IBITとFBTCを除くBTC ETFフローを合算する。残りが合計でプラスになった場合だけ、需要が広がったと記録する。"
+          ],
+          "done": "日付入り成果物に情報源、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 4,
+          "domain": "金融イノベーション",
+          "title": "金融イノベーション：NVDAxを預け、NVDAxをさらに積み上げる",
+          "why": "同じ画面の裏に二つの異なる事業があり得る。市場が担保に対価を払う事業か、プラットフォームが担保を呼び込むために払う事業かだ。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "インセンティブ終了後、最初のNVDAx Vault報告で、補助金を除いた純利回りと残存資産を同時に記録する。両方が維持されなければ、5%を市場価格として扱わない。"
+          ],
+          "done": "日付入り成果物に情報源、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai編集部",
+          "title": "iamrobin.ai編集部：板に収まらなかった注文の平均スリッページはいくらか",
+          "why": "Robin自身の研究が、より鋭いステーブルコインの問いを明らかにする。必要な規模を約定できるかは、約定できた注文のコストより先に来る。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "Teddyに「The Million-Dollar Order That Never Fit」（中国語仮題《一百万美元的单，为什么一次都凑不齐？》）を書いてもらい、[12月11日のAction Item](https://iamrobin.ai/ouroboros/202612/20261211/action_item/)として公開する。0/1,439から始め、模擬板走査を説明し、同じ時点のUSDCとUSDTを比較し、深さ、手数料、ステーブルコインのベーシスを分け、再現可能な方法と1日だけという限界で締める。Codexは独立した事実確認、忠実な翻訳、実装、公開だけを担う。"
+          ],
+          "done": "日付入り成果物に情報源、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。",
+          "deepDiveTitle": "収まりきらなかった100万ドル注文"
+        },
+        {
+          "signal": 6,
+          "domain": "AIインフラ",
+          "title": "AIインフラ：446億ドルの契約でも、納入前の数か月を資金手当てできなかった",
+          "why": "エンジニアリングと資本配分は、建設費を先に払い、顧客の受入れを最後まで待つ当事者のところで交差する。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "Monarchの最初のトランシェを一つの再開シグナルに結びつける。顧客受入れまで到達するのに十分な融資のクロージングだ。タームシート、契約上限額、目標四半期は代替にならない。"
+          ],
+          "done": "日付入り成果物に情報源、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 7,
+          "domain": "レイトステージ未公開市場",
+          "title": "レイトステージ未公開市場：EnaraはDARKFOXを人へ進めるため1億1,700万ドルを調達",
+          "why": "この資金調達が買うのは、マウスの結果からヒトの証拠への橋渡しであり、すでに提供された治療価値ではない。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "最初のヒト用量漸増結果では、同じ用量における重篤な毒性と持続的な腫瘍反応を組み合わせて読み、INVESTIGATEへの引き上げを検討する。"
+          ],
+          "done": "日付入り成果物に情報源、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 8,
+          "domain": "公開市場の構造",
+          "title": "公開市場の構造：香港の昼休みに取引できても、現金はいつ再び働けるのか",
+          "why": "資本効率を左右するのは、取引ボタンを押せる時間より、現金と証券を再び投入できる時間だ。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "Latitudeで最初の発行体支援による実取引が行われたら、約定から売り手の現金が再利用可能になるまでの実時間を記録し、その時点の公開市場の決済プロセスと比較する。"
+          ],
+          "done": "日付入り成果物に情報源、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        }
+      ]
+    }
+  }
+}
