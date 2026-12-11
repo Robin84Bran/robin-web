@@ -29,6 +29,7 @@ export default defineConfig({
           '/research/frontier-replication/',
           '/research/checkpoint-or-restart/',
           '/research/your-queue-or-mine/',
+          '/research/innocent-confession/',
           '/research/council/',
           '/research/kid-edition/',
           '/intelligence/council/autonomous-engineering/',
