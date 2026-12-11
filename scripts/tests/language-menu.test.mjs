@@ -211,3 +211,17 @@ test('authored Binary editions keep saved automatic translation from replacing r
     assert.deepEqual(packet,expected);
   }
 });
+
+test('reviewed Daily Action Items open their authored language routes', () => {
+  const root = new URL('../../dist/', import.meta.url);
+  for (const date of ['20261210', '20261211']) {
+    const base = `/ouroboros/202612/${date}/action_item/`;
+    const expected = { en: base, 'zh-Hans': base+'zh-hans/', 'zh-Hant': base+'zh-hant/', ja: base+'ja/' };
+    for (const [lang, route] of Object.entries(expected)) {
+      const html = readFileSync(new URL(route.slice(1)+'index.html', root), 'utf8');
+      const packet = JSON.parse(html.match(/id="diary-authored-editions"[^>]*>(.*?)<\/script>/s)[1]);
+      assert.deepEqual(packet, expected);
+      assert.ok(html.includes(`<html lang="${lang}"`));
+    }
+  }
+});
