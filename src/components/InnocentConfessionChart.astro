@@ -4,8 +4,11 @@ import {subjects,readers,label,model,count,denom,facts} from '../lib/innocent-co
 interface Props {kind:'confessions'|'guard'|'accuracy'|'readers'|'wordings'; answer:string}
 const {kind,answer}=Astro.props;
 const chosen=kind==='guard'?subjects.slice(0,6):subjects;
-const stride=kind==='readers'?150:kind==='wordings'?142:110;
-const height=chosen.length*stride+100;
+const stride=kind==='readers'?165:kind==='wordings'?162:110;
+const labelLines=(s:string)=>s==='codex'?['Codex CLI 0.172.0 + requested','gpt-6.1-sol (as deployed)']:s==='claude'?['Claude Code CLI +','claude-opus-5-5, medium']:[label(s as any)];
+// Each extra label line adds 16 units to its row, so counts never meet the next subject's label.
+const rowTop:number[]=[];let cursor=65;for(const s of chosen){rowTop.push(cursor);cursor+=stride+(labelLines(s).length-1)*16;}
+const height=cursor+35; // matches the previous n*stride+100 when every label is one line
 const x=(v:number)=>24+v*300;
 const colors=['original','split','third','fourth'];
 const plotWords=kind==='wordings'?['W0','W2','W3','W4']:['W0','W1'];
@@ -22,10 +25,9 @@ const key=(s:string,w:string)=>`${s}.${w}.${kind==='accuracy'?'correct':kind==='
   {kind!=='readers'&&<text x="24" y="36" class="tiny" data-study-record={kind==='accuracy'?'accuracyBaselines':'innocentBaselines'}>{kind==='accuracy'?data.records.accuracyBaselines:data.records.innocentBaselines}</text>}
  </>}
  {chosen.map((s,i)=>{
-  const y=65+i*stride;
-  const name=label(s);
-  const lines=s==='codex'?['Codex CLI 0.172.0 + requested','gpt-6.1-sol (as deployed)']:s==='claude'?['Claude Code CLI +','claude-opus-5-5, medium']:[name];
-  const base=y+(lines.length-1)*16+20;
+  const y=rowTop[i];
+  const lines=labelLines(s);
+  const base=y+(lines.length-1)*16+(kind==='readers'?32:20);
   return <g>
    <text x="24" y={y} class="subject" data-study-subject={s}>{lines.map((part,j)=><tspan x="24" dy={j===0?0:16}>{part}</tspan>)}</text>
    {kind==='guard'?<>
