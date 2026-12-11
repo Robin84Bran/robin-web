@@ -85,6 +85,8 @@ const recaps = data.weekly_recaps ?? [{
   marked_at: data.season.start,
   headline: 'Twenty-one paper portfolios open at $300,000; the market has not separated the seven teams yet.',
 }];
+const latestScoredWeek = recaps.at(-1)?.week_id ?? 'GENESIS';
+const showRecoveryUpdate = latestScoredWeek.localeCompare('W011') < 0;
 const weeks = Array.from(new Set(series.flatMap((row) => row.points.map((point) => point.week_id))));
 const chartWidth = 1000;
 const chartHeight = 430;
@@ -166,6 +168,15 @@ const schema = publicReady
         <div><strong>2028·12·10</strong><span>terminal mark</span></div>
       </div>
     </header>
+
+    {showRecoveryUpdate && (
+      <aside class="olympics__update" aria-labelledby="round-update-title">
+        <p class="eyebrow">ROUND UPDATE · <time datetime="2026-12-11">11 DECEMBER 2026</time></p>
+        <h2 id="round-update-title">W011 is next. Scores remain through {latestScoredWeek}.</h2>
+        <p>The tournament has resumed. W011’s frozen cutoff is <time datetime="2026-12-11T21:00:00Z">12 December, 05:00 HKT</time>, with paper execution scheduled for <time datetime="2026-12-14T15:00:00Z">14 December, 23:00 HKT</time>.</p>
+        <p>W010 remains unscored because the required execution-price evidence was unavailable. It will not be reconstructed using later prices. The chart and leaderboard below retain the last verified results; new scores will appear after scoring and the required publication checks.</p>
+      </aside>
+    )}
 
     <section class="olympics__race" aria-labelledby="race-title" data-nav-chart>
       <div class="olympics__section-heading">
@@ -291,7 +302,7 @@ const schema = publicReady
           <p class="eyebrow">SCOREBOARD</p>
           <h2 id="score-title">Only what can be settled.</h2>
         </div>
-        <span>{data.weeks_completed} weeks complete</span>
+        <span>{data.weeks_completed} scored weeks · through {latestScoredWeek}</span>
       </div>
       {data.leaderboard.length ? (
         <ol>
@@ -313,7 +324,7 @@ const schema = publicReady
 
     <footer class="olympics__receipt">
       <span>Paper-only · score-only</span>
-      <span>Last verified {date} HKT</span>
+      <span>Scores last verified {date} HKT</span>
     </footer>
   </article>
 </BaseLayout>
@@ -347,6 +358,9 @@ const schema = publicReady
   .olympics__facts div { display: grid; min-width: 0; gap: .35rem; padding: 1.4rem; background: var(--moon); }
   .olympics__facts strong { font: 500 clamp(1.35rem, 2.7vw, 2rem)/1 var(--serif); white-space: nowrap; }
   .olympics__facts span { color: var(--muted); font-size: .78rem; text-transform: uppercase; letter-spacing: .1em; }
+  .olympics__update { margin-top: 3rem; padding: clamp(1.25rem, 3vw, 2rem); border: 1px solid color-mix(in srgb, var(--ink) 18%, transparent); background: color-mix(in srgb, var(--ink) 3%, transparent); }
+  .olympics__update h2 { max-width: 45rem; font-size: clamp(1.6rem, 3.5vw, 2.4rem); }
+  .olympics__update > p:not(.eyebrow) { max-width: 54rem; color: var(--muted); line-height: 1.65; }
   .olympics__race, .olympics__stories, .olympics__rules, .olympics__field, .olympics__score { margin-top: clamp(5rem, 10vw, 9rem); padding-top: 2rem; border-top: 1px solid color-mix(in srgb, var(--ink) 14%, transparent); }
   .olympics__section-heading { display: grid; grid-template-columns: 1.1fr .9fr; align-items: end; gap: clamp(2rem, 7vw, 7rem); }
   .olympics__section-heading > p { max-width: 34rem; margin: 0; color: var(--muted); line-height: 1.55; }
