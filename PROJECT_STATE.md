@@ -1,3 +1,41 @@
+## Ouroboros daily release checkpoint — 11 December 2026
+
+The Daily Briefing, Daily Action Flow and Daily Action Item are `DONE /
+CONFIRMED` in English, Simplified Chinese, Traditional Chinese and Japanese.
+The same-date supported-app reference was `READY`; its eight leads were treated
+as candidates and checked against independently reopened public sources.
+Thirteen selected source responses were captured and hashed. Two Farside
+responses returned HTTP 403 and remain explicit coverage limitations rather
+than missing or zero. Friday's Blog lane is `NO_ISSUE / ROBIN_OWNED` under the
+existing M/W/F rhythm.
+
+Signal 5's feature, *The Million-Dollar Order That Never Fit*, is Teddy's
+genuine existing-Chat manuscript. Raw body SHA-256
+`08c8e619ff1ba380328de4346202c2d08e2ac5861a798fc203d2883e04d6b7ce`
+became public body SHA-256
+`5cf56a70e482715446b83c61b94ce24994b5a040eb6574f9157e23cf021f5173`
+through exactly three rich-link transport conversions and four
+escaped-terminal-period repairs, with no prose change. Separate factual review
+found no material error; all three translations passed fidelity review. The API
+fallback was not used, and no technical model substituted as writer.
+
+Content PR #484 passed exact-head `verify` and merged through protected `main`
+as `08879cb1f13e39c7f296271d10f51292753cbf3c`. Automated review identified a
+stale inherited Signal 8 heading in both Chinese Action Flow editions; the
+branch was corrected, rechecked and reviewed before merge. Post-merge guard run
+`48688033877` passed, and managed Workers Build
+`162d7d80-f33d-4b43-826b-98f5af778db2` succeeded. No direct deployment or
+protection bypass was used.
+
+All twelve dated pages and all four dated images matched the release build byte
+for byte. Homepage, Ouroboros, Meaning, Binary, Portfolio and sitemap canaries
+returned HTTP 200. Desktop and 390-pixel mobile renders have one H1, no
+horizontal overflow, no broken images and no console errors. Telegram receipts
+are message IDs 1969, 1970 and 1971. Signal 5 entered the unscheduled pool as
+`CANDIDATE / UNSELECTED`; Signal 6 entered private evidence intake as
+`UNVERIFIED_DAILY_SIGNAL / HOLD_RESEARCH_REQUIRED`. Private reference bytes,
+source captures, Chat provenance and audit receipts remain outside GitHub.
+
 ## Ouroboros daily release checkpoint — 10 December 2026
 
 The Daily Briefing, Daily Action Flow and Daily Action Item are `DONE /
