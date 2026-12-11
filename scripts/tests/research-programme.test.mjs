@@ -1,3 +1,4 @@
+import './innocent-confession.test.mjs';
 import './intelligence-discovery.test.mjs';
 import test from 'node:test';
 import { checkLearningPaths } from '../lib/check-learning-paths.mjs';

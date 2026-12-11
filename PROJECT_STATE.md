@@ -759,3 +759,9 @@ baseline 0/5; outcomes are re-measured at the monthly review, not claimed yet.
 Executive summary, measurement and owner steps: [SEO_GEO.md](docs/SEO_GEO.md).
 After each verified release run the [IndexNow routine](docs/INDEXNOW.md).
 Open human step: Bing Webmaster sign-in and Search Console import.
+
+## Study 14 page — The Innocent Confession, 11 December 2026
+
+Codex built the static results page at `/research/innocent-confession/`, delegated by Claude within Robin's Study 14 authorization. It has seven accessible SVGs, exact interval tables, a hub card, sitemap/SEO registration and render/discovery regressions. H1 failed on the harmed-world guard. The frontier cohorts are descriptive, and amendments C1, C2, C3 and C3.1 are disclosed. Claude reviewed the page against the results. Claude rounded intervals and bounds to three places, named the Qwen subjects through data-backed labels, and checked the page at phone width and in Night mode in a browser.
+
+The full offline `release:check` passed (exit 0). The number check passed for 349 rendered analysis facts and 38 provenance/rule records (`docs/research/innocent-confession-number-check.txt`). Still UNKNOWN: the Codex subject's returned identity and effort (720/720), and the engineering model ID.

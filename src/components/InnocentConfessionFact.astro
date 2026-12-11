@@ -1,0 +1,9 @@
+---
+import data from '../data/innocent-confession-study.json';
+import {facts} from '../lib/innocent-confession';
+interface Props {id:string; record?:boolean}
+const {id,record=false}=Astro.props;
+const value=record?data.records[id as keyof typeof data.records]:facts[id];
+if(value===undefined)throw new Error(`Unknown Study 14 fact: ${id}`);
+---
+<span data-study-fact={record?undefined:id} data-study-record={record?id:undefined}>{value}</span>
