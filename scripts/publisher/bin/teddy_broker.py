@@ -12,6 +12,15 @@ import tempfile
 from pathlib import Path
 
 
+DEFAULT_ARTICLE_REQUEST = (
+    "Teddy, turn the attached research into today's Ouroboros article, following "
+    "Operation Willow Editorial Skill v1.1. Find the most fascinating insight. "
+    "Tell a compelling discovery story for an intelligent human reader. "
+    "Let the substance determine the length (500–3,000 English words). "
+    "Return the complete English Markdown manuscript with sources."
+)
+
+
 def sha(text):
     return hashlib.sha256(text.encode('utf-8')).hexdigest()
 
@@ -46,8 +55,12 @@ def location(root, key):
 
 
 def prepare(folder, key, day, lane, request, facts):
-    if not request.strip() or not facts.strip():
-        raise ValueError('The publisher must supply the request and verified public facts')
+    if not facts.strip() or (request is not None and not request.strip()):
+        raise ValueError('The publisher must supply verified public facts and any custom request must be nonempty')
+    if request is None:
+        if not key.endswith('-r1'):
+            raise ValueError('Supply an explicit request for an editorial revision')
+        request = DEFAULT_ARTICLE_REQUEST
     prompt = f'Private request ID: {key}\nEdition: {day} HKT\n\n{request}\n\n{facts}'
     packet = {'requestId': key, 'date': day, 'lane': lane, 'promptSha256': sha(prompt)}
     folder.mkdir(parents=True, exist_ok=True, mode=0o700)
@@ -171,8 +184,10 @@ def main():
         return
     folder, day, lane = location(args.root, args.id)
     if args.command == 'prepare':
-        result = prepare(folder, args.id, day, lane, args.request.read_text(encoding='utf-8'),
-                         args.facts.read_text(encoding='utf-8'))
+        if not args.facts:
+            parser.error('--facts is required for prepare')
+        request = args.request.read_text(encoding='utf-8') if args.request else None
+        result = prepare(folder, args.id, day, lane, request, args.facts.read_text(encoding='utf-8'))
     elif not args.thread:
         parser.error('--thread is required')
     elif args.command == 'reserve':

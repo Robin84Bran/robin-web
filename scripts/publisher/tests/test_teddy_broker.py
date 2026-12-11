@@ -58,3 +58,29 @@ class TeddyBrokerTests(unittest.TestCase):
         self.assertEqual(len(broker.outstanding(self.root, day)), 2)
         broker.save(self.root / '202612/20261207/publish-state.json', {'actionItem': {'status': 'DONE'}})
         self.assertEqual([p['lane'] for p in broker.outstanding(self.root, day)], ['special-signal-6'])
+
+    def test_fresh_action_and_special_use_the_same_short_willow_default(self):
+        for name in ('action-signal-5', 'special-signal-6'):
+            with self.subTest(lane=name):
+                key = f'ouroboros-20261212-{name}-r1'
+                folder, day, lane = broker.location(self.root, key)
+                result = broker.prepare(folder, key, day, lane, None, 'Verified facts.')
+                prompt = (folder / 'prompt.md').read_text()
+                expected = f'Private request ID: {key}\nEdition: {day} HKT\n\n'
+                self.assertEqual(prompt, expected + broker.DEFAULT_ARTICLE_REQUEST + '\n\nVerified facts.')
+                self.assertIn('Operation Willow Editorial Skill v1.1', prompt)
+                self.assertIn('500–3,000 English words', prompt)
+                self.assertEqual(broker.prepare(folder, key, day, lane, None, 'Verified facts.'), result)
+
+    def test_default_does_not_replace_a_frozen_packet_or_supply_a_revision(self):
+        folder, day, lane = broker.location(self.root, self.key)
+        with self.assertRaisesRegex(ValueError, 'Use a new revision'):
+            broker.prepare(folder, self.key, day, lane, None, 'One verified fact.')
+        self.assertEqual((folder / 'prompt.md').read_text(), self.prompt)
+        key = self.key[:-1] + '2'
+        folder, day, lane = broker.location(self.root, key)
+        with self.assertRaisesRegex(ValueError, 'explicit request'):
+            broker.prepare(folder, key, day, lane, None, 'One verified fact.')
+        revise = 'Correct only the measurement attribution.'
+        broker.prepare(folder, key, day, lane, revise, 'One verified fact.')
+        self.assertIn(revise, (folder / 'prompt.md').read_text())

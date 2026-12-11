@@ -1,3 +1,31 @@
+# Short Willow briefs — 11 December 2026
+
+Use Operation Willow Editorial Skill v1.1. The writing packet carries one
+question, the decisive verified facts, material limits and public source
+links. Codex keeps detailed evidence, factual review and release checks
+in the existing private records.
+
+## Daily Action Item and Daily Special
+
+> Teddy, turn the attached research into today's Ouroboros article, following Operation Willow Editorial Skill v1.1. Find the most fascinating insight. Tell a compelling discovery story for an intelligent human reader. Let the substance determine the length (500–3,000 English words). Return the complete English Markdown manuscript with sources.
+
+For a new first draft, run
+`python3 daily_briefing/bin/teddy_broker.py prepare --id REQUEST_ID --facts FACTS.md`
+from the website root. The broker supplies the prompt above. If a packet
+already exists, resume from its frozen bytes and receipt. For a substantive
+author correction, use a new revision ID and a precise `--request REQUEST.md`.
+Formatting repairs stay with Codex.
+
+## Daily Brief drafting prompt
+
+> Teddy, write today's Ouroboros Daily Brief from the attached verified facts, following Operation Willow Editorial Skill v1.1. Find the surprising signal behind each story. Explain why it matters to Robin. Write with clarity, elegance, intellectual depth and economy. Return the complete English Markdown manuscript.
+
+Use this wording when asking Teddy to draft a Daily Brief from verified
+facts. The existing scheduled handoffs are the Action Item and Special.
+The Daily Brief keeps its current sourcing, eight slots and four-language
+release checks. For LinkedIn adaptations, aim below 250 words when practical
+and use the existing LinkedIn approval process.
+
 # Direct Teddy connection and ordered fallbacks — 7 December 2026
 
 Robin authorized this order for Daily Action Items and Daily Specials:
@@ -22,7 +50,7 @@ between the publisher and Teddy. The publisher workers keep sole ownership of
 facts, selection, translation, release and their existing locks.
 
 - When a worker has verified and cleared its fact packet for Chat, run
-  `python3 daily_briefing/bin/teddy_broker.py prepare --id REQUEST_ID --request REQUEST.md --facts FACTS.md`
+  `python3 daily_briefing/bin/teddy_broker.py prepare --id REQUEST_ID --facts FACTS.md`
   from the website root. Use `ouroboros-YYYYMMDD-action-signal-5-r1` or
   `ouroboros-YYYYMMDD-special-signal-N-r1`. Use the same ID and exact files on
   retries. Use a new revision only for substantive author corrections.
@@ -74,8 +102,8 @@ factual or editorial changes back to Teddy.
   scheduler or daemon. An app-bound connection is not automatically a headless
   CLI connection: the standalone MCP probe returned an app-pipe error; no global
   MCP setting or account permission was changed.
-- Ask Teddy simply to tell the story from the verified packet, with an English
-  body of at most 3000 words. Keep the shared conversation context. A concise
+- Ask Teddy to tell the story from the verified packet in 500–3,000 English
+  words, sized to the story. Keep the shared conversation context. A concise
   topic/request identifier stays in the private envelope, outside the article.
   Preserve the actual complete manuscript. If retrieval truncates it, use a
   complete Teddy manuscript PR or supported complete copy; never reconstruct it.
