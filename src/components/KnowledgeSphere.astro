@@ -182,10 +182,10 @@ const graph = buildKnowledgeGraph({ experiments:programme.experiments, studies:p
     .atlas-tools { position:relative; inset:auto; width:auto; margin:1.25rem 1.25rem 0; }
     .atlas-search { max-width:22rem; margin-bottom:.8rem; }
     .atlas-search input { font-size:.8rem; }
-    .atlas-domains { display:flex; overflow-x:auto; gap:.4rem; padding-bottom:.5rem; scrollbar-width:thin; scrollbar-color:#a8a18b33 transparent; }
-    .atlas-domains :is(button,a) { flex-shrink:0; gap:.4rem; padding:.4rem .7rem; border:1px solid #ffffff16; font-size:.65rem; min-height:2.75rem; }
+    .atlas-domains { grid-template-columns:repeat(4,minmax(0,1fr)); gap:.4rem; padding-bottom:.5rem; }
+    .atlas-domains :is(button,a) { gap:.4rem; padding:.4rem .7rem; border:1px solid #ffffff16; font-size:.65rem; min-height:2.75rem; }
+    .atlas-domains .atlas-all { grid-column:1/-1; justify-content:center; margin:0; }
     .atlas-domains :is([aria-pressed=true],[data-active]) { border-color:#d1b68077; }
-    .atlas-domains .atlas-all { margin:0; padding:.4rem .7rem; border:1px solid #ffffff16; }
     .atlas-door-letter { font-size:1rem; width:.6rem; }
     .atlas-all > span:last-child { display:none; }
     .atlas-world { position:relative; inset:auto; height:24rem; flex-shrink:0; }
@@ -207,6 +207,10 @@ const graph = buildKnowledgeGraph({ experiments:programme.experiments, studies:p
     .atlas-caption { font-size:.57rem; gap:1rem; }
     .atlas-caption > p { max-width:20rem; }
     .atlas-directory-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.5rem; }
+  }
+  @media (max-width:36rem) {
+    .atlas-search { padding-block:.35rem; margin-bottom:.25rem; }
+    .atlas-domains { grid-template-columns:repeat(2,minmax(0,1fr)); }
   }
   @media (prefers-reduced-motion:reduce) { .sphere-node,.atlas-domains :is(button,a) { transition:none; } }
 </style>
