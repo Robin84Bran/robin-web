@@ -1,0 +1,556 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-12",
+  "updated": "2026-12-12",
+  "signalCount": 8,
+  "briefingPath": "/ouroboros/202612/20261212/",
+  "actionItemPath": "/ouroboros/202612/20261212/action_item/",
+  "hero": "/daily-briefing/20261212/hero.webp",
+  "ogImage": "/daily-briefing/20261212/og.webp",
+  "actionHero": "/action-item/20261212/hero.webp",
+  "actions": [
+    {
+      "signal": 1,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "2026-12-11",
+      "visualLabel": "The documentation establishes the scheduled standard-API shutdowns and replacements; this edition did not call a retired model or test a RobinOS recovery path.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://developers.openai.com/api/docs/deprecations"
+        }
+      ]
+    },
+    {
+      "signal": 2,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-10",
+      "visualLabel": "The 25 percent improvement is attributed to Robotera and lacks the staffing, paid-hour and intervention denominator needed to reproduce labor productivity.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.ehangzhou.gov.cn/2026-12/11/c_299952.htm"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.ehangzhou.gov.cn/2026-11/26/c_299807.htm"
+        },
+        {
+          "label": "Source 3",
+          "url": "https://www.agilityrobotics.com/content/digit-moves-over-100k-totes"
+        }
+      ]
+    },
+    {
+      "signal": 3,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-10",
+      "visualLabel": "The two fund groups together lost 21.7 million dollars, but the tables do not identify investor intent or establish that the same holders switched from BTC to ETH.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://farside.co.uk/btc/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://farside.co.uk/eth/"
+        }
+      ]
+    },
+    {
+      "signal": 4,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "2026-12-10",
+      "visualLabel": "The December 10 change is a liquidity-provider incentive program, not the first listing of these contracts, and the public filing redacts quoting requirements.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.cftc.gov/filings/orgrules/rules11252659873.pdf"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.coinbase.com/derivatives/prediction-markets"
+        }
+      ]
+    },
+    {
+      "signal": 5,
+      "deepDiveAvailable": true,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "2026-12-11",
+      "visualLabel": "Only five businesses ran per model over 77 hours; the organizer says one success may be luck, monitored traces throughout and would have intervened if a paid order were not delivered.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://andonlabs.com/evals/mmm-bench"
+        },
+        {
+          "label": "Action Item",
+          "url": "https://iamrobin.ai/ouroboros/202612/20261212/action_item/"
+        }
+      ]
+    },
+    {
+      "signal": 6,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "2026-12-10",
+      "visualLabel": "Batch eligibility is not authorization to energize; protected project detail prevents this aggregate from being treated as 180 GW of approved AI data-center demand or revenue.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.ercot.com/files/docs/2026/12/10/Cover-Letter-for-PUC-Filing-of-Batch-Zero-Eligibility-Verification-and-Audit-Report.pdf"
+        }
+      ]
+    },
+    {
+      "signal": 7,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-08",
+      "visualLabel": "Revenue, preference terms and customer acceptance metrics were undisclosed; a separate 100 million dollar government R&D award is not customer revenue, and physical qubits are not fault-tolerant logical qubits.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://atom-computing.com/atom-computing-raises-355-million-series-d-at-a-6-billion-post-money-valuation-following-record-year-of-commercial-and-technical-milestones/"
+        }
+      ]
+    },
+    {
+      "signal": 8,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "2026-12-09",
+      "visualLabel": "A reduction can reflect third-party use, NVIDIA R&D use or failed build contingencies; the filing does not provide a customer-by-customer or project-by-project bridge.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+        }
+      ]
+    }
+  ],
+  "editions": {
+    "en": {
+      "title": "Daily Action Flow, December 12, 2026",
+      "description": "Eight bounded actions test model retirement, robot labor, ETF breadth, executable prediction markets, customer learning, grid readiness, quantum acceptance and neocloud demand.",
+      "centralJudgment": "A large number becomes useful when its next boundary is visible: exactly-once recovery, paid human-hours, settled flows, executable spreads, delivered orders, energization, customer acceptance or paid compute use.",
+      "fieldLine": "Eight signals. Signal 5 asks what the first $1,000 learned before anyone funds the second.",
+      "deepDiveTitle": "The AI That Won by Selling Nothing",
+      "reopen": "Reopen the cited source and preserve its stated evidence limit before acting.",
+      "done": "A dated artifact records the source, denominator, result and unresolved gap; otherwise keep this item WATCHING.",
+      "inLanguage": "en",
+      "languageSlug": "",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "Frontier agents",
+          "title": "Frontier agents: When a model retires, can the job finish exactly once?",
+          "why": "The expensive failure for a one-person company is often not a few extra dollars. It is waking the owner when a task is 80% complete to ask whether it already sent.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "In staging, make the model unavailable immediately after a briefing draft is saved. Verify that the fallback resumes from the checkpoint and produces exactly one final copy, recording human interventions and duplicate sends."
+          ],
+          "done": "A dated artifact records the source, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI: A contest shows capability; the night shift shows value",
+          "why": "A warehouse operator wants to know how many people must appear when a box jams at 3 a.m., not whether the robot can pick one box once.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "In the next customer-side full-shift report, record one measure only: extra acceptable parcels per paid human-hour, including interventions, jam clearing and resets."
+          ],
+          "done": "A dated artifact records the source, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto capital",
+          "title": "Crypto capital: BTC ETFs lost money while IBIT and Ether took it in",
+          "why": "The total hides product selection. Three settled sessions in the same direction would mean more than one day of offsetting flows.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Fix the final BTC and ETH ETF totals for the complete December 10, 11 and 14 sessions. Mark a possible rotation only if BTC redemptions alongside ETH creations persist."
+          ],
+          "done": "A dated artifact records the source, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 4,
+          "domain": "Financial innovation",
+          "title": "Financial innovation: Trade fifteen minutes of DOGE without holding DOGE",
+          "why": "The same meme coin can attract holders and people who only want to bet on the crowd’s next move. Those are different market structures.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "During a quiet DOGE interval, record the executable spread for one fixed small order. Use that spread, rather than frenzy-period turnover, to judge whether the market is usable."
+          ],
+          "done": "A dated artifact records the source, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 5,
+          "domain": "The iamrobin.ai desk",
+          "title": "The iamrobin.ai desk: How did an AI that sold nothing win?",
+          "why": "This is less a ranking of the “best model” than a capital-allocation question: should the next round buy low burn or customer learning?",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Ask Teddy to write The AI That Won by Selling Nothing for the [December 12 Action Item](https://iamrobin.ai/ouroboros/202612/20261212/action_item/). Open on the zero-sale winner, reconstruct the 12 delivered orders, separate money preserved from customer learning purchased, and return to who should receive the second $1,000. Codex handles only independent fact review, faithful translation, implementation and release."
+          ],
+          "done": "A dated artifact records the source, denominator, result and unresolved gap; otherwise keep this item WATCHING.",
+          "deepDiveTitle": "The AI That Won by Selling Nothing"
+        },
+        {
+          "signal": 6,
+          "domain": "AI infrastructure",
+          "title": "AI infrastructure: Texas screened 180,072 MW. None of it is revenue yet.",
+          "why": "In a Token Factory model, the valuable date is when a powered facility can start billing. Translating requested capacity into a defensible cash-flow start date is where engineering and capital meet.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "In ERCOT’s December 17 meeting material, track one number only: how much of the 180,072 MW has a verifiable energization commitment. If it is undisclosed, leave it blank."
+          ],
+          "done": "A dated artifact records the source, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 7,
+          "domain": "Late-stage private markets",
+          "title": "Late-stage private markets: Atom raised $355 million. The next gate is customer acceptance.",
+          "why": "Quantum hardware consumes both manufacturing and deployment capital. A higher valuation does not replace customer-side operating evidence.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Reassess only when the first customer acceptance result reports logical error rate and sustained circuit length together; then decide whether to upgrade to INVESTIGATE."
+          ],
+          "done": "A dated artifact records the source, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 8,
+          "domain": "Public equities",
+          "title": "Public equities: NVIDIA buys compute too. A falling balance has three meanings.",
+          "why": "The commitment links chip sales, project finance and end demand for compute. Reading only the falling balance merges successful use with failed construction.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "In the next filing, seek one bridge that divides commitment reductions into external paid use, NVIDIA internal use and project-condition changes. Without that split, do not call the decline realized demand."
+          ],
+          "done": "A dated artifact records the source, denominator, result and unresolved gap; otherwise keep this item WATCHING."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "每日行动流，2026年12月12日",
+      "description": "八项有边界的行动，检验模型退役、机器人工时、ETF广度、预测市场可成交性、客户学习、电网准备度、量子验收与新云需求。",
+      "centralJudgment": "大数字只有在下一道边界清晰时才有用：恰好一次恢复、付薪人工时、已结算资金流、可成交点差、已交付订单、通电、客户验收或付费算力使用。",
+      "fieldLine": "八个信号。信号5先问第一笔1,000美元买到了什么学习，再决定是否投入第二笔。",
+      "deepDiveTitle": "靠零销售夺冠的AI",
+      "reopen": "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+      "done": "带日期的产物记录来源、分母、结果与未解缺口；否则保持 WATCHING。",
+      "inLanguage": "zh-Hans",
+      "languageSlug": "zh-hans",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿智能体",
+          "title": "前沿智能体：模型退休时，任务能不能只交付一次",
+          "why": "一人公司的昂贵故障，往往不是多花几美元，而是工作做了八成，系统又把老板叫醒确认是否已经发送。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "在测试环境让一条简报任务保存草稿后遇到“模型不可用”，验证备用模型能否从断点交出唯一一份成稿，并记录人工介入次数与重复发送次数。"
+          ],
+          "done": "带日期的产物记录来源、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI：比赛看会不会做，夜班看值不值得用",
+          "why": "工厂老板想知道的不是机器人能否抓一次箱子，而是凌晨三点卡箱时要叫多少人来。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "等下一份客户侧整班报告，只记录一个指标：把接管、解卡和重启都算进去后，每个付薪人工小时多处理了多少合格件。"
+          ],
+          "done": "带日期的产物记录来源、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "加密资本",
+          "title": "加密资本：BTC ETF 流出，IBIT 与 ETH 却逆向流入",
+          "why": "总数隐藏了产品选择。持续三天的同向流量，比一天里互相抵消的数字更接近可用信号。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "固定汇总12月 10、11、14日三个完整交易日的 BTC 与 ETH ETF 最终净流量，只有“BTC 净赎回、ETH 净申购”持续出现才标记为可能轮动。"
+          ],
+          "done": "带日期的产物记录来源、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "金融创新",
+          "title": "金融创新：可以买十五分钟的 DOGE 方向，不必持有 DOGE",
+          "why": "同一枚 meme 币可以吸引持币者，也可以吸引只想押下一刻人群方向的人。这是两种不同的市场结构。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "选一个 DOGE 安静时段，用固定小额订单记录可执行买卖价差；只用这个价差判断盘口是否可用，不用热闹时的成交量代替。"
+          ],
+          "done": "带日期的产物记录来源、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 编辑台",
+          "title": "iamrobin.ai 编辑台：一单没卖，为什么还能赢",
+          "why": "这不是选“最好模型”的排行榜，而是一道资本配置题：第二轮资金究竟购买低消耗，还是购买真实客户带来的学习。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "Teddy 出版任务。 请 Teddy 写 The AI That Won by Selling Nothing，中文工作题《一单没卖，怎么就赢了？》，发布到 [12月12日 Action Item](https://iamrobin.ai/ouroboros/202612/20261212/action_item/)。从零销售冠军开场，还原12笔已交付订单，拆开“少亏的钱”和“买到的客户学习”，最后回到谁应获得第二个1,000美元。Codex 只做独立事实审计、忠实翻译、实现和发布。"
+          ],
+          "done": "带日期的产物记录来源、分母、结果与未解缺口；否则保持 WATCHING。",
+          "deepDiveTitle": "靠零销售夺冠的AI"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基建",
+          "title": "AI 基建：180,072 MW 通过初筛，一瓦也还不能当收入",
+          "why": "对 Token Factory，真正值钱的是机房哪一天能带电并开始收费。把申请容量翻译成可辩护的现金流起算日，是工程与资本的交汇点。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "在12月17日 ERCOT 会议材料里只追一个数：180,072 MW 中有多少已经获得可核验的送电承诺；没有披露就继续留空。"
+          ],
+          "done": "带日期的产物记录来源、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "后期私募",
+          "title": "后期私募：Atom Computing 融了3.55亿美元，下一关在客户验收",
+          "why": "量子硬件同时消耗制造资本和部署资本。估值上升无法替代客户侧的可运行证据。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "WATCH。 等首份客户验收结果同时给出逻辑错误率与可持续电路长度，再决定是否升级为 INVESTIGATE。"
+          ],
+          "done": "带日期的产物记录来源、分母、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "公开市场",
+          "title": "公开市场：英伟达也在买算力，余额下降有三种意思",
+          "why": "这笔承诺把芯片销售、项目融资和最终算力需求连在一起。只看余额下降会把成功使用与建设失败混成同一个信号。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "下一份季报只追一张桥接表：把承诺下降拆成外部付费使用、NVIDIA 自用、项目条件变化三项；无法拆分时不把下降解读为需求兑现。"
+          ],
+          "done": "带日期的产物记录来源、分母、结果与未解缺口；否则保持 WATCHING。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "每日行動流，2026年12月12日",
+      "description": "八項有邊界的行動，檢驗模型退役、機器人工時、ETF廣度、預測市場可成交性、客戶學習、電網準備度、量子驗收與新雲需求。",
+      "centralJudgment": "大數字只有在下一道邊界清晰時才有用：恰好一次恢復、付薪人工時、已結算資金流、可成交點差、已交付訂單、通電、客戶驗收或付費算力使用。",
+      "fieldLine": "八個訊號。訊號5先問第一筆1,000美元買到了甚麼學習，再決定是否投入第二筆。",
+      "deepDiveTitle": "靠零銷售奪冠的AI",
+      "reopen": "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+      "done": "帶日期的產物記錄來源、分母、結果與未解缺口；否則保持 WATCHING。",
+      "inLanguage": "zh-Hant",
+      "languageSlug": "zh-hant",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿智能體",
+          "title": "前沿智能體：模型退休時，任務能不能只交付一次",
+          "why": "一人公司的昂貴故障，往往不是多花幾美元，而是工作做了八成，系統又把老闆叫醒確認是否已經發送。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "在測試環境讓一條簡報任務保存草稿後遇到“模型不可用”，驗證備用模型能否從斷點交出唯一一份成稿，並記錄人工介入次數與重複發送次數。"
+          ],
+          "done": "帶日期的產物記錄來源、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI：比賽看會不會做，夜班看值不值得用",
+          "why": "工廠老闆想知道的不是機器人能否抓一次箱子，而是凌晨三點卡箱時要叫多少人來。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "等下一份客户側整班報告，只記錄一個指標：把接管、解卡和重啓都算進去後，每個付薪人工小時多處理了多少合格件。"
+          ],
+          "done": "帶日期的產物記錄來源、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "加密資本",
+          "title": "加密資本：BTC ETF 流出，IBIT 與 ETH 卻逆向流入",
+          "why": "總數隱藏了產品選擇。持續三天的同向流量，比一天裏互相抵消的數字更接近可用信號。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "固定彙總12月 10、11、14日三個完整交易日的 BTC 與 ETH ETF 最終淨流量，只有“BTC 淨贖回、ETH 淨申購”持續出現才標記為可能輪動。"
+          ],
+          "done": "帶日期的產物記錄來源、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "金融創新",
+          "title": "金融創新：可以買十五分鐘的 DOGE 方向，不必持有 DOGE",
+          "why": "同一枚 meme 幣可以吸引持幣者，也可以吸引只想押下一刻人羣方向的人。這是兩種不同的市場結構。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "選一個 DOGE 安靜時段，用固定小額訂單記錄可執行買賣價差；只用這個價差判斷盤口是否可用，不用熱鬧時的成交量代替。"
+          ],
+          "done": "帶日期的產物記錄來源、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 編輯台",
+          "title": "iamrobin.ai 編輯台：一單沒賣，為什麼還能贏",
+          "why": "這不是選“最好模型”的排行榜，而是一道資本配置題：第二輪資金究竟購買低消耗，還是購買真實客户帶來的學習。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "Teddy 出版任務。 請 Teddy 寫 The AI That Won by Selling Nothing，中文工作題《一單沒賣，怎麼就贏了？》，發佈到 [12月12日 Action Item](https://iamrobin.ai/ouroboros/202612/20261212/action_item/)。從零銷售冠軍開場，還原12筆已交付訂單，拆開“少虧的錢”和“買到的客户學習”，最後回到誰應獲得第二個1,000美元。Codex 只做獨立事實審計、忠實翻譯、實現和發佈。"
+          ],
+          "done": "帶日期的產物記錄來源、分母、結果與未解缺口；否則保持 WATCHING。",
+          "deepDiveTitle": "靠零銷售奪冠的AI"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基建",
+          "title": "AI 基建：180,072 MW 通過初篩，一瓦也還不能當收入",
+          "why": "對 Token Factory，真正值錢的是機房哪一天能帶電並開始收費。把申請容量翻譯成可辯護的現金流起算日，是工程與資本的交匯點。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "在12月17日 ERCOT 會議材料裏只追一個數：180,072 MW 中有多少已經獲得可核驗的送電承諾；沒有披露就繼續留空。"
+          ],
+          "done": "帶日期的產物記錄來源、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "後期私募",
+          "title": "後期私募：Atom Computing 融了3.55億美元，下一關在客户驗收",
+          "why": "量子硬件同時消耗製造資本和部署資本。估值上升無法替代客户側的可運行證據。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "WATCH。 等首份客户驗收結果同時給出邏輯錯誤率與可持續電路長度，再決定是否升級為 INVESTIGATE。"
+          ],
+          "done": "帶日期的產物記錄來源、分母、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "公開市場",
+          "title": "公開市場：英偉達也在買算力，餘額下降有三種意思",
+          "why": "這筆承諾把芯片銷售、項目融資和最終算力需求連在一起。只看餘額下降會把成功使用與建設失敗混成同一個信號。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "下一份季報只追一張橋接表：把承諾下降拆成外部付費使用、NVIDIA 自用、項目條件變化三項；無法拆分時不把下降解讀為需求兑現。"
+          ],
+          "done": "帶日期的產物記錄來源、分母、結果與未解缺口；否則保持 WATCHING。"
+        }
+      ]
+    },
+    "ja": {
+      "title": "デイリー・アクション・フロー、2026年12月12日",
+      "description": "8つの限定行動で、モデル廃止、ロボット労働、ETFの広がり、予測市場の約定性、顧客学習、電力網の準備、量子受入れ、ネオクラウド需要を確かめる。",
+      "centralJudgment": "大きな数字が役立つのは、次の境界が見えるときだ。重複なしの復旧、有給人時、確定フロー、約定可能スプレッド、納品済み注文、通電、顧客受入れ、または有料計算利用を追う。",
+      "fieldLine": "8つのシグナル。シグナル5は、次の1,000ドルを出す前に最初の1,000ドルが何を学んだかを問う。",
+      "deepDiveTitle": "何も売らずに勝ったAI",
+      "reopen": "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+      "done": "日付入り成果物に情報源、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。",
+      "inLanguage": "ja",
+      "languageSlug": "ja",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "フロンティア・エージェント",
+          "title": "フロンティア・エージェント：モデル引退後も仕事を一度だけ完遂できるか",
+          "why": "一人会社で高くつくのは数ドルの追加費用より、8割終わった仕事が「もう送ったか」を確認するためにオーナーを起こすことだ。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "ステージング環境で、簡報の下書き保存直後にモデルを利用不能にする。代替モデルがチェックポイントから再開し、完成版を一つだけ出せるかを検証し、人の介入回数と重複送信回数を記録する。"
+          ],
+          "done": "日付入り成果物に情報源、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI：競技は「できる」を、夜勤は「使う価値」を示す",
+          "why": "倉庫運営者が知りたいのは、一度箱をつかめるかではない。午前3時に箱が詰まったとき、何人を呼ぶ必要があるかだ。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "次の顧客側の一勤務レポートでは、介入、詰まり解消、再起動を含む有給人時当たりの追加良品処理数だけを記録する。"
+          ],
+          "done": "日付入り成果物に情報源、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 3,
+          "domain": "暗号資産の資本",
+          "title": "暗号資産の資本：BTC ETFから資金が出てもIBITとEtherには入った",
+          "why": "合計値は商品選択を隠す。相殺し合う1日より、同じ方向が3営業日続くほうが使えるシグナルに近い。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "12月10日、11日、14日の完全なBTC・ETH ETF最終フローを固定して合算する。「BTC償還、ETH設定」が続いた場合だけ、ローテーションの可能性を記録する。"
+          ],
+          "done": "日付入り成果物に情報源、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 4,
+          "domain": "金融イノベーション",
+          "title": "金融イノベーション：DOGEを持たずに次の15分を取引する",
+          "why": "同じミームコインに、保有したい人と群衆の次の動きだけを賭けたい人が集まる。両者は別の市場構造だ。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "DOGEが静かな時間帯に、固定した小口注文の実行可能スプレッドを記録する。熱狂時の売買高ではなく、そのスプレッドだけで市場の実用性を判断する。"
+          ],
+          "done": "日付入り成果物に情報源、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai編集部",
+          "title": "iamrobin.ai編集部：一件も売らなかったAIがなぜ勝ったのか",
+          "why": "これは「最高のモデル」を選ぶランキングより、次の資金は低い燃焼率と顧客学習のどちらを買うべきかという資本配分問題だ。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "TeddyにThe AI That Won by Selling Nothing（中国語仮題《一单没卖，怎么就赢了？》）を書いてもらい、[12月12日のAction Item](https://iamrobin.ai/ouroboros/202612/20261212/action_item/)として公開する。販売ゼロの優勝者から始め、納品済み12件を再構成し、守った資金と購入した顧客学習を分け、2回目の1,000ドルを誰に渡すかへ戻る。Codexは独立した事実確認、忠実な翻訳、実装、公開だけを担う。"
+          ],
+          "done": "日付入り成果物に情報源、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。",
+          "deepDiveTitle": "何も売らずに勝ったAI"
+        },
+        {
+          "signal": 6,
+          "domain": "AIインフラ",
+          "title": "AIインフラ：テキサスが180,072 MWを選別しても収益はまだゼロ",
+          "why": "Token Factoryで価値を持つのは、電力が入り請求を開始できる日だ。申請容量を説明可能なキャッシュフロー開始日に翻訳するところで、エンジニアリングと資本が交わる。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "ERCOTの12月17日会議資料で一つの数字だけを追う。180,072 MWのうち、検証可能な送電コミットメントがある容量だ。非開示なら空欄のままにする。"
+          ],
+          "done": "日付入り成果物に情報源、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 7,
+          "domain": "レイトステージ未公開市場",
+          "title": "レイトステージ未公開市場：Atomは3億5,500万ドルを調達、次は顧客受入れ",
+          "why": "量子ハードウェアは製造資本と導入資本をともに消費する。評価額上昇は顧客側の運用証拠を代替しない。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "最初の顧客受入れ結果が論理誤り率と持続可能な回路長を同時に示した時だけ再評価し、INVESTIGATEへの格上げを判断する。"
+          ],
+          "done": "日付入り成果物に情報源、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 8,
+          "domain": "公開株式",
+          "title": "公開株式：NVIDIAも算力を買う。残高減少には三つの意味がある",
+          "why": "このコミットメントは、チップ販売、プロジェクト融資、算力の最終需要をつなぐ。残高減少だけを見ると、利用成功と建設失敗を同じ信号にしてしまう。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "次の提出資料で、コミットメント減少を外部有償利用、NVIDIA内部利用、案件条件の変化に分けたブリッジを探す。内訳がなければ、減少を需要実現とは呼ばない。"
+          ],
+          "done": "日付入り成果物に情報源、分母、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        }
+      ]
+    }
+  }
+}

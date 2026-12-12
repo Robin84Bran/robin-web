@@ -1,3 +1,34 @@
+## Ouroboros daily release candidate — 12 December 2026
+
+The Daily Briefing, Daily Action Flow and Daily Action Item are complete in
+English, Simplified Chinese, Traditional Chinese and Japanese and pass the
+local content contracts. The same-date supported-app reference was `READY`;
+its eight leads were treated as untrusted candidates and compared with
+independently reopened public sources. Thirteen selected source responses were
+captured and hashed. Five captures returned HTTP 403 and remain recorded as
+coverage limitations rather than being converted to missing or zero.
+Saturday's Blog lane is `NO_ISSUE` under the existing M/W/F rhythm.
+
+Signal 5's feature, *The AI That Won by Selling Nothing*, is Teddy's genuine
+existing-Chat revision-2 manuscript. Raw body SHA-256
+`5335b8c8827280747e1745f28f99619d6769a56e278b3351f1f19404a71e028e`
+became public body SHA-256
+`330118a6f6dfd9df0335408a6fab35213c0681bd301283b04b14d1b951ab8a2b`
+through exactly two rich-link transport conversions and two escaped-terminal-
+period repairs, with no prose change. The preserved first response contained
+one overbroad zero-intervention statement; Teddy's supported Chat revision
+removed it. Separate factual review found no remaining material error, and all
+three translations passed fidelity review. The API fallback was not used, and
+no technical model substituted as writer.
+
+Signal 5 entered the unscheduled pool as `CANDIDATE / UNSELECTED`; Signal 6
+entered private evidence intake as `UNVERIFIED_DAILY_SIGNAL /
+HOLD_RESEARCH_REQUIRED`. Private reference bytes, source captures, Chat
+provenance and audit receipts remain outside GitHub. Publication remains
+conditional on exact-head `verify`, protected merge, managed Workers Build,
+exact public readback and Telegram receipts. No direct deployment or
+protection bypass is authorized.
+
 ## Ouroboros daily release checkpoint — 11 December 2026
 
 The Daily Briefing, Daily Action Flow and Daily Action Item are `DONE /
