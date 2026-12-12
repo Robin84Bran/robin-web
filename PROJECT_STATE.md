@@ -1,8 +1,8 @@
-## Ouroboros daily release candidate — 12 December 2026
+## Ouroboros daily release checkpoint — 12 December 2026
 
-The Daily Briefing, Daily Action Flow and Daily Action Item are complete in
-English, Simplified Chinese, Traditional Chinese and Japanese and pass the
-local content contracts. The same-date supported-app reference was `READY`;
+The Daily Briefing, Daily Action Flow and Daily Action Item are `DONE /
+CONFIRMED` in English, Simplified Chinese, Traditional Chinese and Japanese.
+The same-date supported-app reference was `READY`;
 its eight leads were treated as untrusted candidates and compared with
 independently reopened public sources. Thirteen selected source responses were
 captured and hashed. Five captures returned HTTP 403 and remain recorded as
@@ -21,13 +21,22 @@ removed it. Separate factual review found no remaining material error, and all
 three translations passed fidelity review. The API fallback was not used, and
 no technical model substituted as writer.
 
-Signal 5 entered the unscheduled pool as `CANDIDATE / UNSELECTED`; Signal 6
-entered private evidence intake as `UNVERIFIED_DAILY_SIGNAL /
-HOLD_RESEARCH_REQUIRED`. Private reference bytes, source captures, Chat
-provenance and audit receipts remain outside GitHub. Publication remains
-conditional on exact-head `verify`, protected merge, managed Workers Build,
-exact public readback and Telegram receipts. No direct deployment or
-protection bypass is authorized.
+Content PR #494 passed exact-head `verify` at
+`c45090a306f213a19d2f5c4283df9c67ebc1e84b` and merged through protected
+`main` as `88d90fb1a7baf474acad15d7d7c6671e3d4b80c0`. Post-merge guard run
+`48911303998` passed, and managed Workers Build
+`6f779a01-8b88-4f93-8c11-2bb9e482dff9` succeeded. No direct deployment or
+protection bypass was used.
+
+All twelve dated pages and all four dated images matched the release build byte
+for byte. Homepage, Ouroboros, Meaning, Binary, Portfolio and sitemap canaries
+returned HTTP 200. Desktop and 390-pixel mobile renders have one H1, no
+horizontal overflow, no broken images and no console warnings or errors.
+Telegram receipts are message IDs 1979, 1980 and 1981. Signal 5 entered the
+unscheduled pool as `CANDIDATE / UNSELECTED`; Signal 6 entered private evidence
+intake as `UNVERIFIED_DAILY_SIGNAL / HOLD_RESEARCH_REQUIRED`. Private reference
+bytes, source captures, Chat provenance and audit receipts remain outside
+GitHub.
 
 ## Ouroboros daily release checkpoint — 11 December 2026
 
