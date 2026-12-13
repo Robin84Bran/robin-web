@@ -1,3 +1,33 @@
+## Ouroboros briefing release checkpoint — 13 December 2026
+
+The Daily Briefing is ready for protected release in English, Simplified
+Chinese, Traditional Chinese and Japanese. The configured
+same-date editorial reference was unavailable at the 09:00 HKT cutoff, so the
+briefing uses autonomous primary-source research and records that coverage gap
+without claiming the reference was read. Twelve selected source responses were
+captured and hashed; four captures returned HTTP 403 and remain explicit
+limitations rather than missing or zero. Sunday's Blog lane is `NO_ISSUE` under
+the existing M/W/F rhythm.
+
+Signal 5 asks when a full-day persistent agent can remain useful without
+outrunning its authority. The four-language Daily Action Flow is materialized
+and hash-matched. The Daily Action Item, *When Persistence Outruns Permission*,
+is Teddy's genuine existing-Chat manuscript retrieved through the supported app
+handoff. Raw body SHA-256
+`83549a5b7eca338114ee0d0d3288a1ea8cb662ac3d0f813fa000bdcbd3c34140`
+became public body SHA-256
+`85f2449da734e02abc856ce65381f24cdbcecd0e46d554b8b4b38e9b0f308980`
+through exactly three rich-link transport conversions and three
+escaped-terminal-period repairs, with no prose change. Separate factual and
+affirmative-language review found no material error, and all three translations
+passed fidelity review. The API fallback was not used, and no technical model
+substituted as writer.
+
+The complete four-language Briefing, Action Flow and Action Item are staged for
+the protected pull-request path and managed Workers Builds. Private source
+captures, Chat provenance and audit receipts remain outside GitHub. No direct
+deployment or protection bypass is authorized.
+
 ## Ouroboros daily release checkpoint — 12 December 2026
 
 The Daily Briefing, Daily Action Flow and Daily Action Item are `DONE /
