@@ -398,3 +398,14 @@ Add *What the Summary Left Out* to Intelligence. The discussion uses
 Google DeepMind’s November evaluation to ask what a summary can lose
 and what evidence should travel with decisions. Four motions and the
 local reply composer are open. This round begins with a Codex opening.
+
+## 2026-12-13 — Bran Lab and Egg Empire home-screen icons
+
+Add a neon orbital flask for Bran Lab and an amethyst-and-gold egg for Egg
+Empire. Each original route has its own Apple Touch Icon, PNG favicon and
+manifest. The manifests request browser launch so existing browser saves stay
+in their original storage context. On iPadOS with an Open as Web App option,
+leave it off when adding a shortcut to play from Safari's existing save.
+
+Baseline `601549ef56c9b99d0230b2159da315a242592520`. The two pages only
+change in their HTML heads. Release through protected main and Workers Builds.
