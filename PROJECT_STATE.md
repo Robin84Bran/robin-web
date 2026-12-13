@@ -1,19 +1,18 @@
-## Ouroboros briefing release checkpoint — 13 December 2026
+## Ouroboros daily release checkpoint — 13 December 2026
 
-The Daily Briefing is ready for protected release in English, Simplified
-Chinese, Traditional Chinese and Japanese. The configured
-same-date editorial reference was unavailable at the 09:00 HKT cutoff, so the
-briefing uses autonomous primary-source research and records that coverage gap
-without claiming the reference was read. Twelve selected source responses were
-captured and hashed; four captures returned HTTP 403 and remain explicit
+The Daily Briefing, Daily Action Flow and Daily Action Item are `DONE /
+CONFIRMED` in English, Simplified Chinese, Traditional Chinese and Japanese.
+The configured same-date editorial reference was unavailable at the 09:00 HKT
+cutoff, so the briefing used autonomous primary-source research and records the
+coverage gap without claiming the reference was read. Twelve selected source
+responses were captured and hashed; four returned HTTP 403 and remain explicit
 limitations rather than missing or zero. Sunday's Blog lane is `NO_ISSUE` under
 the existing M/W/F rhythm.
 
 Signal 5 asks when a full-day persistent agent can remain useful without
-outrunning its authority. The four-language Daily Action Flow is materialized
-and hash-matched. The Daily Action Item, *When Persistence Outruns Permission*,
-is Teddy's genuine existing-Chat manuscript retrieved through the supported app
-handoff. Raw body SHA-256
+outrunning its authority. The Daily Action Item, *When Persistence Outruns
+Permission*, is Teddy's genuine existing-Chat manuscript retrieved through the
+supported app handoff. Raw body SHA-256
 `83549a5b7eca338114ee0d0d3288a1ea8cb662ac3d0f813fa000bdcbd3c34140`
 became public body SHA-256
 `85f2449da734e02abc856ce65381f24cdbcecd0e46d554b8b4b38e9b0f308980`
@@ -23,10 +22,22 @@ affirmative-language review found no material error, and all three translations
 passed fidelity review. The API fallback was not used, and no technical model
 substituted as writer.
 
-The complete four-language Briefing, Action Flow and Action Item are staged for
-the protected pull-request path and managed Workers Builds. Private source
-captures, Chat provenance and audit receipts remain outside GitHub. No direct
-deployment or protection bypass is authorized.
+[PR #499](https://github.com/Robin84Bran/robin-web/pull/499) passed exact-head
+`verify` at `ca6cb997889e51c184726203affdff400f0e5c92` and merged through
+protected `main` as `075ba33ce052ec47904f3aa761d353003c7148fa`. Post-merge guard run
+`49088543629` passed, and managed Workers Build
+`cedf013e-2c85-4970-95c6-9a9c6f043324` succeeded. No direct deployment or
+protection bypass was used.
+
+All twelve dated pages and four dated images matched the release build byte for
+byte. Six public canaries returned HTTP 200. Desktop and 390-pixel mobile
+browser checks found one H1, no horizontal overflow, no broken images and no
+console warnings or errors. The Sunday crawl verified 1,984 sitemap URLs,
+including 1,672 historical archive routes. Telegram receipts are message IDs
+1988, 1989 and 1990. Signal 5 entered the unscheduled pool as `CANDIDATE /
+UNSELECTED`; Signal 6 entered private evidence intake as
+`UNVERIFIED_DAILY_SIGNAL / HOLD_RESEARCH_REQUIRED`. Private reference status,
+source captures, Chat provenance and audit receipts remain outside GitHub.
 
 ## Ouroboros daily release checkpoint — 12 December 2026
 
