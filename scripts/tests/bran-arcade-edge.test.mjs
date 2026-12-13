@@ -7,7 +7,7 @@ const env = { ASSETS: { fetch: async () => new Response(body, {
   headers: { 'Content-Type': 'text/html', 'Cache-Control': 'public, max-age=0' },
 }) } };
 test('arcade pages opt out of automatic analytics without rewriting HTML', async () => {
-  for (const path of ['/meaning/Bran_lab/', '/meaning/Bran_lab/SuperRun/', '/meaning/Bran_lab/StarboundMath/', '/meaning/Bran_lab/basecamp-steal-an-egg-adventure/']) {
+  for (const path of ['/meaning/Bran_lab/', '/meaning/Bran_lab/SuperRun/', '/meaning/Bran_lab/StarboundMath/', '/meaning/Bran_lab/basecamp-steal-an-egg-adventure/', '/meaning/Bran_lab/tycoon-titans/']) {
     const response = await worker.fetch(new Request('https://iamrobin.ai' + path), env);
     assert.equal(response.status, 200);
     assert.equal(await response.text(), body);
@@ -24,7 +24,7 @@ test('arcade pages opt out of automatic analytics without rewriting HTML', async
 
 test('arcade casing aliases preserve game paths and query parameters', async () => {
   for (const spelling of ['bran_lab','Bran_lab','Bran_Lab']) {
-    for (const tail of ['', '/', '/StarboundMath/?grade=4', '/basecamp-steal-an-egg-adventure/?mission=1', '/shared/arcade.css?v=2']) {
+    for (const tail of ['', '/', '/StarboundMath/?grade=4', '/basecamp-steal-an-egg-adventure/?mission=1', '/tycoon-titans/?city=1', '/shared/arcade.css?v=2']) {
       const url = new URL('https://iamrobin.ai/meaning/' + spelling + tail);
       const expected = new URL(url);
       expected.pathname = expected.pathname.replace('/'+spelling, '/Bran_lab');
@@ -48,4 +48,40 @@ test('short egg address opens the existing camp and keeps the query', async () =
     const response = await worker.fetch(new Request('https://iamrobin.ai' + path), env);
     assert.equal(response.headers.get('Location'), null);
   }
+});
+
+test('the short tycoon address keeps the query and leaves neighbouring paths alone', async () => {
+  for (const path of ['/tycoon', '/tycoon/', '/TYCOON', '/Tycoon/']) {
+    const response = await worker.fetch(new Request('https://iamrobin.ai' + path + '?city=1'), env);
+    assert.equal(response.status, 301);
+    assert.equal(response.headers.get('Location'), 'https://iamrobin.ai/meaning/Bran_lab/tycoon-titans/?city=1');
+  }
+  for (const path of ['/tycoons', '/tycoon/other']) {
+    const response = await worker.fetch(new Request('https://iamrobin.ai' + path), env);
+    assert.equal(response.headers.get('Location'), null);
+  }
+});
+
+test('only Tycoon Titans HTML adds ECB to connect-src', async () => {
+  const policy = async (path, assets = env) => {
+    const response = await worker.fetch(new Request('https://iamrobin.ai' + path), assets);
+    return response.headers.get('Content-Security-Policy');
+  };
+  const game = '/meaning/Bran_lab/tycoon-titans/';
+  const arcade = await policy('/meaning/Bran_lab/');
+  assert.doesNotMatch(arcade, /ecb\.europa\.eu/);
+  for (const path of [game, game + 'index.html', game + '?city=1']) {
+    assert.equal(await policy(path), arcade.replace("connect-src 'self'", "connect-src 'self' https://data-api.ecb.europa.eu"));
+  }
+  for (const path of [game + 'other/', '/meaning/Bran_lab/basecamp-steal-an-egg-adventure/']) {
+    assert.equal(await policy(path), arcade);
+  }
+  for (const headers of [{}, {'Content-Type':'text/html'}]) {
+    const cached = { ASSETS: { fetch: async () => new Response(null, {status: 304, headers}) } };
+    assert.equal(await policy(game, cached), await policy(game));
+    assert.doesNotMatch(await policy('/meaning/Bran_lab/', cached), /ecb\.europa\.eu/);
+  }
+  const missing = { ASSETS: { fetch: async () => new Response(body, {status: 404, headers: {'Content-Type': 'text/html'}}) } };
+  assert.equal(await policy(game, missing), arcade);
+  assert.doesNotMatch(await policy('/meaning/'), /ecb\.europa\.eu/);
 });
