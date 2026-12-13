@@ -1,0 +1,556 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-13",
+  "updated": "2026-12-13",
+  "signalCount": 8,
+  "briefingPath": "/ouroboros/202612/20261213/",
+  "actionItemPath": "/ouroboros/202612/20261213/action_item/",
+  "hero": "/daily-briefing/20261213/hero.webp",
+  "ogImage": "/daily-briefing/20261213/og.webp",
+  "actionHero": "/action-item/20261213/hero.webp",
+  "actions": [
+    {
+      "signal": 1,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "2026-12-11",
+      "visualLabel": "The 24-hour results are provider internal evaluations; this edition did not independently test completion, cost, recovery or permission behavior in RobinOS.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://developers.openai.com/api/docs/changelog"
+        }
+      ]
+    },
+    {
+      "signal": 2,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-07",
+      "visualLabel": "AMD disclosed neither the purchase price nor customer-side reductions in validation time, failures or cost.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/"
+        }
+      ]
+    },
+    {
+      "signal": 3,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-11",
+      "visualLabel": "ETF tables do not identify investor intent; a weekend price is a market observation and does not establish that ETF outflows caused the move.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://farside.co.uk/bitcoin-etf-flow-all-data/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://farside.co.uk/ethereum-etf-flow-all-data/"
+        },
+        {
+          "label": "Source 3",
+          "url": "https://www.coingecko.com/en/coins/bitcoin/historical_data"
+        }
+      ]
+    },
+    {
+      "signal": 4,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "2026-12",
+      "visualLabel": "The paper is a readiness framework, not evidence that a cryptographically relevant quantum computer exists or that any named payment rail has completed migration.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://corporate.visa.com/content/dam/VCOM/corporate/visa-perspectives/security-and-trust/documents/securing-payments-in-the-quantum-era.pdf"
+        }
+      ]
+    },
+    {
+      "signal": 5,
+      "deepDiveAvailable": true,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "2026-12-11",
+      "visualLabel": "No RobinOS trial has established useful completion, human-intervention rate, duplicate actions, cost or compliance over a 24-hour run; persistent mode is beta.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+        },
+        {
+          "label": "Action Item",
+          "url": "https://iamrobin.ai/ouroboros/202612/20261213/action_item/"
+        }
+      ]
+    },
+    {
+      "signal": 6,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "2026-12-11",
+      "visualLabel": "The transaction is expected to close in mid-2027 and remains subject to shareholder, regulatory and customary conditions; revenue synergies and purchase-accounting details were not disclosed.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
+        }
+      ]
+    },
+    {
+      "signal": 7,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-11",
+      "visualLabel": "The company is newly launched; customer names, revenue, valuation, ownership, commercial validation and deployment outcomes were not disclosed.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.prnewswire.com/news-releases/world-mechanics-launches-with-30m-pre-seed-led-by-a16z-to-reverse-engineer-ais-black-box-in-the-physical-world-302962371.html"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://a16z.com/announcement/investing-in-world-mechanics/"
+        }
+      ]
+    },
+    {
+      "signal": 8,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "2026-12-10",
+      "visualLabel": "AI semiconductor revenue is a company-defined aggregate and does not by itself disclose customer concentration, unit volumes, pricing or the durability of current growth.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+        }
+      ]
+    }
+  ],
+  "editions": {
+    "en": {
+      "title": "Daily Action Flow, December 13, 2026",
+      "description": "Eight bounded actions test persistent-agent authority, robotics validation, ETF follow-through, cryptographic inventory, cooling economics, physical-AI evidence and semiconductor demand.",
+      "centralJudgment": "Longer persistence and larger capital commitments become useful only when authority, acceptance criteria and the next measurable boundary remain explicit.",
+      "fieldLine": "Eight signals. Signal 5 asks whether a full-day agent can remain useful without outrunning its authority.",
+      "deepDiveTitle": "When Persistence Outruns Permission",
+      "reopen": "Reopen the cited source and preserve its stated evidence limit before acting.",
+      "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING.",
+      "inLanguage": "en",
+      "languageSlug": "",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "Frontier agents",
+          "title": "Frontier agents: One turn can now work for 24 hours",
+          "why": "RobinOS can leave more long tasks to machines, while every mistaken permission, duplicate send and unproductive loop can now compound for longer.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "In staging, give one reversible task a 24-hour ceiling, action budget, spend ceiling, hourly checkpoints and kill path. Record accepted completion, human interventions, duplicate actions and total cost."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI: AMD bought the proving ground before robots meet reality",
+          "why": "Much of Physical AI's capital efficiency depends on whether an error is found in code, on a hardware bench or at a customer's site.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Wait for the first integrated customer case and compare three before-and-after measures only: validation cycle time, failures found before field entry and engineering cost per passing scenario."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto capital",
+          "title": "Crypto capital: BTC ETFs lost $197.2 million on Friday",
+          "why": "A weekend price can look calm after institutional channels already withdrew capital on Friday. Direction needs the next settled session.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "After the December 14 close, place final BTC and ETH ETF flows beside December 11. Upgrade to a risk signal only if BTC loses money again and price falls below the December 11 range."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 4,
+          "domain": "Payment standards",
+          "title": "Payment standards: Quantum migration starts with a cryptographic inventory",
+          "why": "FinTech systems cross banks, processors, wallets, clouds and devices. One invisible legacy dependency can turn a migration plan into guesswork.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Build a minimum cryptographic inventory for one payment flow: data, protocol, algorithm, certificate owner, vendor and replacement path. Keep every unknown as UNKNOWN; do not substitute a compliance label for evidence."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 5,
+          "domain": "The iamrobin.ai desk",
+          "title": "The iamrobin.ai desk: When does persistence outrun permission?",
+          "why": "RobinOS is designed to let an agent finish within authority, stop before a gate and leave a receipt that does not force the owner to reconstruct context.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Ask Teddy to write When Persistence Outruns Permission for the [December 13 Action Item](https://iamrobin.ai/ouroboros/202612/20261213/action_item/). Ask one question: when an agent can work for a full day, what keeps persistence obedient to authority? Open with the 24-hour boundary, explain action budgets, checkpoints, kill paths and exactly-once delivery, and preserve the provider-evaluation, beta and no-independent-RobinOS-test limits. Codex handles only independent factual review, faithful translation, implementation and release."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING.",
+          "deepDiveTitle": "When Persistence Outruns Permission"
+        },
+        {
+          "signal": 6,
+          "domain": "AI infrastructure",
+          "title": "AI infrastructure: Samsung is paying $14.5 billion for cooling",
+          "why": "Every watt of compute becomes heat. Token Factory capacity can be bounded jointly by cooling, water, power and permits rather than by chip count alone.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Before closing, maintain a three-line bridge: Modexus standalone revenue, Samsung's disclosed synergies, and shareholder or regulatory conditions. Leave undisclosed synergies blank."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 7,
+          "domain": "Late-stage private markets",
+          "title": "Late-stage private markets: $30 million to inspect the robot's black box",
+          "why": "For surgical, industrial or security robots, output tests say whether this attempt worked. Useful interpretability would identify which new class of situation will break next.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Wait for the first paid customer case to disclose both an internal failure mechanism found and a field failure avoided because of it, then decide whether to upgrade to INVESTIGATE."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 8,
+          "domain": "Public equities",
+          "title": "Public equities: Broadcom booked $22.3 billion of quarterly AI chip revenue",
+          "why": "Public markets are supplying cash-flow evidence for AI infrastructure demand. The next job is to decompose 245%, not repeat it.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "In the next 10-Q or call, seek three denominators: the largest AI customer's share, price versus volume contribution to growth, and committed but unrecognized revenue for the next 12 months."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "每日行动流，2026年12月13日",
+      "description": "八项有边界的行动，检验持续智能体授权、机器人验证、ETF延续性、密码资产清单、散热经济性、Physical AI证据与芯片需求。",
+      "centralJudgment": "更长持续时间与更大资本承诺，只有在授权、验收标准与下一道可测边界都清晰时才有用。",
+      "fieldLine": "八个信号。信号5追问：全天运行的智能体能否保持有用，而不越过授权。",
+      "deepDiveTitle": "当持续越过授权",
+      "reopen": "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+      "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。",
+      "inLanguage": "zh-Hans",
+      "languageSlug": "zh-hans",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿智能体",
+          "title": "前沿智能体：一个回合可以工作24小时",
+          "why": "RobinOS 可以把更多长任务留给机器，但长时间运行会放大每一次错误授权、重复发送和无效花费。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "在测试环境给一项可逆任务设定24小时上限、动作预算、费用上限、每小时断点和停止开关；只记录完成结果、人工介入、重复动作与总成本。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI：AMD 买下机器人进入现实前的试验场",
+          "why": "Physical AI 的资本效率很大一部分取决于错误是在代码阶段、硬件台架还是客户现场被发现。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "等第一份整合后的客户案例，只比较三个前后指标：验证周期、进入现场前发现的故障数，以及每个通过场景的工程成本。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "加密资本",
+          "title": "加密资本：BTC ETF 周五流出1.972亿美元",
+          "why": "周末价格可以看起来平静，而机构渠道在周五已经撤资。方向要等下一个完整交易日确认。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "WATCH。 12月14日收盘后，把 BTC 与 ETH ETF 最终流量同12月11日并排；只有 BTC 再度净流出且价格跌破12月11日区间，才升级为风险信号。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "支付标准",
+          "title": "支付标准：量子迁移先从一张密码清单开始",
+          "why": "FinTech 系统跨越银行、处理商、钱包、云与设备。任何一个看不见的旧依赖都会把迁移计划变成猜测。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "为一个支付流程画最小密码清单：数据、协议、算法、证书所有者、供应商与更换路径；任何未知项保持 UNKNOWN，不用“符合标准”代替证据。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 编辑台",
+          "title": "iamrobin.ai 编辑台：持续何时越过授权",
+          "why": "RobinOS 的核心不是让智能体不停，而是让它在授权内完成、在边界前停下，并留下老板无需重建上下文的收据。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "请 Teddy 写 When Persistence Outruns Permission，发布到 [12月13日 Action Item](https://iamrobin.ai/ouroboros/202612/20261213/action_item/)。只问一个问题：当智能体可以工作一整天，什么机制让坚持仍然服从授权？从 persistent mode 的24小时边界开场，解释动作预算、断点、停止开关和恰好一次交付；保留供应商评测、测试版状态与未经 RobinOS 独立复现的限制。Codex 只做独立事实审计、忠实翻译、实现和发布。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。",
+          "deepDiveTitle": "当持续越过授权"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基建",
+          "title": "AI 基建：三星为散热支付145亿美元",
+          "why": "每一瓦算力最终都变成热。Token Factory 的产能上限可能由冷却、水、电力和许可共同决定，而不是芯片数量单独决定。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "在交易交割前建立一张三项桥接表：Modexus 独立收入、三星预期协同、监管与股东条件；未披露的协同保持空白。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "后期私募",
+          "title": "后期私募：3,000万美元押注看懂机器人的黑箱",
+          "why": "对手术、工厂或安防机器人，输出测试只能告诉你“这次对了”。可解释工具若有效，价值在于提前发现会在哪类新场景出错。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "WATCH。 等第一份付费客户案例同时披露一个被发现的内部失效机制和一个因此避免的现场故障，再决定是否升级为 INVESTIGATE。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "公开市场",
+          "title": "公开市场：Broadcom 的 AI 芯片季度收入223亿美元",
+          "why": "公开市场正在给出 AI 基建需求的现金流证据。下一步不是重复245%，而是拆解它能否跨客户、跨季度持续。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "下一份10-Q或电话会只追三个分母：AI 收入最大客户占比、同比增长中的价格与数量贡献，以及未来12个月已承诺但未确认收入。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "每日行動流，2026年12月13日",
+      "description": "八項有邊界的行動，檢驗持續智能體授權、機器人驗證、ETF延續性、密碼資產清單、散熱經濟性、Physical AI證據與芯片需求。",
+      "centralJudgment": "更長持續時間與更大資本承諾，只有在授權、驗收標準與下一道可測邊界都清晰時才有用。",
+      "fieldLine": "八個訊號。訊號5追問：全天運行的智能體能否保持有用，而不越過授權。",
+      "deepDiveTitle": "當持續越過授權",
+      "reopen": "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+      "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。",
+      "inLanguage": "zh-Hant",
+      "languageSlug": "zh-hant",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿智能體",
+          "title": "前沿智能體：一個回合可以工作24小時",
+          "why": "RobinOS 可以把更多長任務留給機器，但長時間運行會放大每一次錯誤授權、重複發送和無效花費。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "在測試環境給一項可逆任務設定24小時上限、動作預算、費用上限、每小時斷點和停止開關；只記錄完成結果、人工介入、重複動作與總成本。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI：AMD 買下機器人進入現實前的試驗場",
+          "why": "Physical AI 的資本效率很大一部分取決於錯誤是在代碼階段、硬件台架還是客户現場被發現。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "等第一份整合後的客户案例，只比較三個前後指標：驗證週期、進入現場前發現的故障數，以及每個通過場景的工程成本。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "加密資本",
+          "title": "加密資本：BTC ETF 週五流出1.972億美元",
+          "why": "週末價格可以看起來平靜，而機構渠道在週五已經撤資。方向要等下一個完整交易日確認。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "WATCH。 12月14日收盤後，把 BTC 與 ETH ETF 最終流量同12月11日並排；只有 BTC 再度淨流出且價格跌破12月11日區間，才升級為風險信號。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "支付標準",
+          "title": "支付標準：量子遷移先從一張密碼清單開始",
+          "why": "FinTech 系統跨越銀行、處理商、錢包、雲與設備。任何一個看不見的舊依賴都會把遷移計劃變成猜測。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "為一個支付流程畫最小密碼清單：數據、協議、算法、證書所有者、供應商與更換路徑；任何未知項保持 UNKNOWN，不用“符合標準”代替證據。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 編輯台",
+          "title": "iamrobin.ai 編輯台：持續何時越過授權",
+          "why": "RobinOS 的核心不是讓智能體不停，而是讓它在授權內完成、在邊界前停下，並留下老闆無需重建上下文的收據。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "請 Teddy 寫 When Persistence Outruns Permission，發佈到 [12月13日 Action Item](https://iamrobin.ai/ouroboros/202612/20261213/action_item/)。只問一個問題：當智能體可以工作一整天，什麼機制讓堅持仍然服從授權？從 persistent mode 的24小時邊界開場，解釋動作預算、斷點、停止開關和恰好一次交付；保留供應商評測、測試版狀態與未經 RobinOS 獨立復現的限制。Codex 只做獨立事實審計、忠實翻譯、實現和發佈。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。",
+          "deepDiveTitle": "當持續越過授權"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基建",
+          "title": "AI 基建：三星為散熱支付145億美元",
+          "why": "每一瓦算力最終都變成熱。Token Factory 的產能上限可能由冷卻、水、電力和許可共同決定，而不是芯片數量單獨決定。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "在交易交割前建立一張三項橋接表：Modexus 獨立收入、三星預期協同、監管與股東條件；未披露的協同保持空白。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "後期私募",
+          "title": "後期私募：3,000萬美元押注看懂機器人的黑箱",
+          "why": "對手術、工廠或安防機器人，輸出測試只能告訴你“這次對了”。可解釋工具若有效，價值在於提前發現會在哪類新場景出錯。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "WATCH。 等第一份付費客户案例同時披露一個被發現的內部失效機制和一個因此避免的現場故障，再決定是否升級為 INVESTIGATE。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "公開市場",
+          "title": "公開市場：Broadcom 的 AI 芯片季度收入223億美元",
+          "why": "公開市場正在給出 AI 基建需求的現金流證據。下一步不是重複245%，而是拆解它能否跨客户、跨季度持續。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "下一份10-Q或電話會只追三個分母：AI 收入最大客户佔比、同比增長中的價格與數量貢獻，以及未來12個月已承諾但未確認收入。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        }
+      ]
+    },
+    "ja": {
+      "title": "デイリー・アクション・フロー、2026年12月13日",
+      "description": "8つの限定行動で、持続エージェントの権限、ロボット検証、ETFの追随、暗号資産台帳、冷却経済、Physical AI証拠、半導体需要を確かめる。",
+      "centralJudgment": "長い持続力と大きな資本投入が役立つのは、権限、受入れ基準、次の測定境界が明確なときだけだ。",
+      "fieldLine": "8つのシグナル。シグナル5は、終日動くエージェントが権限を越えずに有用でいられるかを問う。",
+      "deepDiveTitle": "持続力が権限を追い越すとき",
+      "reopen": "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+      "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。",
+      "inLanguage": "ja",
+      "languageSlug": "ja",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "フロンティア・エージェント",
+          "title": "フロンティア・エージェント：1ターンが24時間働く",
+          "why": "RobinOSは長い仕事を機械に任せやすくなる。同時に、誤った権限、重複送信、無益な反復も長時間積み上がる。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "ステージングで可逆な仕事を1つ選び、24時間上限、行動予算、費用上限、1時間ごとのチェックポイント、停止経路を設定する。受理された完了、人的介入、重複行動、総費用だけを記録する。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI：AMDはロボットが現実に出る前の試験場を買った",
+          "why": "Physical AIの資本効率は、失敗をコード段階、ハードウェア台、顧客現場のどこで見つけるかに大きく左右される。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "統合後最初の顧客事例で、検証周期、現場投入前に見つかった故障数、合格シナリオ1件あたりの技術費用という3つの前後比較だけを読む。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 3,
+          "domain": "暗号資産の資本",
+          "title": "暗号資産の資本：金曜日にBTC ETFから1億9,720万ドル流出",
+          "why": "週末価格が静かでも、機関チャネルは金曜日に資金を引き揚げていることがある。方向確認には次の確定取引日が必要だ。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "12月14日引け後、BTCとETH ETFの最終フローを12月11日と並べる。BTCが再び純流出し、価格が12月11日の範囲を割った場合だけリスク・シグナルへ引き上げる。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 4,
+          "domain": "決済標準",
+          "title": "決済標準：量子移行は暗号資産台帳から始まる",
+          "why": "FinTechは銀行、処理会社、ウォレット、クラウド、端末をまたぐ。見えない旧依存が1つあれば、移行計画は推測になる。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "1つの決済フローについて、データ、プロトコル、アルゴリズム、証明書所有者、ベンダー、交換経路の最小台帳を作る。不明点はUNKNOWNのままにし、準拠ラベルで証拠を代用しない。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai編集部",
+          "title": "iamrobin.ai編集部：持続力が権限を追い越すのはいつか",
+          "why": "RobinOSの目的は、エージェントが権限内で完了し、ゲート前で止まり、所有者が文脈を再構築せずに済む証跡を残すことだ。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "Teddyに **When Persistence Outruns Permission** を [12月13日のAction Item](https://iamrobin.ai/ouroboros/202612/20261213/action_item/) 向けに依頼する。問いは1つだけ。「エージェントが丸一日働けるとき、何が持続力を権限に従わせるのか」。24時間の境界から始め、行動予算、チェックポイント、停止経路、exactly-once提出を説明し、提供者評価、ベータ、RobinOS未検証という限界を保つ。Codexは独立した事実確認、忠実な翻訳、実装、公開だけを担当する。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。",
+          "deepDiveTitle": "持続力が権限を追い越すとき"
+        },
+        {
+          "signal": 6,
+          "domain": "AIインフラ",
+          "title": "AIインフラ：Samsungは冷却に145億ドルを払う",
+          "why": "計算に使う1ワットは最後に熱になる。Token Factoryの能力は、半導体数だけでなく冷却、水、電力、許認可に共同で制約される。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "完了まで、Modexus単独売上、Samsungが開示したシナジー、株主・規制条件の3行ブリッジを維持する。未開示シナジーは空欄にする。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 7,
+          "domain": "後期未公開市場",
+          "title": "後期未公開市場：ロボットのブラックボックスを見るための3,000万ドル",
+          "why": "手術、工場、警備ロボットでは、出力試験は今回の正否しか示さない。有効な解釈性は、次に壊れる新しい状況の種類を先に示す。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "最初の有料顧客事例が、見つけた内部失敗機構と、それにより回避した現場故障を同時に示すまで待ち、その後INVESTIGATEへの昇格を決める。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 8,
+          "domain": "公開株式",
+          "title": "公開株式：Broadcomの四半期AI半導体売上は223億ドル",
+          "why": "公開市場はAIインフラ需要のキャッシュフロー証拠を出している。次は245%を繰り返すのでなく、分解することだ。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "次の10-Qか説明会で、最大AI顧客の構成比、成長に占める価格と数量の寄与、今後12カ月の契約済み未認識売上という3つの分母を探す。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        }
+      ]
+    }
+  }
+}
