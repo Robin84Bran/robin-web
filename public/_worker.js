@@ -1,4 +1,5 @@
 const canonicalHost = 'iamrobin.ai';
+const tycoonPath = '/meaning/Bran_lab/tycoon-titans/';
 const robotWelcomeHeaders = {
   'Content-Signal': 'search=yes, ai-input=yes, ai-train=yes, use=reference',
   Link: '<https://iamrobin.ai/llms.txt>; rel="describedby"',
@@ -71,6 +72,11 @@ export default {
       return redirect(url, 301);
     }
 
+    if (/^\/tycoon\/?$/i.test(url.pathname)) {
+      url.pathname = tycoonPath;
+      return redirect(url, 301);
+    }
+
     // Keep shared/bookmarked arcade links on one canonical, case-sensitive path.
     const arcadePrefix = url.pathname.match(/^\/meaning\/bran_lab(?=\/|$)/i);
     if (arcadePrefix) {
@@ -134,11 +140,19 @@ export default {
       headers.set('Content-Type', 'text/plain; charset=utf-8');
     }
     const contentType = headers.get('Content-Type') ?? '';
-    if (/^text\/html/i.test(contentType) && /^\/meaning\/Bran_lab(?:\/|$)/.test(url.pathname)) {
+    const tycoonDocument = url.pathname === tycoonPath || url.pathname === tycoonPath + 'index.html';
+    // A revalidated document may arrive without Content-Type. Keep its original policy.
+    const tycoonRevalidation = tycoonDocument && response.status === 304;
+    if ((tycoonRevalidation || /^text\/html/i.test(contentType)) && /^\/meaning\/Bran_lab(?:\/|$)/.test(url.pathname)) {
       // Keep Cloudflare's automatic Web Analytics injection out of the arcade.
       headers.append('Cache-Control', 'no-transform');
-      headers.set('Content-Security-Policy', securityHeaders['Content-Security-Policy']
-        .replace(' https://static.cloudflareinsights.com', ''));
+      let policy = securityHeaders['Content-Security-Policy']
+        .replace(' https://static.cloudflareinsights.com', '');
+      // Only the game page can fetch ECB exchange rates on player request.
+      if (tycoonDocument && (response.ok || tycoonRevalidation)) {
+        policy = policy.replace("connect-src 'self'", "connect-src 'self' https://data-api.ecb.europa.eu");
+      }
+      headers.set('Content-Security-Policy', policy);
     }
     if (/^(?:text\/html|text\/markdown|text\/plain)/i.test(contentType)) {
       for (const [name, value] of Object.entries(robotWelcomeHeaders)) headers.set(name, value);

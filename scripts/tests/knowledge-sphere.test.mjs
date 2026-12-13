@@ -67,8 +67,8 @@ test('private, external and active-script URLs are rejected',()=>{
 test('owner-selected branches have real destinations and explicit parent connections',()=>{
   const programme=JSON.parse(readFileSync(new URL('../../src/data/research-programme.json',import.meta.url),'utf8'));
   const graph=buildKnowledgeGraph({...base,...programme});
-  for(const id of ['honest-agent','signal-or-silence','portable-self','btc-cycle','black-friday','american-hong-kong','art-immortal-cells','curiosity-arcade','steal-an-egg'])assert.ok(graph.nodes.some(n=>n.id===id),id);
-  for(const [source,target] of [['diary','american-hong-kong'],['diary','art-immortal-cells'],['bran-lab','curiosity-arcade'],['bran-lab','steal-an-egg']])assert.ok(graph.edges.some(e=>e.source===source&&e.target===target),target);
+  for(const id of ['honest-agent','signal-or-silence','portable-self','btc-cycle','black-friday','american-hong-kong','art-immortal-cells','curiosity-arcade','tycoon-titans','steal-an-egg'])assert.ok(graph.nodes.some(n=>n.id===id),id);
+  for(const [source,target] of [['diary','american-hong-kong'],['diary','art-immortal-cells'],['bran-lab','curiosity-arcade'],['bran-lab','tycoon-titans'],['bran-lab','steal-an-egg']])assert.ok(graph.edges.some(e=>e.source===source&&e.target===target),target);
 });
 test('future weekly windows and a public Model Olympics fit alongside the pinned destinations',()=>{
   const future=i=>({id:`future-${i}`,week:'2026-W49',title:`Future study ${i}`,href:`/research/future-${i}/`,question:'A new public question',maturity:'Empirical study'});

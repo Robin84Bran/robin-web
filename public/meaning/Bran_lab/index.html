@@ -17,29 +17,55 @@
 .games{grid-template-columns:repeat(3,minmax(0,1fr))}.games .game,.games .game:nth-child(4),.games .game:nth-child(5),.games .game:last-child{grid-column:auto}.art{height:210px}.stamps{flex-wrap:wrap}.stamp{font-size:11px;flex-shrink:0}.quick-picks{width:100%;display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 22px}.quick-picks>span{font-size:11px;font-weight:800;margin-right:6px}.quick-picks a{padding:12px 15px;border:1px solid #c6d5b8;border-radius:10px;background:#e9efd9;font-size:12px;font-weight:800;text-decoration:none}.quick-picks a:hover{background:#dce9be}
 @media(max-width:850px){.games{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.games{grid-template-columns:minmax(0,1fr)}.quick-picks>span{flex-basis:100%}.quick-picks a{font-size:11px;padding:12px}.passport{grid-template-columns:minmax(0,1fr)}.passport .stamps{justify-content:flex-start}}
+/* Keep the arcade navigation clear of the site's inserted display controls. */
+body:has(.site-controls--floating) .topbar{padding-right:max(0px,calc(124px - max(4.5vw,50vw - 640px)))}
+@media(min-width:561px) and (max-width:680px){
+  h1{font-size:clamp(39px,calc(14vw - 39px),57px);letter-spacing:-.05em}
+}
+@media(min-width:561px) and (max-width:990px){
+  .game.complete .scene-badge{top:auto;bottom:14px}
+}
+@media(max-width:560px){
+  body:has(.site-controls--floating) .topbar{padding:17px 0 4px;height:auto;align-items:flex-start;flex-direction:column;gap:9px}
+  .hero{grid-template-columns:minmax(0,1fr)}
+  h1{font-size:clamp(37px,12vw,51px);letter-spacing:-.05em}
+}
 </style>
 
 <link rel="canonical" href="https://iamrobin.ai/meaning/Bran_lab/">
 <link rel="describedby" href="https://iamrobin.ai/llms.txt" type="text/plain">
-<meta name="description" content="Ten games for curious minds. Build a world, race a kart, solve a math puzzle, or bring an alien egg home.">
+<meta name="description" content="Eleven games for curious minds. Build a sky empire, race a kart, solve a math puzzle or bring an alien egg home.">
 <meta name="robots" content="index, follow">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Bran Lab · The Curiosity Arcade">
-<meta name="twitter:description" content="Ten games for curious minds. Build a world, race a kart, solve a math puzzle, or bring an alien egg home.">
+<meta name="twitter:description" content="Eleven games for curious minds. Build a sky empire, race a kart, solve a math puzzle or bring an alien egg home.">
 <meta name="twitter:image" content="https://iamrobin.ai/meaning/Bran_lab/shared/previews/StarboundMath.png">
 <meta property="og:url" content="https://iamrobin.ai/meaning/Bran_lab/">
 <meta property="og:title" content="Bran Lab · The Curiosity Arcade">
-<meta property="og:description" content="Ten games for curious minds. Build a world, race a kart, solve a math puzzle, or bring an alien egg home.">
+<meta property="og:description" content="Eleven games for curious minds. Build a sky empire, race a kart, solve a math puzzle or bring an alien egg home.">
 <meta property="og:image" content="https://iamrobin.ai/meaning/Bran_lab/shared/previews/StarboundMath.png">
 <meta property="og:image:alt" content="Bran Lab — a colorful 3D curiosity arcade">
 <meta property="og:type" content="website">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Bran Lab \u00b7 The Curiosity Arcade","url":"https://iamrobin.ai/meaning/Bran_lab/","description":"Ten games for curious minds. Build a world, race a kart, solve a math puzzle, or bring an alien egg home.","inLanguage":"en"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Bran Lab \u00b7 The Curiosity Arcade","url":"https://iamrobin.ai/meaning/Bran_lab/","description":"Eleven games for curious minds. Build a sky empire, race a kart, solve a math puzzle or bring an alien egg home.","inLanguage":"en"}</script>
 </head>
 <body>
-<nav class="topbar" aria-label="Main navigation"><a class="brand" href="index.html"><b>B</b> BRAN <span>LAB</span></a><div class="top-links"><a href="#discover">Explore games</a><a href="#how-to">How to play</a></div><span class="issue">THE CURIOSITY COLLECTION / 10</span></nav>
+<nav class="topbar" aria-label="Main navigation"><a class="brand" href="index.html"><b>B</b> BRAN <span>LAB</span></a><div class="top-links"><a href="#discover">Explore games</a><a href="#how-to">How to play</a></div><span class="issue">THE CURIOSITY COLLECTION / 11</span></nav>
 <main>
-<header class="hero"><div><p class="eyebrow">FOR THE JOY OF “WHAT IF?”</p><h1>Little experiments.<br><em>Big adventures.</em></h1><p class="intro">Build a bridge. Borrow a superpower. Take the unexpected turn.<br>Ten adventures for Bran’s curious mind, from a starry math marathon to an alien egg hunt.</p></div><aside class="passport" aria-label="Discovery passport"><small>BRAN’S DISCOVERY PASSPORT</small><h2><span id="stampCount">0</span> of 10 adventures explored</h2><div class="stamps" aria-label="Earned discovery stamps"><span class="stamp" data-stamp="StarboundMath" title="StarboundMath">01</span><span class="stamp" data-stamp="BlockLab" title="BlockLab">02</span><span class="stamp" data-stamp="WonderTrail" title="WonderTrail">03</span><span class="stamp" data-stamp="KartLab" title="KartLab">04</span><span class="stamp" data-stamp="CloudMunch" title="CloudMunch">05</span><span class="stamp" data-stamp="BounceTrials" title="BounceTrials">06</span><span class="stamp" data-stamp="SuperRun" title="SuperRun">07</span><span class="stamp" data-stamp="GeoDash" title="GeoDash">08</span><span class="stamp" data-stamp="PacMan" title="PacMan">09</span><span class="stamp" data-stamp="BasecampEggAdventure" title="Basecamp steal an egg adventure">10</span></div><p>Complete a game to earn its stamp. Replay whenever you like.</p></aside></header>
-<section id="discover" aria-labelledby="games-title"><div class="collection-head"><h2 id="games-title">Ten adventures. Pick your favourite.</h2><span>01–10 · ALL READY TO PLAY</span></div><nav class="quick-picks" aria-label="Jump to favourite classic games"><span>Bran’s classic favourites</span><a href="SuperRun/index.html">07 · SuperRun ↗</a><a href="GeoDash/index.html">08 · GeoDash ↗</a><a href="PacMan/index.html">09 · Pac-Man ↗</a></nav><div class="games">
+<header class="hero"><div><p class="eyebrow">FOR THE JOY OF “WHAT IF?”</p><h1>Little experiments.<br><em>Big adventures.</em></h1><p class="intro">Build a bridge. Borrow a superpower. Take the unexpected turn.<br>Eleven adventures for Bran’s curious mind, from an alien egg hunt to a city in the clouds.</p></div><aside class="passport" aria-label="Discovery passport"><small>BRAN’S DISCOVERY PASSPORT</small><h2><span id="stampCount">0</span> of 11 adventures explored</h2><div class="stamps" aria-label="Earned discovery stamps"><span class="stamp" data-stamp="StarboundMath" title="StarboundMath">01</span><span class="stamp" data-stamp="BlockLab" title="BlockLab">02</span><span class="stamp" data-stamp="WonderTrail" title="WonderTrail">03</span><span class="stamp" data-stamp="KartLab" title="KartLab">04</span><span class="stamp" data-stamp="CloudMunch" title="CloudMunch">05</span><span class="stamp" data-stamp="BounceTrials" title="BounceTrials">06</span><span class="stamp" data-stamp="SuperRun" title="SuperRun">07</span><span class="stamp" data-stamp="GeoDash" title="GeoDash">08</span><span class="stamp" data-stamp="PacMan" title="PacMan">09</span><span class="stamp" data-stamp="BasecampEggAdventure" title="Basecamp steal an egg adventure">10</span><span class="stamp" data-stamp="TycoonTitans" title="Tycoon Titans">11</span></div><p>Complete a challenge to earn its stamp. Replay whenever you like.</p></aside></header>
+<section id="discover" aria-labelledby="games-title"><div class="collection-head"><h2 id="games-title">Eleven adventures. Pick your favourite.</h2><span>01–11 · ALL READY TO PLAY</span></div><nav class="quick-picks" aria-label="Jump to favourite classic games"><span>Bran’s classic favourites</span><a href="SuperRun/index.html">07 · SuperRun ↗</a><a href="GeoDash/index.html">08 · GeoDash ↗</a><a href="PacMan/index.html">09 · Pac-Man ↗</a></nav><div class="games">
+<article class="game" data-game="TycoonTitans">
+  <div class="art" style="--scene-bg:#164776">
+    <img src="tycoon-titans/art/sky.webp" alt="Floating islands around a golden tower in the clouds">
+    <span class="scene-number">11 / INVEST</span><span class="scene-badge">✓ Business open</span>
+  </div>
+  <div class="copy">
+    <span class="genre">BUILD • INVEST • DEFEND</span>
+    <h3>Tycoon Titans</h3>
+    <p>A storm is coming. Will you open a new business, hunt for a bargain or save your coins to defend your sky empire?</p>
+    <div class="curiosity"><span>Passport stamp</span> Build your first business.</div>
+    <a class="play" href="tycoon-titans/">Build your empire <span>↗</span></a>
+  </div>
+</article>
 <article class="game" data-game="BasecampEggAdventure"><div class="art" style="--scene-bg:#172631"><img src="basecamp-steal-an-egg-adventure/art/orbit/vector-outpost.webp" alt="The Vector Outpost on a distant planet"><span class="scene-number">10 / EXTRACT</span><span class="scene-badge">✓ First egg extracted</span></div><div class="copy"><span class="genre">HUNT • ESCAPE • HATCH</span><h3>Basecamp steal an egg adventure</h3><p>Race egg couriers on a virtual treadmill or raid an alien outpost in your rover. Hatch pets, upgrade your motor with their Shells and chase the Legendary Singularity Wyvern.</p><div class="curiosity"><span>Passport stamp</span> Deliver your first egg at the rocket or circuit dock.</div><a class="play" href="basecamp-steal-an-egg-adventure/">Launch the egg hunt <span>↗</span></a></div></article>
 <article class="game" data-game="StarboundMath" aria-label="Starbound Math marathon"><div class="art"><img src="shared/previews/StarboundMath.png" alt="Finn the fox astronaut on a floating 3D math trail"><span class="scene-number">01 / REASON</span><span class="scene-badge">✓ Expedition complete</span></div><div class="copy"><span class="genre">RUN • REASON • REACH THE STARS</span><h3>Starbound Math</h3><p>A little fox astronaut. Nine worlds of ideas. Power 54 star gates with arithmetic, algebra, geometry, and beyond — with an Olympiad trail for extra-curious minds.</p><div class="curiosity"><span>What if…</span> your next idea could wake an entire constellation?</div><a class="play" href="StarboundMath/index.html">Launch Bran’s math expedition <span>↗</span></a></div></article>
 <article class="game" data-game="BlockLab"><div class="art" style="--scene-bg:#c6e2bd"><img src="shared/previews/BlockLab.png" alt="A 3D island made of colorful building blocks"><span class="scene-number">02 / BUILD</span><span class="scene-badge">✓ Discovered</span></div><div class="copy"><span class="genre">BUILD • EXPERIMENT • DISCOVER</span><h3>Block Lab</h3><p>A pocket-sized world with room for big ideas. Place blocks, change your plan, and build your way to new discoveries.</p><div class="curiosity"><span>What if…</span> your next block opened a new path?</div><a class="play" href="BlockLab/index.html">Enter Block Lab <span>↗</span></a></div></article>

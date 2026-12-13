@@ -52,7 +52,8 @@ const indexableRoutes = new Set([
   '/intelligence/swarm-lab/known-trap/', '/intelligence/swarm-lab/attention-windows/', '/intelligence/swarm-lab/taste-drift/', '/intelligence/swarm-lab/shared-channel/', '/intelligence/swarm-lab/tuna-redux/',
 ]);
 const basecampRoute = "/meaning/Bran_lab/basecamp-steal-an-egg-adventure/";
-const arcadeRoutes = ["/meaning/Bran_lab/", "/meaning/Bran_lab/SuperRun/", "/meaning/Bran_lab/GeoDash/", "/meaning/Bran_lab/PacMan/", "/meaning/Bran_lab/BlockLab/", "/meaning/Bran_lab/WonderTrail/", "/meaning/Bran_lab/KartLab/", "/meaning/Bran_lab/CloudMunch/", "/meaning/Bran_lab/BounceTrials/", "/meaning/Bran_lab/StarboundMath/", basecampRoute];
+const tycoonRoute = "/meaning/Bran_lab/tycoon-titans/";
+const arcadeRoutes = ["/meaning/Bran_lab/", "/meaning/Bran_lab/SuperRun/", "/meaning/Bran_lab/GeoDash/", "/meaning/Bran_lab/PacMan/", "/meaning/Bran_lab/BlockLab/", "/meaning/Bran_lab/WonderTrail/", "/meaning/Bran_lab/KartLab/", "/meaning/Bran_lab/CloudMunch/", "/meaning/Bran_lab/BounceTrials/", "/meaning/Bran_lab/StarboundMath/", basecampRoute, tycoonRoute];
 const agentSwarmRoutes = ['/intelligence/agent-swarm/', ...['roach-emergence', 'shared-reality', 'learn-forget-evolve', 'asteroid-button', 'ocean-swarm', 'minimum-intelligence'].map(slug => `/intelligence/agent-swarm/${slug}/`)];
 for (const route of agentSwarmRoutes) indexableRoutes.add(route);
 for (const route of arcadeRoutes) indexableRoutes.add(route);
@@ -174,11 +175,14 @@ if (existsSync(dist)) {
       check(html.includes(`name="${name}"`), `${route}: missing ${name}.`);
     }
 
-    if (route === basecampRoute) {
-      check(one(html, /<title>([^<]+)<\/title>/i) === 'Basecamp steal an egg adventure', 'Basecamp: incorrect public title.');
-      check(html.includes('href="/meaning/Bran_lab/"'), 'Basecamp: missing arcade return link.');
-      const preview = new URL('art/orbit/vector-outpost.webp', expectedCanonical);
-      check(one(html, /<meta\s+property="og:image"\s+content="([^"]+)"/i) === preview.href && Boolean(fileForPath(preview.pathname)), 'Basecamp: missing or incorrect game preview.');
+    if (route === tycoonRoute || route === basecampRoute) {
+      const [title, image] = route === tycoonRoute
+        ? ['Tycoon Titans', 'art/sky.webp']
+        : ['Basecamp steal an egg adventure', 'art/orbit/vector-outpost.webp'];
+      check(one(html, /<title>([^<]+)<\/title>/i) === title, `${title}: incorrect public title.`);
+      check(html.includes('href="/meaning/Bran_lab/"'), `${title}: missing arcade return link.`);
+      const preview = new URL(image, expectedCanonical);
+      check(one(html, /<meta\s+property="og:image"\s+content="([^"]+)"/i) === preview.href && Boolean(fileForPath(preview.pathname)), `${title}: missing or incorrect game preview.`);
     }
 
     if (indexableRoutes.has(route)) {
@@ -269,6 +273,9 @@ if (existsSync(dist)) {
   const ouroboros = readFileSync(routes.get('/ouroboros/'), 'utf8');
   const binary = readFileSync(routes.get('/binary/'), 'utf8');
   const meaning = readFileSync(routes.get('/meaning/'), 'utf8');
+  const arcade = readFileSync(routes.get('/meaning/Bran_lab/'), 'utf8');
+  check(meaning.includes(`href="${tycoonRoute}"`), 'Meaning: missing Tycoon Titans link.');
+  check(arcade.includes('href="tycoon-titans/"') && arcade.includes('data-game="TycoonTitans"') && arcade.includes('data-stamp="TycoonTitans"'), 'Bran Lab: missing Tycoon Titans link, card or stamp.');
   const infrastructure = readFileSync(routes.get('/intelligence/hardware/deliverable-megawatts/'), 'utf8');
   const capitalClock = readFileSync(routes.get('/intelligence/hardware/capital-clock/'), 'utf8');
   const powerTerms = readFileSync(routes.get('/intelligence/hardware/power-is-not-one-number/'), 'utf8');

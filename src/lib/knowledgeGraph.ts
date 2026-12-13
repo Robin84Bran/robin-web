@@ -51,6 +51,7 @@ export function buildKnowledgeGraph(input: GraphInput): SphereGraph {
   if (input.modelOlympicsPublic) add('model-olympics', 'Model Olympics', 'asymmetry', '/asymmetry/model-olympics/', 'Different computational minds meet the same frozen decisions.');
   add('bran-lab', 'Bran Lab', 'meaning', '/meaning/#bran-lab', 'Small worlds for a growing curiosity.');
   add('curiosity-arcade', 'Curiosity Arcade', 'meaning', '/meaning/Bran_lab/', 'Games for curious minds, made to be explored.', 'page', 'bran-lab');
+  add('tycoon-titans', 'Tycoon Titans', 'meaning', '/meaning/Bran_lab/tycoon-titans/', 'Build a sky empire and decide how to spend each coin before the next storm.', 'page', 'bran-lab');
   add('steal-an-egg', 'Steal an Egg', 'meaning', '/meaning/Bran_lab/basecamp-steal-an-egg-adventure/', 'An expedition, an alien egg and a little science along the way.', 'page', 'bran-lab');
   add('diary', 'Diary', 'meaning', '/meaning/#diary', 'Moments, questions and a life in its own words.');
   add('american-hong-kong', 'American in Hong Kong', 'meaning', '/meaning/diary/202609/2026-09-07-american-in-hong-kong/', 'A letter across places, friendships and the years in between.', 'page', 'diary');
