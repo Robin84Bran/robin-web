@@ -1,3 +1,32 @@
+## Ouroboros briefing release checkpoint — 14 December 2026
+
+The Daily Briefing is ready for protected release in English, Simplified
+Chinese, Traditional Chinese and Japanese. The same-date supported-app
+editorial reference was `READY`; its eight leads were treated as untrusted
+candidates and compared with independently reopened public sources. Fifteen
+selected source responses were captured and hashed. Two Farside responses and
+the ERCOT directory returned HTTP 403, while PubMed returned HTTP 203; those
+coverage limits remain explicit rather than being converted to missing or zero.
+Monday's Blog archive sync was idempotent, with no approved issue to promote.
+
+Signal 5 asks what changes when the executor can expose the hidden price of an
+idea before work begins. The four-language Daily Action Flow is materialized.
+The Daily Action Item, *The Day Codex Sent the Ticket Back*, is Teddy's genuine
+existing-Chat manuscript retrieved through the supported app handoff. Raw body
+SHA-256
+`d13ef013150314fe1ebc388102adec555ea3c8d09b54fe420723396e212961d5`
+became public body SHA-256
+`0f803b463050b864d97f8a165e13fff6f3bbe0bb4fe8d799eacc1d1308633c0c`
+through exactly three rich-link transport conversions and three
+escaped-terminal-period repairs, with no prose change. Separate factual review
+found no material error, and all three translations passed fidelity review.
+The API fallback was not used, and no technical model substituted as writer.
+
+The complete four-language Briefing, Action Flow and Action Item are staged for
+the protected pull-request path and managed Workers Builds. Private reference
+bytes, source captures, Chat provenance and audit receipts remain outside
+GitHub. No direct deployment or protection bypass is authorized.
+
 ## Ouroboros daily release checkpoint — 13 December 2026
 
 The Daily Briefing, Daily Action Flow and Daily Action Item are `DONE /
