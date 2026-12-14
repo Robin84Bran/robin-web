@@ -67,6 +67,27 @@
     toastTimer,
     offer = 100;
   const X = TitanExchange({ game: () => s, modal, ic, fmt, sign, coin, line, link, button });
+  const portfolio = TitanPortfolio({
+    fund: () => book.fund,
+    commit: (f) => {
+      const next = { ...book, fund: f };
+      if (JSON.stringify(next).length > 1999800) throw Error('full');
+      book = next;
+      save();
+      controls();
+    },
+    warning: () => by('warning').textContent,
+    modal,
+    ic,
+    fmt,
+    sign,
+    coin,
+    line,
+    link,
+    button,
+    token: X.token,
+    chime,
+  });
   const unit = () => (E.stocks(s) ? 'quarter' : E.real(s) ? 'day' : 'week'),
     world = () => E.worlds[s.id][0];
   function warn(msg) {
@@ -113,7 +134,7 @@
   function move(action, i, n = null) {
     const cmd = [action, i, n],
       log = book.slots[s.id];
-    if (log.length >= 3000 || JSON.stringify(book).length > 499800) {
+    if (log.length >= 3000 || JSON.stringify(book).length > 1999800) {
       notice('Save full. Start a fresh world.');
       return false;
     }
@@ -153,6 +174,7 @@
     toastTimer = setTimeout(() => by('toast').classList.remove('on'), 2500);
   }
   function modal(title, body, icon = 'crown', kind = '') {
+    if (!kind.includes('portfolio')) portfolio.cancel();
     screen = title;
     by('sheet').innerHTML =
       `<div class="toolbar"><h2 id="dialogTitle">${ic(icon)}${title}</h2>${square('close', 'Close', 'close')}</div><div class="content ${kind}">${body}</div>`;
@@ -161,6 +183,7 @@
     by('sheet').querySelector('.square').focus({ preventScroll: true });
   }
   function hide() {
+    portfolio.cancel();
     screen = '';
     dialog.close();
   }
@@ -416,7 +439,7 @@
     if (E.stocks(s)) return X.trade('', fresh);
     modal(
       'Invest',
-      `${button('trips', ic('time') + ' Real stocks & ETFs · Time Machine', 'sub')}<div class="between"><span class="row gold">${coin} ${fmt(s.cash)} available</span><span>${fmt(E.invested(s))} invested</span></div>
+      `${button('trips', ic('time') + ' Real prices & replays · 108 picks', 'sub')}<div class="between"><span class="row gold">${coin} ${fmt(s.cash)} available</span><span>${fmt(E.invested(s))} invested</span></div>
  <p>${E.real(s) ? D.source + ' · ' + s.date + '. Crates change with exchange rates.' : E.bulletin(s) + ' Each week, shares pay a 2.5% game bonus that buys more shares.'}</p>
  <div class="grid">${E.names(s)
    .map(
@@ -515,7 +538,7 @@
   function worlds() {
     modal(
       'Worlds',
-      `${button('trips', ic('time') + ' Time Machine · 100 stocks & 8 ETFs', 'sub')}<p>Each world saves separately. Pick up where you left off or replay a season to beat your record.</p>
+      `${button('trips', ic('time') + ' My portfolio & stock replays', 'sub')}<p>Each world saves separately. Pick up where you left off or replay a season to beat your record.</p>
  ${E.worlds
    .slice(0, 5)
    .map(([name, blurb], i) => {
@@ -533,7 +556,7 @@
       'How to play',
       `<div class="preview"><img src="${pip}" alt=""><div><h3>Hi, I’m Pip!</h3><p>Build a floating city in ${E.length(s)} turns. Grab three stars at Titan HQ to become a champion.</p></div></div>
  <p><b>Build.</b> Tap a pad or upgrade a business. Your farm already earns coins. Next ${unit()} pays you and advances the market.</p>
- <p><b>Invest.</b> Tap Stocks to replay history. An ETF lets you own pieces of many companies at once. Check recent prices, spread your coins and save some for storms. A price can keep falling.</p>
+ <p><b>Invest.</b> Tap Stocks for your long-term portfolio or replay history. An ETF lets you own pieces of many companies at once. Check recent prices, spread your coins and save some for storms. A price can keep falling.</p>
  <p><b>Research.</b> Unlock new islands and Auto Pilot. It invests the same amount every turn so low prices buy more.</p>
  <p><b>Defend.</b> Every fourth turn, tap clouds or clear them all with a pulse. Shields help. Escaped clouds take part of that turn’s income.</p>
  <p class="smalltext">Virtual coins only. Stock trips use historical estimates from public SEC filings. Other city adventures use made-up companies or currencies. Real rates come from the European Central Bank. No purchases. F toggles fullscreen where supported. Space fires a pulse. P pauses.</p>
@@ -544,7 +567,7 @@
   function storage() {
     modal(
       'Save game',
-      `<p>All nine worlds live in this browser on this device. Export a JSON file to keep a copy or move your cities.</p>
+      `<p>Your portfolio and nine worlds live in this browser. Export JSON to keep them together or move to a new device.</p>
  ${button('export', ic('save') + ' Export JSON', 'main')}${button('import', 'Import JSON')}
  ${protectedSave ? '<p class="gold">Automatic saving is paused to protect your existing data. Export before leaving.</p>' : ''}
  ${button('reset:' + s.id, ic('reset') + ' Restart ' + world(), 'warn')}`,
@@ -563,20 +586,23 @@
     e.target.value = '';
     if (!file) return;
     try {
-      if (file.size > 500000) throw Error('large');
-      const data = E.parse(await file.text());
+      if (file.size > 2000000) throw Error('large');
+      const text = await file.text();
+      const data = E.parse(text);
+      const legacy = JSON.parse(text).version < 3;
       if (!dialog.open || screen !== 'Save game') return;
       pending = data;
+      if (legacy) pending.fund = book.fund;
       modal(
         'Restore cities?',
-        `<p>This file opens ${E.worlds[pending.active][0]} and replaces all nine local worlds. A v0.1 file has no stock trips. Export your current game first if you want both.</p>${button('restore', 'Replace local game', 'warn')}${button('close', 'Cancel', 'main')}`,
+        `<p>This file opens ${E.worlds[pending.active][0]} and replaces all nine local worlds. ${legacy ? 'This older file keeps your current portfolio. A v0.1 file has no stock trips.' : 'Your long-term portfolio will also be replaced.'} Export first to keep both games.</p>${button('restore', 'Replace local game', 'warn')}${button('close', 'Cancel', 'main')}`,
         'save',
       );
     } catch {
       if (screen === 'Save game')
         modal(
           'Can’t load file',
-          '<p>Pick a valid Tycoon Titans v0.1 or v0.2 JSON export. Your cities are safe.</p>' +
+          '<p>Pick a valid Tycoon Titans v0.1, v0.2 or v0.3 JSON export. Your cities are safe.</p>' +
             button('save', 'Back', 'main'),
           'save',
         );
@@ -714,6 +740,10 @@
       if (action === 'pulse' && !paused) battle.pulse();
       if (action === 'pause') paused = !paused;
       battleHud();
+      return;
+    }
+    if (action.startsWith('fund')) {
+      portfolio.act(action, x, y);
       return;
     }
     switch (action) {
@@ -858,6 +888,7 @@
   });
   dialog.addEventListener('close', () => {
     if (!dialog.open) {
+      portfolio.cancel();
       screen = '';
       pending = null;
     }
@@ -899,6 +930,7 @@
   };
   window.render_game_to_text = () =>
     JSON.stringify({
+      portfolio: portfolio.snapshot(),
       mode: battle ? 'storm' : isOver() ? 'complete' : 'city',
       world: world(),
       dialog: screen,

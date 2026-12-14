@@ -148,9 +148,9 @@ export default {
       headers.append('Cache-Control', 'no-transform');
       let policy = securityHeaders['Content-Security-Policy']
         .replace(' https://static.cloudflareinsights.com', '');
-      // Only the game page can fetch ECB exchange rates on player request.
+      // Only the game page can request exchange rates and stock prices for a player.
       if (tycoonDocument && (response.ok || tycoonRevalidation)) {
-        policy = policy.replace("connect-src 'self'", "connect-src 'self' https://data-api.ecb.europa.eu");
+        policy = policy.replace("connect-src 'self'", "connect-src 'self' https://data-api.ecb.europa.eu https://getmarkethistory.com");
       }
       headers.set('Content-Security-Policy', policy);
     }

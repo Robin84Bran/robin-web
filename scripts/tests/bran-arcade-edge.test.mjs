@@ -62,26 +62,33 @@ test('the short tycoon address keeps the query and leaves neighbouring paths alo
   }
 });
 
-test('only Tycoon Titans HTML adds ECB to connect-src', async () => {
+test('only Tycoon Titans HTML and its revalidation allow both market data origins', async () => {
   const policy = async (path, assets = env) => {
     const response = await worker.fetch(new Request('https://iamrobin.ai' + path), assets);
     return response.headers.get('Content-Security-Policy');
   };
   const game = '/meaning/Bran_lab/tycoon-titans/';
   const arcade = await policy('/meaning/Bran_lab/');
-  assert.doesNotMatch(arcade, /ecb\.europa\.eu/);
+  const marketOrigins = /ecb\.europa\.eu|getmarkethistory\.com/;
+  assert.doesNotMatch(arcade, marketOrigins);
+  const expected = arcade.replace("connect-src 'self'", "connect-src 'self' https://data-api.ecb.europa.eu https://getmarkethistory.com");
   for (const path of [game, game + 'index.html', game + '?city=1']) {
-    assert.equal(await policy(path), arcade.replace("connect-src 'self'", "connect-src 'self' https://data-api.ecb.europa.eu"));
+    assert.equal(await policy(path), expected);
   }
   for (const path of [game + 'other/', '/meaning/Bran_lab/basecamp-steal-an-egg-adventure/']) {
     assert.equal(await policy(path), arcade);
   }
   for (const headers of [{}, {'Content-Type':'text/html'}]) {
     const cached = { ASSETS: { fetch: async () => new Response(null, {status: 304, headers}) } };
-    assert.equal(await policy(game, cached), await policy(game));
-    assert.doesNotMatch(await policy('/meaning/Bran_lab/', cached), /ecb\.europa\.eu/);
+    assert.equal(await policy(game, cached), expected);
+    assert.equal(await policy(game + 'index.html', cached), expected);
+    assert.doesNotMatch(await policy('/meaning/Bran_lab/', cached), marketOrigins);
+    assert.doesNotMatch(await policy(game + 'app.js', cached), marketOrigins);
   }
+  const json = { ASSETS: { fetch: async () => Response.json({}) } };
+  assert.doesNotMatch(await policy(game, json), marketOrigins);
   const missing = { ASSETS: { fetch: async () => new Response(body, {status: 404, headers: {'Content-Type': 'text/html'}}) } };
   assert.equal(await policy(game, missing), arcade);
-  assert.doesNotMatch(await policy('/meaning/'), /ecb\.europa\.eu/);
+  assert.doesNotMatch(await policy('/meaning/'), marketOrigins);
+  assert.doesNotMatch(await policy('/tycoon'), marketOrigins);
 });
