@@ -1,7 +1,47 @@
 /* Pure turn engine. Every change, including a storm result, is a replayable command. */
 globalThis.Titans = (() => {
   'use strict';
-  const D = globalThis.TitanData;
+  const D = globalThis.TitanData,
+    tape = globalThis.TitanTape;
+  // World IDs and security order are part of the save format. Append, never reorder.
+  const eras = [
+    ['Tech Tumble', 'Can your city ride out the big tech sell-off?', '2021-12-31', 8],
+    [
+      'AI Gold Rush',
+      'Race through the chip boom. Try a basket against a single company.',
+      '2022-12-31',
+      8,
+    ],
+    [
+      'Pandemic Panic',
+      'Start just before the 2020 crash. Keep coins for the rebound.',
+      '2019-12-31',
+      16,
+    ],
+    [
+      'Roblox Rush',
+      'Join Roblox in its first public quarter. Brave a boom, a slide and a recovery.',
+      '2021-03-31',
+      16,
+    ],
+  ];
+  const spy = tape.universe.findIndex(([ticker]) => ticker === 'SPY');
+  const stockNames = tape.universe.map(([, name]) => name);
+  const stocks = (s) => s.id >= 5;
+  const era = (s) => eras[s.id - 5];
+  const length = (s) => era(s)?.[3] ?? 16;
+  const target = (s) => (length(s) === 8 ? 2200 : ([5000, 5400, 5700][s.id] ?? 5000));
+  const winsNeeded = (s) => (length(s) === 8 ? 2 : 3);
+  function stockRow(id, turn) {
+    const start = tape.dates.indexOf(era({ id })[2]),
+      pos = start + turn;
+    const prices = tape.paths.map((row) => {
+      // Each slice starts at 100 coins. A later listing opens at its first observation.
+      const base = row[start] ?? row.find((v) => v !== null);
+      return row[pos] === null ? null : round((100 * row[pos]) / base);
+    });
+    return { date: tape.dates[pos], prices };
+  }
   const sectors = ['Harvest Foods', 'Volt Energy', 'Nova Chips', 'Cloud Cargo'];
   const lots = [
     {
@@ -43,6 +83,7 @@ globalThis.Titans = (() => {
     ['Switchback Bay', 'The strongest industry keeps changing. Watch the news.'],
     ['World Tour', 'Replay 16 actual market days with four currency crates.'],
     ['Daily Harbor', 'Start at the latest saved rates. Check for fresh market days as they arrive.'],
+    ...eras.map(([name, description]) => [name, description]),
   ];
   // Percent changes between weekly closes. Different sectors lead in different seasons.
   const paths = [
@@ -89,14 +130,16 @@ globalThis.Titans = (() => {
   const need = (condition) => {
     if (!condition) throw Error('Invalid game move');
   };
-  const four = () => [0, 0, 0, 0];
   const round = (n) => Math.round(n * 100) / 100;
   const real = (s) => s.id >= 3;
-  const names = (s) => (real(s) ? D.names : sectors);
+  const names = (s) => (stocks(s) ? stockNames : real(s) ? D.names : sectors);
   const built = (s) => s.level.filter(Boolean).length;
   const spread = (s) => s.units.filter((n) => n > 0).length;
-  const value = (s, i) => round(s.units[i] * s.prices[i]);
-  const invested = (s) => round(total(four().map((_, i) => value(s, i))));
+  // Fractional slices can land a floating-point step below a half-cent after a top-up.
+  // Keep the exact v1 rounding rules for existing worlds.
+  const mark = (n) => Math.round(n * 100 + 1e-7) / 100;
+  const value = (s, i) => (stocks(s) ? mark : round)(s.units[i] * s.prices[i]);
+  const invested = (s) => round(total(s.units.map((_, i) => value(s, i))));
   const worth = (s) => round(s.cash + invested(s) + s.capital);
   const income = (s) =>
     Math.round(total(lots.map((l, i) => l.earn[s.level[i]])) * (s.level[3] ? 1.15 : 1));
@@ -108,10 +151,15 @@ globalThis.Titans = (() => {
     Number(s.lab[3]);
   const rank = (s) => 1 + Math.floor((total(s.level) - 1 + s.lab.filter(Boolean).length + s.wins) / 3);
   const due = (s) => s.turn % 4 === 3;
-  const done = (s) => s.turn === 16;
-  const guide = (s, i) =>
-    round(total(s.history.slice(-5).map((p) => p[i])) / Math.min(5, s.history.length));
-  const deal = (s, i) => s.prices[i] <= guide(s, i) * 0.97;
+  const done = (s) => s.turn === length(s);
+  const guide = (s, i) => {
+    const recent = s.history
+      .slice(-5)
+      .map((p) => p[i])
+      .filter((v) => v !== null);
+    return recent.length ? round(total(recent) / recent.length) : null;
+  };
+  const deal = (s, i) => s.prices[i] !== null && s.prices[i] <= guide(s, i) * 0.97;
   const lock = (s, i) => {
     if (i === 2 && !s.lab[2]) return 'Research Chip Design';
     if (i === 3 && !s.lab[4]) return 'Research Sky Engines';
@@ -123,24 +171,35 @@ globalThis.Titans = (() => {
   const bulletin = (s) =>
     done(s)
       ? 'Season complete. Visit Worlds to play again.'
-      : real(s)
-        ? 'One crate tracks a fixed amount of currency. Rates are in game coins.'
-        : bulletins[s.id][Math.floor(s.turn / 4)];
+      : stocks(s)
+        ? 'Each quarter jumps three months. Slices track past prices.'
+        : real(s)
+          ? 'One crate tracks a fixed amount of currency. Rates are in game coins.'
+          : bulletins[s.id][Math.floor(s.turn / 4)];
   function start(id) {
     need(Number.isInteger(id) && worlds[id]);
-    const row = id === 3 ? D.rows.at(-17) : id === 4 ? D.rows.at(-1) : null;
+    const row = stocks({ id })
+      ? stockRow(id, 0)
+      : id === 3
+        ? D.rows.at(-17)
+        : id === 4
+          ? D.rows.at(-1)
+          : null;
     const prices = row ? row.prices : [100, 100, 100, 100];
+    const zeros = () => prices.map(() => 0),
+      sprint = length({ id }) === 8;
     return {
       id,
-      cash: 500,
-      capital: 0,
-      level: [1, 0, 0, 0],
+      ...(stocks({ id }) ? { race: { units: zeros(), gain: zeros(), benchmark: 0 } } : {}),
+      cash: sprint ? 800 : 500,
+      capital: sprint ? 200 : 0,
+      level: [1, sprint ? 1 : 0, 0, 0],
       lab: tech.map(() => false),
       turn: 0,
-      points: 1,
-      units: four(),
-      basis: four(),
-      age: four(),
+      points: sprint ? 4 : 1,
+      units: zeros(),
+      basis: zeros(),
+      age: zeros(),
       prices,
       history: [prices],
       date: row?.date || null,
@@ -157,6 +216,7 @@ globalThis.Titans = (() => {
   function buy(s, i, amount) {
     need(s.cash >= amount);
     if (deal(s, i) && s.lab[0]) s.flags.scout = true;
+    if (stocks(s)) s.race.units[i] += amount / s.prices[spy];
     s.units[i] += amount / s.prices[i];
     s.basis[i] += amount;
     s.cash = round(s.cash - amount);
@@ -167,7 +227,10 @@ globalThis.Titans = (() => {
     need(due(s) ? Number.isInteger(stopped) && stopped >= 0 && stopped <= clouds : stopped === null);
     let prices;
     if (real(s)) {
-      if (s.id === 3) {
+      if (stocks(s)) {
+        need(row === null);
+        row = stockRow(s.id, s.turn + 1);
+      } else if (s.id === 3) {
         need(row === null);
         row = D.rows.at(-16 + s.turn);
       } else {
@@ -198,6 +261,17 @@ globalThis.Titans = (() => {
     if (bonus) s.wins++;
     if (due(s) && s.cash >= 150) s.flags.reserve = true;
     s.blocked += stopped || 0;
+    if (stocks(s)) {
+      // The rival buys and exits SPY with the same cash contributions and sale dates.
+      s.units.forEach((units, i) => {
+        if (!units) return;
+        s.race.gain[i] = round(s.race.gain[i] + mark(units * prices[i]) - value(s, i));
+        const mirror = s.race.units[i];
+        s.race.benchmark = round(
+          s.race.benchmark + mark(mirror * prices[spy]) - mark(mirror * s.prices[spy]),
+        );
+      });
+    }
     s.prices = prices;
     s.history.push(prices);
     const delta = round(invested(s) - before);
@@ -235,10 +309,10 @@ globalThis.Titans = (() => {
       clouds,
     };
     if (done(s)) {
-      const goal = [5000, 5400, 5700, 5000, 5000][s.id];
+      const goal = target(s);
       s.stars =
         Number(built(s) === 4) +
-        Number(s.wins >= 3) +
+        Number(s.wins >= winsNeeded(s)) +
         Number((worth(s) >= goal && s.flags.wait && s.flags.mix) || false);
       s.best = worth(s);
     }
@@ -250,7 +324,13 @@ globalThis.Titans = (() => {
       close(s, i, n);
       return;
     }
-    need(Number.isInteger(i) && i >= 0 && i < (action === 'lab' ? tech.length : 4));
+    const investing = ['buy', 'auto', 'sell'].includes(action);
+    need(
+      Number.isInteger(i) &&
+        i >= 0 &&
+        i < (action === 'lab' ? tech.length : investing ? s.prices.length : lots.length),
+    );
+    if (investing) need(s.prices[i] > 0);
     if (action !== 'buy') need(n === null);
     switch (action) {
       case 'build': {
@@ -273,6 +353,7 @@ globalThis.Titans = (() => {
       case 'sell':
         need(s.units[i] > 0);
         s.cash = round(s.cash + value(s, i));
+        if (stocks(s)) s.race.units[i] = 0;
         s.units[i] = s.basis[i] = s.age[i] = 0;
         if (i === s.auto) {
           s.auto = -1;
@@ -289,7 +370,7 @@ globalThis.Titans = (() => {
     }
   }
   const fresh = () => ({
-    version: 1,
+    version: 2,
     active: 0,
     slots: worlds.map(() => []),
     records: worlds.map(() => null),
@@ -303,9 +384,10 @@ globalThis.Titans = (() => {
   function parse(text) {
     need(typeof text === 'string' && text.length <= 500000);
     const save = JSON.parse(text);
-    need(save?.version === 1 && Number.isInteger(save.active) && !!worlds[save.active]);
-    for (const field of [save.slots, save.records])
-      need(Array.isArray(field) && field.length === worlds.length);
+    need(save?.version === 1 || save?.version === 2);
+    const count = save.version === 1 ? 5 : worlds.length;
+    need(Number.isInteger(save.active) && save.active >= 0 && save.active < count);
+    for (const field of [save.slots, save.records]) need(Array.isArray(field) && field.length === count);
     save.slots.forEach((log, id) => replay(id, log));
     for (const r of save.records)
       need(
@@ -319,10 +401,23 @@ globalThis.Titans = (() => {
             r[1] >= 0 &&
             r[1] < 1e12),
       );
-    return { version: 1, active: save.active, slots: save.slots, records: save.records };
+    const migrated = fresh();
+    migrated.active = save.active;
+    save.slots.forEach((log, i) => {
+      migrated.slots[i] = log;
+      migrated.records[i] = save.records[i];
+    });
+    return migrated;
   }
   return {
     worlds,
+    stocks,
+    era,
+    length,
+    target,
+    winsNeeded,
+    spy,
+    gain: (s) => round(total(s.race.gain)),
     lots,
     tech,
     names,

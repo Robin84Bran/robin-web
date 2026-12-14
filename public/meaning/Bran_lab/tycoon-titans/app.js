@@ -66,7 +66,8 @@
     pending = null,
     toastTimer,
     offer = 100;
-  const unit = () => (E.real(s) ? 'day' : 'week'),
+  const X = TitanExchange({ game: () => s, modal, ic, fmt, sign, coin, line, link, button });
+  const unit = () => (E.stocks(s) ? 'quarter' : E.real(s) ? 'day' : 'week'),
     world = () => E.worlds[s.id][0];
   function warn(msg) {
     by('warning').hidden = !msg;
@@ -81,11 +82,12 @@
   }
   function select() {
     by('toast').classList.remove('on');
+    X.reset();
     s = E.replay(book.active, book.slots[book.active]);
   }
   function stamp() {
     try {
-      if (s.level[1] || s.level[2] || s.level[3] || s.level[0] > 1)
+      if (book.slots[s.id].some(([action]) => action === 'build'))
         localStorage.setItem('bran-mini-TycoonTitans-complete', 'true');
     } catch {}
   }
@@ -167,6 +169,13 @@
   function mission() {
     if (isOver())
       return ['Season complete', 'Check your stars and try another strategy.', 'results', 'See results'];
+    if (E.stocks(s) && !E.spread(s))
+      return [
+        'Pick a team',
+        'Own a slice of a company or try a basket of stocks. Can you beat Pip’s S&P 500 ETF?',
+        'invest',
+        'Find a stock or ETF',
+      ];
     if (!s.level[1])
       return [
         'Power up',
@@ -262,6 +271,7 @@
     by('nav').innerHTML = [
       ['home', 'empire', 'Empire'],
       ['invest', 'invest', 'Invest'],
+      ['trips', 'time', 'Stocks'],
       ['lab', 'lab', 'Research'],
       ['worlds', 'worlds', 'Worlds'],
     ]
@@ -282,7 +292,7 @@
   function render() {
     controls();
     by('hud').innerHTML =
-      `<button data-act="worlds" class="location"><span class="kicker">${ic('pin')}${s.id === 4 ? 'Daily market' : s.id === 3 ? 'Market replay' : 'Scenario 0' + (s.id + 1)} <span>·</span> ${E.real(s) ? s.date : 'Level ' + E.rank(s)}</span><h2>${world()}${ic('down')}</h2></button>
+      `<button data-act="worlds" class="location"><span class="kicker">${ic('pin')}${E.stocks(s) ? 'History' : s.id === 4 ? 'Daily market' : s.id === 3 ? 'Market replay' : 'Scenario 0' + (s.id + 1)} <span>·</span> ${E.real(s) ? s.date : 'Level ' + E.rank(s)}</span><h2>${world()}${ic('down')}</h2></button>
  <div class="metrics">${metric('Coins', fmt(s.cash), coin, 'gold')}${metric('Per ' + unit(), '+' + fmt(E.income(s)), ic('invest'), 'lime')}${metric('Research', s.points, ic('lab'), 'cyan', 'lab')}${metric('Shields', E.strength(s) + '<small> / 5</small>', ic('shield'), 'purple', 'armor')}</div>`;
     by('pads').innerHTML =
       Sky.pads
@@ -294,32 +304,46 @@
         .join('') +
       `<button class="pad hq" data-act="hq" style="left:50%;top:44%"><span class="marker"><b>${ic('crown')}</b>Titan HQ</span></button>`;
     const [title, body, act, label, cost] = mission(),
-      t = Math.min(16, s.turn + 1),
+      turns = E.length(s),
+      t = Math.min(turns, s.turn + 1),
       due = E.due(s),
       daily = s.id === 4 && !rate();
     by('side').innerHTML = `<div class="panel" id="mission">
  <div><div class="kicker">${ic('flag')}${isOver() ? 'Results' : 'Mission'}</div><img alt="" src="${pip}"><h3>${title}</h3><p>${body}</p></div>
  ${button(act, label + (cost ? ' ' + coin + ' ' + cost : ic('arrow')), 'main')}</div>
  <div class="panel" id="clock">
- <div class="between"><span class="num">${unit()} ${t}<small> / 16</small></span>${link(isOver() ? 'results' : 'hq', isOver() ? 'Results' : 'Goals')}</div>
- <div class="slices">${Array.from({ length: 16 }, (_, i) => `<i class="${i < s.turn ? 'filled' : i === s.turn ? 'now' : ''}"></i>`).join('')}</div>
+ <div class="between"><span class="num">${E.stocks(s) ? 'Qtr' : unit()} ${t}<small> / ${turns}</small></span>${link(isOver() ? 'results' : 'hq', isOver() ? 'Results' : 'Goals')}</div>
+ <div class="slices">${Array.from({ length: turns }, (_, i) => `<i class="${i < s.turn ? 'filled' : i === s.turn ? 'now' : ''}"></i>`).join('')}</div>
  <div class="row smalltext">${ic('cloud')} ${isOver() ? s.wins + ' storms won' : due ? 'Storm incoming!' : 'Storm in ' + (3 - (s.turn % 4)) + ' ' + unit() + (s.turn % 4 === 2 ? '' : 's')}</div>
  ${button(isOver() ? 'worlds' : daily ? 'rates' : 'advance', isOver() ? 'Choose world' : daily ? (checking ? 'Checking rates…' : 'Check new rates') : due ? ic('shield') + ' Defend tower' : (rate() ? 'Use latest' : 'Next ' + unit()) + ' ' + ic('arrow'), due ? 'big main' : 'big', checking && daily)}
  </div>`;
+    const stock = E.stocks(s);
+    const feed = stock
+      ? s.last
+        ? X.news()
+        : 'First quarter · Each slice starts at 100 coins'
+      : E.real(s)
+        ? D.source + ' · ' + s.date
+        : E.bulletin(s);
     by('feed').innerHTML =
-      `<div class="between"><div class="row"><span class="kicker">${ic('pulse')} ${E.real(s) ? 'Market data' : 'Island news'}</span><span class="news soft">${E.real(s) ? D.source + ' · ' + s.date : E.bulletin(s)}</span></div>${link('invest', 'Invest')}</div>
- <div class="market-list">${E.names(s)
+      `<div class="between"><div class="row"><span class="kicker">${ic('pulse')} ${stock ? 'Stocks & ETFs' : E.real(s) ? 'Market data' : 'Island news'}</span><span class="news soft">${feed}</span></div>${link('invest', stock ? 'See all picks' : 'Invest')}</div>
+ <div class="market-list">${(stock ? X.lineup() : [0, 1, 2, 3])
    .map(
-     (name, i) =>
-       `<button data-act="pick:${i}" class="market-card">${asset(i)}<span><strong>${name}</strong>${quote(i)}${s.units[i] ? '<small class="owned gold">' + (s.auto === i ? 'Auto · ' : '') + 'Own ' + fmt(E.value(s, i)) + '</small>' : ''}</span>${ic('right')}</button>`,
+     (i) =>
+       `<button data-act="pick:${i}" class="market-card">${asset(i)}<span><strong>${E.names(s)[i]}</strong>${quote(i)}${s.units[i] ? '<small class="owned gold">' + (s.auto === i ? 'Auto · ' : '') + 'Own ' + fmt(E.value(s, i)) + '</small>' : ''}</span>${ic('right')}</button>`,
    )
    .join('')}</div>`;
     Sky.draw(s, 0, null);
   }
   function asset(i) {
-    return E.real(s) ? `<span class="currency">${D.symbols[i]}</span>` : sprite(i);
+    return E.stocks(s)
+      ? X.token(i)
+      : E.real(s)
+        ? `<span class="currency">${D.symbols[i]}</span>`
+        : sprite(i);
   }
   function quote(i) {
+    if (E.stocks(s)) return `<span class="smalltext">${fmt(s.prices[i])} ${X.change(i)}</span>`;
     const p = s.prices[i],
       prev = s.history.at(-2)?.[i],
       pct = prev ? Math.round((p / prev - 1) * 10000) / 100 : 0;
@@ -363,7 +387,7 @@
     const a = s.last;
     if (!a) return '';
     const order = a.order,
-      unitWord = E.real(s) ? 'crates' : 'shares';
+      unitWord = E.stocks(s) ? 'slices' : E.real(s) ? 'crates' : 'shares';
     const receipt = ['Price change ' + sign(a.delta) + ' coins'];
     if (a.reinvest) receipt.push(fmt(a.reinvest) + ' in new shares');
     if (order >= 0) {
@@ -388,10 +412,11 @@
       '</div>'
     );
   }
-  function trade() {
+  function trade(fresh = false) {
+    if (E.stocks(s)) return X.trade('', fresh);
     modal(
       'Invest',
-      `<div class="between"><span class="row gold">${coin} ${fmt(s.cash)} available</span><span>${fmt(E.invested(s))} invested</span></div>
+      `${button('trips', ic('time') + ' Real stocks & ETFs · Time Machine', 'sub')}<div class="between"><span class="row gold">${coin} ${fmt(s.cash)} available</span><span>${fmt(E.invested(s))} invested</span></div>
  <p>${E.real(s) ? D.source + ' · ' + s.date + '. Crates change with exchange rates.' : E.bulletin(s) + ' Each week, shares pay a 2.5% game bonus that buys more shares.'}</p>
  <div class="grid">${E.names(s)
    .map(
@@ -413,13 +438,20 @@
       avg = E.guide(s, i);
     const real = E.real(s),
       aut = s.auto === i,
-      unitName = real ? 'crates' : 'shares';
-    const history = s.history.slice(-5).map((row) => row[i]);
+      unitName = E.stocks(s) ? 'slices' : real ? 'crates' : 'shares';
+    const history = s.history
+      .slice(-5)
+      .map((row) => row[i])
+      .filter((x) => x !== null);
     modal(
       E.names(s)[i],
-      `<div class="preview">${asset(i)}<div><h3>${fmt(p)} coins ${real ? 'per crate' : 'per share'}</h3>
+      `${
+        E.stocks(s)
+          ? X.chart(i)
+          : `<div class="preview">${asset(i)}<div><h3>${fmt(p)} coins ${real ? 'per crate' : 'per share'}</h3>
  <p>${real ? fmt(D.amounts[i]) + ' ' + D.symbols[i] + ' in one crate. ' + D.source + ' · ' + s.date + '.' : 'Each week your shares earn 2.5% more shares. The price can still fall.'}</p></div></div>
- ${line('Recent prices', history.map(fmt).join(' → '))}
+ ${line('Recent prices', history.map(fmt).join(' → '))}`
+      }
  ${s.lab[0] ? `<p class="hint">${ic('invest')} ${E.deal(s, i) ? 'Possible bargain!' : 'Price Scanner'} Average ${fmt(avg)} over ${history.length} price${history.length === 1 ? '' : 's'}. A low price can fall further.</p>` : ''}
  ${s.units[i] ? line(fmt(s.units[i]) + ' ' + unitName + ' · ' + s.age[i] + ' ' + unit() + (s.age[i] === 1 ? '' : 's') + ' held', fmt(v) + ' coins (' + sign(diff) + ')', diff >= 0 ? 'lime' : 'red') : ''}
  ${
@@ -431,7 +463,7 @@
  <div class="row spread">${s.lab[1] ? button('auto:' + i, aut ? 'Stop Auto Pilot · ' + s.streak + ' buys' : 'Auto Pilot · 50 / ' + unit(), aut ? 'sub' : '') : button('lab', ic('lock') + ' Auto Pilot')}${v ? button('sell:' + i, 'Sell all · ' + fmt(v)) : ''}</div>
  <p class="smalltext">${s.lab[1] ? 'Auto Pilot invests after income and skips if coins run low. One plan at a time.' : 'Hold for three turns to earn the patience badge.'}${aut ? ' Selling stops your plan.' : ''}</p>`
  }
- ${link('invest', 'All investments')}`,
+ ${link('back', 'All investments')}`,
       'invest',
     );
   }
@@ -445,12 +477,16 @@
     );
   }
   function hq() {
-    const goal = [5000, 5400, 5700, 5000, 5000][s.id],
+    const goal = E.target(s),
       worth = E.worth(s);
-    const stars = [E.built(s) === 4, s.wins >= 3, worth >= goal && s.flags.mix && s.flags.wait];
+    const stars = [
+      E.built(s) === 4,
+      s.wins >= E.winsNeeded(s),
+      worth >= goal && s.flags.mix && s.flags.wait,
+    ];
     const goals = [
       'Build all four businesses',
-      'Win three storms · ' + s.wins + ' won',
+      'Win ' + E.winsNeeded(s) + ' storms · ' + s.wins + ' won',
       'Reach ' + fmt(goal) + ' value with Mix and Patience',
     ];
     modal(
@@ -458,6 +494,7 @@
       `<div class="between"><h3 class="gold">${fmt(worth)} value</h3><span class="starline">${stars.map((b) => '<span class="' + (b ? 'gold' : '') + '">★</span>').join('')}</span></div>
  <p>${fmt(s.cash)} coins + ${fmt(E.invested(s))} invested + ${fmt(s.capital)} spent building.</p>
  ${goals.map((g, i) => line(g, stars[i] ? ic('check') : '☆', 'gold')).join('')}
+ ${E.stocks(s) ? X.ledger() + lastMarket() : ''}
  <div class="kicker">City badges</div>
  <div class="badges">${[
    ['mix', 'Mix', 'Hold two picks for a turn'],
@@ -478,8 +515,9 @@
   function worlds() {
     modal(
       'Worlds',
-      `<p>Each world saves separately. Pick up where you left off or replay a season to beat your record.</p>
+      `${button('trips', ic('time') + ' Time Machine · 100 stocks & 8 ETFs', 'sub')}<p>Each world saves separately. Pick up where you left off or replay a season to beat your record.</p>
  ${E.worlds
+   .slice(0, 5)
    .map(([name, blurb], i) => {
      const run = E.replay(i, book.slots[i]),
        record = book.records[i];
@@ -493,20 +531,20 @@
   function help() {
     modal(
       'How to play',
-      `<div class="preview"><img src="${pip}" alt=""><div><h3>Hi, I’m Pip!</h3><p>Build a floating city in 16 turns. Grab three stars at Titan HQ to become a champion.</p></div></div>
+      `<div class="preview"><img src="${pip}" alt=""><div><h3>Hi, I’m Pip!</h3><p>Build a floating city in ${E.length(s)} turns. Grab three stars at Titan HQ to become a champion.</p></div></div>
  <p><b>Build.</b> Tap a pad or upgrade a business. Your farm already earns coins. Next ${unit()} pays you and advances the market.</p>
- <p><b>Invest.</b> Buy a slice of a company or a currency crate. Check recent prices, spread your coins and save some for storms. A bargain can take time to recover.</p>
+ <p><b>Invest.</b> Tap Stocks to replay history. An ETF lets you own pieces of many companies at once. Check recent prices, spread your coins and save some for storms. A price can keep falling.</p>
  <p><b>Research.</b> Unlock new islands and Auto Pilot. It invests the same amount every turn so low prices buy more.</p>
  <p><b>Defend.</b> Every fourth turn, tap clouds or clear them all with a pulse. Shields help. Escaped clouds take part of that turn’s income.</p>
- <p class="smalltext">Virtual coins only. Simulations are made up. Real rates come from the European Central Bank. No purchases. F toggles fullscreen where supported. Space fires a pulse. P pauses.</p>
- ${button('close', 'Let’s build', 'main')}`,
+ <p class="smalltext">Virtual coins only. Stock trips use historical estimates from public SEC filings. Other city adventures use made-up companies or currencies. Real rates come from the European Central Bank. No purchases. F toggles fullscreen where supported. Space fires a pulse. P pauses.</p>
+ ${link('source', 'How stock prices work')}${button('close', 'Let’s build', 'main')}`,
       'help',
     );
   }
   function storage() {
     modal(
       'Save game',
-      `<p>All five worlds live in this browser on this device. Export a JSON file to keep a copy or move your cities.</p>
+      `<p>All nine worlds live in this browser on this device. Export a JSON file to keep a copy or move your cities.</p>
  ${button('export', ic('save') + ' Export JSON', 'main')}${button('import', 'Import JSON')}
  ${protectedSave ? '<p class="gold">Automatic saving is paused to protect your existing data. Export before leaving.</p>' : ''}
  ${button('reset:' + s.id, ic('reset') + ' Restart ' + world(), 'warn')}`,
@@ -531,14 +569,14 @@
       pending = data;
       modal(
         'Restore cities?',
-        `<p>This file opens ${E.worlds[pending.active][0]} and replaces all five local worlds. Export your current game first if you want both.</p>${button('restore', 'Replace local game', 'warn')}${button('close', 'Cancel', 'main')}`,
+        `<p>This file opens ${E.worlds[pending.active][0]} and replaces all nine local worlds. A v0.1 file has no stock trips. Export your current game first if you want both.</p>${button('restore', 'Replace local game', 'warn')}${button('close', 'Cancel', 'main')}`,
         'save',
       );
     } catch {
       if (screen === 'Save game')
         modal(
           'Can’t load file',
-          '<p>Pick a valid Tycoon Titans v0.1 JSON export. Your cities are safe.</p>' +
+          '<p>Pick a valid Tycoon Titans v0.1 or v0.2 JSON export. Your cities are safe.</p>' +
             button('save', 'Back', 'main'),
           'save',
         );
@@ -578,13 +616,14 @@
           a.points +
           ' research' +
           (a.order >= 0 ? ' · Auto −50' : '') +
+          (E.stocks(s) ? ' · Picks ' + sign(a.delta) : '') +
           (a.reinvest ? ' · +' + fmt(a.reinvest) + ' reinvested' : ''),
       );
     }
   }
   function briefing() {
     modal(
-      'Storm ' + (1 + Math.floor(s.turn / 4)) + ' of 4',
+      'Storm ' + (1 + Math.floor(s.turn / 4)) + ' of ' + E.length(s) / 4,
       `<div class="preview"><span class="big-icon purple">${ic('cloud')}</span><div><h3>Protect Titan HQ!</h3><p>Tap the purple clouds before they reach your tower. Hit Pulse or Space to clear the sky every four seconds.</p></div></div>
  ${line('Automatic shields', E.strength(s) + ' / 5', 'purple')}<p>Stop 75% to win ${60 * Math.ceil((s.turn + 1) / 4)} coins. Each leak costs 8% of this turn’s income, up to 75%.</p>
  ${button('fight', ic('shield') + ' Start defense', 'main')}${button('armor', 'Check my shields')}`,
@@ -694,8 +733,19 @@
           chime([390, 520, 660, 780]);
         }
         break;
+      case 'trips':
+        X.clock(book);
+        break;
+      case 'source':
+        X.source();
+        break;
+      case 'filter':
+        X.tab(i);
+        break;
+      case 'clear':
       case 'invest':
-        trade();
+      case 'back':
+        trade(action !== 'back');
         break;
       case 'pick':
         offer = s.cash >= 100 ? 100 : 50;
@@ -711,7 +761,19 @@
         if (move(action, i, action === 'buy' ? offer : null)) {
           render();
           chime();
-          trade();
+          if (E.stocks(s))
+            X.trade(
+              E.names(s)[i] +
+                ' · ' +
+                (action === 'buy'
+                  ? offer + ' invested'
+                  : action === 'sell'
+                    ? 'Sold all'
+                    : s.auto === i
+                      ? 'Auto Pilot on'
+                      : 'Auto Pilot off'),
+            );
+          else trade();
         }
         break;
       case 'lab':
@@ -749,6 +811,8 @@
         hide();
         render();
         chime();
+        if (E.stocks(s) && !book.slots[i].length) trade(true);
+        else if (E.stocks(s) && isOver()) hq();
         break;
       case 'advance':
         if (s.id === 4 && !rate()) rates();
@@ -856,12 +920,17 @@
         lock: E.lock(s, i),
         cost: cost[s.level[i]],
       })),
-      market: E.names(s).map((name, i) => ({
-        name,
-        price: s.prices[i],
-        owned: s.units[i],
-        worth: E.value(s, i),
-      })),
+      turns: E.length(s),
+      race: E.stocks(s) ? { picks: E.gain(s), spy: s.race.benchmark } : undefined,
+      market: E.names(s)
+        .map((name, i) => ({
+          ticker: E.stocks(s) ? TitanTape.universe[i][0] : undefined,
+          name,
+          price: s.prices[i],
+          owned: s.units[i],
+          worth: E.value(s, i),
+        }))
+        .filter((p, i) => !E.stocks(s) || X.lineup().includes(i) || p.owned || i === E.spy),
       auto: s.auto,
       badges: s.flags,
       nextStorm: E.due(s),
