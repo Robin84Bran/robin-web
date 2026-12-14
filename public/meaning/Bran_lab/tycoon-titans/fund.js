@@ -9,6 +9,8 @@ globalThis.TitanFund = (() => {
     if (!ok) throw Error(code);
   };
   const buySizes = [5000, 10000, 25000, 50000, 100000];
+  // Negative entries encode the reciprocal ratio. Only split orders can use fractions.
+  const splits = Object.freeze([1.5, 2, 3, 4, 5, 7, 8, 10, 15, 20, 25, 50, 100, -1.5, -2, -3, -4, -5, -10, -20]);
   const nyHour = new Intl.DateTimeFormat('en-US', {
     timeZone: 'America/New_York',
     hour: '2-digit',
@@ -57,7 +59,8 @@ globalThis.TitanFund = (() => {
       ensure(Array.isArray(row) && row.length === 5);
       const [kind, ticker, d, p, n] = row;
       ensure(
-        valid.has(ticker) && dateOK(d) && priceOK(p) && Number.isSafeInteger(n) && (!date || d >= date),
+        valid.has(ticker) && dateOK(d) && priceOK(p) && (kind === 'split' ? splits.includes(n) : Number.isSafeInteger(n)) &&
+          (!date || d >= date),
       );
       ensure(traded[ticker]?.[0] !== d || traded[ticker][1] === p, 'conflict');
       traded[ticker] = [d, p];
@@ -95,11 +98,7 @@ globalThis.TitanFund = (() => {
         realized += n - cost;
         cash += n;
       } else if (kind === 'split') {
-        ensure(
-          h &&
-            d > h.since &&
-            [2, 3, 4, 5, 7, 8, 10, 15, 20, 25, 50, 100, -2, -3, -4, -5, -10, -20].includes(n),
-        );
+        ensure(h && d > h.since);
         ensure(!h.adjusted || d > h.adjusted);
         h.adjusted = d;
         h.shares *= n > 0 ? n : 1 / -n;
@@ -226,5 +225,5 @@ globalThis.TitanFund = (() => {
     account(result);
     return result;
   }
-  return { fresh, parse, account, update, inspect, value, tickers, age };
+  return { fresh, parse, account, update, inspect, value, tickers, age, splits };
 })();

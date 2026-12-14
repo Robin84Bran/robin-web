@@ -23,7 +23,10 @@ globalThis.TitanPortfolio = ({
   const qty = (n) => n.toLocaleString('en-US', { maximumFractionDigits: 6 });
   const account = () => F.account(fund());
   const name = (ticker) => roster[F.tickers.indexOf(ticker)][1];
-  const splitLabel = (n) => (n > 0 ? n + ' for 1' : '1 for ' + -n);
+  const splitLabel = (n) => {
+    if (Math.abs(n) === 1.5) return n > 0 ? '3 for 2' : '2 for 3';
+    return n > 0 ? n + ' for 1' : '1 for ' + -n;
+  };
   const errors = {
     offline: 'Couldn’t reach the market. Check your connection and try again.',
     stale: 'This price is too old. Try again after the next US market close.',
@@ -146,7 +149,7 @@ globalThis.TitanPortfolio = ({
       'help',
       'How it works',
       `<p><b>One coin follows one US dollar.</b> You can own part of a share. This is pretend money. Nothing you do here places an order in the real world.</p>
-     <p><b>Your city and fund are separate.</b> Playing more turns or restarting won’t change your portfolio. Tap Refresh to check your holdings. Each new seven-day period from your first price date adds 250 coins. No extra coins for repeated taps.</p>
+     <p><b>Your city and fund are separate.</b> Playing more turns or restarting won’t change your portfolio. Open a holding to update it or tap Refresh to check them all. Each new seven-day period from your first price date adds 250 coins. No extra coins for repeated taps.</p>
      <p><b>Weekly Auto Pilot.</b> Choose one holding. On your next successful refresh at least seven days later, it buys 100 coins at the updated price. Even if you missed a month, it buys just once. Nothing happens while the game is closed.</p>
      <p><b>Check the date.</b> <a href="https://getmarkethistory.com/docs/bars/" rel="noreferrer" target="_blank">Market History</a> supplies delayed regular-session prices. Weekends and holidays can show an earlier date. Gains include sales and price changes. Deposits, dividends, fees, taxes and spin-off shares don’t count as gains. A sudden jump or long gap may need a split check with a grown-up.</p>
      <p class="smalltext">${privacy} Like any site you contact, the provider sees network details such as your IP address. Your progress is saved in this browser. Use Save game to move it.</p>${button('fund', 'Back to my portfolio', 'main')}`,
@@ -282,7 +285,7 @@ globalThis.TitanPortfolio = ({
       if (a.holdings[ticker] && a.holdings[ticker].date !== rows.at(-1).date)
         commit(F.update(fundNow, ticker, rows));
       offer = account().cash >= 10000 ? 10000 : 5000;
-      detail();
+      detail(account().deposits - a.deposits);
     } catch (e) {
       if (job === controller) unavailable(e);
     }
@@ -293,10 +296,10 @@ globalThis.TitanPortfolio = ({
     show(
       'review',
       'Check this move',
-      `<p>${name(selected)} has a big price move or a gap in its history. Your saved shares are unchanged. Ask a grown-up to check for a stock split.</p>
+      `<p>${name(selected)} has a big price move or a gap in its history. Your saved shares are unchanged. Ask a grown-up to check for a stock split. If unsure or the ratio is missing, keep the saved price.</p>
      ${line(h.date, '$' + money(h.price))}${line(latest.date, '$' + fmt(latest.price))}
      <label for="ratio">Verified share change</label>
-     <select id="ratio"><option value="">Choose after checking</option><option value="1">No split · use the new price</option>${[2, 3, 4, 5, 7, 8, 10, 15, 20, 25, 50, 100, -2, -3, -4, -5, -10, -20].map((n) => `<option value="${n}">${splitLabel(n)}</option>`).join('')}</select>
+     <select id="ratio"><option value="">Choose after checking</option><option value="1">No split · use the new price</option>${F.splits.map((n) => `<option value="${n}">${splitLabel(n)}</option>`).join('')}</select>
      ${button('fundResolve', 'Confirm share change', 'warn', true)}${button('fund', 'Keep saved price', 'main')}`,
       'shield',
     );
@@ -324,7 +327,7 @@ globalThis.TitanPortfolio = ({
     return `<div class="spark ${color(last - first)}"><div class="between smalltext"><span>Past ${prices.length} trading days</span><b class="${color(last - first)}">${sign(Math.round((last / first - 1) * 10000) / 100)}%</b></div>
       <svg viewBox="0 0 400 64" role="img" aria-label="Price from ${fmt(first)} to ${fmt(last)} dollars"><polyline points="${pts}" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg></div>`;
   }
-  function detail() {
+  function detail(bonus = 0) {
     const a = account(),
       h = a.holdings[selected],
       i = F.tickers.indexOf(selected);
@@ -335,6 +338,7 @@ globalThis.TitanPortfolio = ({
       'pick',
       label,
       `
+      ${bonus ? `<p role="status" class="gold">+${money(bonus)} weekly coins!</p>` : ''}
       <div class="row pickhead">${token(i)}<div><span class="label">${ticker} · ${sector} · ${date}</span><h3>$${price.toLocaleString('en-US', { minimumFractionDigits: 2 })} per share</h3></div></div>
       <p class="explain">${desc}</p>
       ${trend()}
@@ -395,9 +399,10 @@ globalThis.TitanPortfolio = ({
         split: 'Updated ' + selected + ' shares · ' + splitLabel(n),
         accept: 'Price updated · ' + selected,
       }[action];
+      const extra = F.account(result).deposits - account().deposits;
       commit(result);
       chime();
-      home(note);
+      home(note + (extra ? ' · +' + money(extra) + ' weekly coins' : ''));
     } catch (e) {
       unavailable(e);
     }
