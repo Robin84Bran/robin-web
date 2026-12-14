@@ -1504,273 +1504,644 @@ footer i {
   }
 }
 
-/* Slipstream Circuit shares the station's display type and instrument palette. */
-.circuit-banner {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  border: 1px solid #4a6269;
-  border-radius: 7px;
-  margin: 16px 0;
-  background: #101920;
+/* Mission control. The course, its price in Speed and both upgrades share one view. */
+.rank-0 {
+  --tier: #c5fa63;
 }
-.circuit-banner > img,
-.machine-photo img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
+.rank-1 {
+  --tier: #70e8cc;
 }
-.circuit-banner > img {
-  position: absolute;
-  inset: 0;
-  z-index: -2;
-  object-position: 72% center;
+.rank-2 {
+  --tier: #79bcff;
 }
-.circuit-banner::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background:
-    linear-gradient(90deg, rgba(6, 13, 19, 0.97), rgba(8, 17, 23, 0.84) 28%, rgba(8, 14, 20, 0.18) 76%),
-    linear-gradient(0deg, #07101bc2, transparent 45%);
+.rank-3 {
+  --tier: #d5a2ff;
 }
-.circuit-overlay {
-  max-width: 610px;
-  padding: 24px 30px;
+.rank-4 {
+  --tier: #ffcb72;
 }
-.circuit-overlay h2 {
-  text-transform: uppercase;
-  font-size: clamp(36px, 4vw, 60px);
-  margin: 6px 0;
-}
-.circuit-overlay p {
-  color: #d7e3e6;
-  max-width: 47ch;
-}
-.banner-actions,
-.course-facts,
-.console-heading,
+.home-heading,
+.pilot-stats,
+.pilot-stats div,
+.run-actions,
+.record-line,
+.trail-heading,
 .belt-bar,
 .belt-controls,
-.drive-stats {
+.gear-choice,
+.gear-choice strong {
   display: flex;
   align-items: center;
   gap: 12px;
 }
-.banner-actions {
-  margin-top: 15px;
-  flex-wrap: wrap;
+.home-heading,
+.record-line,
+.trail-heading {
+  justify-content: space-between;
 }
-.banner-actions > span,
-.course-facts span,
-.course-num,
-.drive-balance {
-  font: 600 11px var(--mono);
-  color: var(--muted);
+.home-heading {
+  margin-bottom: 20px;
 }
-.drive-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
-  gap: 16px;
+.home-heading h1 {
+  font-size: clamp(34px, 3.7vw, 54px);
 }
-.drive-machine,
-.course-console,
-.course-brief {
-  border: 1px solid var(--line);
+.pilot-stats {
   border-radius: 7px;
-  background: var(--panel);
+  padding: 10px 16px;
+  gap: 18px;
+  background: #111c24;
+  border: 1px solid var(--line);
 }
-.drive-machine {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  display: flex;
-  align-items: flex-end;
-  min-height: 340px;
+.pilot-stats div {
+  gap: 7px;
+  line-height: 1;
+  font-size: 13px;
+  color: #bccdd6;
 }
-.machine-photo {
-  position: absolute;
-  inset: 0;
-  z-index: -1;
+.pilot-stats div + div {
+  padding-left: 18px;
+  border-left: 1px solid #314550;
 }
-.machine-photo img {
-  object-position: 72% center;
+.pilot-stats b {
+  font: 700 26px/1 var(--display);
+  color: white;
 }
-.machine-photo::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background:
-    linear-gradient(0deg, #071016 6%, #0a1419cf 51%, #0d151855 78%),
-    linear-gradient(90deg, #0c1822aa, transparent);
+.pilot-stats small {
+  font: 600 12px var(--body);
+  color: #bfd1da;
 }
-.machine-info {
-  padding: 24px;
-  width: 100%;
-}
-.machine-info h2 {
-  font-size: 46px;
-  text-transform: uppercase;
-  margin: 6px 0 12px;
-}
-.machine-info h2 span {
+.pilot-stats .ico {
+  width: 17px;
   color: var(--lime);
 }
-.machine-info p {
-  color: #c1cfd7;
-  max-width: 49ch;
-  margin: 10px 0 12px;
+.pilot-stats div:last-child .ico {
+  color: var(--cyan);
 }
-.drive-stats {
-  gap: 28px;
-}
-.drive-stats b {
-  font: 700 27px var(--display);
-  display: block;
-}
-.drive-stats small,
-.course-brief .course-facts {
-  color: var(--muted);
-}
-.motor-ticks {
-  display: flex;
-  gap: 4px;
-  width: 120px;
-  margin-top: 12px;
-}
-.motor-ticks i {
-  height: 4px;
-  background: #40515a;
-  flex: 1;
-  transform: skewX(-18deg);
-}
-.motor-ticks i.lit {
-  background: var(--lime);
-}
-.drive-balance {
-  display: inline-block;
-  margin-left: 8px;
-}
-.course-console {
-  padding: 18px;
-}
-.console-heading {
-  justify-content: space-between;
-  flex-wrap: wrap;
-  margin-bottom: 12px;
-}
-.console-heading h2 {
-  font-size: 29px;
-}
-.route-list {
+.run-board {
   display: grid;
-  gap: 5px;
+  grid-template-areas: 'target shop' 'trail trail';
+  grid-template-columns: minmax(0, 1.9fr) minmax(340px, 1fr);
+  gap: 18px;
 }
-.route-tab {
+.pursuit {
+  grid-area: target;
+  position: relative;
+  isolation: isolate;
+  border-radius: 9px;
+  overflow: hidden;
+  border: 1px solid #49616f;
+  background: #0e2029;
   display: flex;
   align-items: center;
-  gap: 13px;
-  text-align: left;
-  padding: 8px 12px;
-  width: 100%;
-  border: 1px solid var(--line);
-  background: #0d171e;
-  border-radius: 4px;
+  padding: clamp(18px, 2.45vw, 36px);
+  min-height: 320px;
 }
-.route-tab > span:nth-child(2) {
-  flex: 1;
+.pursuit-bg,
+.pursuit:before,
+.prize-pet {
+  position: absolute;
+  pointer-events: none;
 }
-.route-tab strong,
-.route-tab small {
-  display: block;
-}
-.route-tab strong {
-  font: 700 19px var(--display);
-}
-.route-tab small {
-  font: 500 10px var(--mono);
-  color: var(--muted);
-  margin-top: 3px;
-}
-.route-tab .ico {
-  width: 15px;
-}
-.route-tab[aria-pressed='true'] {
-  background: #1b3034;
-  border-color: var(--tier, var(--cyan));
-}
-.route-tab[aria-pressed='true'] .course-num {
-  color: var(--tier, var(--cyan));
-}
-.rank-3 {
-  --tier: #ce99ff;
-}
-.rank-4 {
-  --tier: #ffc45b;
-}
-.course-brief {
-  margin-top: 16px;
-  padding: 16px 20px;
-  display: flex;
-  align-items: center;
-  gap: 20px;
-  border-left: 3px solid var(--tier, var(--cyan));
-}
-.course-spec {
-  width: 128px;
-  height: 118px;
-  flex: none;
-  background: radial-gradient(ellipse at center, #263c4a 0, transparent 70%);
-}
-.course-spec img {
-  width: 100%;
+.pursuit-bg {
+  inset: 0;
   height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: 82% 50%;
+  z-index: -3;
+}
+.pursuit:before {
+  content: '';
+  inset: 0;
+  z-index: -2;
+  background:
+    linear-gradient(90deg, #08141dfc 0%, #08151eeb 30%, #08151ea6 49%, #08151e20 80%),
+    linear-gradient(0deg, #07121dc9, transparent 45%);
+}
+.prize-pet {
+  width: 46%;
+  right: 1%;
+  height: 94%;
+  top: 3%;
+  z-index: -1;
   object-fit: contain;
+  filter: drop-shadow(5px 14px 13px #000a);
 }
-.course-body {
-  flex: 1;
-  min-width: 0;
+.prize-info {
+  max-width: 58%;
+  text-shadow: 0 2px 10px #07121d;
 }
-.course-body h2 {
-  margin: 5px 0;
-  font-size: 35px;
-}
-.course-body > p {
-  color: var(--muted);
-}
-.course-facts {
-  margin-top: 9px;
-  flex-wrap: wrap;
-}
-.course-facts span {
-  display: flex;
-  align-items: center;
-  gap: 5px;
-}
-.course-facts .ico,
-.lock-reason .ico {
-  width: 13px;
-  height: 13px;
-}
-.course-brief .kicker,
+.prize-info .kicker,
 .race-reward .kicker,
 .species.rank-3 .mono,
 .species.rank-4 .mono {
   color: var(--tier, var(--cyan));
 }
-.course-launch {
-  display: grid;
-  gap: 6px;
+.prize-info h2 {
+  font-size: clamp(48px, 4.8vw, 76px);
+  line-height: 0.93;
+  text-transform: uppercase;
+  letter-spacing: -0.025em;
+  margin: 12px 0;
+  text-wrap: balance;
 }
-.course-body .lock-reason {
-  color: var(--amber);
-  margin-top: 8px;
+.pet-yield {
+  font-size: 17px;
+}
+.pet-yield b {
+  color: var(--tier);
+}
+.run-hint,
+.lock-reason {
+  margin: 13px 0 18px;
+  color: #d6e5ec;
+  max-width: 34ch;
+  font-size: 15px;
+}
+.lock-reason {
+  color: #ffe4ae;
+}
+.run-actions {
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.run-actions .btn {
+  min-height: 45px;
+}
+.speed-shop {
+  grid-area: shop;
+  padding: 20px;
+  border: 1px solid #324550;
+  background: linear-gradient(115deg, #15232e, #101920 82%);
+  border-radius: 9px;
   display: flex;
-  align-items: center;
-  gap: 6px;
+  flex-direction: column;
+  gap: 14px;
+  scroll-margin: 12px;
+}
+.speed-shop h2,
+.trail-heading h2 {
+  font-size: 29px;
+}
+.speed-goal {
+  font-size: 14px;
+  flex: 1;
+}
+.speed-goal b {
+  color: var(--cyan);
+  font-size: 16px;
+}
+.speed-goal p,
+.speed-plan {
+  margin-top: 2px;
+  color: #d5e2e8;
+}
+.speed-plan summary {
+  cursor: pointer;
+}
+.speed-plan ol {
   font-size: 13px;
+  padding-left: 22px;
+  margin: 6px 0;
+}
+.speed-plan li {
+  margin-bottom: 3px;
+}
+.funding {
+  background: #2a3c46;
+  overflow: hidden;
+  height: 6px;
+  margin: 10px 0 7px;
+  border-radius: 4px;
+}
+.funding span {
+  display: block;
+  background: var(--lime);
+  height: 100%;
+  transition: width 0.25s ease;
+}
+.funding-note {
+  color: #c1d0d9;
+  font-size: 13px;
+}
+.gear-list {
+  display: grid;
+  gap: 7px;
+}
+.gear-choice {
+  padding: 9px 11px;
+  text-align: left;
+  border: 1px solid #344c5a;
+  background: #101c25;
+  border-radius: 6px;
+  font-size: 14px;
+  color: var(--text);
+}
+.gear-choice .ico {
+  color: #9cb7c6;
+  flex-shrink: 0;
+}
+.gear-choice small {
+  display: block;
+  color: #b4cbd6;
+  font-size: 12px;
+}
+.gear-choice strong {
+  margin-left: auto;
+  gap: 4px;
+  white-space: nowrap;
+}
+.gear-choice strong .ico {
+  width: 16px;
+}
+.gear-choice.suggested {
+  border-color: #799950;
+  background: #1b2e28;
+}
+.gear-choice.suggested > .ico {
+  color: var(--lime);
+}
+.gear-choice:enabled strong {
+  color: #ceecff;
+  background: #234156;
+  padding: 6px 9px;
+  border-radius: 4px;
+}
+.gear-choice.suggested:enabled strong {
+  color: #122009;
+  background: var(--lime);
+}
+.gear-choice:enabled strong .ico {
+  color: currentColor;
+}
+.gear-choice:enabled:hover {
+  border-color: var(--lime);
+}
+.egg-trail {
+  grid-area: trail;
+}
+.trail-heading {
+  gap: 15px;
+  justify-content: flex-start;
+  margin: 5px 0 12px;
+}
+.trail-heading p {
+  font-size: 14px;
+  color: #bdd0dc;
+}
+.egg-stops {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+}
+.egg-stop {
+  display: grid;
+  align-items: center;
+  justify-items: start;
+  grid-template-columns: 40% 1fr;
+  gap: 0 6px;
+  padding: 11px 6px;
+  border-radius: 7px;
+  border: 1px solid #334653;
+  background: #121e28;
+  background:
+    radial-gradient(ellipse at 8% 50%, color-mix(in srgb, var(--tier) 12%, transparent), transparent 70%),
+    #101a22;
+  position: relative;
+  line-height: 1.25;
+}
+.egg-stop[aria-pressed='true'],
+.egg-stop:hover {
+  border-color: var(--tier);
+}
+.egg-stop[aria-pressed='true'] {
+  box-shadow: inset 0 -3px var(--tier);
+}
+.egg-stop img {
+  width: 100%;
+  height: 76px;
+  object-fit: contain;
+  grid-row: span 3;
+}
+.egg-stop .egg-name {
+  color: var(--tier);
+  font: 700 21px/1 var(--display);
+}
+.egg-speed {
+  font-size: 14px;
+  font-weight: 650;
+}
+.egg-rate {
+  font-size: 13px;
+  color: #bcd0d9;
+}
+.egg-state {
+  color: #a0b7c5;
+  position: absolute;
+  top: 5px;
+  right: 7px;
+}
+.egg-state .ico,
+.record-line .ico {
+  width: 14px;
+  height: 14px;
+}
+.record-line {
+  margin: 12px 0 18px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.record-line span:last-child {
+  color: var(--amber);
+}
+.record-line .ico {
+  margin-right: 6px;
+}
+.rover-trails {
+  margin-top: 14px;
+}
+.income-jump {
+  margin: 14px 0 8px;
+  color: var(--lime);
+  font: 700 24px/1.2 var(--display);
+}
+.income-jump + p {
+  color: #c3d6de;
+}
+.species .btn {
+  margin-top: 10px;
+}
+@media (max-width: 1080px) {
+  .prize-info {
+    max-width: 62%;
+  }
+  .prize-pet {
+    width: 41%;
+    right: 0;
+  }
+  .run-actions .btn {
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+  .pilot-stats {
+    gap: 10px;
+    padding: 10px;
+  }
+  .pilot-stats div + div {
+    padding-left: 10px;
+  }
+  .egg-stop {
+    grid-template-columns: 35% 1fr;
+  }
+  .egg-stop .egg-name {
+    font-size: 19px;
+  }
+  .egg-state {
+    top: 1px;
+    right: 4px;
+  }
+}
+@media (max-width: 940px) {
+  .run-board {
+    grid-template-columns: minmax(0, 1fr) minmax(305px, 0.8fr);
+    gap: 12px;
+  }
+  .prize-info h2 {
+    font-size: 40px;
+  }
+  .prize-info .kicker {
+    font-size: 9px;
+    letter-spacing: 0.9px;
+  }
+  .prize-info {
+    max-width: 62%;
+  }
+  .pet-yield,
+  .lock-reason,
+  .run-hint {
+    font-size: 14px;
+  }
+  .egg-stop {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 3px;
+  }
+  .egg-stop img {
+    grid-row: auto;
+    height: 65px;
+  }
+  .egg-state {
+    top: 6px;
+    right: 7px;
+  }
+  .pilot-stats div {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px;
+  }
+  .pilot-stats b {
+    width: 100%;
+    text-align: center;
+  }
+  .speed-shop {
+    padding: 15px;
+  }
+  .gear-choice {
+    gap: 7px;
+  }
+}
+@media (max-width: 760px) {
+  .run-board {
+    grid-template-areas: 'target' 'trail' 'shop';
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .home-heading {
+    margin-bottom: 12px;
+  }
+  .treadmill-home .btn,
+  .gear-choice,
+  .egg-stop {
+    scroll-margin-top: 78px;
+  }
+  .home-heading h1 {
+    font-size: 28px;
+  }
+  .pursuit {
+    min-height: 235px;
+  }
+  .prize-pet {
+    width: 44%;
+    right: 1%;
+  }
+  .prize-info h2 {
+    font-size: clamp(34px, 8vw, 48px);
+  }
+  .trail-heading {
+    display: block;
+    margin: 1px 0 8px;
+  }
+  .trail-heading h2,
+  .speed-shop h2 {
+    font-size: 24px;
+  }
+  .trail-heading p {
+    margin-top: 4px;
+    font-size: 13px;
+  }
+  .egg-stops {
+    gap: 5px;
+  }
+  .egg-stop {
+    padding: 7px 1px 10px;
+  }
+  .egg-stop img {
+    height: 50px;
+    width: 91%;
+  }
+  .egg-stop .egg-name {
+    font-size: clamp(14px, 3.7vw, 18px);
+  }
+  .egg-state {
+    top: 3px;
+    right: 3px;
+    line-height: 1;
+  }
+  .egg-state .ico {
+    width: 11px;
+    height: 11px;
+  }
+  .egg-speed,
+  .egg-rate {
+    font-size: 11px;
+  }
+  .record-line {
+    flex-wrap: wrap;
+    gap: 3px;
+    font-size: 12px;
+  }
+  .speed-shop {
+    gap: 9px;
+  }
+  .speed-goal {
+    font-size: 13px;
+  }
+  .funding {
+    margin: 7px 0;
+  }
+}
+@media (max-width: 580px) {
+  main:has(.home-heading) {
+    padding: 12px;
+  }
+  .home-heading {
+    position: sticky;
+    top: 0;
+    z-index: 3;
+    background: var(--bg);
+  }
+  #speed-shop {
+    scroll-margin-top: 76px;
+  }
+  .home-heading h1 {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  .pilot-stats {
+    width: 100%;
+    padding: 7px 0;
+    gap: 0;
+  }
+  .pilot-stats div {
+    font-size: 12px;
+    flex: 1;
+  }
+  .pilot-stats div + div {
+    padding-left: 0;
+  }
+  .pilot-stats b {
+    font-size: 24px;
+  }
+  .pilot-stats .ico {
+    width: 14px;
+    height: 14px;
+  }
+  .pursuit {
+    min-height: 211px;
+    padding: 16px;
+    align-items: flex-start;
+  }
+  .pursuit-bg {
+    object-position: 78%;
+  }
+  .prize-info {
+    max-width: none;
+    flex: 1;
+  }
+  .prize-info h2 {
+    width: 60%;
+    margin: 9px 0;
+    font-size: clamp(31px, 8.6vw, 42px);
+  }
+  .prize-info .kicker {
+    font-size: 9px;
+  }
+  .pet-yield {
+    font-size: 13px;
+  }
+  .prize-pet {
+    top: 23px;
+    right: 0;
+    height: calc(100% - 77px);
+    width: 43%;
+  }
+  .run-hint,
+  .lock-reason {
+    width: 60%;
+    margin: 7px 0 12px;
+    font-size: 13px;
+  }
+  .run-actions .btn {
+    min-height: 42px;
+    flex: 1 1 auto;
+  }
+  .gear-choice {
+    min-height: 52px;
+  }
+  .egg-state .ico {
+    filter: drop-shadow(0 1px 2px #000);
+  }
+}
+@media (max-width: 370px) {
+  .egg-stop .egg-name {
+    font-size: 12px;
+  }
+  .pet-yield b {
+    display: block;
+  }
+  .prize-info h2 {
+    font-size: 29px;
+  }
+  .egg-stop img {
+    height: 43px;
+  }
+  .egg-speed,
+  .egg-rate {
+    font-size: 10px;
+  }
+  .run-actions .btn {
+    padding: 7px;
+    gap: 4px;
+    font-size: 12px;
+  }
+  .gear-choice {
+    padding: 7px;
+  }
+  .gear-choice:enabled strong {
+    padding: 6px 4px;
+  }
 }
 .belt-frame canvas {
   aspect-ratio: auto;
@@ -1805,31 +2176,6 @@ footer i {
   border-radius: 5px;
 }
 @media (max-width: 760px) {
-  .drive-grid {
-    grid-template-columns: 1fr;
-  }
-  .drive-machine {
-    min-height: 245px;
-  }
-  .course-brief {
-    flex-wrap: wrap;
-    gap: 12px;
-  }
-  .course-launch {
-    display: flex;
-    flex-wrap: wrap;
-    width: 100%;
-  }
-  .course-spec {
-    width: 86px;
-    height: 90px;
-  }
-  .circuit-overlay {
-    padding: 18px;
-  }
-  .drive-balance {
-    margin: 6px 0 0;
-  }
   .belt-bar {
     flex-direction: column;
     gap: 8px;
@@ -1852,8 +2198,4 @@ footer i {
 .crown-line .ico {
   width: 15px;
   height: 15px;
-}
-.course-body .course-par {
-  margin-top: 8px;
-  font-size: 12px;
 }

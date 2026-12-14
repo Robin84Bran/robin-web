@@ -7,7 +7,8 @@
 })(typeof window !== "undefined" ? window : null, function (Signals) {
   "use strict";
 
-  const VERSION = 3;
+  const VERSION = 4;
+  const BELT_VERSION = 3;
   const BIOMES = ["Vector Outpost", "Helios Forge", "Eventide Rift"];
   const CAMPAIGN = [
     { id: "bramblebun", name: "Bolt Raptor", description: "Twin copper vanes hum a moment before this fleet-footed scout leaps.", ratePerMinute: 6 },
@@ -28,14 +29,17 @@
   ];
   const BY_ID = new Map(SPECIES.map(pet => [pet.id, pet]));
   const speciesForEgg = (biome, rarity) => SPECIES.find(pet => pet.biome === biome && pet.rarity === rarity);
+  const RARITIES = Object.freeze(["Common", "Uncommon", "Rare", "Epic", "Legendary"]);
   const COURSES = Object.freeze([
-    ["Launch Belt", 0, 0, 0], ["Ion Switchyard", 0, 1, 1], ["Helios Pursuit", 1, 2, 2],
-    ["Tempest Foundry", 1, 3, 3], ["Singularity Drive", 2, 4, 5]
-  ].map(([name, biome, rarity, minLevel], id) => Object.freeze({
-    id, name, biome, rarity, minLevel, speciesId: speciesForEgg(biome, rarity).id
+    ["Launch Belt", 0, 0, 100], ["Ion Switchyard", 0, 1, 106], ["Helios Pursuit", 1, 2, 112],
+    ["Tempest Foundry", 1, 3, 118], ["Singularity Drive", 2, 4, 130]
+  ].map(([name, biome, rarity, minSpeed], id) => Object.freeze({
+    id, name, biome, rarity, minSpeed, speciesId: speciesForEgg(biome, rarity).id
   })));
-  const PRICES = Object.freeze({ habitat: [25, 65, 140], training: [22, 55, 115], trail: [40, 110],
-    treadmill: [45, 150, 450, 1400, 3800] });
+  const PRICES = Object.freeze({ habitat: [25, 65, 140], training: [80, 490, 1500], trail: [40, 110],
+    treadmill: [32, 145, 440, 1050, 2400] });
+  const SPEED_GAIN = Object.freeze({ training: 4, treadmill: 6 });
+  const COURIER_EGG_SECONDS = [45, 75, 115, 165, 230];
   const MAX_SHELLS = 99999999;
   const MAX_FLOCK = 9999;
   const MAX_COUNTER = 999999999;
@@ -63,6 +67,10 @@
   const capacity = s => 2 + s.gear.habitat;
   const trainingRank = s => Math.min(10, Math.floor(Math.sqrt(s.walkMeters / 40)));
   const movementSpeed = s => 0.1 * (1 - Math.exp(-s.walkMeters / 350)) + 0.013 * trainingRank(s);
+  const gearPoints = s => SPEED_GAIN.training * s.gear.training + SPEED_GAIN.treadmill * s.gear.treadmill;
+  // Gear contributes whole points. Floor only the fractional movement term so
+  // binary rounding can never put an earned equipment threshold one point short.
+  const speedPoints = s => 100 + gearPoints(s) + Math.floor(100 * movementSpeed(s));
   const petCount = s => s.flocks.reduce((n, f) => n + f.count, 0);
   const campaignCount = s => s.flocks.filter(f => BY_ID.get(f.speciesId).rarity < 3).length;
   const circuitCrown = s => s.belt.records.every(r => r.clears > 0 && r.medal === 3);
@@ -106,19 +114,19 @@
       if (raw.length > 100000) return s;
       try { raw = JSON.parse(raw); } catch { return s; }
     }
-    if (!raw || typeof raw !== "object" || ![1, 2, VERSION].includes(raw.version)) return s;
+    if (!raw || typeof raw !== "object" || !Number.isInteger(raw.version) || raw.version < 1 || raw.version > VERSION) return s;
     s.clock = integer(raw.clock, s.clock, LAST_MS);
     s.shells = integer(raw.shells, s.shells, MAX_SHELLS);
     s.shellRemainder = integer(raw.shellRemainder, 0, 59999);
     for (const key of Object.keys(PRICES)) {
-      if (key !== "treadmill" || raw.version === VERSION) s.gear[key] = integer(raw.gear?.[key], 0, PRICES[key].length);
+      if (key !== "treadmill" || raw.version >= BELT_VERSION) s.gear[key] = integer(raw.gear?.[key], 0, PRICES[key].length);
     }
     if (Array.isArray(raw.flocks)) {
       const seen = new Set();
       const flocks = [];
       for (const flock of raw.flocks.slice(0, SPECIES.length)) {
         if (!flock || !BY_ID.has(flock.speciesId) || seen.has(flock.speciesId)) continue;
-        if (raw.version < VERSION && BY_ID.get(flock.speciesId).rarity > 2) continue;
+        if (raw.version < BELT_VERSION && BY_ID.get(flock.speciesId).rarity > 2) continue;
         const count = integer(flock.count, 0, MAX_FLOCK);
         if (count < 1) continue;
         seen.add(flock.speciesId);
@@ -130,7 +138,7 @@
     const seenEggIds = new Set();
     if (Array.isArray(raw.eggs)) {
       for (const egg of raw.eggs.slice(0, capacity(s))) {
-        if (!egg || !speciesForEgg(egg.biome, egg.rarity) || (raw.version < VERSION && egg.rarity > 2)) continue;
+        if (!egg || !speciesForEgg(egg.biome, egg.rarity) || (raw.version < BELT_VERSION && egg.rarity > 2)) continue;
         if (typeof egg.id !== "string" || !/^egg-[1-9]\d{0,8}$/.test(egg.id) || seenEggIds.has(egg.id)) continue;
         seenEggIds.add(egg.id);
         const needMs = Math.max(1000, integer(egg.needMs, 16000, 900000));
@@ -165,7 +173,7 @@
     trimWalkReceipts(s);
     s.signals = Signals.restore(raw.signals, instant(now));
     s.trialWon = raw.trialWon === true && trialUnlocked(s);
-    if (raw.version === VERSION) {
+    if (raw.version >= BELT_VERSION) {
       for (const course of COURSES) {
         const rec = raw.belt?.records?.[course.id];
         if (!rec || !validTime(rec.bestMs) || !Number.isInteger(rec.clears) || rec.clears < 1 || courseLock(s, course)) continue;
@@ -187,20 +195,23 @@
     tick(s, now);
     if (!validIndex(biome) || !validIndex(rarity)) return fail("That egg slipped out of view.");
     if (biome > s.gear.trail) return fail("Buy this sector’s permit in the Hangar first.");
-    return awardEgg(s, biome, rarity, now);
+    const seconds = s.hunts === 0 ? 16 + 4 * rarity : 150 + 120 * rarity + 75 * biome;
+    return awardEgg(s, biome, rarity, seconds, now);
   }
 
   const fullBay = () => fail("All incubator bays are occupied. Hatch an egg or add a bay in the Hangar.");
-  function awardEgg(s, biome, rarity, now) {
+  function awardCourierEgg(s, course, now) {
+    const seconds = s.hunts === 0 ? 16 : COURIER_EGG_SECONDS[course.rarity];
+    return awardEgg(s, course.biome, course.rarity, seconds, now);
+  }
+
+  function awardEgg(s, biome, rarity, seconds, now) {
     if (s.eggs.length >= capacity(s)) return fullBay();
     let id;
     do {
       id = "egg-" + s.nextEggId;
       s.nextEggId = s.nextEggId === MAX_COUNTER ? 1 : s.nextEggId + 1;
     } while (s.eggs.some(e => e.id === id));
-    // The first rescue gives a quick introduction. Later clutches leave room
-    // for a comfortable real walk or another hunt to make a visible difference.
-    const seconds = s.hunts === 0 ? 16 + 4 * rarity : 150 + 120 * rarity + 75 * biome;
     const needMs = Math.round(seconds * 1000 / (1 + 0.12 * s.gear.training));
     const warming = s.eggs.filter(egg => egg.warmMs < egg.needMs);
     for (const egg of warming) egg.warmMs = Math.min(egg.needMs, egg.warmMs + RESCUE_WARMTH_MS);
@@ -221,6 +232,7 @@
     const species = speciesForEgg(egg.biome, egg.rarity);
     const flock = s.flocks.find(f => f.speciesId === species.id);
     const isNew = !flock;
+    const incomeGain = flock?.count === MAX_FLOCK ? 0 : species.ratePerMinute;
     if (isNew) s.flocks.push({ speciesId: species.id, count: 1 });
     else flock.count = Math.min(MAX_FLOCK, flock.count + 1);
     s.eggs.splice(index, 1);
@@ -231,13 +243,13 @@
     s.shells = Math.min(MAX_SHELLS, s.shells + reward);
     Signals.opportunity(s.signals, "hatch", instant(now));
     return { ok: true, message: (isNew ? "Discovered " : "Hatched ") + species.name + "!",
-      species, speciesId: species.id, isNew, wonNow, fleetWonNow, reward };
+      species, speciesId: species.id, isNew, wonNow, fleetWonNow, reward, incomeGain };
   }
 
   function upgradeDescription(key, level) {
     if (key === "habitat") return level < 3 ? "Expand the incubator to hold " + (3 + level) + " eggs at once." : "All five incubator bays are online.";
-    if (key === "training") return level < 3 ? "Drive faster, incubate new eggs sooner and gain more heat per metre walked." : "Your rover is fully tuned.";
-    if (key === "treadmill") return level < 5 ? "Fit Mk " + (level + 1) + " for another 6% rover speed on hunts and the treadmill." : "Mk 5 fitted. Your treadmill is at full power.";
+    if (key === "training") return level < 3 ? "Running shoes add 4 Speed, shorten new egg timers and give more heat per metre walked." : "Your running shoes are fully upgraded.";
+    if (key === "treadmill") return level < 5 ? "Fit motor Mk " + (level + 1) + " for 6 more Speed on hunts and the treadmill." : "Mk 5 fitted. Your motor is at full power.";
     return level < 2 ? "Open " + BIOMES[level + 1] + " to discover three more species." : "All three sectors are open.";
   }
 
@@ -252,7 +264,7 @@
     s.gear[key]++;
     const message = key === "trail" ? BIOMES[s.gear.trail] + " is open!" :
       key === "habitat" ? "Your new incubator bay is online!" :
-      key === "treadmill" ? "Treadmill Mk " + s.gear.treadmill + " fitted!" : "Rover tuning upgraded!";
+      key === "treadmill" ? "Motor Mk " + s.gear.treadmill + " fitted!" : "Running shoes upgraded!";
     Signals.opportunity(s.signals, "upgrade", instant(now));
     return { ok: true, message, level: s.gear[key], cost };
   }
@@ -353,12 +365,39 @@
     return { ok: true, reward, message: "Godspeed Trial cleared!" };
   }
 
-  function courseLock(s, course) {
-    if (s.gear.treadmill < course.minLevel) return "Fit treadmill Mk " + course.minLevel + " in the Hangar.";
-    if (course.id > 0 && !s.belt.records[course.id - 1].clears) return "Clear " + COURSES[course.id - 1].name + " first.";
-    if (s.gear.trail < course.biome) return "Get the " + BIOMES[course.biome] + " permit in the Hangar.";
-    if (course.rarity === 4 && !hasPet(s, "tempest-manticore")) return "Hatch the Tempest Manticore from Tempest Foundry.";
-    return "";
+  function courseLock(s, course, points = speedPoints(s)) {
+    const missing = [];
+    if (points < course.minSpeed) missing.push("Reach " + course.minSpeed + " Speed (" + (course.minSpeed - points) + " more).");
+    const previous = COURSES[course.id - 1];
+    if (previous && !s.belt.records[previous.id].clears) {
+      missing.push("Clear " + previous.name + " (" + RARITIES[previous.rarity] + ").");
+    }
+    if (course.rarity === 4 && !hasPet(s, "tempest-manticore")) missing.push("Hatch the Tempest Manticore.");
+    return missing.join(" ");
+  }
+
+  function speedPlan(s, points, target) {
+    if (points >= target) return [];
+    const remaining = key => PRICES[key].slice(s.gear[key]).map((cost, index) => ({ key, level: s.gear[key] + index + 1, cost }));
+    const shoes = remaining("training"), motors = remaining("treadmill");
+    let best = [], bestCost = Infinity;
+    // For each possible shoe level only the minimum number of motor upgrades
+    // can be cheapest. Purchases within either track must be made in order.
+    for (let n = 0; n <= shoes.length; n++) {
+      const m = Math.max(0, Math.ceil((target - points - n * SPEED_GAIN.training) / SPEED_GAIN.treadmill));
+      if (m > motors.length) continue;
+      const steps = shoes.slice(0, n).concat(motors.slice(0, m));
+      const cost = steps.reduce((sum, step) => sum + step.cost, 0);
+      if (cost < bestCost || (cost === bestCost && steps.length < best.length)) {
+        best = steps;
+        bestCost = cost;
+      }
+    }
+    let projected = points;
+    return best.sort((a, b) => a.cost - b.cost).map(step => {
+      projected += SPEED_GAIN[step.key];
+      return { ...step, speed: projected };
+    });
   }
 
   function startBelt(s, courseId, now = Date.now()) {
@@ -409,14 +448,14 @@
       s.belt.delivery = { course: courseId, runId };
       return { ...receipt, ok: true, pending: true, eggId: null, reward: 0, message: "Course cleared! Your egg is waiting for an open bay." };
     }
-    return { ...receipt, ...awardEgg(s, course.biome, course.rarity, now), pending: false };
+    return { ...receipt, ...awardCourierEgg(s, course, now), pending: false };
   }
 
   function claimBelt(s, now = Date.now()) {
     tick(s, now);
     if (!s.belt.delivery) return fail("Your treadmill cargo hold is empty.");
     const course = COURSES[s.belt.delivery.course];
-    const result = awardEgg(s, course.biome, course.rarity, now);
+    const result = awardCourierEgg(s, course, now);
     if (result.ok) s.belt.delivery = null;
     return result;
   }
@@ -434,19 +473,25 @@
       ready: egg.warmMs >= egg.needMs, secondsLeft: Math.ceil((egg.needMs - egg.warmMs) / 1000)
     }));
     const upgrades = {};
+    const points = speedPoints(s);
     for (const key of Object.keys(PRICES)) {
       const level = s.gear[key];
       const cost = PRICES[key][level] ?? null;
       upgrades[key] = { level, max: PRICES[key].length, cost,
         canBuy: cost !== null && s.shells >= cost, description: upgradeDescription(key, level) };
+      if (SPEED_GAIN[key]) {
+        upgrades[key].speedGain = cost === null ? 0 : SPEED_GAIN[key];
+        upgrades[key].nextSpeed = cost === null ? null : points + SPEED_GAIN[key];
+      }
     }
     const rank = trainingRank(s);
     const movementSpeedBonus = movementSpeed(s);
-    const gearBonus = 0.06 * s.gear.treadmill;
-    const speedBonus = movementSpeedBonus + 0.035 * s.gear.training + gearBonus;
+    const gearBonus = SPEED_GAIN.treadmill * s.gear.treadmill / 100;
+    const speedBonus = movementSpeedBonus + gearPoints(s) / 100;
     const courses = COURSES.map(course => {
-      const reason = courseLock(s, course);
-      return { ...course, ...s.belt.records[course.id], unlocked: !reason, reason };
+      const reason = courseLock(s, course, points);
+      return { ...course, ...s.belt.records[course.id], unlocked: !reason, reason,
+        plan: speedPlan(s, points, course.minSpeed) };
     });
     const cargo = s.belt.delivery;
     const delivery = cargo ? { ...COURSES[cargo.course], ...cargo } : null;
@@ -456,7 +501,7 @@
       shells: s.shells, ratePerMinute: rate(s), pets, eggs, capacity: capacity(s),
       biomeCount: 1 + s.gear.trail, trainingLevel: s.gear.training, trainingRank: rank,
       nextRankMeters: rank < 10 ? 40 * (rank + 1) ** 2 : null,
-      speedBonus, movementSpeedBonus, belt: { level: s.gear.treadmill, speed: 1 + speedBonus, gearBonus, courses, delivery, crownWon: circuitCrown(s) },
+      speedBonus, movementSpeedBonus, belt: { level: s.gear.treadmill, speed: 1 + speedBonus, speedPoints: points, gearBonus, courses, delivery, crownWon: circuitCrown(s) },
       warmthPerMeterMs: warmthPerMeter(s), walkMeters: s.walkMeters,
       todayMeters: (s.walkDays[today] || 0) - (s.walkOffsets[today] || 0), dailyCap: DAILY_CAP,
       collectionCount: pets.length, petCount: petCount(s), campaignCount: originals,
@@ -466,7 +511,7 @@
       trialUnlocked: trialUnlocked(s), trialWon: s.trialWon
     };
   }
-  return Object.freeze({ VERSION, COURSES, BIOMES: Object.freeze(BIOMES), SPECIES: Object.freeze(SPECIES),
+  return Object.freeze({ VERSION, COURSES, RARITIES, BIOMES: Object.freeze(BIOMES), SPECIES: Object.freeze(SPECIES),
     create, restore, tick, rescue, hatch, buy, movement, view, requestSignal, skipSignal, answerSignal, completeTrial,
     startBelt, finishBelt, cancelBelt, claimBelt });
 });
