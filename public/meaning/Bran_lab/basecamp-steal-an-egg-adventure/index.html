@@ -26,6 +26,25 @@
 <link rel="manifest" href="/meaning/Bran_lab/basecamp-steal-an-egg-adventure/manifest.webmanifest">
 <link rel="stylesheet" href="style.css?v=speed-4-1">
 <style>
+/* The website adds its theme and language controls during the static build.
+   Reserve a spot in the masthead so they never cover game controls or the race. */
+body > .site-controls--floating {
+  position:absolute;
+  top:13px;
+  right:calc(max(0px, (100% - 1390px) / 2) + clamp(18px, 4.2vw, 64px));
+}
+body:has(.site-controls--floating) .mast-tools { margin-right:104px; }
+@media (min-width:691px) and (max-width:1020px) {
+  .mast-inner { flex-wrap:wrap; padding-top:16px; gap:8px; }
+  .mast nav { order:2; flex-basis:100%; justify-content:space-between; min-height:44px; }
+}
+@media (max-width:690px) {
+  body > .site-controls--floating { top:2px; right:10px; }
+  .mast-inner { padding:11px 10px 0; gap:8px 2px; }
+  .mast-tools { gap:6px; }
+}
+@media (max-width:379px) { .brand b { display:none; } }
+@media (max-width:339px) { .brand .logo { display:none; } }
 .arcade-footer { flex-wrap:wrap; line-height:1.4; }
 .arcade-footer a, .arcade-footer summary { color:var(--cyan); cursor:pointer; font-size:12px; padding:7px 4px; }
 .arcade-footer details[open] { flex-basis:100%; max-width:36rem; padding:0 12px; }
