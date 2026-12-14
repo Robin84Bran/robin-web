@@ -1,0 +1,938 @@
+{
+ "Borrow £100 million, sell at DM 2.80 and buy the pounds back. Ignore interest and costs.": {
+  "zh": "借入 1 亿英镑，按每英镑 2.80 马克卖掉，日后再买回英镑还债。暂不算利息和费用。",
+  "ja": "1億ポンドを借り、1ポンド＝2.80マルクで売る。後で買い戻して返す。金利と手数料は除く。"
+ },
+ "Sale DM m": {
+  "zh": "卖出所得（百万马克）",
+  "ja": "売却代金（百万マルク）"
+ },
+ "Buyback DM m": {
+  "zh": "买回支出（百万马克）",
+  "ja": "買戻費用（百万マルク）"
+ },
+ "Gross profit DM m": {
+  "zh": "交易损益（百万马克）",
+  "ja": "売買損益（百万マルク）"
+ },
+ "Marks per pound": {
+  "zh": "每英镑兑多少马克",
+  "ja": "1ポンドあたりのマルク"
+ },
+ "Back to DM 2.80": {
+  "zh": "回到 2.80 马克",
+  "ja": "2.80マルクに戻る"
+ },
+ "Sterling rises": {
+  "zh": "英镑反涨",
+  "ja": "ポンドが上がる"
+ },
+ "A developer owes $10 million against property worth 400 million baht. The property value stays fixed. Interest is 5% a year, before any hedging or refinancing.": {
+  "zh": "开发商借了 1,000 万美元，房产价值固定在 4 亿泰铢。年息 5%，暂不考虑对冲和再融资。",
+  "ja": "開発会社が1,000万ドルを借り、不動産の値は4億バーツで固定する。年利5％。ヘッジや借り換えは考えない。"
+ },
+ "Debt ฿ m": {
+  "zh": "债务（百万泰铢）",
+  "ja": "借金（百万バーツ）"
+ },
+ "Debt / assets %": {
+  "zh": "负债 ÷ 资产 %",
+  "ja": "総資産に占める負債の割合（％）"
+ },
+ "Equity ฿ m": {
+  "zh": "净资产（百万泰铢）",
+  "ja": "純資産（百万バーツ）"
+ },
+ "Annual interest ฿ m": {
+  "zh": "每年利息（百万泰铢）",
+  "ja": "年間利息（百万バーツ）"
+ },
+ "Baht per dollar": {
+  "zh": "每美元兑多少泰铢",
+  "ja": "1ドルあたりのバーツ"
+ },
+ "Before the break": {
+  "zh": "回到危机前",
+  "ja": "危機の前へ"
+ },
+ "Equity hits zero": {
+  "zh": "净值归零",
+  "ja": "純資産がゼロに"
+ },
+ "The dollar loan now exceeds the value of the property.": {
+  "zh": "按眼下汇率折算，美元借款已经比房子还值钱。",
+  "ja": "ドル建ての借金が物件の値を上回った。"
+ },
+ "Sell the property and it would just cover the principal.": {
+  "zh": "卖了房子，刚好还得起本金。",
+  "ja": "物件を売ればちょうど元本を返せる。"
+ },
+ "The property is still worth more than the debt.": {
+  "zh": "房子还比欠款值钱。",
+  "ja": "物件の価値はまだ借金を上回っている。"
+ },
+ "Property ฿ m": {
+  "zh": "房产（百万泰铢）",
+  "ja": "不動産（百万バーツ）"
+ },
+ "Short one index future at 7,000 points, HK$50 a point. Ignore funding, fees and further margin calls.": {
+  "zh": "在 7,000 点卖空一张股指期货，每点值 50 港元。略去融资、手续费和追加保证金。",
+  "ja": "株価指数先物を7,000ポイントで1枚売る。1ポイント50香港ドル。資金調達費、手数料、追い証は除く。"
+ },
+ "Gross profit HK$": {
+  "zh": "交易损益（港元）",
+  "ja": "売買損益（香港ドル）"
+ },
+ "Return on margin %": {
+  "zh": "保证金回报率 %",
+  "ja": "証拠金に対する損益率%"
+ },
+ "Exit points": {
+  "zh": "平仓点位",
+  "ja": "買い戻す水準"
+ },
+ "Initial margin HK$": {
+  "zh": "初始保证金（港元）",
+  "ja": "当初証拠金（香港ドル）"
+ },
+ "Futures fall": {
+  "zh": "期指下跌",
+  "ja": "先物が下がる"
+ },
+ "Back to 7,000": {
+  "zh": "回到 7,000 点",
+  "ja": "7,000に戻る"
+ },
+ "Start with $100 million of equity and fixed debt. No early closeout or fresh capital.": {
+  "zh": "投入 1 亿美元自有资金。假定债务不变，途中没人强平，也没人再注资。",
+  "ja": "自己資本は1億ドル。借入額は一定で、途中の強制決済も追加出資もないとする。"
+ },
+ "Assets $m": {
+  "zh": "资产（百万美元）",
+  "ja": "資産（百万ドル）"
+ },
+ "Borrowed $m": {
+  "zh": "借款（百万美元）",
+  "ja": "借入額（百万ドル）"
+ },
+ "Equity return %": {
+  "zh": "本金回报率 %",
+  "ja": "元手に対する損益率（％）"
+ },
+ "Equity left $m": {
+  "zh": "剩余净资产（百万美元）",
+  "ja": "残る自己資本（百万ドル）"
+ },
+ "Wipeout decline %": {
+  "zh": "本金归零时的资产跌幅 %",
+  "ja": "自己資本が尽きる下落率%"
+ },
+ "Assets / equity ×": {
+  "zh": "资产／净资产（倍）",
+  "ja": "資産／自己資本（倍）"
+ },
+ "Asset return %": {
+  "zh": "资产收益率 %",
+  "ja": "資産の騰落率%"
+ },
+ "No leverage, −3%": {
+  "zh": "不用杠杆，跌 3%",
+  "ja": "借入なし、3％安"
+ },
+ "44×, −3%": {
+  "zh": "44 倍杠杆，跌 3%",
+  "ja": "44倍、3％安"
+ },
+ "Assets after the move $m": {
+  "zh": "变动后资产（百万美元）",
+  "ja": "変動後の資産（百万ドル）"
+ },
+ "Long March, short April. Entry spread $2.49 per MMBtu, 10,000 MMBtu per leg. No fees.": {
+  "zh": "买 3 月、卖 4 月。每边每份合约 10,000 MMBtu，入场价差为每 MMBtu 2.49 美元。不计费用。",
+  "ja": "3月限を買い、4月限を売る。建てた時の価格差は1 MMBtuあたり2.49ドル。片側1枚につき10,000 MMBtu。手数料は除く。"
+ },
+ "Gross profit $m": {
+  "zh": "交易损益（百万美元）",
+  "ja": "売買損益（百万ドル）"
+ },
+ "Value of one cent $": {
+  "zh": "价差每动 1 美分的影响（美元）",
+  "ja": "1セント動いた時の損益額（ドル）"
+ },
+ "Matched spreads": {
+  "zh": "配对合约组数",
+  "ja": "売り買いの組数"
+ },
+ "Final spread $": {
+  "zh": "最终价差（美元）",
+  "ja": "決済時の価格差（ドル）"
+ },
+ "Entry spread": {
+  "zh": "开仓价差",
+  "ja": "当初の価格差"
+ },
+ "Replay the fall": {
+  "zh": "重演那一跌",
+  "ja": "下落を再現"
+ },
+ "Uniform volume and participation throughout. Real liquidity can vanish during an exit.": {
+  "zh": "假定每天成交量相同，你能参与的比例也不变。真到逃命时，接盘的人可能突然全没了。",
+  "ja": "出来高と自分の売買が占める割合は毎日同じとする。実際に手じまう時には、買い手が消えることもある。"
+ },
+ "Exit days": {
+  "zh": "平仓要几天",
+  "ja": "手じまいに要する日数"
+ },
+ "Spare days": {
+  "zh": "剩余天数（负数表示不够）",
+  "ja": "残り日数（不足はマイナス）"
+ },
+ "Coverage ×": {
+  "zh": "保障倍数",
+  "ja": "資金がもつ期間／手じまい日数（倍）"
+ },
+ "Position": {
+  "zh": "持仓组数",
+  "ja": "保有組数"
+ },
+ "Daily volume": {
+  "zh": "日成交组数",
+  "ja": "1日の出来高（組）"
+ },
+ "Participation %": {
+  "zh": "占日成交量的比例 %",
+  "ja": "出来高に占める割合%"
+ },
+ "Days funded": {
+  "zh": "资金能撑几天",
+  "ja": "資金のもつ日数"
+ },
+ "Room to get out": {
+  "zh": "来得及离场",
+  "ja": "余裕のある出口"
+ },
+ "Liquidity dries up": {
+  "zh": "流动性枯竭",
+  "ja": "流動性が細る"
+ },
+ "Funding runs out before the last trade.": {
+  "zh": "还没卖完，钱就接不上了。",
+  "ja": "売り切る前に資金が尽きる。"
+ },
+ "The last trade uses the last day.": {
+  "zh": "最后一天，刚好卖完。",
+  "ja": "最終日に売り切る。余裕は残らない。"
+ },
+ "There is still time after the last trade.": {
+  "zh": "卖完了，时间还有富余。",
+  "ja": "売り切っても、まだ時間がある。"
+ },
+ "Apply the five published simulated returns to $100 million. Reduce exposure after Thursday and earn zero on cash.": {
+  "zh": "把报告里的五个模拟日收益率依次用在 1 亿美元上。星期四收盘后减仓，现金不计息。",
+  "ja": "公表された5日間のシミュレーションの騰落率を、元手1億ドルに順に適用する。木曜の引けで持ち高を減らし、現金の利息はゼロとする。"
+ },
+ "Thursday $m": {
+  "zh": "周四净值（百万美元）",
+  "ja": "木曜残高（百万ドル）"
+ },
+ "Friday $m": {
+  "zh": "周五净值（百万美元）",
+  "ja": "金曜残高（百万ドル）"
+ },
+ "Fully invested $m": {
+  "zh": "若一直满仓（百万美元）",
+  "ja": "全額運用を続けた場合（百万ドル）"
+ },
+ "Exposure kept %": {
+  "zh": "保留仓位 %",
+  "ja": "残す持ち高の割合%"
+ },
+ "Exit": {
+  "zh": "卖出",
+  "ja": "売り"
+ },
+ "Keep half": {
+  "zh": "留一半",
+  "ja": "半分を残す"
+ },
+ "Keep it all": {
+  "zh": "全留下",
+  "ja": "全部残す"
+ },
+ "Equal weights and volatility with the same correlation across pairs. Effective count measures equivalent variance.": {
+  "zh": "策略等权，波动率相同，任意两种策略的相关系数也一样。看同样的组合方差相当于几种相互独立的策略。",
+  "ja": "各戦略の配分と変動率は等しく、どの2本を取っても相関係数は同じ。分散が等しくなる独立した戦略の本数に換算する。"
+ },
+ "Effective count": {
+  "zh": "等效独立策略数",
+  "ja": "独立した戦略に換算した本数"
+ },
+ "Relative volatility %": {
+  "zh": "相对单个策略的波动率 %",
+  "ja": "1戦略に対する変動率の比（％）"
+ },
+ "Strategies": {
+  "zh": "策略数量",
+  "ja": "戦略の本数"
+ },
+ "Correlation": {
+  "zh": "相关系数",
+  "ja": "相関係数"
+ },
+ "Independent": {
+  "zh": "彼此独立",
+  "ja": "互いに独立"
+ },
+ "Identical returns": {
+  "zh": "回报完全相同",
+  "ja": "同じ値動き"
+ },
+ "Protection sold. First-order estimate with constant risky duration. One basis point is 0.01 percentage point.": {
+  "zh": "你卖出信用保护。用固定的风险久期作一阶估算。1 个基点等于 0.01 个百分点。",
+  "ja": "信用リスクの引受側に立つ。リスキー・デュレーションを一定とする一次近似。1ベーシスポイント（bp）は0.01％ポイント。"
+ },
+ "Loss per bp $m": {
+  "zh": "每基点损失（百万美元）",
+  "ja": "1bpあたりの損失（百万ドル）"
+ },
+ "Total loss $m": {
+  "zh": "总损失（百万美元）",
+  "ja": "損失合計（百万ドル）"
+ },
+ "Notional $bn": {
+  "zh": "名义本金（十亿美元）",
+  "ja": "想定元本（十億ドル）"
+ },
+ "Duration in years": {
+  "zh": "久期（年）",
+  "ja": "デュレーション（年）"
+ },
+ "Widening in bp": {
+  "zh": "利差扩大（基点）",
+  "ja": "スプレッド拡大幅（bp）"
+ },
+ "One basis point": {
+  "zh": "一个基点",
+  "ja": "1 bp"
+ },
+ "Eighty basis points": {
+  "zh": "八十个基点",
+  "ja": "80 bp"
+ },
+ "A $100 million long equity swap without financing charges or netting. Collateral stays fixed.": {
+  "zh": "做多名义本金 1 亿美元的股票互换。抵押品不变，略去融资费和轧差。",
+  "ja": "株式スワップで1億ドルの買い持ちを作る。担保は固定。資金調達費や相殺は考えない。"
+ },
+ "Leverage ×": {
+  "zh": "杠杆倍数",
+  "ja": "レバレッジ（倍）"
+ },
+ "Profit $m": {
+  "zh": "损益（百万美元）",
+  "ja": "損益（百万ドル）"
+ },
+ "Collateral return %": {
+  "zh": "相对抵押品的收益率 %",
+  "ja": "担保に対する損益率%"
+ },
+ "Uncovered loss $m": {
+  "zh": "抵押品未覆盖的亏损（百万美元）",
+  "ja": "担保を超える損失（百万ドル）"
+ },
+ "Collateral %": {
+  "zh": "抵押比例 %",
+  "ja": "担保比率%"
+ },
+ "Equity move %": {
+  "zh": "股价涨跌幅 %",
+  "ja": "株価の騰落率%"
+ },
+ "Thin collateral": {
+  "zh": "少押一点",
+  "ja": "担保を薄く"
+ },
+ "A rising stock": {
+  "zh": "股价上涨",
+  "ja": "株価が上がる"
+ },
+ "Each bank is owed $100. The four payoffs are invented to show the cost of racing to sell.": {
+  "zh": "两家银行各有 100 美元债权。四种结局都是虚构的，看看争先卖出的代价。",
+  "ja": "両行にそれぞれ100ドルの債権がある。架空の4通りの結末から、売り急ぐ代償を考える。"
+ },
+ "A recovers $": {
+  "zh": "甲行收回（美元）",
+  "ja": "A行の回収額（ドル）"
+ },
+ "B recovers $": {
+  "zh": "乙行收回（美元）",
+  "ja": "B行の回収額（ドル）"
+ },
+ "Joint recovery $": {
+  "zh": "合计收回（美元）",
+  "ja": "回収額の合計（ドル）"
+ },
+ "Joint loss $": {
+  "zh": "合计损失（美元）",
+  "ja": "損失の合計（ドル）"
+ },
+ "A loses $": {
+  "zh": "甲行损失（美元）",
+  "ja": "A行の損失（ドル）"
+ },
+ "B loses $": {
+  "zh": "乙行损失（美元）",
+  "ja": "B行の損失（ドル）"
+ },
+ "Bank A": {
+  "zh": "甲行",
+  "ja": "A行"
+ },
+ "Wait": {
+  "zh": "等一等",
+  "ja": "待つ"
+ },
+ "Sell": {
+  "zh": "卖掉",
+  "ja": "売る"
+ },
+ "Bank B": {
+  "zh": "乙行",
+  "ja": "B行"
+ },
+ "Both wait": {
+  "zh": "都等一等",
+  "ja": "両行とも待つ"
+ },
+ "A sells first": {
+  "zh": "甲行抢先卖",
+  "ja": "A行が先に売る"
+ },
+ "Both sell": {
+  "zh": "一起卖",
+  "ja": "両行とも売る"
+ },
+ "Cooperation protects more of the joint claim.": {
+  "zh": "一起等，合计收回的钱最多。",
+  "ja": "足並みをそろえて待つと、合計の回収額がいちばん多い。"
+ },
+ "One bank races ahead. The other pays for waiting.": {
+  "zh": "一家抢先，一家为等候付了代价。",
+  "ja": "片方が先を越し、もう片方が待った代償を払う。"
+ },
+ "Both run for the door. The joint loss doubles.": {
+  "zh": "都往门口挤，合计损失是一起等的两倍。",
+  "ja": "二行が出口に殺到すると、両方が待つ場合の倍の損が出る。"
+ },
+ "Ten million ounces marked at $35 initially. Hold the principal fixed. Ignore other collateral and interest.": {
+  "zh": "1,000 万盎司白银，最初每盎司 35 美元。欠款本金不变，不计其他抵押品和利息。",
+  "ja": "銀1,000万オンス。当初は1オンス35ドル。借入元本は変えず、ほかの担保と利息は除く。"
+ },
+ "Collateral $m": {
+  "zh": "抵押品（百万美元）",
+  "ja": "担保の時価（百万ドル）"
+ },
+ "Debt $m": {
+  "zh": "债务（百万美元）",
+  "ja": "債務（百万ドル）"
+ },
+ "Current LTV %": {
+  "zh": "当前 LTV %",
+  "ja": "現在のLTV %"
+ },
+ "Equity $m": {
+  "zh": "净资产（百万美元）",
+  "ja": "純資産（百万ドル）"
+ },
+ "Starting LTV %": {
+  "zh": "初始 LTV %",
+  "ja": "当初のLTV %"
+ },
+ "Silver $/oz": {
+  "zh": "银价（美元／盎司）",
+  "ja": "銀価格（ドル／オンス）"
+ },
+ "Opening price": {
+  "zh": "起初的价格",
+  "ja": "当初の価格"
+ },
+ "Silver Thursday": {
+  "zh": "白银星期四",
+  "ja": "銀の木曜日"
+ },
+ "Both legs start at $25,000 per tonne. Ignore costs. A mark on the short need not equal cash due today. Future revenue cannot pay a call today.": {
+  "zh": "两边起价都是每吨 2.5 万美元。忽略各项成本。空头的账面损失未必等于今天要补的金额。将来的货款付不了今天的追保单。",
+  "ja": "どちらも1トン2万5,000ドルから。費用は除く。売り建ての評価損と今日求められる現金は一致するとは限らない。将来の売上では今日の追加担保は払えない。"
+ },
+ "Futures profit $m": {
+  "zh": "期货损益（百万美元）",
+  "ja": "先物損益（百万ドル）"
+ },
+ "Revenue change $m": {
+  "zh": "销售收入变化（百万美元）",
+  "ja": "売上の変化（百万ドル）"
+ },
+ "Net change $m": {
+  "zh": "合计变化（百万美元）",
+  "ja": "差し引き（百万ドル）"
+ },
+ "Loss on the short $m": {
+  "zh": "空头账面损失（百万美元）",
+  "ja": "売り建ての評価損（百万ドル）"
+ },
+ "Tonnes": {
+  "zh": "吨数",
+  "ja": "数量（トン）"
+ },
+ "Futures $/t": {
+  "zh": "期货价（美元／吨）",
+  "ja": "先物価格（ドル／トン）"
+ },
+ "Physical $/t": {
+  "zh": "现货价（美元／吨）",
+  "ja": "現物価格（ドル／トン）"
+ },
+ "Match the two prices": {
+  "zh": "让期货与现货同价",
+  "ja": "現物を先物と同じ値段に"
+ },
+ "The short gets the worse of the mismatch.": {
+  "zh": "两价背离，空头这一边吃了亏。",
+  "ja": "価格のずれが売り手に不利に働く。"
+ },
+ "The price effects cancel. The payment dates can still differ.": {
+  "zh": "价格的影响抵消了，付钱和收钱的日子还可能对不上。",
+  "ja": "価格の影響は消えた。それでも、支払日と入金日はずれているかもしれない。"
+ },
+ "The price gap favours the producer here.": {
+  "zh": "这一回，价差对生产商有利。",
+  "ja": "この場合、価格のずれは生産者に有利に働く。"
+ },
+ "Sell short at €210.85. No borrow cost, dividend, margin or execution constraint. Peak prices are hypothetical fills.": {
+  "zh": "按每股 210.85 欧元卖空。略去借券成本、股息、保证金和成交限制。假定能在最高价成交，只是为了试算。",
+  "ja": "1株210.85ユーロで空売り。借株料、配当、証拠金、約定の制約は無視する。高値で買い戻せるというのは仮定だ。"
+ },
+ "Proceeds €": {
+  "zh": "卖出所得（欧元）",
+  "ja": "売却代金（ユーロ）"
+ },
+ "Buyback cost €": {
+  "zh": "买回成本（欧元）",
+  "ja": "買戻費用（ユーロ）"
+ },
+ "Gross profit €": {
+  "zh": "交易损益（欧元）",
+  "ja": "売買損益（ユーロ）"
+ },
+ "Shares sold": {
+  "zh": "卖空股数",
+  "ja": "空売りした株数"
+ },
+ "Buyback €": {
+  "zh": "买回单价（欧元）",
+  "ja": "買戻単価（ユーロ）"
+ },
+ "Victor’s thesis": {
+  "zh": "维克托的设想",
+  "ja": "ヴィクターの読み"
+ },
+ "Monday close": {
+  "zh": "周一收盘",
+  "ja": "月曜終値"
+ },
+ "Tuesday peak": {
+  "zh": "周二最高",
+  "ja": "火曜高値"
+ },
+ "Both inputs use all ordinary shares as the denominator. Shares on loan are a proxy for possible demand, not guaranteed buying.": {
+  "zh": "两项都除以普通股总数。借出股数只能粗估买回需求，未必全要买回。",
+  "ja": "どちらも普通株の総数に対する割合。貸し出された株数は買い戻し需要の目安にすぎず、すべてが買われるとは限らない。"
+ },
+ "Scarcity ×": {
+  "zh": "稀缺倍数",
+  "ja": "需給の逼迫度（倍）"
+ },
+ "Gap in points": {
+  "zh": "缺口（百分点）",
+  "ja": "差（％ポイント）"
+ },
+ "Effective float %": {
+  "zh": "估计流通盘 %",
+  "ja": "推定浮動株比率（％）"
+ },
+ "On loan %": {
+  "zh": "已借出股份 %",
+  "ja": "貸出済み株式の割合%"
+ },
+ "Widen the float": {
+  "zh": "增加流通股",
+  "ja": "浮動株を増やす"
+ },
+ "Equal supply and loans": {
+  "zh": "两者一样多",
+  "ja": "二つを同じ量に"
+ },
+ "Estimated float exceeds shares on loan.": {
+  "zh": "估计流通股比借出的股票多。",
+  "ja": "推定浮動株が貸株を上回る。"
+ },
+ "The two estimates meet.": {
+  "zh": "两个估计值相等。",
+  "ja": "二つの推定値が一致する。"
+ },
+ "More shares are on loan than the estimated float.": {
+  "zh": "借出去的股票比估计流通股还多。",
+  "ja": "貸し出された株が推定浮動株を上回る。"
+ },
+ "Start each side at $100 million. Ignore borrowing costs, dividends and interim margin calls.": {
+  "zh": "多空双方各从 1 亿美元开始。略去借券成本、股息和期间追缴的保证金。",
+  "ja": "買い方も売り方も当初は1億ドル。借株料、配当、途中の追い証は除く。"
+ },
+ "Long profit $m": {
+  "zh": "多头损益（百万美元）",
+  "ja": "買い方の損益（百万ドル）"
+ },
+ "Short profit $m": {
+  "zh": "空头损益（百万美元）",
+  "ja": "売り方の損益（百万ドル）"
+ },
+ "Price / entry ×": {
+  "zh": "现价／入场价（倍）",
+  "ja": "時価／当初価格（倍）"
+ },
+ "Worthless": {
+  "zh": "跌到零",
+  "ja": "無価値に"
+ },
+ "Entry price": {
+  "zh": "回到买入价",
+  "ja": "買値に戻る"
+ },
+ "Fivefold": {
+  "zh": "涨到五倍",
+  "ja": "5倍に"
+ },
+ "One share starts at $100. The put costs $10 and has a $100 strike. Compare profits at expiry before financing.": {
+  "zh": "股票最初每股 100 美元，花 10 美元买一份行权价为 100 美元的看跌期权。比较到期损益，不计融资成本。",
+  "ja": "当初株価は100ドル。行使価格100ドルのプットを10ドルで買う。満期の損益を比べる。資金調達費は除く。"
+ },
+ "Short profit $": {
+  "zh": "卖空损益（美元）",
+  "ja": "空売りの損益（ドル）"
+ },
+ "Put profit $": {
+  "zh": "看跌期权损益（美元）",
+  "ja": "プットの損益（ドル）"
+ },
+ "Final price $": {
+  "zh": "到期股价（美元）",
+  "ja": "満期の株価（ドル）"
+ },
+ "Below the strike": {
+  "zh": "低于行权价",
+  "ja": "権利行使価格の下"
+ },
+ "At the strike": {
+  "zh": "恰好在行权价",
+  "ja": "権利行使価格と同じ"
+ },
+ "A rally": {
+  "zh": "股价大涨",
+  "ja": "株価急騰"
+ },
+ "Start with $100. No new deposits, fees or taxes.": {
+  "zh": "从 100 美元起步，不再存入资金，不计费用和税款。",
+  "ja": "元手は100ドル。追加入金なし。手数料と税金は除く。"
+ },
+ "Balance $": {
+  "zh": "余额（美元）",
+  "ja": "残高（ドル）"
+ },
+ "Gain needed %": {
+  "zh": "回本所需涨幅 %",
+  "ja": "元に戻すのに要る上昇率%"
+ },
+ "Drawdown %": {
+  "zh": "回撤 %",
+  "ja": "高値からの下落率%"
+ },
+ "Half lost": {
+  "zh": "亏掉一半",
+  "ja": "半分を失う"
+ },
+ "Nine tenths lost": {
+  "zh": "亏掉九成",
+  "ja": "9割を失う"
+ },
+ "Start $": {
+  "zh": "起初本金（美元）",
+  "ja": "元手（ドル）"
+ },
+ "Invest $10,000 in fractional shares at selected 2021 prices before the split. No fees or taxes. The peak was not a guaranteed fill.": {
+  "zh": "拿 10,000 美元按 2021 年拆股前的报价买入，允许零股。略去税费。最高价未必卖得出去。",
+  "ja": "1万ドルを2021年の分割前の株価で投じる。1株未満も買えると仮定する。税金と手数料は除く。最高値で売れる保証はない。"
+ },
+ "Final value $": {
+  "zh": "卖出所得（美元）",
+  "ja": "売却代金（ドル）"
+ },
+ "Return %": {
+  "zh": "回报率 %",
+  "ja": "収益率%"
+ },
+ "Entry": {
+  "zh": "买入",
+  "ja": "買い"
+ },
+ "Early rabbit · Jan 4 · $17.25": {
+  "zh": "早起兔 · 1 月 4 日 · $17.25",
+  "ja": "早起き兎　1月4日 · $17.25"
+ },
+ "Adventurous rabbit · Jan 22 · $65.01": {
+  "zh": "冒险兔 · 1 月 22 日 · $65.01",
+  "ja": "冒険家の兎　1月22日 · $65.01"
+ },
+ "Late rabbit · Jan 27 · $347.51": {
+  "zh": "迟到兔 · 1 月 27 日 · $347.51",
+  "ja": "遅れてきた兎　1月27日 · $347.51"
+ },
+ "Moon rabbit · Jan 28 · $483": {
+  "zh": "登月兔 · 1 月 28 日 · $483",
+  "ja": "月の兎　1月28日 · $483"
+ },
+ "Jan 28 · $483": {
+  "zh": "1 月 28 日 · $483",
+  "ja": "1月28日 · $483"
+ },
+ "Jan 29 · $325": {
+  "zh": "1 月 29 日 · $325",
+  "ja": "1月29日 · $325"
+ },
+ "Feb 19 · $40.59": {
+  "zh": "2 月 19 日 · $40.59",
+  "ja": "2月19日 · $40.59"
+ },
+ "Start with $100 million in equity. Long infrastructure, short software. Ignore fees and financing.": {
+  "zh": "本金 1 亿美元，做多基础设施股，做空软件股。暂不算费用和融资成本。",
+  "ja": "自己資本は1億ドル。インフラ株を買い、ソフトウェア株を空売りする。手数料と資金調達費は除く。"
+ },
+ "Total profit $m": {
+  "zh": "总损益（百万美元）",
+  "ja": "損益合計（百万ドル）"
+ },
+ "Gross exposure / equity ×": {
+  "zh": "多空合计 ÷ 起初本金（倍）",
+  "ja": "売買の建玉合計 ÷ 当初の自己資本（倍）"
+ },
+ "Long $m": {
+  "zh": "多头（百万美元）",
+  "ja": "買い持ち（百万ドル）"
+ },
+ "Short $m": {
+  "zh": "空头（百万美元）",
+  "ja": "売り持ち（百万ドル）"
+ },
+ "Infrastructure %": {
+  "zh": "基础设施股涨跌幅 %",
+  "ja": "インフラ株の騰落率%"
+ },
+ "Software %": {
+  "zh": "软件股涨跌幅 %",
+  "ja": "ソフトウェア株の騰落率%"
+ },
+ "Both fall": {
+  "zh": "一起跌",
+  "ja": "ともに下落"
+ },
+ "Both rise": {
+  "zh": "一起涨",
+  "ja": "ともに上昇"
+ },
+ "Measure both changes against the original mark. No financing, hedging, market impact or taxes. This is a fictional purchase.": {
+  "zh": "折价和后续涨跌都相对最初的估值。虚构交易，略去融资、对冲、市场冲击和税款。",
+  "ja": "値引きもその後の値動きも当初の評価額が基準。架空の取引で、資金調達、ヘッジ、市場への影響、税金は除く。"
+ },
+ "Seller receives $m": {
+  "zh": "卖方所得（百万美元）",
+  "ja": "売り手の受取額（百万ドル）"
+ },
+ "Discount $m": {
+  "zh": "折价额（百万美元）",
+  "ja": "値引き額（百万ドル）"
+ },
+ "Buyer exits $m": {
+  "zh": "买方转售所得（百万美元）",
+  "ja": "買い手の転売代金（百万ドル）"
+ },
+ "Buyer profit $m": {
+  "zh": "买方损益（百万美元）",
+  "ja": "買い手の損益（百万ドル）"
+ },
+ "Original mark $bn": {
+  "zh": "原估值（十亿美元）",
+  "ja": "当初評価額（十億ドル）"
+ },
+ "Discount %": {
+  "zh": "折价率 %",
+  "ja": "値引き率%"
+ },
+ "Move from mark %": {
+  "zh": "相对原估值的涨跌幅 %",
+  "ja": "当初評価額からの騰落率%"
+ },
+ "Buyer breaks even": {
+  "zh": "买方刚好回本",
+  "ja": "買い手の損益がゼロ"
+ },
+ "Keep falling": {
+  "zh": "继续跌",
+  "ja": "さらに下がる"
+ },
+ "Down 95%": {
+  "zh": "亏损 95%",
+  "ja": "95％下落"
+ },
+ "Simple interest over 365 days, assuming constant yield, stable principal and uninterrupted access.": {
+  "zh": "按 365 天单利计算，假定利率和本金价值不变，随时能取钱。",
+  "ja": "365日の単利。利率も元本の価値も変わらず、いつでも引き出せるとする。"
+ },
+ "Annual income $": {
+  "zh": "全年利息（美元）",
+  "ja": "年間利息（ドル）"
+ },
+ "Daily income $": {
+  "zh": "每天利息（美元）",
+  "ja": "1日分の利息（ドル）"
+ },
+ "Deposit $": {
+  "zh": "存入金额（美元）",
+  "ja": "預入額（ドル）"
+ },
+ "Annual rate %": {
+  "zh": "年利率 %",
+  "ja": "年利%"
+ },
+ "At 18%": {
+  "zh": "按 18% 算",
+  "ja": "18％で計算"
+ },
+ "At 19.5%": {
+  "zh": "按 19.5% 算",
+  "ja": "19.5％で計算"
+ },
+ "Compare selling at $0.995 with waiting. Invented quantities, full execution, no yield, costs or slippage.": {
+  "zh": "以 0.995 美元卖掉，或者再等等。数量纯属虚构，假定能全部成交，不计利息、费用和滑点。",
+  "ja": "0.995ドルで売るか、待つか。数量は架空で、全額を表示価格で売れると仮定。利息、手数料、約定価格のずれは除く。"
+ },
+ "Early proceeds $": {
+  "zh": "早卖所得（美元）",
+  "ja": "先に売った代金（ドル）"
+ },
+ "Later proceeds $": {
+  "zh": "晚卖所得（美元）",
+  "ja": "待って売った代金（ドル）"
+ },
+ "Early discount $": {
+  "zh": "早卖比面值少收（美元）",
+  "ja": "先に売った時の額面割れ（ドル）"
+ },
+ "Early advantage $": {
+  "zh": "早卖多收（美元）",
+  "ja": "先に売った場合の差額（ドル）"
+ },
+ "Units of UST": {
+  "zh": "UST 数量",
+  "ja": "USTの枚数"
+ },
+ "Later price $": {
+  "zh": "稍后价格（美元）",
+  "ja": "後の価格（ドル）"
+ },
+ "Back to par": {
+  "zh": "回到面值",
+  "ja": "額面に戻る"
+ },
+ "Half a cent off": {
+  "zh": "差半美分",
+  "ja": "半セント下"
+ },
+ "Down to zero": {
+  "zh": "跌到零",
+  "ja": "ゼロまで下落"
+ },
+ "Waiting pays more in this scenario.": {
+  "zh": "这回，多等一等能多拿些钱。",
+  "ja": "この場合は待ったほうが多く受け取れる。"
+ },
+ "The two exits pay the same.": {
+  "zh": "先走后走，收回的钱一样多。",
+  "ja": "どちらも同じ金額が戻る。"
+ },
+ "The earlier exit pays more in this scenario.": {
+  "zh": "这回，先走能多拿些钱。",
+  "ja": "この場合は先に出たほうが多く受け取れる。"
+ },
+ "Imagine $100 million of collateral. Debt stays fixed through the fall. The last two rows are separate ways to restore the starting ratio. No interest, fees, hedges or forced sales. This is a fictional loan.": {
+  "zh": "假设有 1 亿美元担保品，下跌时借款不变。最后两行给出两种各自能把比例调回原位的做法。忽略利息、费用、对冲和强制卖出。贷款为虚构示例。",
+  "ja": "架空の担保1億ドル。下落の間、借入額は変わらない。最後の二つは、それぞれ単独で元の比率に戻す方法。利息、費用、ヘッジ、強制売却は考えない。"
+ },
+ "A. Add collateral $m": {
+  "zh": "甲 · 补担保品（百万美元）",
+  "ja": "案1　担保を足す（百万ドル）"
+ },
+ "B. Repay debt $m": {
+  "zh": "乙 · 借款还本（百万美元）",
+  "ja": "案2　元本を返す（百万ドル）"
+ },
+ "Price fall %": {
+  "zh": "价格跌幅 %",
+  "ja": "価格下落率%"
+ },
+ "Fall of 13%": {
+  "zh": "跌 13%",
+  "ja": "13％下落"
+ },
+ "Fall of 14.9%": {
+  "zh": "跌 14.9%",
+  "ja": "14.9％下落"
+ },
+ "Fall of 15%": {
+  "zh": "跌 15%",
+  "ja": "15％下落"
+ },
+ "Below the 87% comparison line. The call trigger is undisclosed.": {
+  "zh": "还没碰到用来比较的 87% 那条线。实际的追保线并未公开。",
+  "ja": "比較のための87％には届いていない。実際の追加担保請求の基準は非公開だ。"
+ },
+ "At the 87% line. A right can arise without a sale.": {
+  "zh": "刚好到 87%。即使有权处置，也未必卖过币。",
+  "ja": "ちょうど87％。処分権が生じても売却したとは限らない。"
+ },
+ "Past 87% in the example. A right can arise without a sale.": {
+  "zh": "算例里已经越过 87%。即使有权处置，也未必卖过币。",
+  "ja": "例では87％を超えた。処分権が生じても売却したとは限らない。"
+ },
+ "A single future payment of £100 million at a constant annual rate. Real pensions involve many payments and actuarial assumptions.": {
+  "zh": "假设未来只付一笔 1 亿英镑，年折现率不变。真实养老金有许多笔支付，还要用到精算假设。",
+  "ja": "将来の支払いは1億ポンドの1回だけ。年ごとの割引率は一定とする。実際の年金には数多くの支払いと年金数理上の仮定がある。"
+ },
+ "Present value £m": {
+  "zh": "现值（百万英镑）",
+  "ja": "現在価値（百万ポンド）"
+ },
+ "Discount rate %": {
+  "zh": "年折现率 %",
+  "ja": "年割引率%"
+ },
+ "Years": {
+  "zh": "距支付还有几年",
+  "ja": "支払いまでの年数"
+ },
+ "Thirty years at 2%": {
+  "zh": "三十年，2%",
+  "ja": "30年、2％"
+ },
+ "Thirty years at 5%": {
+  "zh": "三十年，5%",
+  "ja": "30年、5％"
+ }
+}

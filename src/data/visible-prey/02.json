@@ -1,0 +1,936 @@
+{
+ "episode": 2,
+ "blocks": [
+  {
+   "id": "6",
+   "kind": "title",
+   "en": "The Kingdom with an Empty Vault",
+   "zh": "王国的金库空了",
+   "ja": "金庫が空になった王国"
+  },
+  {
+   "id": "7",
+   "kind": "deck",
+   "en": "How the Asian economic miracle became a financial hunting ground.",
+   "zh": "亚洲奇迹还在拔地而起。可盖楼借的是美元，收租收的是泰铢。",
+   "ja": "アジアの奇跡が空へ伸びていく。ビルを建てる借金はドル、家賃はバーツだった。"
+  },
+  {
+   "id": "9",
+   "kind": "caption",
+   "en": "BANGKOK, KINGDOM OF THAILAND · JULY 2, 1997",
+   "zh": "泰国，曼谷 · 1997 年 7 月 2 日",
+   "ja": "タイ王国、バンコク · 1997年7月2日"
+  },
+  {
+   "id": "10",
+   "kind": "h",
+   "en": "Overture · The Ghost in the Skyline",
+   "zh": "序幕　天际线上的幽灵",
+   "ja": "序幕　街の空に立つ幽霊"
+  },
+  {
+   "id": "11",
+   "kind": "p",
+   "en": "On the banks of the Chao Phraya River stands a rather peculiar skyscraper. Its architecture is extravagant. Its balconies curve elegantly around a towering concrete structure. Its upper floors command a magnificent view of Bangkok.",
+   "zh": "湄南河畔，有一幢很奇怪的摩天楼。造型极尽铺张，阳台弯出一道道优雅的弧线，绕着高耸的混凝土楼身一路往上。住在高层，曼谷美景该尽收眼底。",
+   "ja": "チャオプラヤー川のほとりに、少し変わった摩天楼がある。思い切り贅沢な造りだ。空高くそびえるコンクリートの躯体に沿って、バルコニーが幾重にも優雅な弧を描く。上の階から見渡すバンコクはさぞ見事だろう。"
+  },
+  {
+   "id": "13",
+   "kind": "p",
+   "en": "There is only one problem. The apartments were never handed over to their buyers. The Sathorn Unique Tower was conceived during an era when Thailand appeared destined to become one of Asia's great economic success stories. Luxury condominiums, international businesses, shopping centers and ambitious infrastructure projects were transforming the city.",
+   "zh": "就差一件事。买下公寓的人，始终没等到交楼。沙吞独特大厦动笔设计的年代，泰国眼看就要写下亚洲最耀眼的经济传奇之一。高级公寓、跨国企业、购物中心、雄心勃勃的基建工程，正让这座城一天天变样。",
+   "ja": "一つだけ、困ったことがある。部屋を買った人たちに、鍵が渡る日は来なかった。サトーン・ユニーク・タワーの構想が生まれた頃、タイはアジア屈指の経済成長の物語を書き上げようとしていた。高級マンション、海外企業、ショッピングセンター、大がかりなインフラ整備が、街の姿を変えていた。"
+  },
+  {
+   "id": "16",
+   "kind": "p",
+   "en": "Then the money disappeared. Construction stopped. The building became an architectural fossil of the 1997 Asian Financial Crisis. Decades later, Bangkok has grown around it. Modern towers rise beside its unfinished concrete skeleton. Life continues beneath its empty balconies.",
+   "zh": "后来，钱没了。工停了。大楼凝固成一块建筑化石，把 1997 年的亚洲金融危机封存在里头。几十年来，曼谷绕着它生长。没完工的水泥骨架旁，一幢幢新楼拔地而起。空阳台下，人们照常过日子。",
+   "ja": "やがて金が途切れた。工事も止まった。建物は1997年のアジア通貨危機を閉じ込めた、建築の化石になった。何十年もかけて、バンコクはその周りで大きくなった。むき出しのコンクリートの隣に新しい高層ビルが建ち、無人のバルコニーの下で、人々の暮らしは続いていく。"
+  },
+  {
+   "id": "20",
+   "kind": "p",
+   "en": "The ghost tower leaves us with a question every student of finance should learn to ask.",
+   "zh": "人称鬼楼的它，把一道学金融的人迟早要学会问的问题，留在了天际线上。",
+   "ja": "幽霊塔と呼ばれるこの建物が、街の空に一つの問いを残した。金融を学ぶなら、いつかは自分で立てられるようになりたい問いだ。"
+  },
+  {
+   "id": "21",
+   "kind": "quote",
+   "en": "How can an economy appear extraordinarily wealthy on Monday and discover that it cannot pay its bills on Tuesday?",
+   "zh": "一个国家，星期一看着还富得流油，怎么星期二就发现自己付不出账了？",
+   "ja": "月曜にはあれほど豊かに見えた国が、火曜になって、なぜ勘定を払えないと気づくのか。"
+  },
+  {
+   "id": "22",
+   "kind": "p",
+   "en": "The answer is hidden not in the buildings themselves, but in the currency in which they were financed.",
+   "zh": "盯着楼看不出答案。得去翻借据，看看上面写的是哪一国的钱。",
+   "ja": "ビルを見上げても答えは出ない。建てる金を、どの国の通貨で借りたのか。そこに答えは隠れている。"
+  },
+  {
+   "id": "23",
+   "kind": "h",
+   "en": "01 · Paradise on Borrowed Money",
+   "zh": "01　借来的繁华",
+   "ja": "01　借金で建てた楽園"
+  },
+  {
+   "id": "25",
+   "kind": "p",
+   "en": "To understand the catastrophe, we must first understand the beauty of the illusion. For a decade from the mid-1980s, Thailand’s economy grew at an average annual rate approaching 10%, according to the IMF. Factories expanded. Foreign investors arrived. Property developers built apartments and offices. International capital looked upon Southeast Asia and saw the next great destination for growth.",
+   "zh": "想明白那场灾难，先得看看当初的幻觉有多美。国际货币基金组织（IMF）记载，从上世纪八十年代中期起的十年里，泰国经济年均增长接近 10%。工厂扩建，外商涌来，地产商盖公寓、写字楼。国际资本朝东南亚一看，下一片增长的热土，就在这里了。",
+   "ja": "惨事を理解するには、まず幻がどれほど美しかったかを知ってほしい。国際通貨基金（IMF）によれば、1980年代半ばからの十年間、タイ経済は年平均10%近く成長した。工場が広がり、海外から投資家がやって来た。開発業者がマンションを建て、オフィスを建てた。世界の資金が次の成長の舞台として目をつけたのが東南アジアだった。"
+  },
+  {
+   "id": "28",
+   "kind": "p",
+   "en": "There was genuine economic progress beneath the enthusiasm. Thailand was not a fictional economy constructed entirely from speculation. But rapid growth created a seductive financial opportunity. Interest rates abroad were often lower than those available in Thailand. Businesses and financial institutions could borrow foreign currencies, convert them into Thai baht, and finance domestic investments.",
+   "zh": "热闹底下，有真真切切的进步。泰国经济再怎么说，也不是投机吹出来的一团空气。只不过，飞快的增长带来一门太诱人的生意。海外的利率往往比泰国低。企业和金融机构大可以到国外借钱，换成泰铢，投进国内的项目。",
+   "ja": "熱気の下で、経済は確かに豊かになっていた。投機だけで出来上がった架空の国ではない。ただ、急成長のさなかに、金融の面でも魅力的な機会が生まれた。海外ではタイ国内より低い金利で借りられることが多かった。企業も金融機関も、外貨を借りてバーツに換え、国内で投資に使えた。"
+  },
+  {
+   "id": "31",
+   "kind": "p",
+   "en": "The exchange rate appeared reliably stable, at approximately 25 baht per US dollar. Why borrow expensive domestic money when cheaper foreign money was available?",
+   "zh": "汇率呢？稳得叫人放心。一美元，二十五泰铢上下。外国的钱这么便宜，何苦在家门口借贵的？",
+   "ja": "為替はというと、1ドルおよそ25バーツで、いかにも安定して見えた。海外に安い金があるのに、わざわざ国内で高い金を借りるだろうか。"
+  },
+  {
+   "id": "33",
+   "kind": "p",
+   "en": "Consider a fictional Bangkok developer. Let us call him Mr. S, a composite character created to illustrate the financial mechanism, rather than a real historical individual. He wants to construct a luxury condominium.",
+   "zh": "不妨在曼谷虚构一位地产商，就叫他 S 先生。我们把几种常见处境放在他一个人身上。他想盖一幢高级公寓。",
+   "ja": "バンコクに架空の開発業者を一人登場させよう。いくつかの典型的な事情を一人に託して、S氏と呼ぶ。彼は高級マンションを建てたい。"
+  },
+  {
+   "id": "35",
+   "kind": "figure",
+   "en": "THE DEVELOPER'S TEMPTATION · Illustrative financing terms\nA $10 million development loan\nDomestic borrowing\n12%\nThai baht loan\n฿30M/year\nInterest expense\nForeign borrowing\n5%\nUS dollar loan\n฿12.5M/year\nAt ฿25 per dollar\nApparent annual financing savings\n฿17.5 million\nHypothetical rates, excluding hedging costs, fees and exchange-rate movements.",
+   "zh": "地产商的诱惑 · 融资条件假设\n一笔等值 1,000 万美元的开发贷款\n在本地借\n12%\n泰铢贷款\n每年 3,000 万泰铢\n利息支出\n到海外借\n5%\n美元贷款\n每年 1,250 万泰铢\n按一美元兑 25 泰铢\n账面上每年省下\n1,750 万泰铢\n利率为假设，暂不计汇率变动、对冲成本和手续费。",
+   "ja": "開発業者を誘う金利差 · 仮定の融資条件\n1,000万米ドル相当の開発資金\n国内で借りる\n12%\nバーツ建て融資\n年3,000万バーツ\n支払利息\n海外で借りる\n5%\n米ドル建て融資\n年1,250万バーツ\n1ドル25バーツ換算\n年間で浮くはずの利息\n1,750万バーツ\n金利は仮定。ヘッジ費用、手数料、為替変動は含めていない。",
+   "layout": "compare",
+   "groups": [
+    2,
+    7,
+    12
+   ],
+   "series": [
+    [
+     5,
+     30
+    ],
+    [
+     10,
+     12.5
+    ]
+   ]
+  },
+  {
+   "id": "36",
+   "kind": "p",
+   "en": "The foreign loan looks irresistible. Mr. S borrows dollars, converts them into baht, pays his construction workers, purchases materials, and builds his condominium.",
+   "zh": "这还用挑吗？S 先生借来美元，换成泰铢，发工钱，买建材，楼就这么盖了起来。",
+   "ja": "海外の条件を見たS氏の心は決まった。ドルを借りてバーツに換え、職人に賃金を払い、資材を買って、マンションを建てる。"
+  },
+  {
+   "id": "38",
+   "kind": "p",
+   "en": "His customers will pay him in baht. His creditors must be repaid in dollars. Everything works beautifully, provided one small assumption holds.",
+   "zh": "买房的人付泰铢。借钱给他的人要收回美元。算盘打得好极了，只消一个小小的前提成立。",
+   "ja": "部屋を買う客はバーツを払う。貸し手にはドルで返す。小さな前提が一つ守られるかぎり、何もかもうまくいく。"
+  },
+  {
+   "id": "41",
+   "kind": "p",
+   "en": "The exchange rate remains approximately where it has always been. The lower interest rate is real. The apparent savings are real. But the missing cost is the price of a risk he has chosen not to hedge. And that risk will eventually become larger than his business.",
+   "zh": "汇率得一如既往，差不多待在原地。利率低，是真的。省下的利息，也是真的。账上唯独少算了一样东西。S 先生没给汇率风险上保险，这个风险得由他自己来扛。后来，整盘生意都扛不住它。",
+   "ja": "為替がこれまで通り、ほぼ同じところにいてくれること。金利が低いのは本当だ。浮いた利息も本物だ。ただ一つ、勘定に入っていないものがある。ヘッジせずに引き受けたリスクの値段だ。いずれそれが、事業を丸ごとのみ込むほどに膨らむ。"
+  },
+  {
+   "id": "45",
+   "kind": "h",
+   "en": "02 · The Invisible Short Position",
+   "zh": "02　藏在账上的空单",
+   "ja": "02　帳簿に隠れた売り持ち"
+  },
+  {
+   "id": "46",
+   "kind": "p",
+   "en": "Here is the first great financial revelation of this episode. Mr. S does not think of himself as a currency trader.",
+   "zh": "这一章头一个叫人意外的地方来了。S 先生从来没觉得自己在炒外汇。",
+   "ja": "この話で最初にはっとさせられるのは、当のS氏には為替を取引しているつもりなどまるでないことだ。"
+  },
+  {
+   "id": "48",
+   "kind": "p",
+   "en": "He is a property developer. He owns land, employs architects and supervises construction. He has never announced a macroeconomic investment thesis. Yet by borrowing dollars while earning baht, he has effectively created a currency position. He is economically long the baht and short the dollar, insofar as his domestic assets and income fund an unhedged foreign-currency liability.",
+   "zh": "他是个盖楼的。手里有地，请建筑师，盯工地。哪天听见他发表过什么宏观投资见解？可他借美元、挣泰铢，已经悄悄做了一笔外汇买卖。只要拿国内的资产和收入去还未经对冲的外币债，经济上，他就做多了泰铢，做空了美元。",
+   "ja": "彼は土地を持ち、建築家を雇い、工事を監督する開発業者だ。世界経済をこう読むと公言した覚えもない。それでもドルで借りてバーツで稼いだとき、為替の持ち高が生まれた。ヘッジのない外貨の債務を国内の資産と収入で返すかぎり、実質的にはバーツの買い持ち、ドルの売り持ちだ。"
+  },
+  {
+   "id": "52",
+   "kind": "figure",
+   "en": "THE INVISIBLE POSITION INSIDE A REAL ESTATE BUSINESS\nAssets & income\nTHB ฿\nLand, buildings, apartment sales\nDebt & repayments\nUSD $\nForeign-currency obligations\nExchange-rate risk\nThe two sides of the balance sheet move differently when the baht depreciates.",
+   "zh": "地产公司里藏着一笔外汇仓位\n资产和收入\n泰铢 THB\n土地、楼宇、售房款\n欠债和还款\n美元 USD\n须用外币偿付\n汇率风险\n泰铢一贬值，资产负债表的两边就不再一起走。",
+   "ja": "不動産業に隠れた為替ポジション\n資産と収入\nタイバーツ（THB）\n土地、建物、部屋の売上金\n債務と返済\n米ドル（USD）\n外貨で支払う義務\n為替リスク\nバーツ安になると、貸借対照表の左右で動きがずれる。",
+   "layout": "compare",
+   "groups": [
+    1,
+    4,
+    7
+   ]
+  },
+  {
+   "id": "53",
+   "kind": "p",
+   "en": "This is called a currency mismatch. It is one of the most dangerous financial risks because it can remain almost invisible during periods of monetary stability.",
+   "zh": "这叫货币错配。它之所以凶险，恰恰因为汇率安稳时，人几乎看不见它。",
+   "ja": "これを通貨のミスマッチという。とりわけ危険なのは、為替が安定しているあいだ、ほとんど目に入らないからだ。"
+  },
+  {
+   "id": "55",
+   "kind": "p",
+   "en": "Mr. S sees a lower interest rate. His accountant sees a profitable development. His banker sees a rapidly appreciating property market. None of these observations necessarily captures the full risk.",
+   "zh": "S 先生看见便宜的利率，会计看见赚钱的楼盘，银行家看见一路升值的房市。三个人都可能看对了，也都可能没看全。",
+   "ja": "S氏の目には低い金利が映る。会計士には利益の出る物件が、銀行家には急上昇する不動産相場が見える。誰の目にもリスクの全体は映っていないかもしれない。"
+  },
+  {
+   "id": "59",
+   "kind": "p",
+   "en": "The Bank of Thailand's retrospective identifies unhedged foreign borrowing, rapid property investment and weaknesses in financial institutions as major ingredients of the crisis. The economy is not simply building skyscrapers. It is accumulating enormous sensitivity to a number on a foreign-exchange screen.",
+   "zh": "泰国央行后来复盘，把没有对冲的外债、急速膨胀的房地产投资，以及金融机构本身的弱点，都列为酿成危机的要因。这个国家一幢幢把楼盖起来，也把自己的身家，越来越紧地系在外汇屏幕上的一个数字上。",
+   "ja": "タイの中央銀行はのちに、為替リスクをヘッジしない海外からの借り入れ、急増した不動産投資、金融機関の弱点を危機の主な要因に挙げた。この経済は、ビルを一本建てるごとに、為替の画面に浮かぶ一つの数字にますます敏感になっていった。"
+  },
+  {
+   "id": "62",
+   "kind": "h",
+   "en": "03 · The Hunters Arrive",
+   "zh": "03　猎手来了",
+   "ja": "03　狩人がやって来た"
+  },
+  {
+   "id": "63",
+   "kind": "p",
+   "en": "The most interesting financial hunts rarely begin with a villain entering the room. They begin with a spreadsheet. By late 1996, the Thai economy was displaying several signs of weakness. Export growth had deteriorated, property prices were under pressure, foreign indebtedness had accumulated, and financial institutions were experiencing increasing distress. International investors began questioning whether the exchange-rate arrangement could survive.",
+   "zh": "金融史上那些最耐人寻味的围猎，很少以一个坏人推门而入开场。开场的，往往是一张电子表格。到 1996 年底，泰国经济已经有好几栏不大对劲。出口增长乏力，房价承压，外债累积，金融机构的日子越来越难过。海外投资人开始怀疑，这套汇率制度还能撑多久。",
+   "ja": "金融史に残る面白い狩りほど、悪役がドアを開けて入ってくる場面では始まらない。幕開けは、たいてい一枚の表計算シートだ。1996年の暮れには、タイ経済の数字にいくつも気がかりな点があった。輸出の伸びが鈍り、不動産価格に下押しの圧力がかかる。対外債務が積み上がり、金融機関の窮状も深まっていた。海外の投資家は、いまの為替制度がもつだろうかと考え始めた。"
+  },
+  {
+   "id": "67",
+   "kind": "p",
+   "en": "Some withdrew their investments. Others reduced exposure to the baht. Speculators established positions that would benefit from depreciation. An IMF account traces much of the pressure in late 1996 to international commercial and investment banks unwinding trades they already had on. Hedge funds, so prominent in the story told later, appear to have been largely absent at that stage. This matters because the hunters were hardly a unified army.",
+   "zh": "有人撤资，有人减持泰铢，还有人押注泰铢一跌，自己就能赚钱。IMF 后来追溯，1996 年底那一波压力，很大一部分来自跨国商业银行和投资银行，忙着把先前做的交易平掉。日后在故事里大出风头的对冲基金，当时似乎还很少露面。这一点要紧。猎手们各有各的盘算。",
+   "ja": "資金を引き揚げる者、バーツの持ち高を減らす者、下がれば儲かる取引を仕込む者。IMFの調べでは、1996年末の売り圧力のかなりの部分は、国際的な商業銀行や投資銀行が以前の取引を手じまったために生じた。のちに主役のように語られるヘッジファンドは、この段階ではほとんど姿を見せていない。ここが大切だ。狩人たちは一枚岩ではなかった。"
+  },
+  {
+   "id": "70",
+   "kind": "p",
+   "en": "Some wanted to profit from a falling currency. Others simply wanted their money back. From the perspective of Thailand's foreign exchange reserves, however, both groups presented a similar problem. They wanted dollars. And the Bank of Thailand was attempting to maintain a currency regime that required it to provide them under increasing pressure.",
+   "zh": "有人想趁贬值赚一笔，有人只想拿回本钱。可对守着外汇储备的泰国央行来说，两拨人开口要的东西一样。美元。央行要守住汇率，就得拿出美元来，越往后，要的人越多。",
+   "ja": "通貨安でひと儲けしたい人もいれば、元手だけでも取り戻したい人もいた。外貨準備を預かるタイ銀行から見れば、両者の注文は一緒だ。ドルをくれ。為替を守るには、その注文に応じなければならない。列はどんどん長くなっていった。"
+  },
+  {
+   "id": "74",
+   "kind": "p",
+   "en": "Remember Britain buying pounds with foreign currency? Now change the names on the notes. Thailand could create baht.",
+   "zh": "还记得英国得动用外汇买回英镑吗？把钞票上的名字换一换。泰国能印泰铢。",
+   "ja": "英国が外貨を使ってポンドを買い支えたのを覚えているだろうか。紙幣の名前を替えてみよう。タイにはバーツが刷れる。"
+  },
+  {
+   "id": "76",
+   "kind": "p",
+   "en": "It could not create dollars.",
+   "zh": "印不出美元。",
+   "ja": "ドルは刷れない。"
+  },
+  {
+   "id": "77",
+   "kind": "h",
+   "en": "04 · The Vault That Was Emptier Than It Appeared",
+   "zh": "04　金库里还剩多少",
+   "ja": "04　金庫の奥をのぞくと"
+  },
+  {
+   "id": "78",
+   "kind": "p",
+   "en": "This is the scene where our film becomes a detective story. The camera moves away from the skyline and enters the central bank's balance sheet. At the end of 1996, Thailand appeared to possess an impressive stockpile of foreign exchange reserves. According to a November 1997 analysis by the Federal Reserve Bank of San Francisco, those reserves fell from approximately $37.2 billion in December 1996 to $30.9 billion in June 1997.",
+   "zh": "电影看到这里，成了侦探片。镜头从曼谷的天际线推向央行的资产负债表。1996 年底，泰国的外汇家底看着相当厚实。据旧金山联储 1997 年 11 月的一份分析，1996 年 12 月，储备约有 372 亿美元。到次年 6 月，还剩 309 亿。",
+   "ja": "ここから映画は謎解きに入る。カメラはバンコクの街並みを離れ、中央銀行の貸借対照表に寄っていく。1996年末、タイの外貨準備はいかにも潤沢に見えた。サンフランシスコ連銀が翌年11月に発表した分析によれば、1996年12月の約372億ドルから、1997年6月には309億ドルに減っていた。"
+  },
+  {
+   "id": "82",
+   "kind": "p",
+   "en": "A decline, certainly. But $30.9 billion still sounds formidable. Then comes the revelation. In August 1997, the Bank of Thailand disclosed that it had also accumulated approximately $23.4 billion in obligations to deliver dollars through forward contracts over a twelve-month period. The central bank had been defending its currency not only with dollars delivered immediately, but also with promises to deliver dollars in the future.",
+   "zh": "少了，没错。但 309 亿美元，听起来还有得打。直到 8 月，泰国央行掀开了另一页账。远期合约里，它还答应过，要在十二个月内陆续交出约 234 亿美元。它拿来保卫泰铢的，除了今天付出去的美元，还有明天要付美元的承诺。",
+   "ja": "減った。とはいえ309億ドルもあれば、まだ戦えそうだ。ところが8月、タイ銀行がもう一枚の帳簿を見せた。為替予約で、12か月にわたり約234億ドルを引き渡す約束をしていたのだ。バーツを守るのに使っていたのは、今すぐ渡すドルと、将来ドルを渡す約束の両方だった。"
+  },
+  {
+   "id": "86",
+   "kind": "figure",
+   "en": "THE RESERVE ILLUSION · USD billions\nForeign exchange reserves · December 1996\n$37.2B\nForeign exchange reserves · June 1997\n$30.9B\nForward dollar obligations · disclosed August 1997\n$23.4B\nForward obligations relative to June reserve figure\n75.7%\nFigures have different reporting dates. The comparison illustrates scale, not an audited calculation of usable reserves on a specific day.",
+   "zh": "储备给人的错觉 · 单位为美元\n1996 年 12 月的外汇储备\n372 亿\n1997 年 6 月的外汇储备\n309 亿\n1997 年 8 月披露的远期美元交付义务\n234 亿\n远期承诺相当于 6 月储备的\n75.7%\n两笔数字的时点不同。放在一起是为了看量级，据此算不出哪一天能动用的储备。",
+   "ja": "外貨準備の目の錯覚 · 米ドル\n1996年12月の外貨準備\n372億\n1997年6月の外貨準備\n309億\n1997年8月に公表した為替予約によるドルの引渡額\n234億\n6月の準備高に対する予約額の比率\n75.7%\n異なる時点の数字で規模を比べた。ある一日に使える外貨の残高は、ここからは出せない。",
+   "layout": "ledger",
+   "groups": [
+    1,
+    3,
+    5,
+    7,
+    9
+   ],
+   "series": [
+    [
+     2,
+     37.2
+    ],
+    [
+     4,
+     30.9
+    ],
+    [
+     6,
+     23.4
+    ]
+   ]
+  },
+  {
+   "id": "87",
+   "kind": "p",
+   "en": "For a beginner, imagine having $30,900 in a bank account. It looks impressive until someone discovers that you have also signed contracts requiring you to deliver $23,400 in the coming months. Those obligations matter even though the cash has not yet left the account.",
+   "zh": "不妨把数字缩小一点。你账上躺着 30,900 美元，很宽裕。再翻翻抽屉，找出几张签了名的合约，接下来几个月你得交出去 23,400 美元。钱还没划走，你敢当它都能花吗？",
+   "ja": "桁を小さくしてみよう。銀行口座に3万900ドル。なかなかのものだ。ところが引き出しに、これから数か月で2万3,400ドルを引き渡すと自分で署名した契約書がある。まだ一銭も出ていない。だからといって、全部使えるだろうか。"
+  },
+  {
+   "id": "90",
+   "kind": "p",
+   "en": "A forward contract is not an ordinary loan. It commits two parties to exchange currencies at an agreed future date and rate. Nevertheless, a central bank's commitment to deliver dollars represents a significant claim on its future foreign-currency liquidity. The apparently magnificent vault is already heavily committed.",
+   "zh": "远期跟普通贷款是两回事。双方今天说好日子、定好汇率，将来到那一天交换两种货币。可央行既然答应交付美元，就得给这笔交割留出外汇。金库看着气派，里面不少钱已经有了去处。",
+   "ja": "為替予約は普通の借金とは違う。日付とレートを決めておき、その日が来たら二つの通貨を取り替える。だが中央銀行も、ドルを渡すと約束したぶんは、将来きちんと外貨を用立てなくてはならない。立派な金庫の中身は、かなり先まで行き先が決まっていた。"
+  },
+  {
+   "id": "92",
+   "kind": "p",
+   "en": "The title of our episode is metaphorical, of course. Thailand's reserves were not literally zero. But the distinction between headline reserves and usable financial resources was central to understanding the crisis.",
+   "zh": "章名里说金库空了，当然是个比喻。泰国的外汇储备并没有归零。读懂这场危机，先得分清报表上说有多少钱，和真有事时能掏出多少钱。",
+   "ja": "章の題で金庫を空と呼んだのは、もちろん比喩だ。タイの外貨準備がゼロになったわけではない。発表された準備高と、いざというときに本当に動かせる金。この差が、危機を読み解く鍵になる。"
+  },
+  {
+   "id": "93",
+   "kind": "quote",
+   "en": "Wealth is what appears on the balance sheet. Firepower is what remains available when the battle begins.",
+   "zh": "家底，看资产负债表。火力，要等开战才知道。",
+   "ja": "財産なら貸借対照表に載っている。いざ撃ち合いになったとき、手元にどれだけ残っているか。それが火力だ。"
+  },
+  {
+   "id": "94",
+   "kind": "h",
+   "en": "05 · The Day the Promise Died",
+   "zh": "05　承诺作废的那一天",
+   "ja": "05　約束が消えた日"
+  },
+  {
+   "id": "95",
+   "kind": "p",
+   "en": "By June 1997, Thailand’s financial difficulties were becoming increasingly difficult to conceal. On June 27, sixteen finance companies had their operations suspended. Confidence in the currency arrangement continued deteriorating. On July 2, the authorities abandoned the existing exchange-rate regime and allowed the baht to float. The price of a dollar changed dramatically.",
+   "zh": "到了 1997 年 6 月，泰国金融业的窘迫再也遮不住。6 月 27 日，十六家金融公司被勒令停业。人们对汇率制度的信心继续流失。7 月 2 日，当局放弃原有安排，泰铢改为浮动。一美元的价钱，一夜之间变了样。",
+   "ja": "1997年6月、タイの金融界は苦境を隠しきれなくなった。27日、金融会社16社に業務停止が命じられた。為替制度への信頼はなおも揺らぐ。7月2日、当局はそれまでの制度を手放し、バーツを変動相場に移した。たった一日で、1ドルの値段が一変した。"
+  },
+  {
+   "id": "99",
+   "kind": "figure",
+   "en": "JULY 1–2, 1997 · FEDERAL RESERVE EXCHANGE-RATE DATA\nJuly 1\n฿24.52\nPer US dollar\nJuly 2\n฿30.18\nPer US dollar\nDollar's price in baht\n+23.08%\nBaht's value in dollars\n−18.75%\nNew York noon exchange-rate observations, not intraday Thai market extremes.",
+   "zh": "1997 年 7 月 1 日至 2 日 · 美联储汇率记录\n7 月 1 日\n24.52 泰铢\n买一美元\n7 月 2 日\n30.18 泰铢\n买一美元\n用泰铢买美元，美元涨了多少\n+23.08%\n用美元算泰铢，泰铢跌了多少\n−18.75%\n取纽约正午的汇率，泰国市场盘中高低点另计。",
+   "ja": "1997年7月1日から2日へ · 米連邦準備制度の記録\n7月1日\n24.52バーツ\n1米ドルあたり\n7月2日\n30.18バーツ\n1米ドルあたり\nバーツで見たドルの値上がり\n+23.08%\nドルで見たバーツの値下がり\n−18.75%\nニューヨーク正午の観測値。タイ市場の日中の高値、安値とは別のものだ。",
+   "layout": "compare",
+   "groups": [
+    1,
+    4,
+    7
+   ]
+  },
+  {
+   "id": "101",
+   "kind": "p",
+   "en": "Notice the difference between those two percentages. When the price of a dollar rises by 23%, the baht does not fall by the same percentage in reciprocal terms. And for a business that owes dollars, it is the first number that determines how much more domestic currency it needs to repay its debt.",
+   "zh": "留意这两个百分比。买一美元要多花约 23% 的泰铢，倒过来算，一泰铢能换到的美元可没少掉 23%。欠着美元的公司该看哪一个？第一个。它告诉你，得多挣出多少本币，才还得清同一笔债。",
+   "ja": "二つの率の違いに注目してほしい。ドルの値段が約23%上がっても、裏返してバーツが23%安くなるわけではない。ドルで借りた会社に響くのは最初の数字だ。同じ借金を返すのに、自国の通貨がどれだけ余分に要るかを示している。"
+  },
+  {
+   "id": "103",
+   "kind": "p",
+   "en": "The crisis was only beginning.",
+   "zh": "这才刚刚开始。",
+   "ja": "まだ、始まったばかりだった。"
+  },
+  {
+   "id": "104",
+   "kind": "figure",
+   "series": [
+    [
+     2,
+     25.7257
+    ],
+    [
+     3,
+     25.9568
+    ],
+    [
+     4,
+     25.9586
+    ],
+    [
+     5,
+     26.0641
+    ],
+    [
+     6,
+     25.7505
+    ],
+    [
+     7,
+     24.5343
+    ],
+    [
+     8,
+     30.2741
+    ],
+    [
+     9,
+     32.3986
+    ],
+    [
+     10,
+     35.2557
+    ],
+    [
+     11,
+     37.5432
+    ],
+    [
+     12,
+     39.0917
+    ],
+    [
+     13,
+     44.3091
+    ],
+    [
+     14,
+     52.9825
+    ],
+    [
+     15,
+     45.9868
+    ],
+    [
+     16,
+     41.3659
+    ],
+    [
+     17,
+     39.6536
+    ]
+   ],
+   "en": "The fall of the Thai baht\nMonthly average exchange rate · THB per USD\nJan 97: Baht per US dollar 25.7257\nFeb: Baht per US dollar 25.9568\nMar: Baht per US dollar 25.9586\nApr: Baht per US dollar 26.0641\nMay: Baht per US dollar 25.7505\nJun: Baht per US dollar 24.5343\nJul: Baht per US dollar 30.2741\nAug: Baht per US dollar 32.3986\nSep: Baht per US dollar 35.2557\nOct: Baht per US dollar 37.5432\nNov: Baht per US dollar 39.0917\nDec: Baht per US dollar 44.3091\nJan 98: Baht per US dollar 52.9825\nFeb: Baht per US dollar 45.9868\nMar: Baht per US dollar 41.3659\nApr: Baht per US dollar 39.6536\nFederal Reserve Board, FRED series EXTHUS. A higher quote means a weaker baht.",
+   "zh": "泰铢的坠落\n每美元兑多少泰铢 · 月均汇率\n1997年1月 · 每美元兑泰铢 25.7257\n2月 · 每美元兑泰铢 25.9568\n3月 · 每美元兑泰铢 25.9586\n4月 · 每美元兑泰铢 26.0641\n5月 · 每美元兑泰铢 25.7505\n6月 · 每美元兑泰铢 24.5343\n7月 · 每美元兑泰铢 30.2741\n8月 · 每美元兑泰铢 32.3986\n9月 · 每美元兑泰铢 35.2557\n10月 · 每美元兑泰铢 37.5432\n11月 · 每美元兑泰铢 39.0917\n12月 · 每美元兑泰铢 44.3091\n1998年1月 · 每美元兑泰铢 52.9825\n2月 · 每美元兑泰铢 45.9868\n3月 · 每美元兑泰铢 41.3659\n4月 · 每美元兑泰铢 39.6536\n美联储数据，FRED 序列 EXTHUS。数字越大，泰铢越弱。",
+   "ja": "バーツの急落\n1米ドルあたりのバーツ · 月平均\n1997年1月 · ドルあたりのバーツ25.7257\n2月 · ドルあたりのバーツ25.9568\n3月 · ドルあたりのバーツ25.9586\n4月 · ドルあたりのバーツ26.0641\n5月 · ドルあたりのバーツ25.7505\n6月 · ドルあたりのバーツ24.5343\n7月 · ドルあたりのバーツ30.2741\n8月 · ドルあたりのバーツ32.3986\n9月 · ドルあたりのバーツ35.2557\n10月 · ドルあたりのバーツ37.5432\n11月 · ドルあたりのバーツ39.0917\n12月 · ドルあたりのバーツ44.3091\n1998年1月 · ドルあたりのバーツ52.9825\n2月 · ドルあたりのバーツ45.9868\n3月 · ドルあたりのバーツ41.3659\n4月 · ドルあたりのバーツ39.6536\n米連邦準備制度理事会、FREDの系列 EXTHUS。数字が大きいほどバーツ安。"
+  },
+  {
+   "id": "106",
+   "kind": "p",
+   "en": "On January 12, 1998, the Federal Reserve's daily series recorded an exchange rate of 56.10 baht per dollar. From the July 1 observation, the baht had lost approximately 56.3% of its dollar value.",
+   "zh": "到 1998 年 1 月 12 日，美联储的日线记下了一美元兑 56.10 泰铢。和前一年 7 月 1 日相比，一泰铢能换到的美元少了约 56.3%。",
+   "ja": "1998年1月12日、米連邦準備制度の日次データに1ドル56.10バーツと記録された。前年7月1日から、バーツはドルに対する価値を約56.3%失っていた。"
+  },
+  {
+   "id": "108",
+   "kind": "p",
+   "en": "The currency had more than halved in dollar terms. Imagine a building still worth the same number of baht. The dollar debt on it, measured in baht, had more than doubled.",
+   "zh": "以美元算，泰铢跌掉了一半还多。想象一幢楼，标价还是原来那些泰铢。楼上背着的美元债，折成泰铢，已经翻了一倍还有余。",
+   "ja": "バーツのドル価値は半分を割った。バーツでの値段が変わらなかったビルを思い浮かべてほしい。そこに乗ったドルの借金は、バーツに直すと倍を超えていた。"
+  },
+  {
+   "id": "111",
+   "kind": "h",
+   "en": "06 · The Morning Mr. S Became Insolvent",
+   "zh": "06　一觉醒来，S 先生资不抵债了",
+   "ja": "06　朝起きたら、S氏は債務超過だった"
+  },
+  {
+   "id": "112",
+   "kind": "p",
+   "en": "Let us return to our fictional developer. He borrowed $10 million when the exchange rate was 25 baht per dollar. His original loan represented 250 million baht.",
+   "zh": "还记得虚构的 S 先生吗？借来那 1,000 万美元的时候，一美元兑 25 泰铢。他在账上记下了 2.5 亿泰铢的债。",
+   "ja": "架空の開発業者、S氏のところへ戻ろう。1,000万ドルを借りたときは1ドル25バーツ。帳簿に載った借金は2億5,000万バーツだった。"
+  },
+  {
+   "id": "115",
+   "kind": "p",
+   "en": "Now move the exchange rate to 56.10. The dollar principal has not changed. His lender has not increased the amount owed. No new loan has been taken. Yet his debt is now worth 561 million baht. An additional 311 million baht of domestic-currency obligations has materialized through exchange-rate movements alone.",
+   "zh": "现在把汇率拨到 56.10。美元本金没动，债主没加价，他也没再借一分钱。可那笔债已经值 5.61 亿泰铢。单是汇率一动，他就得再找 3.11 亿泰铢出来。",
+   "ja": "為替を56.10に動かす。ドルの元本は変わらない。貸し手が請求を増やしたわけでも、彼が一銭でも借り増したわけでもない。それでも借金は5億6,100万バーツ。為替が動いただけで、あと3億1,100万バーツをどこかから持ってこなくてはならない。"
+  },
+  {
+   "id": "119",
+   "kind": "p",
+   "en": "Remember the magnificent annual financing saving of 17.5 million baht?",
+   "zh": "当初一年能省下 1,750 万泰铢，多划算，还记得吗？",
+   "ja": "年に1,750万バーツも浮く。あの胸の躍るような勘定を覚えているだろうか。"
+  },
+  {
+   "id": "120",
+   "kind": "p",
+   "en": "At the original exchange rate, it would take nearly eighteen years of those savings to offset this increase in the translated principal. And even that comparison ignores rising debt-service costs. The financing decision has swallowed the business.",
+   "zh": "照最初的汇率，一年一年攒这笔利差，攒将近十八年，才抵得过本金折算时多出来的这一截。往后每次付息也得多掏泰铢，还没算进去。当初借钱时做的一个决定，把整盘生意吞了。",
+   "ja": "借りた頃の為替で計算した利息の節約分を、18年近くこつこつ貯めて、ようやく元本の換算差額に追いつく。この先、利払いのたびに余計にかかるバーツはまだ数えていない。資金をどう調達するか。あのときの選択が、事業を丸ごとのみ込んだ。"
+  },
+  {
+   "id": "123",
+   "kind": "model",
+   "en": "The Currency Mismatch Machine",
+   "zh": "汇率走到哪里，本钱就没了",
+   "ja": "どこまでバーツが下がると自己資本が消えるか"
+  },
+  {
+   "id": "124",
+   "kind": "p",
+   "en": "In this simplified balance sheet, Mr. S loses all his equity when the exchange rate reaches 40 baht per dollar. His building does not even need to lose value. Of course, in a real property crisis, falling real estate prices would likely make the situation worse. That is the extraordinary cruelty of a currency mismatch.",
+   "zh": "这张简化的资产负债表里，一美元涨到 40 泰铢，S 先生的本钱就赔光了。房价一分都不用跌。现实里若是赶上楼市危机，房价下跌还可能再推他一把。货币错配，狠就狠在这里。",
+   "ja": "この単純化した貸借対照表では、1ドルが40バーツになるとS氏の自己資本は尽きる。建物の値段はびくともしなくていい。現実の不動産危機では、物件の値下がりまでが追い打ちをかけるだろう。通貨のミスマッチの残酷なところだ。"
+  },
+  {
+   "id": "128",
+   "kind": "p",
+   "en": "A company can lose its solvency without making another operational mistake. The mistake was already embedded in its original financing.",
+   "zh": "从开工起，公司可以一步都没走错，照样资不抵债。那一步错，早在筹钱时就走完了。",
+   "ja": "着工してから経営判断を一つも誤らずに、会社は債務超過になれる。間違いは最初の資金調達の中に、もう入っていた。"
+  },
+  {
+   "id": "130",
+   "kind": "h",
+   "en": "07 · When the Banks Became the Prey",
+   "zh": "07　这次轮到银行",
+   "ja": "07　次の獲物は銀行"
+  },
+  {
+   "id": "131",
+   "kind": "p",
+   "en": "In a conventional economic downturn, some companies fail. In a banking crisis, the institutions that finance the companies begin failing alongside them.",
+   "zh": "平常的经济衰退，有些企业会倒。碰上银行危机，借钱给它们的那些机构也跟着往下倒。",
+   "ja": "普通の不況でも会社はいくつか倒れる。銀行危機になると、その会社に金を貸した金融機関まで一緒に倒れ始める。"
+  },
+  {
+   "id": "133",
+   "kind": "p",
+   "en": "The distinction is enormous. Imagine Mr. S has borrowed through a domestic finance company that obtains part of its funding from overseas. His property development is no longer generating enough cash to service its obligations. The finance company cannot collect the expected repayments. But the finance company still owes money to its own creditors.",
+   "zh": "两者差得很远。设想 S 先生的钱，是经由一家泰国金融公司借来的。公司的钱又有一部分借自海外。现在楼盘回笼的现金不够还债，金融公司收不到指望中的还款。可它自己借来的钱，到期一分也不能少还。",
+   "ja": "この差は大きい。S氏が国内の金融会社を通して借りたとしよう。その会社も、資金の一部を海外で調達している。マンションから入る現金では返済が回らず、金融会社には当てにしていた入金がない。だからといって、自分の借金が消えるわけではない。"
+  },
+  {
+   "id": "137",
+   "kind": "p",
+   "en": "Those creditors are becoming nervous. Some refuse to renew their loans. The finance company must now find cash immediately, even though its assets consist partly of loans that will not mature for years. A second vulnerability comes into view. Maturity mismatch.",
+   "zh": "它的债主也紧张了。有些人说，借到期就还，别指望续。金融公司现在就得找现金，可它手里好些贷款还要几年才收得回来。第二道裂缝露出来了。期限错配。",
+   "ja": "その会社に金を貸した側も不安になってきた。もう借り換えには応じないという先もある。今すぐ現金が要る。ところが手持ちの貸付債権には、満期が何年も先のものがある。もう一つの弱点が見えてくる。満期のミスマッチだ。"
+  },
+  {
+   "id": "140",
+   "kind": "figure",
+   "en": "TWO MISMATCHES, ONE BALANCE SHEET\nCurrency mismatch\nEarn baht. Owe dollars.\nA falling baht increases the local cost of repaying dollars.\nMaturity mismatch\nOwn long-term assets. Owe short-term debt.\nCreditors demand repayment before assets generate enough cash.\nLiquidity crisis\nEven assets with long-term value cannot necessarily satisfy today's obligations.",
+   "zh": "一张资产负债表，两处错配\n货币错配\n挣泰铢，还美元。\n泰铢一跌，还同一笔美元得多掏泰铢。\n期限错配\n资产收得慢，债务到期快。\n资产还没挣够现金，债主已经上门。\n流动性危机\n一项资产往后再值钱，也未必付得出今天这张账单。",
+   "ja": "一枚の貸借対照表に二つのずれ\n通貨のずれ\nバーツで稼ぎ、ドルで返す。\nバーツ安で、返済に要るバーツが増える。\n満期のずれ\n長期の資産を短期の借金で持つ。\n資産が十分な現金を生む前に、返済を迫られる。\n流動性危機\n長い目で見れば価値のある資産でも、今日の支払いに使えるとはかぎらない。",
+   "layout": "compare",
+   "groups": [
+    1,
+    4,
+    7
+   ]
+  },
+  {
+   "id": "141",
+   "kind": "p",
+   "en": "A building cannot be completed in twenty-four hours merely because a creditor wants its money tomorrow. A five-year commercial loan cannot automatically be converted into cash because its lender faces a withdrawal run. The economy's physical assets operate on one clock. Its financial liabilities operate on another.",
+   "zh": "债主说明天还钱，楼也不能在二十四小时里盖完。金融机构遭到挤兑，手里一笔五年期的商业贷款，也不会应声变成钞票。实体资产照着一只钟走，金融债务照着另一只钟走。",
+   "ja": "貸し手が明日返せと言ったからといって、ビルが24時間で建つだろうか。取り付け騒ぎが起きても、5年ものの事業融資がひとりでに現金に化けるわけではない。実物の資産が刻む時間と、金融の負債が刻む時間は違う。"
+  },
+  {
+   "id": "145",
+   "kind": "p",
+   "en": "And the second clock is suddenly running much faster. Thailand's financial authorities ultimately suspended 58 finance companies during the crisis. In December 1997, 56 of them were ordered to close.",
+   "zh": "突然，第二只钟走快了。危机中，泰国当局先后勒令 58 家金融公司停业。1997 年 12 月，其中 56 家接到关闭令。",
+   "ja": "その二つ目の時計が、急に速く回りだした。危機のさなか、タイ当局は合わせて58社の金融会社を業務停止とした。1997年12月、そのうち56社に閉鎖が命じられた。"
+  },
+  {
+   "id": "147",
+   "kind": "figure",
+   "art": "02-147.svg",
+   "en": "THAILAND'S FINANCE COMPANY CRISIS · 1997\n56 of 58\nSuspended finance companies ultimately closed\n56 closed\n2 permitted to resume",
+   "zh": "泰国金融公司危机 · 1997 年\n58 家里有 56 家\n停业后最终被勒令关闭的金融公司\n56 家关闭\n2 家获准复业",
+   "ja": "タイの金融会社の危機 · 1997年\n58社のうち56社\n業務停止を経て閉鎖を命じられた会社\n56社が閉鎖\n2社が営業再開を許可された",
+   "dim": [
+    320,
+    112
+   ],
+   "legend": {
+    "en": [],
+    "zh": [],
+    "ja": []
+   },
+   "alt": {
+    "en": "Each tile stands for a suspended finance company. Only two of the 58 could reopen.",
+    "zh": "每格代表一家停业的金融公司。58 家中，只有两家获准复业。",
+    "ja": "一ますが業務停止となった金融会社1社を表す。58社のうち、再開を許されたのは2社だけだった。"
+   }
+  },
+  {
+   "id": "149",
+   "kind": "p",
+   "en": "This is the point where the identity of the prey expands. First, it was the currency regime.",
+   "zh": "看到这里，猎物越圈越多。最早被盯上的是汇率制度。",
+   "ja": "ここに来て、獲物の顔ぶれが増えていく。最初は為替制度だった。"
+  },
+  {
+   "id": "151",
+   "kind": "p",
+   "en": "Then it was the indebted corporation. Then it was the financial institution. Then it was the institution's creditors. The hunter is no longer pursuing a single animal.",
+   "zh": "接着是借钱的企业，再是放款的金融机构，再往后，是借钱给金融机构的人。猎手追的，早已不止一头野兽。",
+   "ja": "次に借り入れのある企業。その次が貸し手の金融機関。そして、その金融機関に貸していた人たち。もう一頭の獣を追うだけの狩りではない。"
+  },
+  {
+   "id": "155",
+   "kind": "p",
+   "en": "The entire ecosystem has become vulnerable.",
+   "zh": "整片林子都危险了。",
+   "ja": "森じゅうが危うくなった。"
+  },
+  {
+   "id": "156",
+   "kind": "h",
+   "en": "08 · The Contagion",
+   "zh": "08　火烧过了国界",
+   "ja": "08　国境を越えた連鎖"
+  },
+  {
+   "id": "158",
+   "kind": "p",
+   "en": "A financial crisis does not need a passport. After the baht floated, investors began reassessing neighboring economies. Which countries had accumulated large foreign debts? Which financial institutions relied on short-term borrowing? Which governments were defending exchange-rate arrangements with limited resources?",
+   "zh": "金融危机过境，用不着护照。泰铢一浮动，投资人就把邻国的账也翻了出来。哪几国外债借得多？哪些金融机构靠短钱过日子？哪几家政府手里的外汇有限，还得撑住汇率？",
+   "ja": "金融危機にパスポートはいらない。バーツが変動相場に移ると、投資家は隣国の帳簿を開き直した。外債の重い国はどこか。短期の借り入れに頼る金融機関はどこか。乏しい外貨で為替を守っている政府はどこか。"
+  },
+  {
+   "id": "161",
+   "kind": "p",
+   "en": "The questions once directed at Thailand were now being asked across Southeast Asia. And there was another transmission mechanism. Imagine an international investment fund that has lost substantial amounts of money in Thailand. Its investors want withdrawals. Its creditors want collateral.",
+   "zh": "昨天只问泰国的话，今天问遍东南亚。还有一路，危机也走得通。想象一家国际基金在泰国赔了一大笔，投资人要赎回，债主要它追加抵押品。",
+   "ja": "昨日までタイに向けられていた問いが、東南アジア中に飛んだ。危機にはもう一つ、伝わる道がある。ある国際投資ファンドがタイで大損をしたとしよう。出資者は解約を求め、債権者は担保をもっと出せと言う。"
+  },
+  {
+   "id": "165",
+   "kind": "p",
+   "en": "The fund might now have to sell investments in Malaysia or Indonesia, not because it has discovered anything particularly terrible about those countries, but because it needs cash. It sells what it can sell. Not necessarily what it wants to sell. This is the mechanism of financial contagion through common creditors and constrained investors.",
+   "zh": "明天它可能就得卖掉在马来西亚或印度尼西亚的投资。两国也许没出什么新的坏消息。它缺现金了。想卖哪一笔，未必由得它挑。卖得掉哪一笔，就卖哪一笔。几个市场共用一批债主、一批手脚被缚的投资人，危机就这样传了过去。",
+   "ja": "明日には、マレーシアやインドネシアの資産を売らざるを得ないかもしれない。どちらの国にも新たな悪材料など出ていなくてもだ。現金が要る。売りたいものを選べるとはかぎらない。売れるものから売る。国をまたいで貸し手が重なり、投資家の手元に余裕がなくなると、こうして危機が伝わる。"
+  },
+  {
+   "id": "169",
+   "kind": "p",
+   "en": "A crisis in one market can force participants to liquidate positions in another market, transmitting pressure across otherwise distinct economies.",
+   "zh": "一个市场出事，逼人到另一个市场平仓。原本各过各的日子的经济体，便能感受到彼此的压力。",
+   "ja": "一つの市場で起きた危機が、別の市場で持ち高を処分させる。ふだんは別々に動く経済のあいだに、圧力の通り道ができる。"
+  },
+  {
+   "id": "170",
+   "kind": "figure",
+   "art": "02-170.svg",
+   "en": "HOW A LOCAL CRISIS CAN BECOME A REGIONAL ONE",
+   "zh": "一场风波怎么烧遍邻国",
+   "ja": "一国の危機が地域に広がるまで",
+   "dim": [
+    340,
+    270
+   ],
+   "legend": {
+    "en": [
+     "Thai assets fall",
+     "International investors lose money",
+     "Funding and liquidity pressure",
+     "Sell other assets",
+     "Withdraw credit",
+     "Conceptual transmission mechanism"
+    ],
+    "zh": [
+     "泰国资产下跌",
+     "国际投资者蒙受损失",
+     "融资吃紧，流动性承压",
+     "卖掉别的资产",
+     "收回信贷",
+     "传导机制示意"
+    ],
+    "ja": [
+     "タイの資産が値下がり",
+     "海外投資家が損失を抱える",
+     "資金繰りと流動性の悪化",
+     "別の資産を売る",
+     "融資を引き揚げる",
+     "波及経路の概念図"
+    ]
+   },
+   "alt": {
+    "en": "A fall in Thai asset prices squeezes foreign investors. They can respond by selling elsewhere or by withdrawing credit.",
+    "zh": "泰国资产下跌，外资周转吃紧。它可以到别处卖资产，也可以收回贷款。",
+    "ja": "タイの資産価格が下がり、資金繰りの苦しくなった海外投資家が別の資産を売ったり、融資を引き揚げたりする。"
+   }
+  },
+  {
+   "id": "171",
+   "kind": "figure",
+   "en": "July 1997\nThailand abandons its exchange-rate regime. Pressure intensifies in Malaysia, the Philippines and Indonesia.",
+   "zh": "1997 年 7 月\n泰国放弃原有汇率制度。马来西亚、菲律宾、印度尼西亚相继承压。",
+   "ja": "1997年7月\nタイが従来の為替制度を放棄。マレーシア、フィリピン、インドネシアへの圧力が強まる。"
+  },
+  {
+   "id": "173",
+   "kind": "figure",
+   "en": "Late 1997\nThe crisis spreads to South Korea, where foreign-currency funding problems become particularly severe.",
+   "zh": "1997 年末\n危机蔓延至韩国，那里尤其难筹到外汇。",
+   "ja": "1997年末\n韓国に波及。とりわけ外貨の調達が深刻な問題になった。"
+  },
+  {
+   "id": "175",
+   "kind": "figure",
+   "en": "1998\nThe regional crisis produces financial spillovers well beyond Asia.",
+   "zh": "1998 年\n这场地区危机在金融市场上激起的余波，远远越出了亚洲。",
+   "ja": "1998年\nアジアの外、遠く離れた金融市場にも余波が及ぶ。"
+  },
+  {
+   "id": "177",
+   "kind": "p",
+   "en": "Our film began with one unfinished condominium in Bangkok. It has become a disaster movie spanning several nations.",
+   "zh": "开头，我们只拍了曼谷一幢没盖完的公寓。再看，已经是一部横跨好几个国家的灾难片。",
+   "ja": "撮り始めたとき、画面にあったのはバンコクの建てかけのマンション一棟。いつの間にか、いくつもの国を巻き込む災害映画になった。"
+  },
+  {
+   "id": "179",
+   "kind": "h",
+   "en": "09 · The Rescue",
+   "zh": "09　谁来救场",
+   "ja": "09　救済に動く"
+  },
+  {
+   "id": "180",
+   "kind": "p",
+   "en": "On August 20, 1997, the IMF approved up to $4 billion in financial support for Thailand, forming part of a broader international assistance package totaling $17.2 billion.",
+   "zh": "1997 年 8 月 20 日，IMF 批准向泰国提供最高 40 亿美元的援助。连同其他国家和机构承诺的资金，整套国际援助方案合计 172 亿美元。",
+   "ja": "1997年8月20日、IMFはタイに最大40億ドルの支援を承認した。各国やほかの機関の分を合わせると、国際支援の総枠は172億ドルに上った。"
+  },
+  {
+   "id": "181",
+   "kind": "figure",
+   "en": "Total assistance package\n$17.2B\nUltimately drawn by Thailand\n$14.1B",
+   "zh": "援助总额度\n172 亿美元\n泰国最终动用\n141 亿美元",
+   "ja": "支援の総枠\n172億ドル\nタイが実際に引き出した額\n141億ドル",
+   "layout": "compare",
+   "groups": [
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "id": "183",
+   "kind": "p",
+   "en": "The rescue did not immediately restore prosperity. It came with economic reforms and financial restructuring, while the currency continued weakening and the region descended deeper into recession.",
+   "zh": "救援到了，好日子却没跟着回来。经济要改革，金融业要重组，泰铢还在跌，整个地区在衰退里越陷越深。",
+   "ja": "救済の手が届いても、豊かな日々はすぐには戻らなかった。経済改革に金融機関の再編。その間にもバーツは下がり続け、地域全体がいよいよ深い不況に沈んでいった。"
+  },
+  {
+   "id": "185",
+   "kind": "p",
+   "en": "The IMF’s initial prescription, including fiscal restraint and monetary tightening, still inspires argument. Its defenders emphasize the need to restore confidence and stabilize the currency. Its critics ask whether some of those early measures made the contraction worse. Fiscal policy would soon change course. The cost in human terms was already enormous.",
+   "zh": "IMF 最初开的方子里，有紧缩财政、收紧银根，至今还有争议。赞成的人说，信心得救，汇率得稳。反对的人问，经济已经在往下掉，起初那些措施有没有再推一把？财政政策很快转了向。可普通人付出的代价已经太大了。",
+   "ja": "当初、IMFが処方した財政と金融の引き締めには、いまも議論がある。信認を取り戻し、通貨を安定させる必要があったと擁護する人がいる。景気の落ち込みを初手から深くしたのではないかと問う人もいる。財政はまもなく方向を変える。すでに人々の暮らしが払った代償は大きかった。"
+  },
+  {
+   "id": "187",
+   "kind": "p",
+   "en": "The IMF’s February 2000 assessment put the fall in Thailand’s real output in 1998 at more than 10%. The World Bank’s revised series puts it at 7.6%. A statistic can be revised. A year in somebody’s life is harder to give back. The ghost skyscraper was merely one particularly visible casualty. Behind the concrete were businesses, jobs, savings, mortgages, families and interrupted ambitions. Financial risk had escaped the spreadsheet.",
+   "zh": "2000 年 2 月，IMF 回头估算，1998 年泰国实际经济产出缩水超过 10%。世界银行后来修订的数字是 7.6%。统计数字可以改，人生里的一年却难还。鬼楼只是格外显眼的一处伤口。水泥墙背后，有生意、饭碗、积蓄、房贷、家人，还有半路上被截断的心愿。金融风险已经走出了那张电子表格。",
+   "ja": "2000年2月のIMFの評価では、1998年にタイの実質生産は10%を超えて落ち込んだ。世界銀行の改定後の系列では7.6%のマイナスだ。統計は書き直せる。人の一生から取り上げた一年を返すのは難しい。幽霊塔は、ひときわ目につく傷跡にすぎなかった。コンクリートの向こうには、商売があり、仕事があり、貯金も住宅ローンも家族も、道半ばで断たれた夢もあった。金融リスクが表計算シートの外に出たのだ。"
+  },
+  {
+   "id": "191",
+   "kind": "h",
+   "en": "10 · The Financial Technology Lesson",
+   "zh": "10　写金融程序的人该看哪一栏",
+   "ja": "10　金融システムを設計する人へ"
+  },
+  {
+   "id": "192",
+   "kind": "p",
+   "en": "Nearly three decades later, the same architectural weaknesses can appear in new financial forms. A cryptocurrency borrower owns volatile collateral but owes stablecoins. A financial institution finances long-duration assets with short-term deposits. A stablecoin issuer promises immediate redemption against a reserve portfolio whose liquidity varies.",
+   "zh": "将近三十年过去，那两处裂缝，换一套金融产品还能再见着。借款人押上价格大起大落的加密资产，欠的是稳定币。金融机构拿短期存款买了要等许多年才能回本的资产。发行稳定币的人答应随时兑付，储备里的东西却有的好卖、有的难卖。",
+   "ja": "三十年近くたったいま、同じ弱点を、新しい金融商品に見つけることがある。値動きの荒い暗号資産を担保にして、返すのはステーブルコイン。短期の預金で長期の資産を抱える金融機関。すぐに償還すると約束するステーブルコインの発行者。その準備資産には、すぐ売れるものと売れないものが混じっている。"
+  },
+  {
+   "id": "196",
+   "kind": "p",
+   "en": "A FinTech company offers customers instant withdrawals while its own capital is committed to less liquid investments. The instruments change. The underlying questions remain surprisingly stable.",
+   "zh": "金融科技公司承诺客户秒提，自己的钱却投在一时收不回来的地方。工具换了一茬又一茬，要问的话几乎原封不动。",
+   "ja": "顧客にはいつでも即時出金とうたうフィンテック企業が、自分の資金は換金しにくい投資に回している。道具がこれほど変わっても、確かめることは驚くほど変わらない。"
+  },
+  {
+   "id": "198",
+   "kind": "table",
+   "en": "Thailand, 1997 | Modern financial analogue\nBaht assets financed with dollar debt | Volatile crypto collateral financing dollar obligations\nPublic currency commitment | Stablecoin redemption promise\nForward dollar obligations | Off-balance-sheet derivative commitments\nDeclining usable reserves | Insufficient unencumbered liquidity\nForeign creditors refusing to renew loans | Refinancing failure or withdrawal run\nRegional contagion | Cross-platform liquidation and credit contagion",
+   "zh": "1997 年的泰国 | 今天可作对照的情形\n借美元，买泰铢资产 | 押上高波动的加密资产，背美元债\n当局对汇率的承诺 | 稳定币的兑付承诺\n远期合约约定交付美元 | 衍生品带来的表外承诺\n可用储备减少 | 可自由调动的流动资产不足\n海外债主不肯续贷 | 融资接不上，或挤兑上门\n危机蔓延到邻国 | 清算和信用风险波及别的平台",
+   "ja": "1997年のタイ | 現代の金融にたとえると\nドルの借金で持つバーツ建て資産 | 値動きの大きい暗号資産を担保にしたドル債務\n当局の為替を守る約束 | ステーブルコインの償還の約束\n為替予約でドルを渡す義務 | デリバティブの簿外の約束\n使える外貨準備の減少 | 自由に使える流動資産の不足\n海外の貸し手が借り換えを拒む | 借り換えの失敗や取り付け\n周辺国への危機の伝播 | 他の取引基盤へ飛び火する強制決済や信用不安"
+  },
+  {
+   "id": "199",
+   "kind": "p",
+   "en": "These are structural analogies, not claims that the respective financial instruments are economically identical. For someone entering financial technology, the critical lesson is that excellent software does not repair a defective balance sheet. An elegant user interface cannot manufacture dollars. An automated settlement network cannot eliminate a currency mismatch.",
+   "zh": "打这个比方，是为了看清结构上相像的地方。各样工具的经济性质当然有别。想做金融科技，请先记住，资产负债表上挖的坑，再漂亮的代码也填不上。界面再优雅，变不出美元。结算全自动，错配的货币还是错配。",
+   "ja": "似ているのは仕組みの一部だ。それぞれの金融商品には経済的に異なる性質がある。これからフィンテックに携わる人に覚えておいてほしい。貸借対照表の欠陥は、どれだけ見事なソフトウェアを書いても直らない。美しい画面からドルは湧いてこない。決済を自動化しても通貨のずれは残る。"
+  },
+  {
+   "id": "203",
+   "kind": "p",
+   "en": "A smart contract cannot make an illiquid asset liquid merely because a customer requests immediate redemption. Technology may accelerate financial processes.",
+   "zh": "客户按下「立即赎回」，智能合约也没法叫一件难卖的东西立刻有人买。技术能让金融业务跑得更快。",
+   "ja": "顧客が今すぐ払い戻してほしいと言っても、売れない資産にスマートコントラクトがたちまち買い手をつけてくれるわけではない。技術は金融の動きを速める。"
+  },
+  {
+   "id": "205",
+   "kind": "p",
+   "en": "It can also accelerate their failure.",
+   "zh": "出事的时候，也能快得多。",
+   "ja": "破綻までの時間も縮める。"
+  },
+  {
+   "id": "206",
+   "kind": "quote",
+   "en": "Before building a financial product, understand the obligations it creates.",
+   "zh": "动手做一款金融产品前，先弄清它让谁欠下了什么。",
+   "ja": "金融商品をつくる前に、誰にどんな支払い義務が生じるのかを知ってほしい。"
+  },
+  {
+   "id": "207",
+   "kind": "h",
+   "en": "Coda · The Building That Could Not Escape Its Financing",
+   "zh": "尾声　那栋楼没能逃出它的借款合同",
+   "ja": "終幕　借金の条件から逃げられなかったビル"
+  },
+  {
+   "id": "208",
+   "kind": "p",
+   "en": "Return to Sathorn Unique Tower. In 2017, one of its owners, Pansit Torsuwan, gave an interview explaining his family’s experience of the crisis. By his account, they had already sold more than 500 units. He put construction at 80 to 90 percent complete. Then the institution that had financed the project closed.",
+   "zh": "回到沙吞独特大厦。2017 年，业主之一潘西特·托苏万（Pansit Torsuwan）接受采访，讲起一家人怎样经历那场危机。照他的说法，已经卖出去五百多套房，工程也做完了八九成。偏偏这时，放款的那家机构关门了。",
+   "ja": "サトーン・ユニーク・タワーに戻ろう。2017年、オーナーの一人パンシット・トースワン（Pansit Torsuwan）が、危機のさなかに一家の身に起きたことを取材に答えて語った。彼によれば、すでに500戸を超す部屋が売れ、工事は八割から九割まで進んでいた。そこで、融資をしていた金融機関が閉鎖された。"
+  },
+  {
+   "id": "211",
+   "kind": "p",
+   "en": "He took exception to the idea that the building itself was a failed investment. In his telling, the loss of financing stranded a project that could have succeeded. Why did it stay that way for so long? He cited lawsuits, rising completion costs and, above all, his father’s decision to stop developing it. This is an extraordinary ending to our story.",
+   "zh": "说这幢楼本身就是一笔失败的投资，他不服。在他看来，本来能做成的事，断在了融资上。那后来为什么一直没复工？他提到几场官司，提到续建的成本越来越高，最要紧的，还是父亲决定不再往下做了。故事收在这里，实在令人感慨。",
+   "ja": "あのビルへの投資そのものが失敗だったと言われると、彼は異を唱えた。資金が続けば完成できたというのだ。では、なぜ長いあいだ工事を再開できなかったのか。いくつもの訴訟、膨らんだ追加の工費、そして何より、もう開発はしないと決めた父の意向があったと彼は語る。なんとも不思議な物語の結末だ。"
+  },
+  {
+   "id": "213",
+   "kind": "p",
+   "en": "A building can have buyers. It can have architectural merit. It can have substantial physical value. It can nevertheless become stranded because the financial institutions connecting it to the rest of the economy have ceased functioning.",
+   "zh": "一幢楼，可以有买主，有建筑上的好，也实实在在值一大笔钱。把它和外头那个经济世界接起来的金融机构一停摆，它却可能寸步难行，永远留在原地。",
+   "ja": "ビルには買い手がつく。建築としても優れ、それ自体に大きな価値があるかもしれない。それでも、その建物を経済のほかの部分と結んでいた金融機関が機能を止めれば、そこに取り残されてしまう。"
+  },
+  {
+   "id": "217",
+   "kind": "p",
+   "en": "Mr. S was fictional. The ghost tower is not. And perhaps the most haunting aspect of the building is not its empty rooms. It is the fact that its original ambitions were so nearly realized.",
+   "zh": "S 先生是我们编的。鬼楼是真的。那幢楼最叫人放不下的，或许还不是一间间空房。是当年的心愿，离成真只差那么一点。",
+   "ja": "S氏は架空の人物だ。幽霊塔は実在する。あの建物がいつまでも心を離れないのは、部屋が空っぽだからというより、あのときの夢が、もう少しでかなうところだったからかもしれない。"
+  },
+  {
+   "id": "220",
+   "kind": "p",
+   "en": "The concrete survived. The financing did not.",
+   "zh": "水泥挺了过来。融资没能挺过来。",
+   "ja": "コンクリートは持ちこたえた。資金は続かなかった。"
+  },
+  {
+   "id": "223",
+   "kind": "field",
+   "en": "The Prisoner of Foreign Capital\nThe hunters\nCurrency speculators and withdrawing international capital\nThe original prey\nThailand's exchange-rate regime\nThe secondary prey\nIndebted corporations and financial institutions\nThe visible weakness\nA defended currency and growing foreign indebtedness\nThe less visible weakness\nForward commitments against finite reserves\nThe fatal mechanism\nCurrency mismatch, maturity mismatch and contagion\nThe escape\nCurrency flexibility, external assistance and financial restructuring\nBorrowed prosperity is not necessarily an illusion.\nBut borrowed time eventually expires.",
+   "zh": "外资的囚徒\n猎手\n外汇投机者与撤走的国际资本\n最先被盯上的\n泰国的汇率制度\n随后遭殃的\n负债的企业和金融机构\n明处的软肋\n当局要守汇率，外债却越垒越高\n暗处的软肋\n储备有限，还背着远期合约的承诺\n致命的机关\n币种和期限两头错配，风险又会传染\n退路\n让汇率浮动，争取外援，重整金融体系\n借来的繁华，未必是假的。\n可借来的时间，总有到期的一天。",
+   "ja": "海外資金の囚人\n狩人\n為替の投機筋と引き揚げる海外資金\n最初の獲物\nタイの為替制度\n次の獲物\n借金を抱えた企業と金融機関\n見える弱点\n通貨を守る一方で対外債務が増えた\n見えにくい弱点\n限られた外貨準備に先物為替の約束が重なった\n命取りになったもの\n通貨と期限の食い違い、そして危機の波及\n逃げ道\n為替の柔軟化、外部支援、金融の立て直し\n借金で築いた繁栄も、本物かもしれない。\nだが、借りた時間はいつか期限を迎える。"
+  },
+  {
+   "id": "letter",
+   "kind": "letter",
+   "en": "The next episode matters particularly to our anthology. Hong Kong, August 1998.\nThe predators have already tasted victory in London and Bangkok. They arrive in Hong Kong expecting another successful hunt. Except this time, the apparent prey has a rather different idea about how the game should be played.\nOur first great strategic reversal.",
+   "zh": "接下来这一场，对整本书格外要紧。香港，1998 年 8 月。\n故事里的猎手在伦敦、曼谷都尝到了甜头。到了香港，满以为又要满载而归。没料到，这回那个看上去像猎物的家伙，对这场游戏该怎么玩，另有主意。\n我们第一次见到，局面可以这样翻过来。",
+   "ja": "次の一編は、この本にとってとりわけ大切な話になる。1998年8月、香港。\nロンドンで、そしてバンコクで、勝利の味を覚えた物語の狩人たち。香港でも狩りはうまくいくはずだった。ところが今度は、獲物に見えた相手のほうに、まるで違うゲームの進め方があった。\nここで初めて、戦いの形が大きくひっくり返る。"
+  }
+ ],
+ "refs": [
+  [
+   "https://www.imf.org/en/news/articles/2015/09/28/04/53/pn0005",
+   "IMF, February 10, 2000 Article IV"
+  ],
+  [
+   "https://www.bot.or.th/en/our-roles/special-measures/Tom-Yum-Kung-lesson.html",
+   "Bank of Thailand, Lessons learnt"
+  ],
+  [
+   "https://www.frbsf.org/research-and-insights/publications/economic-letter/1997/11/lessons-from-thailand/",
+   "FRBSF, November 1997, Lessons from Thailand"
+  ],
+  [
+   "https://fred.stlouisfed.org/data/DEXTHUS",
+   "Federal Reserve · DEXTHUS, daily THB per USD"
+  ],
+  [
+   "https://fred.stlouisfed.org/data/EXTHUS",
+   "Federal Reserve · EXTHUS, monthly THB per USD"
+  ],
+  [
+   "https://www.federalreservehistory.org/essays/asian-financial-crisis",
+   "Federal Reserve History: Asian Financial Crisis"
+  ],
+  [
+   "https://www.bkmagazine.com/city-living/news/interview-pansit-torsuwan-owner-sathorn-ghost-tower/",
+   "Pansit Torsuwan interview, March 24, 2017"
+  ],
+  [
+   "https://www.imf.org/external/pubs/ft/icm/icm98/pdf/file02.pdf",
+   "IMF · The Asian Crisis, Capital Markets Dynamics and Spillover, 1998"
+  ],
+  [
+   "https://www.imf.org/external/np/exr/ib/2000/062300.htm",
+   "IMF · Recovery from the Asian Crisis and the Role of the IMF"
+  ],
+  [
+   "https://www.imf.org/external/pubs/ft/op/op178/op178.pdf",
+   "IMF · Supported Programs in Indonesia, Korea and Thailand, Occasional Paper 178"
+  ],
+  [
+   "https://websites.umich.edu/kathrynd/JEP.Contagion.pdf",
+   "Kaminsky, Reinhart and Végh · The Unholy Trinity of Financial Contagion"
+  ],
+  [
+   "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=TH",
+   "World Bank · Thailand GDP growth, annual data"
+  ],
+  [
+   "https://www.lonelyplanet.com/points-of-interest/sathorn-unique-tower/1521489",
+   "Lonely Planet · Sathorn Unique Tower"
+  ]
+ ],
+ "trace": {
+  "en": "Start with [the owner of the unfinished tower][7]. Then put the [daily prices][4] beside the [monthly averages][5]. Which would have mattered to a man whose debt fell due on July 2?",
+  "zh": "先听[烂尾楼的业主][7]讲完。再把[每日牌价][4]和[月均价][5]并排摆好。假如 7 月 2 日是你还钱的日子，你盯哪一张表？",
+  "ja": "まずは[建ちかけのビルの持ち主][7]の話を聞こう。それから、[日々の為替][4]と[月平均][5]を並べる。返済日が7月2日だったら、あなたはどちらを見るだろう。"
+ }
+}

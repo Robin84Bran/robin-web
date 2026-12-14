@@ -1,0 +1,1328 @@
+{
+ "episode": 4,
+ "blocks": [
+  {
+   "id": "5",
+   "kind": "title",
+   "en": "The Equation That Forgot Fear",
+   "zh": "忘了恐惧的方程式",
+   "ja": "恐怖を忘れた方程式"
+  },
+  {
+   "id": "6",
+   "kind": "deck",
+   "en": "How Wall Street's intellectual aristocracy discovered that even mathematical certainty requires financing.",
+   "zh": "华尔街最聪明的一群人漏算了一件事。等到数学兑现的那一天，得有人肯一直借钱给你。",
+   "ja": "ウォール街の頭脳を集めても、答えが出る日まで金を貸してくれる相手が要る。"
+  },
+  {
+   "id": "9",
+   "kind": "caption",
+   "en": "GREENWICH, CONNECTICUT · SEPTEMBER 1998",
+   "zh": "美国康涅狄格州，格林尼治 · 1998 年 9 月",
+   "ja": "米コネティカット州グリニッジ · 1998年9月"
+  },
+  {
+   "id": "10",
+   "kind": "quote",
+   "en": "They could calculate the price of risk.\nThey could calculate the probability of convergence.\nWhat they could not calculate was the precise moment at which the people financing their intelligence would lose patience.",
+   "zh": "他们会给风险定价。\n会计算价差收敛的概率。\n唯独有一件事算不准。出钱供养这群天才的人，会在哪一刻失去耐心。",
+   "ja": "リスクに値段をつけられた。\n価格差が縮まる確率も計算できた。\nただ一つ、正確に割り出せない時刻があった。その頭脳に金を貸す人たちの、辛抱が切れる時刻だ。"
+  },
+  {
+   "id": "11",
+   "kind": "h",
+   "en": "Overture · The Most Intelligent Room on Earth",
+   "zh": "序幕　全世界最聪明的一间屋子",
+   "ja": "序幕　世界一頭のいい部屋"
+  },
+  {
+   "id": "12",
+   "kind": "p",
+   "en": "Imagine a recruitment advertisement for the world's most extraordinary investment fund. The requirements are rather intimidating. A Nobel Prize in Economics would be helpful. A doctorate in mathematics would certainly not hurt. Experience running one of Wall Street's most profitable trading operations would be particularly desirable. The fund will employ academics, professional traders, economists and former financial regulators.",
+   "zh": "试着替世上最了不起的投资基金写一则招聘广告。条件看着有点吓人。得过诺贝尔经济学奖者优先。数学博士学位，有也无妨。要是还掌管过华尔街最赚钱的几家交易部门之一，那就再好不过。这里要招学者、职业交易员、经济学家，还有从前管过金融市场的人。",
+   "ja": "世界一とびきりの投資ファンドの求人広告を書いてみよう。応募条件は少々気が引ける。ノーベル経済学賞の受賞歴があれば尚可。数学の博士号もあって損はない。ウォール街でも指折りの稼ぎを上げたトレーディング部門を率いた経験などあれば申し分なし。学者、腕ききのトレーダー、経済学者に金融当局の出身者を迎えます。"
+  },
+  {
+   "id": "16",
+   "kind": "p",
+   "en": "Its objective is not to predict which company will invent the next great technology, nor which currency will collapse, nor which commodity will rise. Its objective is considerably more elegant. It will discover tiny inconsistencies in the prices of financial instruments and collect the money that less sophisticated market participants have apparently left behind.",
+   "zh": "这家基金不必猜下一项改变世界的技术花落谁家，不必猜哪国货币要垮，哪种商品要涨。它的志向风雅得多。去金融产品的价格之间，找出一丝一毫不大对劲的地方，把那些没它精明的人似乎落在桌上的钱，一点一点收起来。",
+   "ja": "世界を変える技術を次に生むのはどの会社か。どの通貨が崩れ、どの商品が値を上げるか。そういう予想はしなくていい。目当てはずっと優雅なものだ。金融商品の値段と値段のあいだに、ほんのわずかなつじつまの合わなさを見つける。自分たちほど目の利かない人々が、どうやら置き忘れていった金を拾い集める。"
+  },
+  {
+   "id": "19",
+   "kind": "p",
+   "en": "The operation begins in 1994. It is called Long-Term Capital Management. Within a few years, the fund will become one of the most admired institutions in finance. By September 1998, fourteen financial institutions will assemble a multibillion-dollar rescue to prevent its disorderly collapse.",
+   "zh": "1994 年，长期资本管理公司（LTCM）开张。短短几年，它就成了金融界最叫人仰慕的机构之一。到了 1998 年 9 月，十四家金融机构得凑出几十亿美元来救它，免得它倒下去的时候把一切都砸乱。",
+   "ja": "1994年、ロングターム・キャピタル・マネジメント（LTCM）が動きだす。わずか数年で、金融界で誰もが一目置く存在になる。1998年9月には、無秩序な破綻を避けるため、金融機関14社が数十億ドルの救済資金を出し合うことになる。"
+  },
+  {
+   "id": "23",
+   "kind": "p",
+   "en": "The extraordinary part of this story is not that intelligent people can make mistakes. It is that intelligent people can build an extremely profitable machine whose very success gradually destroys its capacity to survive.",
+   "zh": "聪明人也会犯错，有什么稀奇？稀奇的是，聪明人能造出一架极会赚钱的机器，偏偏是它赚钱赚得太成功，一点点磨掉了它活下去的本事。",
+   "ja": "頭のいい人だって間違える。それだけなら驚くことはない。こんなにも巧みに金を稼ぐ機械をつくり、その機械がうまく働くこと自体で、生き延びる力が少しずつ削られていく。そこがこの物語のただならぬところだ。"
+  },
+  {
+   "id": "25",
+   "kind": "h",
+   "en": "01 · The Intellectual Aristocracy",
+   "zh": "01　华尔街的智识贵族",
+   "ja": "01　ウォール街の知の貴族"
+  },
+  {
+   "id": "26",
+   "kind": "figure",
+   "en": "John Meriwether · The Architect\nFormer Salomon Brothers vice chairman and celebrated bond trader. He brought practical trading experience, institutional relationships and the ambition to build an entirely new kind of investment organization.\nRobert C. Merton · The Mathematician\nA pioneer of modern financial economics and continuous-time models of investment and risk.\nMyron Scholes · The Theorist\nOne of the architects of the modern theory of derivative pricing, whose work transformed the financial industry.\nDavid W. Mullins Jr. · The Insider\nA former Federal Reserve vice chairman who brought academic expertise and experience at the highest levels of monetary policy.",
+   "zh": "约翰·梅里韦瑟 · 组局的人\n所罗门兄弟前副董事长，成名于债券交易。他带来了实战经验、跟各大机构的交情，还有另起炉灶做一家全新投资机构的雄心。\n罗伯特·C·默顿 · 数学家\n现代金融经济学的开拓者之一，把投资和风险放在连续的时间里来研究。\n迈伦·斯科尔斯 · 理论家\n现代衍生品定价理论的奠基人之一。他参与建立的理论改变了整个金融业。\n小戴维·W·马林斯 · 深谙决策内情的人\n美联储前副主席。既做过学问，也在制定货币政策的最高层做过决定。",
+   "ja": "ジョン・メリウェザー · 設計者\nソロモン・ブラザーズの元副会長で、名をはせた債券トレーダー。現場の経験、金融機関との厚い人脈、まったく新しい運用組織をつくる野心を持ち込んだ。\nロバート・C・マートン · 数学者\n現代の金融経済学を切り開き、連続した時間の中で投資とリスクを捉えるモデルの先駆けとなった。\nマイロン・ショールズ · 理論家\n金融業の姿を変えた現代のデリバティブ価格理論を築いた一人。\nデビッド・W・マリンズ・ジュニア · 政策の内側を知る人\n米連邦準備制度理事会の元副議長。研究者としての専門知識に加え、金融政策の中枢にいた経験があった。",
+   "layout": "list",
+   "groups": [
+    0,
+    2,
+    4,
+    6,
+    8
+   ]
+  },
+  {
+   "id": "27",
+   "kind": "p",
+   "en": "In 1997, Merton and Scholes receive the Nobel Memorial Prize in Economic Sciences. The award recognizes their work on derivative valuation, not LTCM's investment strategy. Nevertheless, imagine what the distinction might mean to an investor evaluating the fund. Your money is being managed by people whose mathematical discoveries have transformed the way the world understands financial risk.",
+   "zh": "1997 年，默顿和斯科尔斯获得诺贝尔经济学奖。获奖的是他们在衍生品估值上的贡献，LTCM 的投资策略可没得奖。不过，不妨把自己放在一位正打量这家基金的投资人身上想想。替你管钱的这几个人，用他们的数学发现，改变了全世界理解金融风险的方式。",
+   "ja": "1997年、マートンとショールズがノーベル経済学賞を受ける。対象はデリバティブの評価に関する仕事だ。LTCMの運用戦略に賞が与えられたわけではない。それでも、このファンドに出資しようかと考える人の身になってみてほしい。数学上の発見で、世界が金融リスクを理解する方法を変えた人たちが、自分の金を運用してくれるのだ。"
+  },
+  {
+   "id": "31",
+   "kind": "p",
+   "en": "Surely these are precisely the people to whom one should entrust capital. The early investment results appear to confirm that judgment.",
+   "zh": "不把钱托付给他们，还能给谁？头几年的成绩，仿佛也在替你点头。",
+   "ja": "この人たちに預けずに、いったい誰に預けるのか。最初の数年は運用成績までそう言っていた。"
+  },
+  {
+   "id": "33",
+   "kind": "figure",
+   "series": [
+    [
+     2,
+     20
+    ],
+    [
+     3,
+     43
+    ],
+    [
+     4,
+     41
+    ],
+    [
+     5,
+     17
+    ]
+   ],
+   "en": "The golden years of LTCM\nAnnual investment returns reported in Federal Reserve History\n1994: Annual return 20%\n1995: Annual return 43%\n1996: Annual return 41%\n1997: Annual return 17%\n1994 was the fund's launch year. Historical reported returns, not reconstructed monthly performance.",
+   "zh": "LTCM 的黄金岁月\n美联储历史档案记载的历年回报\n1994 年 · 回报 20%\n1995 年 · 回报 43%\n1996 年 · 回报 41%\n1997 年 · 回报 17%\n1994 年基金刚起步。这里沿用史料所报的数字，未用月度数据倒推。",
+   "ja": "LTCMの黄金時代\n米連邦準備制度の歴史資料に載る各年の収益率\n1994年 · 20%\n1995年 · 43%\n1996年 · 41%\n1997年 · 17%\n1994年は運用開始の年。資料にある数字を使い、月次成績からの復元はしていない。"
+  },
+  {
+   "id": "35",
+   "kind": "p",
+   "en": "The numbers are magnificent. And that is where the danger begins. Because spectacular performance does not merely attract investors. It changes the behavior of creditors. It enhances institutional reputation. It encourages competitors to imitate successful strategies. It can make previously unacceptable risks appear perfectly reasonable.",
+   "zh": "漂亮极了。危险也就从这里开始。这样的成绩招来投资人，还能让债主待你的态度都变了。招牌越来越响，同行争相模仿，昨天还叫人摇头的风险，今天怎么看怎么合情合理。",
+   "ja": "見事な数字だ。危険はここから始まる。飛び抜けた成績で変わるのは、出資したい人の数だけではない。金を貸す側の態度が変わる。名声が高まり、同業者が手法をまねる。昨日まで論外だったリスクが、今日はごくまっとうに見えてくる。"
+  },
+  {
+   "id": "39",
+   "kind": "quote",
+   "en": "Success is not always evidence that a system is becoming safer. Sometimes it is the mechanism through which the system becomes dangerous.",
+   "zh": "成功，未必说明一套系统越来越安全。有时候，系统正是靠着一次次成功，才走到了险处。",
+   "ja": "うまくいくたびに仕組みが安全になるとはかぎらない。ときには、うまくいくことを通じてこそ危うくなっていく。"
+  },
+  {
+   "id": "40",
+   "kind": "h",
+   "en": "02 · The Art of Collecting Invisible Pennies",
+   "zh": "02　怎么捡起看不见的零钱",
+   "ja": "02　目に見えない小銭を拾う技術"
+  },
+  {
+   "id": "41",
+   "kind": "p",
+   "en": "To understand what LTCM did, imagine two shops quoting different prices for identical bottles of water. One will sell to you for $99.",
+   "zh": "想弄懂 LTCM 做什么，不妨从两家卖同一种瓶装水的店说起。一家说，99 美元，卖给你。",
+   "ja": "LTCMが何をしていたかを考えるのに、まったく同じボトル入りの水に違う値段をつける二軒の店を想像しよう。一軒は99ドルで売ってくれる。"
+  },
+  {
+   "id": "43",
+   "kind": "p",
+   "en": "The other will buy from you for $100. Match those trades at once, without costs, and the dollar is yours. Now take away the certainty. Suppose the two things are only similar, and that you have to wait for their prices to draw together. Consider two US government bonds with similar maturities and cash-flow characteristics.",
+   "zh": "另一家说，100 美元，我收。一手买一手卖，不计费用，一美元落袋。现在，把「稳拿」两个字抽掉。两样东西只是相像，价钱要等日后才有望靠拢。譬如两只美国国债，到期日差不多，付息还本的安排也相近。",
+   "ja": "もう一軒は100ドルで買ってくれる。同時に売り買いできて、費用もかからなければ、1ドルはもう自分のものだ。さて、ここから確実なところを取り去ろう。品物はよく似ているだけで、値段が近づくまで待つ必要がある。たとえば、満期までの期間も利息や元本の受け取り方も似ている二つの米国債だ。"
+  },
+  {
+   "id": "47",
+   "kind": "p",
+   "en": "One is recently issued and actively traded. The other was issued earlier and is somewhat less liquid. The newer bond is called on-the-run.",
+   "zh": "一只刚发行，买卖活跃。另一只早些时候发行，想脱手略费点劲。这个期限最新发行的那只，行里叫 on-the-run，在券商嘴里就是新券。",
+   "ja": "片方は発行されたばかりで、盛んに売買されている。もう片方は少し前の発行で、やや売りにくい。その年限で直近に発行された銘柄をオン・ザ・ランと呼ぶ。"
+  },
+  {
+   "id": "49",
+   "kind": "p",
+   "en": "The older bond is called off-the-run. Investors often pay a premium for the newer bond because it is easier to trade, particularly during periods of uncertainty. A convergence trader might buy the relatively cheap security and short the relatively expensive one, expecting the price difference to narrow.",
+   "zh": "旧的那只叫 off-the-run。新券好买好卖，世道越不安稳，大家越肯为这点方便多出钱。做收敛交易的人，可以买进相对便宜的旧券，借来相对贵的新券卖空，等两边的价差收窄。",
+   "ja": "以前の銘柄はオフ・ザ・ランだ。新しいほうは売買がしやすいので、不安な時期ほど投資家は少々高くても買いたがる。価格差の収束を狙う人なら、割安なほうを買い、割高なほうを借りて売って、二つの値段が近づくのを待つかもしれない。"
+  },
+  {
+   "id": "52",
+   "kind": "figure",
+   "art": "04-52.svg",
+   "en": "THE CONVERGENCE TRADE · Simplified illustration\nHypothetical price paths. Similar securities are not necessarily identical in maturity, duration, liquidity or financing costs.",
+   "zh": "收敛交易 · 简图\n两条价格路径均为假设。相像的债券，期限、久期、流动性和融资成本仍可能有差别。",
+   "ja": "価格差の収束を狙う取引 · 模式図\n仮の価格経路。似た債券でも満期、金利に対する感応度を示すデュレーション、流動性、資金調達費用は違いうる。",
+   "dim": [
+    340,
+    210
+   ],
+   "legend": {
+    "en": [
+     "$98",
+     "$99",
+     "$100",
+     "$101",
+     "$102",
+     "SHORT EXPENSIVE BOND",
+     "BUY CHEAP BOND",
+     "Convergence",
+     "Today",
+     "Future"
+    ],
+    "zh": [
+     "$98",
+     "$99",
+     "$100",
+     "$101",
+     "$102",
+     "卖空贵的债券",
+     "买进便宜的债券",
+     "收敛",
+     "现在",
+     "将来"
+    ],
+    "ja": [
+     "$98",
+     "$99",
+     "$100",
+     "$101",
+     "$102",
+     "割高な債券を売る",
+     "割安な債券を買う",
+     "収束",
+     "現在",
+     "将来"
+    ]
+   },
+   "alt": {
+    "en": "A trader buys the cheaper bond and sells the dearer one short. The two prices approach one another.",
+    "zh": "买进便宜的债券，卖空贵的那只。两条价格线渐渐靠拢。",
+    "ja": "割安な債券を買い、割高なほうを空売りする。二本の価格線が近づいていく。"
+   }
+  },
+  {
+   "id": "53",
+   "kind": "p",
+   "en": "Notice something beautiful about this arrangement. The trader does not necessarily need the overall bond market to rise. If both securities rise, but the cheaper one rises more, the trade can make money. If both fall, but the expensive one falls more, the trade can also make money.",
+   "zh": "妙处在这里。整个债市涨不涨，他未必在乎。两只都涨，便宜那只多涨些，有钱赚。两只都跌，贵的那只多跌些，也有钱赚。",
+   "ja": "面白いのは、債券市場全体が上がらなくてもいいことだ。両方上がっても、割安なほうが余計に上がれば儲かりうる。両方下がっても、高かったほうが余計に下がれば、やはり儲けは出る。"
+  },
+  {
+   "id": "57",
+   "kind": "p",
+   "en": "The opportunity lies in the relationship between the two prices. This is the intellectual appeal of relative-value trading. It appears to liberate the investor from the exhausting business of predicting the direction of the entire market. But there is a trap hidden inside that apparent elegance.",
+   "zh": "机会藏在两个价钱的关系里。这就是相对价值交易叫人着迷的地方。总算可以不必挖空心思去猜整个市场的方向了。看起来如此。那份漂亮里，偏偏藏着一个圈套。",
+   "ja": "機会は二つの値段の関係の中にある。相対価値取引が知性をくすぐるのはここだ。市場全体の行き先を当てるという、あの骨の折れる仕事から解放された気がする。その優雅さに、罠が潜んでいる。"
+  },
+  {
+   "id": "61",
+   "kind": "p",
+   "en": "The trade is not neutral to everything. It remains exposed to changes in the price difference, liquidity conditions, volatility, financing costs and the willingness of counterparties to continue supporting it.",
+   "zh": "这笔交易防不了所有的事。价差会变，买卖会冷清，波动会放大，借钱会变贵。还有一件，跟你做交易、借钱给你的人，明天还肯不肯陪你做下去？",
+   "ja": "すべての変化を打ち消せる取引ではない。価格差も流動性も、値動きの荒さも資金調達費用も変わる。取引相手が明日も付き合ってくれるかどうかにも左右される。"
+  },
+  {
+   "id": "63",
+   "kind": "quote",
+   "en": "Market-neutral still leaves you with risk.",
+   "zh": "对大盘中性，离没有风险还远。",
+   "ja": "相場の方向に中立でも、リスクは残る。"
+  },
+  {
+   "id": "64",
+   "kind": "h",
+   "en": "03 · The Problem with Small Profits",
+   "zh": "03　赚得太少的麻烦",
+   "ja": "03　利幅が小さいと何が起こるか"
+  },
+  {
+   "id": "65",
+   "kind": "p",
+   "en": "Suppose our convergence trader discovers an opportunity that produces a return of just 0.5% on the capital deployed. That is respectable for a sufficiently short holding period. But it is hardly the sort of opportunity that creates a financial legend. There is, however, a way to transform a small economic advantage into an enormous return on equity.",
+   "zh": "假定这位交易员找到一个机会，投进去的钱只能赚 0.5%。时间够短，倒也不错。可单凭这点利，怎么写得出一段华尔街传奇？好在有个办法，能让一点点优势，在自有资本上变出惊人的回报。",
+   "ja": "このトレーダーが見つけた取引で、運用額の0.5%しか稼げないとしよう。期間が十分短ければ立派なものだ。けれどこれだけでウォール街の伝説にはなりにくい。小さな優位を自己資本に対する大きな収益に変える方法が一つある。"
+  },
+  {
+   "id": "69",
+   "kind": "p",
+   "en": "Borrow money. Instead of deploying $100 million of your own capital, deploy $3 billion of assets supported by that capital and external financing. A 0.5% gain on $3 billion produces $15 million. Relative to your original $100 million, that is a 15% gross return.",
+   "zh": "借钱。自己的 1 亿美元打底，借来其余的，把资产做到 30 亿。赚 0.5%，就是 1,500 万美元。拿最初那一亿做分母，扣除融资等费用前，回报 15%。",
+   "ja": "金を借りる。自分の1億ドルを土台に借り入れを重ね、30億ドルの資産を動かす。0.5%の値上がりで1,500万ドル。最初の1億ドルから見れば、調達費用などを引く前で15%の収益になる。"
+  },
+  {
+   "id": "73",
+   "kind": "p",
+   "en": "The underlying opportunity has not become thirty times better. Its financial consequences have become thirty times larger.",
+   "zh": "机会本身没有好上三十倍。放大三十倍的，是做对做错的后果。",
+   "ja": "機会そのものが三十倍よくなったわけではない。当たったときも外れたときも、結果が三十倍の重みを持つようになった。"
+  },
+  {
+   "id": "75",
+   "kind": "model",
+   "en": "The Leverage Machine",
+   "zh": "杠杆放大了什么",
+   "ja": "レバレッジは何を大きくするか"
+  },
+  {
+   "id": "76",
+   "kind": "p",
+   "en": "At thirty times assets to equity, a loss of approximately 3.33% on the asset book is enough to consume all original equity in our example. And a creditor will not necessarily wait for equity to reach zero. How close was the real fund? The GAO later put year-end 1997 assets at 28 times equity. Federal Reserve History gives a rougher account of about thirty dollars in debt for every dollar of capital, nearer 31 times assets to equity on a simple balance sheet. Different estimates, one extraordinarily powerful machine.",
+   "zh": "在刚才这道题里，资产是本钱的三十倍。资产只消跌约 3.33%，本钱就全没了。债主还未必等你赔到零。真实的基金离这个例子有多近？美国政府问责局（GAO）事后算出，1997 年底，资产是权益的 28 倍。美联储的历史文章用了另一个约数，一美元本钱背约三十美元的债，按简单的资产负债表换算，资产约为本钱的 31 倍。两种估计，照见的都是一架力大无比的机器。",
+   "ja": "いまの例で資産は自己資本の30倍。資産が約3.33%値下がりすれば、元手はすべて消える。貸し手がゼロまで待ってくれるともかぎらない。実物のファンドはどうだったか。米会計検査院（GAO）の調べでは1997年末の資産は自己資本の28倍。米連邦準備制度の歴史記事では概算で元手1ドルに負債約30ドル、単純な貸借対照表なら資産は約31倍になる。二つの推計が照らし出すのは、途方もない力を持つ一台の機械だ。"
+  },
+  {
+   "id": "80",
+   "kind": "p",
+   "en": "It was also extraordinarily sensitive.",
+   "zh": "轻轻碰一下，它也格外敏感。",
+   "ja": "ほんの小さな揺れにも、ひどく敏感な機械だった。"
+  },
+  {
+   "id": "81",
+   "kind": "h",
+   "en": "04 · The Strange Decision to Return Money",
+   "zh": "04　他们居然把钱退了回去",
+   "ja": "04　なぜわざわざ金を返したのか"
+  },
+  {
+   "id": "82",
+   "kind": "p",
+   "en": "The fund faces a rather unusual problem at the end of 1997. It has become extremely successful. Competitors are increasingly adopting similar relative-value strategies. Attractive discrepancies become harder to find. The available opportunities are no longer as abundant as they once were.",
+   "zh": "1997 年底，基金碰到一个很少见的烦恼。它太成功了。同业纷纷来做相似的相对价值交易，值得做的价差愈发难找。地上可捡的零钱已经没那么多了。",
+   "ja": "1997年の暮れ、ファンドは少し変わった悩みを抱えていた。うまくいきすぎたのだ。同業者が似たような相対価値取引に次々と参入した。手を出す値打ちのある価格差を見つけにくくなった。拾える小銭は、かつてほど落ちていなかった。"
+  },
+  {
+   "id": "85",
+   "kind": "p",
+   "en": "The Federal Reserve's October 1998 testimony records that LTCM returned approximately $2.75 billion of capital to investors at the end of 1997. It did not proportionately shrink its investment portfolio. This decision deserves its own scene in our film. Imagine an engineer designing an enormous bridge.",
+   "zh": "据美联储主席 1998 年 10 月在国会的证词，LTCM 在前一年年底把约 27.5 亿美元本金退给了投资人。手上的投资却没照比例减下去。拍成电影，这个决定值得单独给一场戏。想象一位工程师，曾设计过一座大桥。",
+   "ja": "1998年10月の米連邦準備制度理事会議長の議会証言によれば、LTCMは前年末、出資者に約27億5,000万ドルの資本を返した。運用規模はそれに見合うだけ減らしていなかった。この決断には映画の一場面を丸ごと使いたい。大きな橋を設計した技師を思い浮かべてほしい。"
+  },
+  {
+   "id": "88",
+   "kind": "p",
+   "en": "The bridge has survived every previous storm. Its structural performance appears impressive. The engineer concludes that some of its supporting material can be removed without compromising ordinary operations. But the traffic load remains. The supporting structure becomes thinner while the forces acting upon it remain substantial. That is what returning equity without reducing exposure can do to a leveraged financial portfolio.",
+   "zh": "从前的风暴，桥一场也没落下，次次都挺了过来。多结实。工程师想，拆掉几根支撑，平日通车该没问题。桥上的车流照旧。托住桥的材料却少了。杠杆投资组合顶着那么大的风险退还本钱，就可能跟拆桥墩一样。",
+   "ja": "その橋はこれまでどんな嵐にも耐えた。見事な強さだ。支えを少し抜いても、普段の通行には差し支えあるまいと技師は考える。橋を渡る交通量は同じだ。力のかかり方はほとんど変わらず、支えだけが細くなった。借り入れで大きくした運用を続けながら元手を返すと、こういうことが起きる。"
+  },
+  {
+   "id": "92",
+   "kind": "figure",
+   "en": "THE THINNING CUSHION · Conceptual balance sheet\nBefore\nDebt 80%\nEquity 20%\nAfter\nDebt 95%\nEquity 5%\nIllustrative balance sheets with constant total assets. Actual LTCM capital and financing arrangements were more complex.",
+   "zh": "缓冲变薄了 · 假设的资产负债表\n之前\n负债 80%\n权益 20%\n之后\n负债 95%\n权益 5%\n图中把总资产固定，只为看清结构。LTCM 实际的资本与融资安排复杂得多。",
+   "ja": "薄くなるクッション · 仮の貸借対照表\n返還前\n負債80%\n自己資本20%\n返還後\n負債95%\n自己資本5%\n総資産を一定にした例。実際のLTCMの資本や資金調達の仕組みはもっと複雑だ。",
+   "layout": "cushion",
+   "groups": [
+    1,
+    4,
+    7
+   ]
+  },
+  {
+   "id": "93",
+   "kind": "p",
+   "en": "Returning excess investor capital is not inherently a mistake. But returning survival capital while maintaining substantial risk exposure changes the entire economic structure of an investment fund.",
+   "zh": "钱多了，退回去，本身没什么不对。可要是退掉的是风浪里保命的本钱，手里的风险还那么大，这家基金里里外外的账就全变了。",
+   "ja": "使いきれない資金を返すこと自体に問題はない。けれど大きなリスクを抱えたまま、生き延びるのに要る元手まで返せば、ファンドの成り立ちそのものが変わる。"
+  },
+  {
+   "id": "95",
+   "kind": "p",
+   "en": "The strategy becomes less forgiving. The same adverse price movement now consumes a larger proportion of the remaining equity. The margin for error shrinks precisely when growing competition is making the original opportunity less attractive. This is one of the most important lessons of LTCM.",
+   "zh": "同一套做法，容得下的错更少了。价格照旧往不利的方向动那么一下，吃掉的本钱占比却更大。对手越来越多，原来的生意越来越薄，偏偏在这时候，出错的余地也越来越小。这是 LTCM 留下的要紧一课。",
+   "ja": "同じ戦略なのに、間違えられる幅が狭くなる。同じだけ値段が逆に動いても、残った自己資本は前より大きな割合で削られる。競争が激しくなり取引のうまみが薄れる、まさにそのときに、間違いの許される幅まで狭まった。LTCMが残した大事な教訓の一つだ。"
+  },
+  {
+   "id": "99",
+   "kind": "quote",
+   "en": "The fund's earlier success was not merely the prelude to its failure. It helped create the conditions for it.",
+   "zh": "早年的成功，岂止是失败的序曲。后来出事的条件，有些正是它亲手备下的。",
+   "ja": "かつての成功は、失敗の前奏曲にとどまらなかった。失敗が起きる条件を、成功自らが整えていった。"
+  },
+  {
+   "id": "100",
+   "kind": "h",
+   "en": "05 · The Day Russia Changed the Equation",
+   "zh": "05　俄罗斯改写了方程式",
+   "ja": "05　ロシアが方程式を書き換えた日"
+  },
+  {
+   "id": "101",
+   "kind": "caption",
+   "en": "Monday, August 17, 1998.",
+   "zh": "1998 年 8 月 17 日，星期一。",
+   "ja": "1998年8月17日、月曜日。"
+  },
+  {
+   "id": "102",
+   "kind": "p",
+   "en": "The Russian government announces a restructuring of domestic debt, a debt-payment moratorium affecting certain obligations, and an effective devaluation of the ruble. International financial markets enter a new phase of uncertainty. But here is what makes LTCM's predicament particularly fascinating. The fund does not need to have invested all its money in Russia to suffer catastrophic consequences from the Russian crisis.",
+   "zh": "俄罗斯政府宣布重组内债，部分债务暂停偿付，卢布实际上走向贬值。国际金融市场跌进了新一轮的不安。LTCM 的处境最耐人寻味之处就在这里。一场俄罗斯危机，要给它带来灭顶之灾，压根儿用不着它把全部身家押在俄罗斯。",
+   "ja": "ロシア政府が国内債務の再編と一部債務の支払い猶予を発表する。ルーブルは事実上の切り下げだ。国際金融市場が新たな不安に包まれる。LTCMの置かれた立場が興味深いのはここだ。ロシア危機で壊滅的な打撃を受けるのに、ロシアに有り金を全部投じている必要などなかった。"
+  },
+  {
+   "id": "106",
+   "kind": "p",
+   "en": "Its portfolios are distributed across numerous markets. It holds government bonds, derivatives, interest-rate swaps and other relative-value positions. Geographically, the portfolio appears diversified. Economically, many of its positions depend upon a similar assumption. Financial markets will eventually return to more normal relationships. Instead, investors begin searching for safety.",
+   "zh": "它在许多市场都有仓位，国债、利率互换等衍生品，还有各式各样的相对价值交易。在地图上摊开，够分散了。可把每一笔钱为什么能赚翻出来看，许多都指望同一件事。市场上的价格关系，总有一天会回到常态。这一刻，投资人却急着找地方躲。",
+   "ja": "持ち高は数々の市場に散らばっていた。国債、金利スワップをはじめとするデリバティブ、さまざまな相対価値の取引。地図に置けば、よく分散して見える。ところが利益がどこから来るかをたどると、多くがよく似た前提に行き着く。市場の価格関係は、やがていつもの姿に戻る。ところが投資家がいま探しているのは、逃げ込める安全な場所だった。"
+  },
+  {
+   "id": "110",
+   "kind": "p",
+   "en": "They favor highly liquid government securities. They reduce exposure to riskier instruments. They become less willing to finance positions whose value depends upon the continued functioning of sophisticated financial markets. The expensive securities in many convergence trades become more expensive.",
+   "zh": "随时好卖的国债，大家要。风险大的资产，能减就减。那些得靠精密的金融市场运转如常才值钱的仓位，肯出钱让你继续拿着的人少了。一笔笔收敛交易里，贵的那只，更贵了。",
+   "ja": "すぐに売れる国債には買い手が集まる。リスクの高い商品は手放される。精緻な金融市場が滞りなく動いて初めて値打ちが出る持ち高に、金を貸し続けたい人は減る。あちこちで収束を待っていた人たちの目の前で、割高なほうがさらに高くなった。"
+  },
+  {
+   "id": "112",
+   "kind": "p",
+   "en": "The cheap securities become cheaper. The distance between them widens.",
+   "zh": "便宜的那只，更便宜了。两条线，越走越远。",
+   "ja": "割安なほうはもっと安くなった。二本の線が遠ざかっていく。"
+  },
+  {
+   "id": "114",
+   "kind": "figure",
+   "art": "04-114.svg",
+   "en": "When convergence becomes divergence\nConceptual price paths, not historical bond quotations.",
+   "zh": "盼的是收敛，等来的却是背离\n价格路径示意。图里没有采用历史债券报价。",
+   "ja": "縮まるはずの差が開いていく\n値動きの模式図。実際の債券相場とは異なる。",
+   "dim": [
+    340,
+    215
+   ],
+   "legend": {
+    "en": [
+     "$95",
+     "$100",
+     "$105",
+     "Short position",
+     "Long position",
+     "Expected convergence",
+     "Market shock",
+     "Divergence and losses"
+    ],
+    "zh": [
+     "$95",
+     "$100",
+     "$105",
+     "空头",
+     "多头",
+     "预计收敛",
+     "市场冲击",
+     "价差拉大，出现亏损"
+    ],
+    "ja": [
+     "$95",
+     "$100",
+     "$105",
+     "売り",
+     "買い",
+     "収束の予想",
+     "市場の急変",
+     "乖離と損失"
+    ]
+   },
+   "alt": {
+    "en": "Two prices start to converge. After a shock the short rises and the long falls, so both legs lose money.",
+    "zh": "两条价格线原本在靠拢。冲击过后，卖空的涨，买入的跌，两头亏。",
+    "ja": "近づいていた二つの価格が、急変を境に離れる。売ったほうは上がり、買ったほうは下がり、両方で損をする。"
+   }
+  },
+  {
+   "id": "115",
+   "kind": "p",
+   "en": "The New York Federal Reserve's president, William McDonough, subsequently described the extraordinary simultaneous widening of credit spreads across markets. The diversification on which LTCM had depended ceased to provide its anticipated protection. The fund had diversified across instruments. It had not sufficiently diversified across the circumstances in which those instruments could lose money. This is a profound distinction for quantitative finance.",
+   "zh": "纽约联储行长威廉·麦克唐纳后来形容，不同市场的信用利差竟会同时这样大幅拉开。LTCM 指望的分散投资，到了关头，没护住它。它把钱分给了许多不同的金融工具，却没有把「它们会在什么情况下赔钱」分得足够开。做量化的人，最值得细想这两句的区别。",
+   "ja": "のちにニューヨーク連銀総裁のウィリアム・マクドナーは、市場をまたいで一斉に信用スプレッドが広がった異常さを語った。LTCMが頼りにしていた分散効果は、期待どおりに働かなかった。商品は分けていた。その商品がどんなときに損をするかは、十分に分けられていなかった。数量的な手法で運用をする人には、この差が重い。"
+  },
+  {
+   "id": "119",
+   "kind": "p",
+   "en": "Owning a hundred different trades does not necessarily mean owning a hundred different sources of risk. Sometimes it means owning the same risk a hundred times.",
+   "zh": "做一百笔不同的交易，未必就有一百种不同的风险。有时，是把同一种风险买了一百遍。",
+   "ja": "百通りの取引を持っても、リスクの源が百通りあるとはかぎらない。同じリスクを百回買っていることもある。"
+  },
+  {
+   "id": "121",
+   "kind": "h",
+   "en": "06 · Fear Becomes a Number",
+   "zh": "06　恐惧也有了报价",
+   "ja": "06　恐怖に値がつく"
+  },
+  {
+   "id": "122",
+   "kind": "p",
+   "en": "Fortunately, we do not need to rely entirely upon metaphors to understand the market environment of 1998. We have actual historical data. A useful indicator is the yield spread between Moody's Baa-rated corporate bonds and ten-year US Treasury securities. In ordinary language, this measures part of the additional compensation investors demand for holding relatively risky corporate debt rather than US government debt.",
+   "zh": "要体会 1998 年的气氛，好在还有真数据可看。把穆迪评级为 Baa 的公司债收益率，减去美国十年期国债收益率。说得家常些，同样借一笔钱给企业，风险比借给美国政府大，投资人总想多收点利息。这道差额，能让我们看见那份补偿的一部分。",
+   "ja": "1998年の市場の空気を知るのに、たとえ話ばかりに頼る必要はない。当時の数字が残っている。ムーディーズの格付けがBaaの社債の利回りから、米国の10年物国債の利回りを引いてみる。米国政府に金を貸すよりリスクのある企業に貸すなら、そのぶん余計に受け取りたい。この差から、その上乗せの一端が見える。"
+  },
+  {
+   "id": "126",
+   "kind": "p",
+   "en": "When investors become more fearful, that compensation tends to increase.",
+   "zh": "人越害怕，这份补偿往往要得越多。",
+   "ja": "怖くなるほど、人はたいてい上乗せを多く求める。"
+  },
+  {
+   "id": "127",
+   "kind": "figure",
+   "series": [
+    [
+     2,
+     171
+    ],
+    [
+     3,
+     173
+    ],
+    [
+     4,
+     174
+    ],
+    [
+     5,
+     180
+    ],
+    [
+     6,
+     207
+    ],
+    [
+     7,
+     207
+    ],
+    [
+     8,
+     223
+    ],
+    [
+     9,
+     237
+    ],
+    [
+     10,
+     248
+    ],
+    [
+     11,
+     260
+    ],
+    [
+     12,
+     256
+    ],
+    [
+     13,
+     277
+    ]
+   ],
+   "en": "The price of fear\nSelected historical daily observations · Baa corporate bond yield minus 10-year US Treasury yield\nJul 31: Yield spread 171 bp\nAug 7: Yield spread 173 bp\nAug 14: Yield spread 174 bp\nAug 21: Yield spread 180 bp\nAug 28: Yield spread 207 bp\nSep 4: Yield spread 207 bp\nSep 11: Yield spread 223 bp\nSep 18: Yield spread 237 bp\nSep 25: Yield spread 248 bp\nOct 2: Yield spread 260 bp\nOct 9: Yield spread 256 bp\nOct 16: Yield spread 277 bp\nAugust 14 · Before Russian shock\n174 bp\nOctober 16 · After LTCM rescue agreement\n277 bp\nSource: Federal Reserve data via FRED, BAA10Y. Weekly Friday observations selected from the daily series. This is a broad credit-market indicator, not LTCM's actual portfolio spread.",
+   "zh": "恐惧的价钱\n1998 年部分交易日 · Baa 公司债收益率减美国十年期国债收益率\n7 月 31 日 · 171 个基点\n8 月 7 日 · 173 个基点\n8 月 14 日 · 174 个基点\n8 月 21 日 · 180 个基点\n8 月 28 日 · 207 个基点\n9 月 4 日 · 207 个基点\n9 月 11 日 · 223 个基点\n9 月 18 日 · 237 个基点\n9 月 25 日 · 248 个基点\n10 月 2 日 · 260 个基点\n10 月 9 日 · 256 个基点\n10 月 16 日 · 277 个基点\n8 月 14 日 · 俄罗斯震荡之前\n174 个基点\n10 月 16 日 · LTCM 救援协议之后\n277 个基点\n取自 FRED 的 BAA10Y 日数据，每周取星期五。衡量的是整体信用市场的气候，LTCM 自己持仓的利差另当别论。",
+   "ja": "恐怖の値段\n1998年 · Baa社債利回りから米10年債利回りを引いた差\n7月31日 · 171bp\n8月7日 · 173bp\n8月14日 · 174bp\n8月21日 · 180bp\n8月28日 · 207bp\n9月4日 · 207bp\n9月11日 · 223bp\n9月18日 · 237bp\n9月25日 · 248bp\n10月2日 · 260bp\n10月9日 · 256bp\n10月16日 · 277bp\n8月14日 · ロシア危機の直前\n174bp\n10月16日 · LTCM救済合意のあと\n277bp\nFREDのBAA10Yの日次系列から毎週金曜日を抜粋。信用市場全体の目安で、LTCMの運用した利回り差とは別だ。"
+  },
+  {
+   "id": "129",
+   "kind": "p",
+   "en": "One basis point is one hundredth of a percentage point. The observed spread increased by 103 basis points between August 14 and October 16. To an ordinary person, an increase of 1.03 percentage points might not sound particularly dramatic. To an institution holding enormous leveraged positions in the relationships between interest rates, it can be an earthquake.",
+   "zh": "一个基点，是 0.01 个百分点。从 8 月 14 日到 10 月 16 日，这道利差扩大了 103 个基点。1.03 个百分点，平常听着能有多大动静？可一家机构若用巨大的杠杆，押着利率与利率之间的关系，脚下已经是一场地震。",
+   "ja": "1ベーシスポイント（bp）は0.01パーセントポイント。8月14日から10月16日までに差は103bp開いた。1.03ポイントのことだ。日常の感覚では、たいしたことに聞こえないかもしれない。巨額の借り入れで、金利と金利の関係に賭けている金融機関の足元では地震が起きる。"
+  },
+  {
+   "id": "133",
+   "kind": "p",
+   "en": "Notice also what happens after the September 23 rescue agreement. From the next Friday to October 16, the spread widens another 29 basis points, even with a brief dip. The financial crisis was larger than the fund itself. LTCM was an exceptionally vulnerable inhabitant of a much larger ecosystem undergoing stress.",
+   "zh": "再看 9 月 23 日谈妥救援之后。从紧接着的星期五到 10 月 16 日，利差中间短暂回落，算下来还是又拉开了 29 个基点。出事的，远不止这只基金。整片林子都在晃，LTCM 只是其中格外经不起晃的那一个。",
+   "ja": "9月23日に救済の話がまとまったあとにも目を凝らしてみよう。次の金曜日から10月16日までに、途中で少し縮みこそすれ、差はさらに29bp開いた。危機はファンド一つを超えていた。大きな生態系全体が揺れる中で、LTCMはひときわもろい住人だった。"
+  },
+  {
+   "id": "137",
+   "kind": "h",
+   "en": "07 · The Trillion-Dollar Shadow",
+   "zh": "07　万亿美元的影子",
+   "ja": "07　一兆ドルの影"
+  },
+  {
+   "id": "138",
+   "kind": "p",
+   "en": "Now the camera enters the balance sheet. What it discovers is extraordinary. According to the President's Working Group on Financial Markets, by August 31, 1998, LTCM held more than $125 billion in balance-sheet assets. Its derivatives contracts represented substantially larger gross notional amounts.",
+   "zh": "现在，镜头推到资产负债表上。里面的数字叫人吃惊。据美国总统金融市场工作组的报告，截至 1998 年 8 月 31 日，LTCM 表内资产超过 1,250 亿美元。再往后看，衍生品合约的名义金额加起来，比这个数大得多。",
+   "ja": "今度はカメラを貸借対照表に寄せてみよう。驚くような数字がある。米大統領金融市場作業部会によれば、1998年8月31日、LTCMの貸借対照表に載った資産は1,250億ドルを超えていた。デリバティブ契約の想定元本を積み上げると、これより桁が一つ大きくなる。"
+  },
+  {
+   "id": "142",
+   "kind": "figure",
+   "en": "LTCM · AUGUST 31, 1998\nRemaining equity capital\n$2.3B\nBalance-sheet assets\n>$125B\nGross derivatives notionals\nInterest-rate and other swaps\n>$750B\nExchange-traded futures\n>$500B\nOptions and other OTC derivatives\n>$150B\nCombined gross derivatives notional\n>$1.4 trillion\nBars show the stated lower bounds. Gross notional is not net exposure, borrowed principal, capital at risk or an estimate of potential losses. It measures the contractual reference amounts of the derivatives.",
+   "zh": "LTCM · 1998 年 8 月 31 日\n剩余权益资本\n23 亿美元\n表内资产\n超过 1,250 亿美元\n衍生品名义金额，未轧差\n利率等各类互换\n超过 7,500 亿美元\n交易所期货\n超过 5,000 亿美元\n期权及其他场外衍生品\n超过 1,500 亿美元\n衍生品名义金额合计\n超过 1.4 万亿美元\n色条只画到列明的下限。名义金额是合约拿来算账的基数。净敞口、借款本金、实际承担风险的资本、可能赔掉的钱，是另外几笔账。",
+   "ja": "LTCM · 1998年8月31日\n残った自己資本\n23億ドル\n貸借対照表上の資産\n1,250億ドル超\nデリバティブの想定元本、相殺前\n金利スワップなど\n7,500億ドル超\n取引所先物\n5,000億ドル超\nオプションなどの店頭デリバティブ\n1,500億ドル超\n想定元本の総額\n1兆4,000億ドル超\n棒は表示した下限までを示す。想定元本は契約で計算の基準に使う金額だ。差し引きの持ち高や借入元本、リスクにさらす資金、予想損失額とはそれぞれ違う。",
+   "layout": "ledger",
+   "groups": [
+    1,
+    3,
+    5,
+    8,
+    10,
+    12,
+    14
+   ],
+   "series": [
+    [
+     7,
+     750
+    ],
+    [
+     9,
+     500
+    ],
+    [
+     11,
+     150
+    ]
+   ]
+  },
+  {
+   "id": "144",
+   "kind": "p",
+   "en": "This distinction is essential. A trillion dollars of derivatives does not mean that LTCM owed a trillion dollars in conventional debt. Some positions offset others. Many contracts exchange differences in value rather than their entire referenced principal. But netting does not eliminate every risk.",
+   "zh": "这里非得分清楚。签了一万亿美元的衍生品合约，绝不等于背了一万亿美元的普通债务。有些仓位彼此抵消。许多合约到头来只付差额，根本不必把名义本金从头到尾交割一遍。可就算轧了差，风险也没全走。",
+   "ja": "ここはぜひ区別してほしい。デリバティブが1兆ドルあっても、ふつうの借金が1兆ドルあることにはならない。互いを打ち消す持ち高もある。想定元本をそっくり受け渡さず、差額だけをやり取りする契約も多い。それでも相殺すればリスクがすべて消えるわけではない。"
+  },
+  {
+   "id": "148",
+   "kind": "p",
+   "en": "The contracts still connect institutions, impose obligations, require valuation, and potentially generate collateral demands. The extraordinary size of the financial network becomes important when counterparties begin questioning whether the institution at its center can continue performing its obligations. By the end of August, using the reported balance-sheet assets and remaining equity, the implied assets-to-equity ratio exceeds 54 times.",
+   "zh": "合约还在把一家家机构牵在一起。得履约，得估值，还可能得补担保品。等对手们开始怀疑，网中央那家机构明天还能不能照约付钱，这张网有多大，就忽然变得要紧了。拿八月底报表上的资产，除以所剩的本钱，杠杆已经超过 54 倍。",
+   "ja": "契約はなお金融機関どうしを結び、義務を生む。値洗いも、場合によっては担保の積み増しも要る。網の真ん中にいる一社がこの先も約束を果たせるか、相手が疑いだしたとき、網の途方もない大きさが意味を持つ。8月末の公表資産を残った自己資本で割ると、倍率はすでに54倍を超えていた。"
+  },
+  {
+   "id": "151",
+   "kind": "p",
+   "en": "Even without establishing the precise economic exposure of every trade, we can see that the capital supporting the machine has become alarmingly thin. The machine is enormous.",
+   "zh": "不用逐笔算清每笔交易到底冒了多大的险，也看得出，托住这架机器的本钱已经薄得吓人。机器庞大无比。",
+   "ja": "一つひとつの取引で実際にどれだけのリスクを取ったかを突き止めなくても、機械を支える元手がぞっとするほど薄くなったことはわかる。機械は巨大だ。"
+  },
+  {
+   "id": "153",
+   "kind": "p",
+   "en": "Its owner is becoming small.",
+   "zh": "主人却越来越小。",
+   "ja": "持ち主のほうが小さくなっていく。"
+  },
+  {
+   "id": "154",
+   "kind": "h",
+   "en": "08 · The Disappearing Capital",
+   "zh": "08　本钱去哪儿了",
+   "ja": "08　消えていく自己資本"
+  },
+  {
+   "id": "155",
+   "kind": "p",
+   "en": "There is a particularly cruel mathematical property of leveraged portfolios. When a fund loses money, its equity declines. If its positions and liabilities do not shrink proportionately, its leverage increases. It becomes more vulnerable precisely because it has already suffered losses.",
+   "zh": "杠杆组合有个极其残酷的算术脾气。基金一赔钱，本钱就少了。要是仓位和债务没跟着按比例缩下去，杠杆反而往上蹿。已经赔了钱这件事本身，就叫它更经不起下一次亏损。",
+   "ja": "レバレッジをかけた運用には、残酷な算数が働く。損をすると自己資本が減る。持ち高と負債をそれに見合うだけ減らさなければ、レバレッジは上がる。一度損をしたこと自体が、次の損への耐性を弱くする。"
+  },
+  {
+   "id": "159",
+   "kind": "p",
+   "en": "The same portfolio that once appeared manageable can become financially intolerable without the fund acquiring a single additional position.",
+   "zh": "一笔新仓都没开，昨天还驾驭得了的那套组合，今天已经扛不动了。",
+   "ja": "たった一つの新しい取引も加えずに、昨日は扱えたはずのポートフォリオが、今日にはもう支えきれない重さになる。"
+  },
+  {
+   "id": "160",
+   "kind": "figure",
+   "series": [
+    [
+     2,
+     4800000000
+    ],
+    [
+     3,
+     4100000000
+    ],
+    [
+     4,
+     2300000000
+    ],
+    [
+     5,
+     600000000
+    ]
+   ],
+   "en": "The destruction of LTCM's equity capital\nHistorical reported capital milestones · USD billions\nJan 1: Equity capital $4.8B\nJul 31: Equity capital $4.1B\nAug 31: Equity capital $2.3B\nBefore rescue: Equity capital $0.6B\nAugust equity decline · −43.9%\nApproximate decline by rescue · −87.5%\nJanuary, July and August amounts come from the President’s Working Group. SEC testimony places pre-rescue capital at around $600 million. These are snapshots of capital. Investor returns require a separate calculation.",
+   "zh": "LTCM 的本钱是怎样消失的\n1998 年各时点报告的权益资本\n1 月 1 日 · 48 亿美元\n7 月 31 日 · 41 亿美元\n8 月 31 日 · 23 亿美元\n救援前夕 · 约 6 亿美元\n单是 8 月 · −43.9%\n年初至救援前夕 · 约 −87.5%\n前三笔据总统金融市场工作组，最后一笔是美国证监会（SEC）在国会作证时给的约数。这里只取几个时点的资本额，投资人的回报要另外算。",
+   "ja": "LTCMの自己資本が消えていく\n1998年の各時点で報告された自己資本\n1月1日 · 48億ドル\n7月31日 · 41億ドル\n8月31日 · 23億ドル\n救済直前 · 約6億ドル\n8月のひと月で · −43.9%\n年初から救済直前まで · 約−87.5%\n最初の三つは大統領作業部会、直前の概算は米証券取引委員会（SEC）の議会証言による。各時点の資本額で、出資者の収益率は別に計算する必要がある。"
+  },
+  {
+   "id": "162",
+   "kind": "p",
+   "en": "Imagine starting the year with $4.8 billion of equity. By the end of August, $2.5 billion of that capital has disappeared. Before the rescue, approximately $600 million remains. Meanwhile, the enormous financial machine has not been dismantled.",
+   "zh": "想一想，年初有 48 亿美元本钱，到八月底已经不见了 25 亿。救援之前，只剩约 6 亿。可那架庞大的金融机器还没拆下来。",
+   "ja": "年明けに48億ドルあった元手のうち、8月末には25億ドルが消えている。救済直前に残ったのは約6億ドル。あの巨大な金融機械はまだ解体されていない。"
+  },
+  {
+   "id": "166",
+   "kind": "p",
+   "en": "The disappearing equity creates a new danger. The fund’s creditors begin reassessing their relationship with it. Previously accommodating financing arrangements become more restrictive. Counterparties scrutinize valuations. Collateral demands grow. The fund now faces a problem that mathematical models alone cannot solve. It needs money from people who increasingly have reasons not to provide it.",
+   "zh": "本钱一消失，新的危险就来了。债主们要重新打量这个老客户。从前好商量的融资条件，开始收紧。对手逐项盯估值，要求补的抵押品越来越多。靠数学模型，解不了眼前这道题。它得向一群越来越有理由不肯给钱的人要钱。",
+   "ja": "元手が消えていくと、別の危険が生まれる。貸し手がファンドとの付き合いを見直し始める。融通の利いた条件が厳しくなる。取引相手は評価額に目を光らせ、担保の請求は膨らむ。数学のモデルだけでは解けない問題だ。金を出せない理由が日増しに増えていく相手から、金を出してもらわなければならない。"
+  },
+  {
+   "id": "170",
+   "kind": "h",
+   "en": "09 · The Moment the Prey Became Visible",
+   "zh": "09　猎物现身的瞬间",
+   "ja": "09　獲物の姿が見えた瞬間"
+  },
+  {
+   "id": "171",
+   "kind": "caption",
+   "en": "September 2, 1998.",
+   "zh": "1998 年 9 月 2 日。",
+   "ja": "1998年9月2日。"
+  },
+  {
+   "id": "172",
+   "kind": "p",
+   "en": "LTCM communicates its substantial losses to investors and indicates that it is seeking additional capital. News of its financial predicament spreads through Wall Street. This is the moment at which our story enters the central territory of Visible Prey. Until now, LTCM has been suffering because markets are moving against its positions.",
+   "zh": "LTCM 给投资人写信，告知巨额亏损，也说正在找人添本钱。消息传遍华尔街。《明牌猎物》的故事，走到了题眼上。此前，叫 LTCM 难受的是市场偏偏跟它手里的仓位作对。",
+   "ja": "LTCMは出資者に大きな損失を知らせ、資本の追加を求めていると伝える。苦境の知らせがウォール街を駆け巡る。ここで物語は『姿をさらした獲物』の核心に踏み込む。これまでLTCMを苦しめてきたのは、持ち高の裏を行く市場の動きだった。"
+  },
+  {
+   "id": "176",
+   "kind": "p",
+   "en": "Now its financial distress has itself become relevant market information. Other institutions know that it has suffered enormous losses. They know that it holds exceptionally large positions. Its counterparties have information about their own transactions with the fund. They do not necessarily know the entire portfolio.",
+   "zh": "从现在起，LTCM 自己的窘境成了一条能影响市场的消息。别人知道它赔了大钱，也知道它的仓位大得异乎寻常。每家跟它做过交易的机构，至少看得见经自己手的那一块。未必有人看全。",
+   "ja": "ここからは、LTCMが苦境にあること自体が、市場を動かしうる情報になる。大損したことはほかの金融機関も知っている。持ち高がとびきり大きいことも知っている。取引相手には、自分がかかわった取引が見える。ポートフォリオの全体までは見えないかもしれない。"
+  },
+  {
+   "id": "179",
+   "kind": "p",
+   "en": "They do not need to. They know enough to understand that a distressed seller may eventually be forced to accept prices that a financially unconstrained seller would reject. Imagine a property owner who announces that he must sell his mansion before Friday to repay a debt. Potential buyers no longer negotiate merely over the mansion's intrinsic value.",
+   "zh": "也用不着看全。他们已经知道，手头拮据的卖家，迟早可能得咬牙接受一个宽裕时连看都不肯看的价钱。想象一位业主向全城宣布，为了还债，他这栋大宅星期五以前非卖不可。再来议价的人，谈的就不光是房子值多少了。",
+   "ja": "全体が見えなくてもいい。資金の詰まった売り手は、余裕があれば目もくれない値段を、いずれのまざるを得なくなるかもしれない。それがわかれば十分だ。借金を返すため金曜までにこの屋敷を売らねばならない、と持ち主が公にしたとしよう。買い手が値踏みするものは、もう屋敷の値打ちだけではない。"
+  },
+  {
+   "id": "183",
+   "kind": "p",
+   "en": "They negotiate over the owner’s remaining time. The same principle applies to financial markets. A large portfolio may contain fundamentally attractive assets. But if its owner must liquidate quickly, the negotiating advantage shifts toward those who possess available capital and can afford to wait. In 2004, economists Markus Brunnermeier and Lasse Pedersen formalized this kind of market behavior in their paper Predatory Trading, published the following year in the Journal of Finance.",
+   "zh": "还谈他手里剩下的时间。金融市场同理。一个大组合里尽可以有不少好东西。可主人急着变现，议价的便宜就落在有钱、等得起的那一边。2004 年，经济学家马库斯·布伦纳迈尔和拉塞·佩德森把这类行为写进模型，论文题为《掠夺性交易》，次年发表于《金融学杂志》。",
+   "ja": "持ち主に残された時間にも値をつける。金融市場も同じだ。大きなポートフォリオに、どれほど魅力ある資産が入っていても、持ち主が換金を急げば、交渉の力は金があって待てる側に移る。2004年、経済学者マーカス・ブルンナーマイヤーとラッセ・ペデルセンはこの行動をモデルにした。論文「Predatory Trading（略奪的取引）」は翌年、Journal of Financeに掲載された。"
+  },
+  {
+   "id": "187",
+   "kind": "p",
+   "en": "Their model examines how strategic trading around distressed liquidations can amplify price movements, reduce the proceeds available to distressed investors, and spread instability into other markets.",
+   "zh": "他们研究的是，有人被迫平仓，旁人看准了这一点来做交易，怎么会放大价格波动，让卖家收回的钱更少，还把动荡带到别的市场。",
+   "ja": "追い込まれた人の手じまいを見越してほかの人が取引すると、どうして値動きが大きくなり、売り手の手取りが減り、混乱がほかの市場にまで広がりうるのか。そういうことを調べたモデルだ。"
+  },
+  {
+   "id": "188",
+   "kind": "figure",
+   "art": "04-188.svg",
+   "en": "THE LIQUIDATION SPIRAL\nConceptual mechanism based on documented funding pressure and the academic literature. It is not a reconstruction of an actual liquidation sequence.",
+   "zh": "越卖越不得不卖\n根据有记录的融资压力和学术研究画出的循环。图中顺序是假设。",
+   "ja": "売るほど追い込まれる連鎖\n記録にある資金繰りの圧力と学術研究をもとにした模式図。実際に起きた売却の時系列を示すものではない。",
+   "dim": [
+    340,
+    305
+   ],
+   "legend": {
+    "en": [
+     "Convergence trades lose money",
+     "Market spreads widen",
+     "Equity capital contracts",
+     "Effective leverage increases",
+     "Creditors demand collateral",
+     "The fund loses financial flexibility",
+     "Positions face distressed liquidation",
+     "Market depth becomes critical",
+     "POTENTIAL PRICE FEEDBACK"
+    ],
+    "zh": [
+     "收敛交易亏钱",
+     "市场价差扩大",
+     "净资产缩水",
+     "实际杠杆上升",
+     "债主索要抵押品",
+     "基金腾挪的余地变小",
+     "持仓面临被迫抛售",
+     "市场深度变得关键",
+     "价格可能反过来加剧压力"
+    ],
+    "ja": [
+     "収束を狙った取引で損失",
+     "市場の価格差が開く",
+     "自己資本が減る",
+     "実効レバレッジ上昇",
+     "債権者が担保を求める",
+     "資金繰りの余裕を失う",
+     "追い込まれた売却の恐れ",
+     "市場の厚みが鍵を握る",
+     "価格への波及も"
+    ]
+   },
+   "alt": {
+    "en": "Wider spreads erode equity and raise leverage. A collateral call can force sales, which may widen spreads again.",
+    "zh": "价差扩大，权益缩水，杠杆升高。追缴抵押品可能逼出卖盘，再度拉大价差。",
+    "ja": "価格差が開くと自己資本が減り、倍率が上がる。追い担保を求められて売ると再び差が開きかねない。"
+   }
+  },
+  {
+   "id": "189",
+   "kind": "p",
+   "en": "We do not need to identify a single mastermind responsible for LTCM's downfall. The structural asymmetry is sufficiently compelling. The market has discovered that the fund cannot necessarily wait for the market.",
+   "zh": "不必非找出一个幕后主使，才讲得通 LTCM 怎么走到了这一步。光是双方处境的悬殊就足够了。市场看出了一个秘密。LTCM 未必有命等到市场回头。",
+   "ja": "LTCMを倒した黒幕を一人、探し出さなくても話は通る。両者の立場の違いだけで十分に強烈だ。市場は気づいた。LTCMには、市場が戻る日を待てるだけの時間がないかもしれない。"
+  },
+  {
+   "id": "192",
+   "kind": "quote",
+   "en": "Its investment thesis remains its own. Its time horizon increasingly belongs to its creditors.",
+   "zh": "看法还是自己的。能拿多久，越来越由债主说了算。",
+   "ja": "相場の見立ては、まだ自分たちのものだった。いつまで持てるかは、次第に貸し手が決めるようになった。"
+  },
+  {
+   "id": "194",
+   "kind": "h",
+   "en": "10 · The Telephone Call",
+   "zh": "10　一通电话",
+   "ja": "10　一本の電話"
+  },
+  {
+   "id": "195",
+   "kind": "caption",
+   "en": "Friday, September 18, 1998.",
+   "zh": "1998 年 9 月 18 日，星期五。",
+   "ja": "1998年9月18日、金曜日。"
+  },
+  {
+   "id": "196",
+   "kind": "p",
+   "en": "The partners have already called William McDonough, president of the Federal Reserve Bank of New York, early in September. Now they call again. One of the firms helping them raise capital wants to show the Fed what it knows. The partners would prefer to do the explaining themselves. Two days later a New York Fed team visits the fund. What comes into focus is the enormous scale of its interconnected financial positions. The question facing the Federal Reserve has grown far beyond whether one hedge fund will fail.",
+   "zh": "月初，合伙人们就给纽约联储行长威廉·麦克唐纳打过电话。现在，又一通电话来了。一家帮他们筹钱的机构想把自己掌握的情况告诉联储。合伙人们说，还是让我们自己来讲吧。两天后，纽约联储一行登门。逐渐显出轮廓的，是大得惊人、彼此牵连的一张仓位网。美联储要考虑的问题，早已超出一家对冲基金会不会倒。",
+   "ja": "月の初めに、パートナーたちはすでにニューヨーク連銀のマクドナー総裁に電話を入れていた。また電話がかかる。資本集めを手伝う会社の一つが、手持ちの情報を連銀に見せたいという。説明なら自分たちでしたい、とパートナーたちは申し出た。二日後、ニューヨーク連銀の一行がファンドを訪ねる。輪郭を現したのは、複雑につながった持ち高の途方もない大きさだ。連銀の前にある問題は、ヘッジファンド一つが潰れるかどうかをはるかに超えていた。"
+  },
+  {
+   "id": "200",
+   "kind": "p",
+   "en": "Hedge funds fail. Investors lose money. That is an ordinary consequence of financial risk-taking. The extraordinary concern is what might happen immediately afterward. Consider a bank that has lent money to LTCM and received securities as collateral. If LTCM defaults, the bank may need to sell those securities.",
+   "zh": "对冲基金会倒，投资人会赔钱。冒险做投资，有这样的下场并不新鲜。叫人不安的是，紧接着会发生什么。比如一家银行贷了钱给 LTCM，收了一批证券做担保。要是 LTCM 违约，银行可能得把这批证券卖掉。",
+   "ja": "ヘッジファンドは潰れることがある。投資家も損をする。リスクを引き受けた結果としては珍しくない。気がかりなのは、その直後に何が起きるかだ。LTCMに金を貸し、有価証券を担保に取った銀行を一つ考えよう。LTCMが債務不履行に陥れば、この銀行は担保を売る必要に迫られるかもしれない。"
+  },
+  {
+   "id": "204",
+   "kind": "p",
+   "en": "But other banks may hold similar securities. They may also wish to sell them. Numerous institutions may simultaneously attempt to close related derivative positions. The first seller might obtain an acceptable price. The twentieth seller might discover that the first nineteen have already destroyed the market's capacity to absorb another transaction. The value of everyone's remaining collateral could then deteriorate.",
+   "zh": "别家银行手里也许正握着差不多的证券。它们也想卖。相互牵连的衍生品，十几家机构也许正赶着一起平仓。头一家卖，还卖得到个过得去的价钱。轮到第二十家，才发现前十九家已经把市场上能接货的买盘用光了。大家手里没卖掉的抵押品，跟着一起掉价。",
+   "ja": "ほかの銀行も似たような証券を持っていて、やはり売りたいかもしれない。多くの金融機関が、関連するデリバティブをいっせいに手じまおうとするかもしれない。最初の売り手はまずまずの値で売れるだろう。二十番目は、前の十九社が市場の買い余力を使い切ったと知るかもしれない。皆の手元にまだ残っている担保の価値まで下がっていく。"
+  },
+  {
+   "id": "208",
+   "kind": "p",
+   "en": "The crisis could spread to institutions that had never invested a dollar in LTCM.",
+   "zh": "有些机构，连一美元也没投过 LTCM，一样可能遭殃。",
+   "ja": "LTCMに一ドルも出資したことのない金融機関にまで、危機が及びうる。"
+  },
+  {
+   "id": "209",
+   "kind": "figure",
+   "art": "04-209.svg",
+   "en": "THE COUNTERPARTY NETWORK · Schematic\nIllustrative network, not a map of actual bilateral exposures. Each line represents a possible financing or derivative relationship.",
+   "zh": "交易对手织成的网 · 示意\n每一条线都可能是一笔融资，也可能是一份衍生品合约。为讲解而画，未还原各机构之间的实际敞口。",
+   "ja": "取引相手の網 · 模式図\n一本の線は、ありうる融資関係またはデリバティブ取引を表す。個々の実際の取引額を示す図ではない。",
+   "dim": [
+    340,
+    230
+   ],
+   "legend": {
+    "en": [
+     "Bank A",
+     "Dealer B",
+     "Bank C",
+     "Dealer D",
+     "Bank E",
+     "Bank F",
+     "Dealer G",
+     "LTCM",
+     "Distressed"
+    ],
+    "zh": [
+     "银行 A",
+     "交易商 B",
+     "银行 C",
+     "交易商 D",
+     "银行 E",
+     "银行 F",
+     "交易商 G",
+     "LTCM",
+     "陷入困境"
+    ],
+    "ja": [
+     "銀行A",
+     "業者B",
+     "銀行C",
+     "業者D",
+     "銀行E",
+     "銀行F",
+     "業者G",
+     "LTCM",
+     "窮地"
+    ]
+   },
+   "alt": {
+    "en": "Seven hypothetical banks and dealers are connected to a single distressed fund at the center.",
+    "zh": "七家假设的银行和交易商，连向中心同一只陷入困境的基金。",
+    "ja": "中央で窮地にある一つのファンドに、仮の銀行や証券会社など七社がつながっている。"
+   }
+  },
+  {
+   "id": "210",
+   "kind": "p",
+   "en": "The fund is no longer merely a troubled investor. It has become an interconnected financial hazard. The distinction is subtle, but it changes everything. In the first three episodes of our anthology, governments confront threats against their currencies.",
+   "zh": "一家投资人出了麻烦，和那家投资人牵起的一整张网都出了危险，听来只差一点，事情却完全变了。头三章里，政府出场，是因为有人盯上了它们要守的货币。",
+   "ja": "一人の投資家が苦境にある。その投資家につながる網全体が危うい。言葉にすれば小さな違いだが、これで話はすっかり変わる。最初の三話で政府が乗り出したのは、自分たちの守る通貨が脅かされたからだった。"
+  },
+  {
+   "id": "214",
+   "kind": "p",
+   "en": "In this episode, a private financial institution becomes sufficiently interconnected that government officials become concerned about the consequences of its destruction. The apparent prey has become dangerous even in defeat.",
+   "zh": "这一章，一家私人金融机构跟外头牵得太深，深到政府官员也得担心它倒下去会怎么样。眼前这头猎物，就算已经输了，也还是危险。",
+   "ja": "今度は民間の金融機関一社があまりに多くの相手とつながり、その崩壊の行方を政府の人間が案じている。獲物に見えた相手は、負けてもなお危険だった。"
+  },
+  {
+   "id": "216",
+   "kind": "h",
+   "en": "11 · The Billionaire at the Door",
+   "zh": "11　门口的亿万富翁",
+   "ja": "11　扉の前の大富豪"
+  },
+  {
+   "id": "217",
+   "kind": "caption",
+   "en": "Wednesday, September 23, 1998.",
+   "zh": "1998 年 9 月 23 日，星期三。",
+   "ja": "1998年9月23日、水曜日。"
+  },
+  {
+   "id": "218",
+   "kind": "p",
+   "en": "Wall Street’s major financial institutions are discussing how to prevent LTCM’s disorderly collapse. Then, at about 11.30 a.m., an unexpected alternative arrives. An offer from Warren Buffett’s Berkshire Hathaway, Goldman Sachs and AIG. Federal Reserve History describes a $250 million buyout and another $3.75 billion in new capital. The offer expires at 12.30 p.m. An hour. LTCM officials later tell the GAO that they could not obtain the necessary approvals in an hour. The deal slips away.",
+   "zh": "华尔街几家大机构正在商量，怎样才能不让 LTCM 轰然倒地。上午十一点半左右，门口忽然来了另一个选择。报价的是沃伦·巴菲特的伯克希尔·哈撒韦，连同高盛和美国国际集团（AIG）。按美联储历史文章的说法，2.5 亿美元买下，再注入 37.5 亿美元。报价到中午十二点半失效。一个钟头。LTCM 的人后来告诉 GAO，这么短的时间，办不齐所需的批准手续。这笔交易擦肩而过。",
+   "ja": "ウォール街の大手金融機関が、LTCMの無秩序な破綻をどう防ぐか話し合っていた。午前11時半ごろ、思いがけない別の案が届く。ウォーレン・バフェットのバークシャー・ハサウェイ、ゴールドマン・サックス、AIGからの申し出だ。米連邦準備制度の歴史記事によれば、2億5,000万ドルで買い取り、さらに37億5,000万ドルを入れる。返事の期限は午後0時半。たった一時間。LTCMの関係者はのちにGAOに、一時間では必要な承認を取りつけられなかったと語った。取引は成立せずに終わる。"
+  },
+  {
+   "id": "222",
+   "kind": "p",
+   "en": "But pause the film here. This is one of the most fascinating moments in the entire story. Some of the world's most sophisticated investors are trying desperately to escape their portfolio. Another extraordinarily sophisticated investor is considering acquiring it.",
+   "zh": "让电影在这里停一停。全篇最有意思的时刻之一来了。世上最精明的一群投资人，正拼命想从自己做出来的组合里脱身。另一个同样精明的投资人，正琢磨把它买下来。",
+   "ja": "ここで映像を止めたい。この物語でもとりわけ面白い一瞬だ。世界でも指折りの目利きたちが、自分たちの運用するポートフォリオの窮地を脱しようと必死になっている。そこへ、やはり指折りの目利きが、それを買い取ろうかと考えている。"
+  },
+  {
+   "id": "226",
+   "kind": "p",
+   "en": "How can both positions make economic sense?",
+   "zh": "两边怎么可能都算得通？",
+   "ja": "どうしてどちらにも勘定が合うのだろう。"
+  },
+  {
+   "id": "227",
+   "kind": "p",
+   "en": "Because the same assets can have radically different value to owners with different financing structures. Imagine two investors who purchase precisely the same distressed bond. The first finances it with short-term borrowing and must satisfy daily collateral demands. The second purchases it with available cash and possesses the financial resources to wait for several years.",
+   "zh": "同样一批资产，换个筹钱的办法，换个主人，身价就可能天差地远。想象两个人，买的是同一只身陷困境的债券。甲借短钱买，每天都得应付抵押品的要求。乙拿手头的现钱买，等上几年，家底也撑得住。",
+   "ja": "同じ資産でも、持ち主の資金の出どころ次第で、持ち主にとっての価値がまるで違ってくる。二人がそっくり同じ経営難の会社の債券を買ったとしよう。一人は短い期限で金を借り、日々の担保請求に応じなければならない。もう一人は手持ちの現金で買い、何年も待てるだけの余裕がある。"
+  },
+  {
+   "id": "231",
+   "kind": "p",
+   "en": "They have bought the same security. They have not bought the same risk.",
+   "zh": "买的是同一张债券。买到手的风险，却各有各的。",
+   "ja": "買った債券は同じだ。引き受けたリスクは違う。"
+  },
+  {
+   "id": "233",
+   "kind": "figure",
+   "en": "The distressed owner\nImmediate obligations\nLimited liquidity\nRestricted holding period\nVulnerable to forced sales\nThe patient buyer\nAvailable capital\nGreater funding flexibility\nPotentially longer horizon\nCan consider distressed prices",
+   "zh": "急着脱身的主人\n眼下就得付钱\n手头能动用的现金有限\n能持有多久，由不得自己\n容易被迫卖出\n等得起的买家\n手上有可用的本钱\n融资更能周转\n眼光有机会放得更长\n可以掂量急售价合不合算",
+   "ja": "追い詰められた持ち主\n支払いが間近\n使える金が乏しい\n保有できる期間に縛りがある\n売却を迫られやすい\n待てる買い手\n使える元手がある\n調達に融通が利く\n長く持てる可能性がある\n売り急ぎの値段に妙味があるか考えられる",
+   "layout": "compare",
+   "groups": [
+    0,
+    5,
+    10
+   ]
+  },
+  {
+   "id": "234",
+   "kind": "caption",
+   "en": "Conceptual comparison of financing structures, not a reconstruction of Buffett's proposed funding arrangements.",
+   "zh": "这里比较的是两种假设的筹资方式。巴菲特的收购方案具体怎么筹钱，得另看交易文件。",
+   "ja": "二通りの資金の用意の仕方を比べた例で、バフェットらの調達案を再現したものではない。"
+  },
+  {
+   "id": "235",
+   "kind": "p",
+   "en": "This is the asymmetry of survival in its purest form. The investment opportunity may not belong to the person who discovers it. It may ultimately belong to the person who can afford to own it.",
+   "zh": "所谓生存上的不对称，最纯粹的样子就在这里。发现机会的人，未必有福气享用它。到头来，机会可能归了那个养得起这笔投资的人。",
+   "ja": "生き延びる力の非対称が、これほどくっきり見えることはない。投資の機会は、それを見つけた人のものになるとはかぎらない。最後に手にするのは、持ち続ける費用を払える人かもしれない。"
+  },
+  {
+   "id": "238",
+   "kind": "h",
+   "en": "12 · Wall Street Buys Time",
+   "zh": "12　华尔街出钱买时间",
+   "ja": "12　ウォール街が時間を買った"
+  },
+  {
+   "id": "239",
+   "kind": "p",
+   "en": "By the evening of September 23, fourteen banks and securities firms agree to recapitalize LTCM. The transaction provides $3.625 billion in new equity. In exchange, the consortium acquires 90% of the fund and establishes oversight of its operations. The agreement is reached on September 23. According to the subsequent GAO investigation, the capital is contributed on September 28.",
+   "zh": "9 月 23 日傍晚，十四家银行和证券公司谈妥，为 LTCM 注入 36.25 亿美元新资本。作为交换，财团取得基金 90% 的权益，接手监督基金运作。23 日谈成，钱哪天才到？GAO 后来的调查给出了日子，9 月 28 日。",
+   "ja": "9月23日の夕刻、銀行や証券会社合わせて14社がLTCMの資本増強で合意する。新たに36億2,500万ドルを出す。引き換えに、企業連合はファンドの持ち分の90%を取得し、運営を監督する。合意は23日。では資金が入ったのはいつか。のちのGAOの調べでは9月28日だ。"
+  },
+  {
+   "id": "242",
+   "kind": "p",
+   "en": "The Federal Reserve facilitates the negotiations but does not finance the recapitalization with its own money.",
+   "zh": "美联储帮忙把人请到谈判桌前。注资的钱，它一分也没出。",
+   "ja": "連銀は話し合いを取り持った。増資に自らの金は一銭も出していない。"
+  },
+  {
+   "id": "243",
+   "kind": "figure",
+   "art": "04-243.svg",
+   "en": "THE RESCUE · SEPTEMBER 1998\n$3.625 billion\nPrivate-sector recapitalization\nConsortium ownership\n90%\nExisting owners\n10%\nParticipating institutions\n14\nFederal Reserve capital injected into rescue\n$0",
+   "zh": "救援 · 1998 年 9 月\n36.25 亿美元\n私人机构注资\n财团取得的份额\n90%\n原有投资人保留\n10%\n参与机构\n14 家\n美联储为救援注入的资本\n0 美元",
+   "ja": "救済 · 1998年9月\n36億2,500万ドル\n民間による資本注入\n企業連合の持ち分\n90%\n従来の出資者の持ち分\n10%\n参加金融機関\n14社\n連銀が注入した資本\n0ドル",
+   "layout": "ledger",
+   "groups": [
+    3,
+    5,
+    7,
+    9,
+    11
+   ],
+   "dim": [
+    120,
+    120
+   ],
+   "legend": {
+    "en": [
+     "90%",
+     "New owners"
+    ],
+    "zh": [
+     "90%",
+     "新主人"
+    ],
+    "ja": [
+     "90%",
+     "新たな所有者"
+    ]
+   },
+   "alt": {
+    "en": "Nine tenths of ownership passes to the recapitalizing consortium. The original investors keep a tenth.",
+    "zh": "新出资的财团拿走九成权益，原有投资人留下一成。",
+    "ja": "増資に応じた企業連合に持ち分の九割が移り、従来の出資者に一割が残る。"
+   },
+   "parts": {
+    "start": 0,
+    "total": 100,
+    "segments": [
+     90,
+     10
+    ]
+   }
+  },
+  {
+   "id": "244",
+   "kind": "p",
+   "en": "Look down the list and you will recognize names that figure in later financial crises. Goldman Sachs, Merrill Lynch, J.P. Morgan, Morgan Stanley, UBS, Credit Suisse First Boston, Deutsche Bank and Lehman Brothers are all there. For the original LTCM investors, the result is devastating. They have already suffered enormous declines in capital. Now their remaining ownership is substantially diluted, while authority over the fund’s portfolio passes to its rescuers.",
+   "zh": "顺着名单读下去，后来几场金融危机里的老面孔，一张张都在。高盛、美林、摩根公司、摩根士丹利、瑞银、瑞士信贷第一波士顿、德意志银行、雷曼兄弟。对 LTCM 最早的投资人来说，这个结局惨烈。本钱已经赔掉一大半，剩下的份额又被大幅稀释。以后这批投资怎么处置，轮到救他们的人做主了。",
+   "ja": "名簿をたどると、その後の金融危機にも登場する顔ぶれが並ぶ。ゴールドマン・サックス、メリルリンチ、J・P・モルガン、モルガン・スタンレー、UBS、クレディ・スイス・ファースト・ボストン、ドイツ銀行、リーマン・ブラザーズ。LTCMに初めから出資していた人々には惨憺たる結果だった。すでに元手の大半を失い、残った持ち分も大きく薄まった。何をどう運用するかを決める権限が、救済した側に移った。"
+  },
+  {
+   "id": "247",
+   "kind": "p",
+   "en": "Yet those rescuers are not acting out of charity. The participating financial institutions have their own reasons to prevent an immediate, chaotic liquidation. They possess claims against LTCM, related exposures and positions that could be damaged by widespread market distress. The rescue is an attempt to transform a potentially uncontrolled fire sale into a managed reduction of risk. What Wall Street purchases that September evening is more than a portfolio.",
+   "zh": "来救场的也有自己的账要算。它们有的对 LTCM 持有债权，有的做着相关交易，市场一乱，自己手里的仓位也可能受伤。与其任由大家一拥而上甩卖，不如有人接手，有次序地把风险降下来。那个九月的傍晚，华尔街买下的，除了一篮子资产，还有一样东西。",
+   "ja": "救済に来た側にも自分の勘定がある。LTCMへの債権を持つ会社も、関連する取引を抱える会社もいる。市場が広く混乱すれば、自分の持ち高にも傷がつきかねない。歯止めの利かない投げ売りを、管理の行き届くリスク削減へと変えようとした。あの9月の夕刻、ウォール街はポートフォリオと一緒に、もう一つのものを買った。"
+  },
+  {
+   "id": "251",
+   "kind": "quote",
+   "en": "It purchases time.",
+   "zh": "时间。",
+   "ja": "時間だ。"
+  },
+  {
+   "id": "252",
+   "kind": "h",
+   "en": "13 · The Portfolio That Outlived Its Owners' Control",
+   "zh": "13　主人失去控制，组合还在",
+   "ja": "13　持ち主の手を離れても残ったポートフォリオ"
+  },
+  {
+   "id": "253",
+   "kind": "p",
+   "en": "There is one final twist in the LTCM story that deserves far more attention than it usually receives. The rescue consortium eventually recovered its invested capital. According to the GAO's February 23, 2000 report, the remaining balance of the consortium's $3.6 billion investment was returned on December 16, 1999, following earlier capital distributions. The original LTCM entities were subsequently being liquidated and were expected to cease operations in 2000.",
+   "zh": "这段故事还有最后一折，很少有人给它应有的篇幅。救援财团后来收回了投入的本金。GAO 在 2000 年 2 月 23 日的报告里写道，前几次已经分批退过钱。1999 年 12 月 16 日，约 36 亿美元出资的最后一笔余额也退清了。报告发表时，原来那几家 LTCM 实体正在清算，预计 2000 年结束营业。",
+   "ja": "この物語には、もっと語られていい最後のひとひねりがある。救済のために集まった金融機関は、やがて出資元本を回収した。2000年2月23日付のGAOの報告によれば、何度かに分けて資本を返したのち、1999年12月16日、約36億ドルの出資の残りがすべて返還された。報告の時点で旧LTCMの各法人は清算中で、2000年に営業を終える見通しだった。"
+  },
+  {
+   "id": "257",
+   "kind": "figure",
+   "en": "THE TWO ENDINGS OF LTCM\nOriginal investors\n−87.5%\nApproximate capital erosion using the SEC's pre-workout estimate\n10%\nRemaining ownership after recapitalization\nRescue consortium\n$3.625B\nNew equity committed in September 1998\nCapital returned\nBy December 16, 1999\nDifferent investor groups, capital bases and investment periods. The consortium's capital recovery is not a calculation of its total investment return.",
+   "zh": "LTCM 的两个结局\n原有投资人\n−87.5%\n按 SEC 所报救援前夕的资本估计，相对年初的减幅\n10%\n注资后留在手里的份额\n救援财团\n36.25 亿美元\n1998 年 9 月承诺注入的新资本\n本金全部收回\n截至 1999 年 12 月 16 日\n两拨投资人，投入的本钱不同，持有的时间也不同。收回了本金，凭这一点还算不出财团的总回报。",
+   "ja": "LTCMの二つの結末\n従来の出資者\n−87.5%\nSECの救済直前の推計から計算した年初比の資本減少率\n10%\n増資後に残った持ち分\n救済した企業連合\n36億2,500万ドル\n1998年9月に出資を約束した新しい自己資本\n元本を回収\n1999年12月16日までに\n二つのグループで元手も運用期間も異なる。企業連合が元本を回収したことから投資全体の収益率はわからない。",
+   "layout": "compare",
+   "groups": [
+    1,
+    6,
+    11
+   ]
+  },
+  {
+   "id": "258",
+   "kind": "p",
+   "en": "The portfolio contained sufficient recoverable value for the new investors to retrieve their capital through a managed wind-down. That does not establish that every original investment thesis was correct. But it demonstrates something extraordinarily important. The catastrophe was not simply about the value of the assets.",
+   "zh": "那套组合里，原来还有足够的价值，可以让新主人慢慢拆开，拿回本钱。这当然不能证明当初每一笔交易都看对了。可它说清了一件了不得的事。这场灾难，光问资产值多少，解释不完。",
+   "ja": "新しい出資者が管理しながら時間をかけて解けば、元手を回収できるだけの価値がポートフォリオに残っていた。当初の一つひとつの見立てが正しかったと証明されたわけではない。それでも、ひどく大事なことがわかる。資産にいくらの値打ちがあったかだけでは、この惨事は説明できない。"
+  },
+  {
+   "id": "262",
+   "kind": "p",
+   "en": "It was about the relationship between those assets, the capital supporting them, and the time available to realize their value. The original owners lost something even more precious than money. They lost the right to decide what to do with their investments.",
+   "zh": "还要问，托住这批资产的本钱有多少，留给主人把价值变成现钱的时间有多长。三者之间是什么关系。旧主人失去了比钱还珍贵的东西。自己的投资，自己说了算的权利。",
+   "ja": "資産と、それを支える元手と、その値打ちを現金にするまでに許された時間。この三つがどう釣り合っていたかだ。元の持ち主は金よりも貴重なものを失った。自分の投資をどうするか、自分で決める権利だ。"
+  },
+  {
+   "id": "265",
+   "kind": "h",
+   "en": "14 · A Letter to the Next Generation of Quantitative Traders",
+   "zh": "14　给下一代量化交易员的信",
+   "ja": "14　次の世代のクオンツに宛てる手紙"
+  },
+  {
+   "id": "266",
+   "kind": "p",
+   "en": "Nearly three decades later, artificial intelligence is entering financial markets with capabilities that the founders of LTCM could scarcely have imagined. Models can examine enormous datasets. Agents can generate strategies, write execution systems, monitor markets and evaluate competing hypotheses. The intellectual machinery is becoming increasingly sophisticated. And still, LTCM has an uncomfortable question for us.",
+   "zh": "将近三十年后，带着当年 LTCM 的创办人恐怕也难以想象的本领，人工智能走进了金融市场。模型能翻遍海量数据。智能体会想策略、写交易执行程序、盯盘、拿几种假设逐一比对。用来动脑筋的机器越来越精密。可 LTCM 还留了一道叫人不自在的问题给我们。",
+   "ja": "三十年近くたったいま、LTCMの創業者たちにも想像しにくかったような力を備えて、AIが金融市場に入ってきた。モデルは膨大なデータを調べられる。エージェントが戦略を考え、注文執行のシステムを書き、市場を見張り、競合する仮説を吟味できる。知的な作業のための機械は、ますます精巧になる。それでもLTCMは、答えづらい問いを私たちに残している。"
+  },
+  {
+   "id": "270",
+   "kind": "quote",
+   "en": "What happens if we make financial intelligence vastly more powerful without making its financing architecture more resilient?",
+   "zh": "要是管钱的头脑聪明了千百倍，给它供钱的办法还是一样经不起冲击，会怎么样？",
+   "ja": "金を運用する頭脳だけが飛躍的に賢くなって、それを支える資金の仕組みが相変わらずもろいままなら、何が起きるだろう。"
+  },
+  {
+   "id": "271",
+   "kind": "p",
+   "en": "For anyone building quantitative investment systems, five separate questions must be answered.",
+   "zh": "给量化投资写系统，有五道题，得分开答。",
+   "ja": "数量的な手法で運用するシステムをつくるなら、五つの問いに一つずつ答えてほしい。"
+  },
+  {
+   "id": "272",
+   "kind": "table",
+   "en": "Question | What it actually tests\nDoes the strategy have an edge? | Statistical validity\nCan the edge survive changing markets? | Regime robustness\nCan the portfolio withstand correlated losses? | Structural diversification\nCan the positions be closed under stress? | Execution and liquidity\nCan the owner survive until the thesis resolves? | Financial sovereignty",
+   "zh": "要问的话 | 真正考的是什么\n这套策略真有优势吗？ | 统计上站不站得住\n市场换个脾气，优势还在吗？ | 适应不同市场环境的能力\n几处同时亏钱，组合扛得住吗？ | 风险是不是真的分散\n最紧张的时候，仓位平得掉吗？ | 成交能力与流动性\n答案揭晓之前，主人活得下来吗？ | 自己的钱，自己还能不能做主",
+   "ja": "問い | 何が試されているか\n戦略に優位性はあるか | 統計的な裏づけ\n市場の性質が変わっても効くか | 環境の変化への強さ\n連動して出る損失に耐えられるか | リスクの源が分かれているか\n市場が荒れたときに手じまえるか | 注文の執行と流動性\n見立ての答えが出るまで持ち主は生き残れるか | 資金の使い方を自分で決める力"
+  },
+  {
+   "id": "273",
+   "kind": "p",
+   "en": "The first question is intellectually seductive. The last question is existential. A strategy may pass thousands of historical simulations and still fail because the assumptions governing financing, collateral and execution change simultaneously. A backtest can tell you what your portfolio would have earned under specified assumptions.",
+   "zh": "第一道题最勾人动脑。最后一道题要命。一套策略，回测几千次都能过关，等到融资条件、抵押要求、成交环境一起变了，还是可能倒下。回测能告诉你，假设逐条成立，组合当年能赚多少钱。",
+   "ja": "一つ目は知性をくすぐる。最後の一つには生き死にがかかっている。過去の相場で何千回試して合格した戦略でも、資金調達、担保、注文執行の前提がいっぺんに変われば破綻しかねない。バックテストは、決めた前提のもとでいくら稼げたかを教えてくれる。"
+  },
+  {
+   "id": "277",
+   "kind": "p",
+   "en": "It cannot, by itself, tell you whether your creditors would have allowed you to remain invested. The distinction between predictive intelligence and survival intelligence deserves to become a central principle of quantitative research.",
+   "zh": "回测自己可答不了，当年借钱给你的人，肯不肯让你把仓位留到那一天。会预测，跟懂得怎样活到预测兑现，应该成为量化研究里两门同样要紧的学问。",
+   "ja": "だがその計算だけでは、貸し手がその日まで持たせてくれたかどうかはわからない。先を読む知恵と、その日まで生き延びる知恵。この二つを分けて考えることを、クオンツの研究の真ん中に置きたい。"
+  },
+  {
+   "id": "280",
+   "kind": "h",
+   "en": "Coda · The Equation Was Not the Enemy",
+   "zh": "尾声　方程式何罪之有",
+   "ja": "終幕　方程式に罪はあったか"
+  },
+  {
+   "id": "281",
+   "kind": "p",
+   "en": "Our film returns to the mathematical equations with which it began. Nothing about the collapse of LTCM invalidates the intellectual achievements of Robert Merton or Myron Scholes. Their contributions to financial economics remain extraordinary. The tragedy was not that mathematics had failed humanity.",
+   "zh": "片尾，镜头回到片头的那几行方程式。LTCM 倒下，并没有推翻默顿和斯科尔斯的学术成就。他们对金融经济学的贡献依然了不起。这场悲剧，怪不到数学辜负了人类。",
+   "ja": "映画は冒頭の数式に戻る。LTCMの破綻でマートンやショールズの研究成果が覆ることは何もない。金融経済学に残した仕事はいまもすばらしい。この悲劇を、数学が人間を裏切った話にするのは見当違いだ。"
+  },
+  {
+   "id": "285",
+   "kind": "p",
+   "en": "It was that an institution had placed too much financial weight upon a particular configuration of the world continuing to exist. A model describes relationships.",
+   "zh": "是一家机构把太重的身家，压在世界会一直按某种方式运转的假设上。模型写出事物之间的关系。",
+   "ja": "世界がある一つの形のまま動き続けることに、一つの組織があまりに大きな金額を賭けた。モデルは物事の関係を記述する。"
+  },
+  {
+   "id": "287",
+   "kind": "p",
+   "en": "A contract creates obligations. A balance sheet determines whether the owner has sufficient time to see those relationships recover.",
+   "zh": "合同写下非履行不可的义务。资产负债表决定，主人有没有时间等到那种关系恢复。",
+   "ja": "契約は守るべき義務を生む。かつての関係が戻るまで持ち主が待てるかどうかは、貸借対照表にかかっている。"
+  },
+  {
+   "id": "289",
+   "kind": "p",
+   "en": "The three are not interchangeable. The greatest financial intelligence is not necessarily the ability to discover what will eventually happen. It is the ability to construct a position that can survive everything that might happen in between.",
+   "zh": "这三样东西谁也替不了谁。金融上最了不起的聪明，或许还不在看准最后会发生什么。在于从今天到那一天，路上随便发生什么，你给自己搭的这个仓位都能活下来。",
+   "ja": "三つは互いの代わりにはならない。金融でいちばん優れた知性とは、最後に何が起きるかを言い当てる力とはかぎらない。そこへたどり着くまでのあいだに何があっても、生き延びられる持ち高を組む力かもしれない。"
+  },
+  {
+   "id": "292",
+   "kind": "quote",
+   "en": "The market does not need to disprove your equation. It only needs to make its solution arrive too late.",
+   "zh": "市场用不着证明你的方程式错了。只要让答案来晚一点。",
+   "ja": "市場は君の方程式が間違いだと証明する必要はない。答えが出るのを、手遅れになるまで遅らせればいい。"
+  },
+  {
+   "id": "294",
+   "kind": "field",
+   "art": "04-294.svg",
+   "en": "The Indebted Genius\nThe prey\nAn exceptionally leveraged relative-value portfolio\nThe visible weakness\nDisclosed losses and enormous market footprint\nThe hidden weakness\nCorrelated exposures and dependence on financing\nThe catalyst\nRussian financial crisis and global flight to liquidity\nThe mechanism\nSpread divergence, collateral demands and potential forced liquidation\nThe beneficiaries\nInstitutions with the resources to absorb distressed exposure\nThe resolution\nPrivate recapitalization and controlled liquidation\nIntelligence discovers opportunity.\nCapital purchases time.\nSurvival requires both.",
+   "zh": "负债的天才\n猎物\n杠杆极高的相对价值组合\n明处的软肋\n亏损已公开，持仓大得藏不住\n暗处的软肋\n风险彼此关联，还得靠融资续命\n导火索\n俄罗斯金融危机，全球资金涌向易变现的资产\n局是怎么形成的\n价差越拉越大，补担保品的要求接踵而来，随时可能被迫平仓\n谁得了利\n有财力接下困境仓位的机构\n收场\n私人财团注资，逐步平仓\n头脑发现机会。\n资本买来时间。\n活下去，两样都得有。",
+   "ja": "借金を背負った天才\n獲物\n巨額の借入で相対価格の差に賭けたポートフォリオ\n見える弱点\n公表された損失と隠しようのない取引規模\n隠れた弱点\n互いに連動するリスクと借入への依存\n引き金\nロシア金融危機と世界的な流動性への逃避\n仕組み\n価格差の拡大、担保の追加請求、強制決済の恐れ\n恩恵を受けた者\n苦境の持ち高を引き取る余力のあった機関\n結末\n民間資本の注入と管理下の清算\n頭脳が機会を見つける。\n資本が時間を買う。\n生き残るには、どちらも要る。",
+   "dim": [
+    320,
+    135
+   ],
+   "legend": {
+    "en": [
+     "INTELLIGENCE WITHOUT ENDURANCE"
+    ],
+    "zh": [
+     "聪明，却撑不到最后"
+    ],
+    "ja": [
+     "持ちこたえられない知性"
+    ]
+   },
+   "alt": {
+    "en": "Several elliptical paths meet around one red point. The caption pairs intelligence with the inability to endure.",
+    "zh": "几条椭圆轨迹围绕一个红点交错。图注说，聪明，却撑不到最后。",
+    "ja": "一つの赤い点を中心に楕円の軌道が交差する。添えられた言葉は「持ちこたえられない知性」。"
+   }
+  },
+  {
+   "id": "letter",
+   "kind": "letter",
+   "en": "Darling, the next episode introduces the size of the animal relative to the size of its escape route. LTCM teaches us about the inadequacy of survival capital. Amaranth will teach us about the inadequacy of the exit itself. Two very different ways to become prey.\nA young commodity trader. A multibillion-dollar hedge fund. An enormous bet on the price of winter. He had become so large that the market could no longer accommodate his departure.",
+   "zh": "亲爱的，下一回，把动物和它逃生的洞口摆在一起，量量大小。LTCM 教我们，撑到脱身的本钱会不够。Amaranth 要教我们，洞口本身也会不够大。沦为猎物，有这样两种截然不同的死法。\n一个年轻的商品交易员，一只管理着几十亿美元的对冲基金，一场押在冬天价钱上的豪赌。他长得太大了，大到整个市场都容不下他的离场。",
+   "ja": "ねえ、次は動物の大きさと、そこから逃げる穴の大きさを比べてみよう。LTCMでは逃げ切るまで持ちこたえる資金が足りなかった。Amaranthで足りなくなるのは、出口そのものの広さだ。獲物に転じる道にも、これほどの違いがある。\n若い商品トレーダー。数十億ドル規模のヘッジファンド。冬の値段に賭けた大勝負。彼があまりに大きくなったために、市場はもう、彼が出ていくだけの場所を用意できなかった。"
+  }
+ ],
+ "refs": [
+  [
+   "https://www.federalreservehistory.org/essays/ltcm-near-failure",
+   "Federal Reserve History, Fleming and Liu, 2013"
+  ],
+  [
+   "https://www.nobelprize.org/prizes/lists/all-nobel-prizes/all/",
+   "Nobel Prize list, 1997 economics award"
+  ],
+  [
+   "https://www.federalreserve.gov/boarddocs/testimony/1998/19981001.htm",
+   "Alan Greenspan testimony, Oct 1 1998"
+  ],
+  [
+   "https://www.newyorkfed.org/newsevents/speeches/1998/mcd981001.html",
+   "William McDonough testimony, Oct 1 1998"
+  ],
+  [
+   "https://www.cftc.gov/sites/default/files/tm/tmhedgefundreport.htm",
+   "President's Working Group, April 1999"
+  ],
+  [
+   "https://www.sec.gov/newsroom/speeches-statements/tsty1498-testimony-hedge-fund-activities-us-financial-markets",
+   "SEC congressional testimony"
+  ],
+  [
+   "https://www.gao.gov/products/ggd-00-3",
+   "GAO systemic risk report, Oct 29 1999"
+  ],
+  [
+   "https://www.gao.gov/assets/ggd-00-67r.pdf",
+   "GAO recapitalization report, Feb 23 2000, pp.1–3 and 5"
+  ],
+  [
+   "https://fred.stlouisfed.org/data/BAA10Y",
+   "FRED: BAA10Y historical data"
+  ],
+  [
+   "https://www.nber.org/papers/w10755",
+   "Brunnermeier & Pedersen · Predatory Trading, NBER 10755"
+  ],
+  [
+   "https://www.gao.gov/assets/ggd-00-3.pdf#page=41",
+   "GAO · LTCM balance sheet leverage, GGD-00-3, pp. 9 and 41"
+  ],
+  [
+   "https://www.federalreserve.gov/monetarypolicy/files/FOMC19980929meeting.pdf#page=99",
+   "Federal Open Market Committee · Discussion, September 29, 1998"
+  ],
+  [
+   "https://www.federalreservehistory.org/people/david-w-mullins-jr",
+   "Federal Reserve History · David W. Mullins Jr."
+  ],
+  [
+   "https://www.imf.org/external/pubs/ft/scr/1999/cr99100.pdf#page=82",
+   "IMF · Russian Federation, Recent Economic Developments, 1999, ¶98"
+  ],
+  [
+   "https://www.bis.org/media-releases/20020527-bis-quarterly-review-june-2002-international-banking-and-financial-market-developments",
+   "BIS · Furfine and Remolona on the liquidity spread, June 2002 review overview"
+  ],
+  [
+   "https://www.gao.gov/assets/ggd-00-67r.pdf#page=13",
+   "GAO · The Berkshire partnership offer, pp. 13–14"
+  ]
+ ],
+ "trace": {
+  "en": "Follow the telephone calls in [William McDonough’s testimony][4]. Watch how quickly the distance between a troubled fund and the Federal Reserve Bank of New York disappears.",
+  "zh": "顺着[麦克多诺的证词][4]，把电话一通通听下去。一家处境不妙的基金和纽约联储之间，原来可以在这么短的时间里，近到这个地步。",
+  "ja": "[マクドノーの証言][4]を開き、一本ずつ電話を追ってみよう。窮地にあるファンドとニューヨーク連銀との距離が、見る間に縮まっていく。"
+ }
+}

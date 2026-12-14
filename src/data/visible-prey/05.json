@@ -1,0 +1,1277 @@
+{
+ "episode": 5,
+ "blocks": [
+  {
+   "id": "1",
+   "kind": "title",
+   "en": "The Whale in the Shallow Sea",
+   "zh": "浅海里的鲸",
+   "ja": "浅瀬に迷い込んだ鯨"
+  },
+  {
+   "id": "2",
+   "kind": "deck",
+   "en": "How a trader became larger than his market, and discovered that wealth is not the same thing as an escape route.",
+   "zh": "有位交易员，长得比容得下他的市场还大。等他想走，才发现再多的钱也不等于一条退路。",
+   "ja": "市場が抱えきれないほど大きくなったトレーダーがいた。いくら金があっても、出口まで手に入るとはかぎらなかった。"
+  },
+  {
+   "id": "4",
+   "kind": "caption",
+   "en": "CALGARY, ALBERTA · GREENWICH, CONNECTICUT · SEPTEMBER 2006",
+   "zh": "加拿大阿尔伯塔省卡尔加里 · 美国康涅狄格州格林尼治 · 2006 年 9 月",
+   "ja": "カナダ・アルバータ州カルガリー、米コネティカット州グリニッジ · 2006年9月"
+  },
+  {
+   "id": "5",
+   "kind": "quote",
+   "en": "A small trader must understand the market.\nA large trader must understand what his own presence does to the market.\nAn extraordinarily large trader must understand whether there will still be a market when he needs to leave.",
+   "zh": "小交易员得看懂市场。\n大交易员还得看懂，自己一来，市场会变成什么样。\n再大下去，他得想明白，等他非走不可时，市场还在不在。",
+   "ja": "小さな取引をする者は、市場を知らなくてはならない。\n大きな取引をする者は、自分がそこにいることで市場がどう変わるかを知らなくてはならない。\n桁外れに大きな取引をする者は、去らねばならないとき、そこにまだ市場があるかを知らなくてはならない。"
+  },
+  {
+   "id": "6",
+   "kind": "h",
+   "en": "Overture · The Man Who Bought Winter",
+   "zh": "序幕　买下冬天的男人",
+   "ja": "序幕　冬を買った男"
+  },
+  {
+   "id": "7",
+   "kind": "p",
+   "en": "There is something beautifully theatrical about making a fortune from the weather. The summer ends. Temperatures fall. Millions of households turn on their heating. Gas flows through pipelines beneath frozen landscapes, connecting distant industrial facilities to the quiet domestic rituals of ordinary people. Somewhere in Calgary, a young commodity trader named Brian Hunter is betting enormous sums of money on the economic consequences of these seasonal changes.",
+   "zh": "靠天气发一笔大财，天生就是一出好戏。夏天过去，气温降下来，千家万户拧开暖气。冻土之下，天然气沿着管道流淌，一头连着远方的工业设施，一头连着寻常人家每天悄没声地做的那几个小动作。卡尔加里某处，一个叫布赖恩·亨特的年轻商品交易员，正拿天文数字的钱，押注这场季节更迭会带来怎样一笔经济账。",
+   "ja": "空模様ひとつで財を成すというのは、いかにも芝居になる。夏が終わり、気温が下がる。何百万もの家庭が暖房を入れる。凍てついた大地の下を天然ガスが流れ、パイプラインが遠くの工業施設と、家の中で人々が毎年繰り返す静かなしぐさとをつなぐ。カルガリーのどこかで、ブライアン・ハンターという若い商品トレーダーが、季節の移ろいがもたらす経済の変化に途方もない額の金を賭けている。"
+  },
+  {
+   "id": "10",
+   "kind": "p",
+   "en": "His job is a long way from operating gas wells, owning pipelines or keeping a family warm in Chicago. He trades the financial instruments through which the future price of that fuel is determined.",
+   "zh": "他做的事，离打理气井、铺设管道、让芝加哥一家人暖暖和和地过冬都很远。他买卖的是一纸纸金融合约，交易的人在上面谈妥，这团火几个月后值多少钱。",
+   "ja": "ガス井を動かすのとも、パイプを持つのとも、シカゴの一家を暖めるのとも、彼の仕事は遠く離れている。彼が売買するのは、あの家を暖めるガスの先々の値段を決める金融商品だ。"
+  },
+  {
+   "id": "14",
+   "kind": "p",
+   "en": "His employer is Amaranth Advisors, a multibillion-dollar hedge fund headquartered in Greenwich, Connecticut. The name Amaranth derives from a Greek word associated with a flower that never fades.",
+   "zh": "雇他的是一家管理着数十亿美元的对冲基金，Amaranth Advisors，总部在美国康涅狄格州格林尼治。Amaranth 这个名字从希腊语里来，说的是一种永不凋谢的花。",
+   "ja": "彼の勤め先は、米コネティカット州グリニッジに本拠を構え、数十億ドルを運用するヘッジファンド、アマランス・アドバイザーズ。アマランスという名はギリシャ語に由来し、色あせることのない花を思わせる。"
+  },
+  {
+   "id": "16",
+   "kind": "p",
+   "en": "It is an unfortunate choice. In September 2006, funds managed by Amaranth lose approximately $6 billion, around two-thirds of their value, largely through natural gas trading positions. The flower that was never supposed to fade withers in a matter of weeks. And the most fascinating part of the catastrophe takes us well beyond a bad bet on the weather.",
+   "zh": "偏偏取了这么个名字。2006 年 9 月，Amaranth 旗下的基金亏去约 60 亿美元，差不多是身家的三分之二。大头赔在天然气上。那朵说好不谢的花，几个星期就枯了。这场灾难最耐人寻味的部分，远远超出押错了天气。",
+   "ja": "よりによって、そんな名前を選んでしまった。2006年9月、アマランスが運用するファンドは約60億ドル、価値のおよそ三分の二を失った。大半は天然ガス取引での損だ。色あせないはずの花が、ものの数週間でしおれた。この悲劇のいちばん面白いところは、天気の読みが外れたという話のずっと先にある。"
+  },
+  {
+   "id": "20",
+   "kind": "p",
+   "en": "He had built a position so enormous that being wrong created a second, entirely different problem. How could he possibly get out?",
+   "zh": "亨特的仓位大到这个地步，一旦看错，第二个全然不同的问题就来了。他怎么出得去？",
+   "ja": "ハンターの持ち高はあまりに大きく、読みが外れると、まったく別の二つ目の問題が持ち上がった。どうやったら出ていけるのか。"
+  },
+  {
+   "id": "22",
+   "kind": "h",
+   "en": "01 · The Summer That Made a Legend",
+   "zh": "01　那个夏天，他成了传奇",
+   "ja": "01　伝説を生んだ夏"
+  },
+  {
+   "id": "24",
+   "kind": "p",
+   "en": "In August 2005, Hurricane Katrina strikes the Gulf Coast of the United States. Beyond the devastating human consequences, the hurricane disrupts an important part of America's energy infrastructure. Hurricane Rita follows in September. Natural gas supplies come under pressure. Energy prices rise. The financial value of having gas available during the coming winter increases. For traders positioned to benefit from these developments, the opportunities are enormous.",
+   "zh": "2005 年 8 月，飓风「卡特里娜」扑向美国墨西哥湾沿岸。除了惨重的人命和家园损失，美国能源供应的一处要害也遭到重创。9 月，「丽塔」接踵而至。天然气供应吃紧，能源价格上涨。手里有一批冬天能交付的气，忽然值钱多了。提早站在这一边的交易员，等来了大机会。",
+   "ja": "2005年8月、ハリケーン・カトリーナが米国のメキシコ湾岸を襲う。甚大な人的被害に加え、米国のエネルギー供給を支える重要な設備も打撃を受けた。9月にはリタが続く。天然ガスの供給が細り、エネルギー価格が上がった。冬が来たとき手に入るガスの値打ちが増した。そうなれば利益の出る持ち高をあらかじめつくっていた人には、大きな機会が訪れた。"
+  },
+  {
+   "id": "28",
+   "kind": "p",
+   "en": "Amaranth's energy trading operation generates substantial profits. The fund, originally established as a diversified, multi-strategy investment organization by Nicholas Maounis, becomes increasingly dependent upon its energy desk. According to the Banque de France's December 2006 Financial Stability Review, energy positions eventually accounted for around half of the fund's assets and approximately three-quarters of its gains before the collapse.",
+   "zh": "Amaranth 的能源交易赚了大钱。尼古拉斯·毛尼斯创办这家基金时，走的是多策略、分散投资的路。如今，基金越来越离不开能源交易台。据法国央行 2006 年 12 月的《金融稳定评估》，出事前，能源仓位已占基金资产约一半，贡献了约四分之三的盈利。",
+   "ja": "アマランスのエネルギー部門が大きく稼いだ。ニコラス・マウニスが創業したときは、いくつもの戦略に投資を分けるファンドだった。それが次第に、エネルギーの取引デスク頼みになっていく。フランス銀行の2006年12月の金融安定報告によれば、破綻前、エネルギー関連の持ち高は資産のおよそ半分を占め、利益の約四分の三を生んでいた。"
+  },
+  {
+   "id": "31",
+   "kind": "figure",
+   "en": "AMARANTH · CONCENTRATION BEFORE THE COLLAPSE\nEnergy's approximate share of assets\n50%\nEnergy's approximate share of gains\n75%\nApproximate historical figures reported by Banque de France. Asset allocation is not the same as derivative notional exposure.",
+   "zh": "Amaranth · 出事前，筹码下在哪里\n能源仓位约占资产\n50%\n能源交易约占盈利\n75%\n法国央行报告中的约数。资产怎么分配，和衍生品合约的名义金额是两种口径。",
+   "ja": "アマランス · 破綻前の集中度\n資産に占めるエネルギーの割合\n約50%\n利益に占めるエネルギーの割合\n約75%\nフランス銀行の報告にある概数。資産配分とデリバティブの想定元本は別の尺度だ。",
+   "layout": "ledger",
+   "groups": [
+    1,
+    3,
+    5
+   ],
+   "series": [
+    [
+     2,
+     50
+    ],
+    [
+     4,
+     75
+    ]
+   ],
+   "scale": 100
+  },
+  {
+   "id": "32",
+   "kind": "p",
+   "en": "Here we encounter a familiar organizational problem. Imagine that five divisions of a company generate modest, reliable profits. A sixth division suddenly produces more money than all the others combined. Where will management allocate its attention?",
+   "zh": "在公司里，这道题倒很眼熟。五个部门规规矩矩，赚得不多，胜在稳定。第六个部门突然冒尖，赚得比前五个加起来还多。接下来，老板的眼睛往哪儿看？",
+   "ja": "会社の中でよく出会う問題だ。五つの部門がささやかだが堅実な利益を上げている。六つ目の部門が突然、ほかの五つを束にしたより多く稼いだ。経営陣の目はどこを向くか。"
+  },
+  {
+   "id": "35",
+   "kind": "p",
+   "en": "Which division will receive additional resources?",
+   "zh": "人和钱，往哪个部门添？",
+   "ja": "人も金も、次はどの部門に回るか。"
+  },
+  {
+   "id": "36",
+   "kind": "p",
+   "en": "Whose judgment will become increasingly difficult to challenge?",
+   "zh": "往后开会，谁的话越来越难反驳？",
+   "ja": "会議で、誰の判断に異を唱えにくくなるだろう。"
+  },
+  {
+   "id": "37",
+   "kind": "p",
+   "en": "Exceptional performance can gradually rearrange the internal hierarchy of an institution. The most profitable department acquires influence. Its continued success becomes important to the entire organization. Diversification remains in the marketing materials. Concentration increasingly defines the economics.",
+   "zh": "拔尖的业绩，能不动声色地给一家机构重排座次。最赚钱的部门，说话最有分量。它明年还能不能这么赚，关乎全公司的日子。招募说明里，「分散投资」四个字还在。真正靠什么吃饭，却越来越集中。",
+   "ja": "飛び抜けた成績は、いつの間にか組織の力関係を並べ替える。いちばん稼ぐ部門が発言力を持つ。そこが稼ぎ続けてくれるかどうかに会社全体の暮らしがかかる。パンフレットには分散投資と書いてある。食べていくための頼みの綱は、次第に一本に絞られていく。"
+  },
+  {
+   "id": "41",
+   "kind": "h",
+   "en": "02 · The Price of March",
+   "zh": "02　三月值多少钱",
+   "ja": "02　三月の値段"
+  },
+  {
+   "id": "42",
+   "kind": "p",
+   "en": "Now let us understand the peculiar instrument at the center of the story. Natural gas is not worth the same amount at every point in the year. Winter brings heating demand. Spring generally brings relief from that demand, while summer consumption also depends on electricity generation and air conditioning. Storage capacity, production, pipeline constraints and expectations about the weather all influence the relative value of gas delivered in different months.",
+   "zh": "现在来认一认故事里这件奇特的工具。同样的天然气，一年里换个月份交货，价钱就不一样。冬天要供暖，开春暖气渐渐关了。到了夏天，还要看空调用多少电、发电烧多少气。库存能放多少，井里能产多少，管道能运多少，天气可能怎样，一起决定哪一个月的气更值钱。",
+   "ja": "ここで物語の中心にある独特の道具を見てみよう。同じ天然ガスでも、一年のいつ受け取るかで値打ちが違う。冬は暖房が要る。春にはその需要が一息つく。夏は冷房のための発電にも消費量が左右される。貯蔵の余地、生産量、パイプラインの制約、天候の見通し。どれも、何月に渡すガスがほかの月よりどれだけ高いかにかかわってくる。"
+  },
+  {
+   "id": "46",
+   "kind": "p",
+   "en": "A futures market allows participants to trade those future delivery prices today.",
+   "zh": "有了期货市场，几个月以后交的货，今天就能买卖它的价钱。",
+   "ja": "先物市場なら、何か月も先に受け渡すガスの値段を、今日売り買いできる。"
+  },
+  {
+   "id": "47",
+   "kind": "figure",
+   "art": "05-47.svg",
+   "en": "THE SEASONAL PRICE OF ENERGY · Conceptual illustration",
+   "zh": "能源的价钱也有四季 · 示意",
+   "ja": "エネルギーにも季節の値段がある · 模式図",
+   "dim": [
+    340,
+    200
+   ],
+   "legend": {
+    "en": [
+     "Winter",
+     "Spring",
+     "Summer",
+     "Autumn",
+     "Relative price",
+     "Illustrative seasonal pattern, not historical quotations"
+    ],
+    "zh": [
+     "冬",
+     "春",
+     "夏",
+     "秋",
+     "相对价格",
+     "季节走势示意，非历史报价"
+    ],
+    "ja": [
+     "冬",
+     "春",
+     "夏",
+     "秋",
+     "相対価格",
+     "季節性を示す模式図。実際の相場とは異なる"
+    ]
+   },
+   "alt": {
+    "en": "An illustrative curve falls from a winter high, dips in spring, rises modestly in summer and climbs toward the next winter.",
+    "zh": "示意曲线从冬天的高位落到春天的低谷，夏季略抬头，入冬前再往上走。",
+    "ja": "冬の高値から春の谷へ下がり、夏に少し持ち直し、次の冬に向けて上がる仮の曲線。"
+   }
+  },
+  {
+   "id": "48",
+   "kind": "p",
+   "en": "Hunter's central strategy involved trading differences between delivery months. One particularly important position was constructed around March and April 2007. March generally represents the end of the winter heating season. April represents the transition toward spring.",
+   "zh": "亨特的一门主业，就是买卖交割月份之间的差价。其中很要紧的一笔，横跨 2007 年的三月和四月。三月通常是冬季供暖的尾声。再翻一页日历，就要入春。",
+   "ja": "ハンターの主な取引の一つは、受け渡しの月どうしの値差を売買するものだった。とりわけ重要な一組が、2007年の3月と4月。3月は例年、冬の暖房シーズンの終わりに当たる。暦を一枚めくると春が来る。"
+  },
+  {
+   "id": "52",
+   "kind": "p",
+   "en": "Amaranth purchased exposure to March natural gas while selling exposure to April natural gas. The trade would benefit if the March price rose relative to the April price.",
+   "zh": "Amaranth 买三月的气，同时卖四月的气。只要三月的价格相对四月走高，这笔交易就能获利。",
+   "ja": "アマランスは3月物を買い、同時に4月物を売った。4月物に比べて3月物が高くなれば、この取引は利益を生む。"
+  },
+  {
+   "id": "54",
+   "kind": "p",
+   "en": "This is called a calendar spread. It is not simply a bet that natural gas will become more expensive. It is a bet that gas delivered at one point in time will become more expensive relative to gas delivered at another. In other words, Hunter was trading the price difference between the final breath of winter and the arrival of spring.",
+   "zh": "这叫跨期价差交易。光问天然气会不会涨，问不到点上。要问的是，哪个月交付的气，相对另一个月会变贵。换句话说，亨特在买卖冬天最后一口气和春天到来之间的差价。",
+   "ja": "カレンダースプレッドという。天然ガスそのものが高くなるかだけを当てても仕方がない。ある月のガスが別の月のガスに比べて高くなるかに賭ける。言い換えれば、ハンターが売買していたのは、冬の最後のひと息と春の訪れのあいだの値差だった。"
+  },
+  {
+   "id": "58",
+   "kind": "h",
+   "en": "03 · How to Trade the Difference Between Two Months",
+   "zh": "03　怎么做两个月份之间的差价",
+   "ja": "03　二つの月の差を売買する"
+  },
+  {
+   "id": "59",
+   "kind": "p",
+   "en": "Suppose March natural gas trades at $8.50 per million British thermal units, or MMBtu. April gas trades at $6.00.",
+   "zh": "假定三月的气每百万英热单位（MMBtu）报 8.50 美元。四月报 6.00 美元。",
+   "ja": "3月物が100万英熱量単位（MMBtu）あたり8.50ドル、4月物が6.00ドルだとしよう。"
+  },
+  {
+   "id": "61",
+   "kind": "p",
+   "en": "The March–April spread is $2.50. A trader purchases March futures and sells April futures, in equal contract quantities. If the spread subsequently widens to $3.50, the position makes money. If the spread narrows to $0.75, the position loses money.",
+   "zh": "三月减四月，差 2.50 美元。买一手三月期货，配一手四月空单，手数相同。以后价差拉大到 3.50 美元，赚钱。要是缩到 0.75 美元，赔钱。",
+   "ja": "3月物から4月物を引くと2.50ドル。3月限の先物を買い、同じ枚数の4月限を売る。その後、差が3.50ドルに開けば利益が出る。0.75ドルに縮めば損が出る。"
+  },
+  {
+   "id": "65",
+   "kind": "p",
+   "en": "The absolute direction of natural gas prices is not sufficient to determine the outcome.",
+   "zh": "只知道天然气涨了还是跌了，你连他是赢是输都答不出来。",
+   "ja": "ガスが上がったか下がったかだけを聞いても、彼が勝ったか負けたかさえ答えられない。"
+  },
+  {
+   "id": "66",
+   "kind": "figure",
+   "series": [
+    [
+     3,
+     8.5
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "paired": [
+    [
+     3,
+     6.25
+    ],
+    [
+     4,
+     5.5
+    ]
+   ],
+   "en": "THE CALENDAR SPREAD · Hypothetical prices\nInitial price\nLater price\nMarch: Initial price $8.50, Later price $6.25\nApril: Initial price $6.00, Later price $5.50\nInitial spread · $2.50\nFinal spread · $0.75\nLoss per MMBtu on a long-spread position · −$1.75",
+   "zh": "跨期价差 · 假设报价\n开仓时\n后来\n三月 · 8.50 美元 → 6.25 美元\n四月 · 6.00 美元 → 5.50 美元\n原来差 2.50 美元\n后来差 0.75 美元\n做多价差，每 MMBtu 盈亏 −1.75 美元",
+   "ja": "カレンダースプレッド · 仮の価格\n取引開始時\nその後\n3月物 · 8.50ドル → 6.25ドル\n4月物 · 6.00ドル → 5.50ドル\n最初の差 · 2.50ドル\n最後の差 · 0.75ドル\n差の拡大に賭けた場合の1MMBtuあたりの損益 · −1.75ドル",
+   "seriesKey": 1
+  },
+  {
+   "id": "67",
+   "kind": "p",
+   "en": "Notice that both gas prices have fallen. The April short position makes money. Unfortunately, the March long position loses substantially more. The hedge reduces one form of exposure but leaves another intact.",
+   "zh": "细看，两个月的气都跌了。卖空四月，赚了。可买进三月，亏得更多。这一买一卖挡掉一种风险，另一种还好端端留在账上。",
+   "ja": "よく見ると、どちらの月のガスも下がった。4月物の売りでは儲かった。ところが3月物の買いでは、それよりずっと大きく損をした。一つのリスクをヘッジしても、もう一つはそっくり残っている。"
+  },
+  {
+   "id": "71",
+   "kind": "p",
+   "en": "Now multiply that difference by the size of a standard natural gas futures contract, 10,000 MMBtu. A loss of $1.75 per MMBtu becomes a loss of $17,500 per matched spread. A relatively small number on a quotation screen becomes a very large number on a balance sheet. And Amaranth was not trading one matched spread.",
+   "zh": "再乘上一手标准天然气期货的分量，10,000 MMBtu。每单位亏 1.75 美元，配好的一对合约就亏 17,500 美元。报价屏幕上小小一个数，落到资产负债表上，忽然大了起来。何况 Amaranth 做的哪止一对。",
+   "ja": "そこへ天然ガス先物の標準契約1枚分、1万MMBtuを掛ける。単位あたり1.75ドルの損が、一組で1万7,500ドル。相場の画面では小さな数字が、帳簿に載ると急に大きくなる。しかもアマランスが扱っていたのは一組や二組ではない。"
+  },
+  {
+   "id": "75",
+   "kind": "p",
+   "en": "It was trading tens of thousands of contracts.",
+   "zh": "那是数以万计的合约。",
+   "ja": "何万枚もの契約だった。"
+  },
+  {
+   "id": "76",
+   "kind": "h",
+   "en": "04 · The Hundred-Thousand-Contract Whale",
+   "zh": "04　拖着十万张合约的鲸",
+   "ja": "04　十万枚の契約を背負った鯨"
+  },
+  {
+   "id": "77",
+   "kind": "p",
+   "en": "This is where the story becomes extraordinary. The United States Senate’s subsequent investigation found that Amaranth had, at certain points in 2006, amassed roughly 100,000 natural gas contracts for a single delivery month across venues. In some NYMEX delivery months its holdings represented 40% or more of outstanding contracts. Its exposure across NYMEX and the Intercontinental Exchange reached all the way to delivery in 2010.",
+   "zh": "接下来才叫人吃惊。美国参议院事后调查发现，2006 年有些时候，光一个交割月，Amaranth 在不同市场加起来就握了约十万张天然气合约。纽约商品交易所某些月份的未平仓合约，它一家就占了四成甚至更多。把纽约商品交易所和洲际交易所两边一合，最远的仓位一路排到了 2010 年交货。",
+   "ja": "ここからは桁が違う。のちの米上院の調べでは、2006年のある時期、アマランスはたった一つの受け渡し月だけで、複数の市場を合わせて約10万枚の天然ガス契約を持っていた。ニューヨーク・マーカンタイル取引所では、限月によっては建玉の四割以上を占めた。インターコンチネンタル取引所の分も合わせると、いちばん遠い持ち高の受け渡しは2010年にまで及んだ。"
+  },
+  {
+   "id": "80",
+   "kind": "figure",
+   "art": "05-80.svg",
+   "en": "THE SIZE OF THE ANIMAL\nPositions in a single delivery month\n≈ 100,000\nReported maximum at certain points\nShare of certain outstanding contracts\n40%+\nSenate investigation findings\nIllustrative visualization of a 40% share of open interest on one side of a contract market. The reported position-size maximum and percentage need not refer to the same date or contract.",
+   "zh": "这头鲸有多大\n单个交割月的持仓\n约 10 万张\n某些时点报告的高位\n占部分合约未平仓量的份额\n40% 以上\n美国参议院调查\n图中按一个市场单边持仓的四成画。最大张数和持仓占比，未必取自同一天、同一份合约。",
+   "ja": "この鯨の大きさ\n一つの限月の持ち高\n約10万枚\n報告された多いときの規模\n一部の限月の建玉に占める割合\n40%以上\n米上院の調査\n売り買い片側で建玉の四割を占める例を描いた。最大の枚数と比率は、同じ日の同じ限月とはかぎらない。",
+   "layout": "compare",
+   "groups": [
+    1,
+    4,
+    7
+   ],
+   "dim": [
+    340,
+    150
+   ],
+   "legend": {
+    "en": [
+     "Amaranth",
+     "Other participants"
+    ],
+    "zh": [
+     "Amaranth",
+     "其他参与者"
+    ],
+    "ja": [
+     "Amaranth",
+     "他の参加者"
+    ]
+   },
+   "alt": {
+    "en": "Forty of a hundred tiles represent one trader’s share of open interest on one side. The grid gives no indication of exit speed.",
+    "zh": "一百格里有四十格，代表同一位交易员的单边持仓。看不出他要多久才能走。",
+    "ja": "百ますのうち四十ますが、一人のトレーダーの片側の持ち高。何日で手じまえるかはここからはわからない。"
+   }
+  },
+  {
+   "id": "81",
+   "kind": "p",
+   "en": "There is a concept in commodity markets called open interest. It measures how many outstanding contracts have not yet been closed or settled. Each contract has both a buyer and a seller. It is different from daily trading volume, which measures how many contracts change hands during a particular period. If you hold a substantial share of open interest, your presence can become an important feature of the market itself.",
+   "zh": "商品市场上，签了约，还没平掉、也没结算的合约有多少，叫未平仓量。每一张都有一个买家、一个卖家。日成交量问的是另一个问题，今天一共换手多少张。一个人要是占了未平仓量的好大一块，他本人就成了行情里绕不过去的一个因素。",
+   "ja": "商品市場で、まだ手じまいも決済も済んでいない契約を数えたものが建玉残高だ。どの一枚にも買い手と売り手がいる。一日に何枚が取引されたかを数える出来高とは違う。この建玉の大きな割合を一人で持つようになると、その人の存在自体が市場の大事な特徴になる。"
+  },
+  {
+   "id": "85",
+   "kind": "p",
+   "en": "Now imagine a theatre with one thousand seats. One person owns four hundred of them. When that person wants to attend the performance, there is no immediate problem. But if he suddenly wants to sell all four hundred tickets before the curtain rises, the existence of six hundred other tickets tells us almost nothing about how many buyers will appear.",
+   "zh": "想象一家剧院，一千个座位，一个人买走了四百张票。他请客人来看戏，没什么问题。要是开幕前突然得把四百张票全卖掉呢？光知道另外还有六百张票，你几乎猜不出门口会来几个买家。",
+   "ja": "千席の劇場で、一人がチケットを四百枚持っているとしよう。招待客と一緒に舞台を見るなら、さしあたって困らない。ところが開演直前、急に四百枚とも売らなくてはならなくなったらどうか。ほかに六百枚の券があると聞いたところで、今から買いに来る人の数などほとんどわからない。"
+  },
+  {
+   "id": "89",
+   "kind": "p",
+   "en": "Ownership is not liquidity. Open interest is not exit capacity. And the price of the last ticket sold does not establish the price at which four hundred tickets can be sold simultaneously. Amaranth's problem was becoming architectural.",
+   "zh": "持有多少，跟卖得掉多少，是两回事。未平仓量也不是出口的宽度。上一张票卖了多少钱，哪能保证你手上的四百张能同时卖出那个价？Amaranth 的麻烦，已经长在仓位的结构里了。",
+   "ja": "持っていることと、売れることは違う。建玉の多さだけで出口の広さは測れない。さっき売れた一枚の値段が、四百枚を一度に売れる値段だと誰に言えるだろう。アマランスの問題は、持ち高のつくりそのものに及んでいた。"
+  },
+  {
+   "id": "93",
+   "kind": "quote",
+   "en": "The size of the position had outgrown the size of its escape route.",
+   "zh": "仓位长得太大，退路已经容不下它。",
+   "ja": "持ち高は逃げ道に収まらない大きさに育っていた。"
+  },
+  {
+   "id": "94",
+   "kind": "h",
+   "en": "05 · The Market Begins to Reflect the Trader",
+   "zh": "05　行情里出现了他自己的倒影",
+   "ja": "05　相場に自分の姿が映り始める"
+  },
+  {
+   "id": "95",
+   "kind": "p",
+   "en": "There is an intellectually fascinating disagreement in the official investigations of Amaranth. The Senate investigation concluded that the fund's enormous trading activity had materially influenced natural gas prices and contributed to unusually wide seasonal spreads during 2006.",
+   "zh": "围绕 Amaranth，有两份官方调查，读到一起很有意思。参议院调查认为，基金的巨量交易显著影响了天然气价格，2006 年不同季节之间的价差大得反常，跟它脱不了干系。",
+   "ja": "アマランスをめぐる当局の調査には、読み比べると面白い食い違いがある。上院の調査では、ファンドの膨大な取引が天然ガスの価格に大きく影響し、2006年の季節間の値差が異様に開いた一因になったと結論づけた。"
+  },
+  {
+   "id": "97",
+   "kind": "p",
+   "en": "The CFTC's economists reached a more restrained statistical conclusion. They observed that the March–April 2007 spread had already reached historically elevated levels following the 2005 hurricanes, before Amaranth accumulated much of its enormous position. Their analysis did not establish that the fund was responsible for the overall spread level in 2006. Both observations matter. A trader can influence prices without being the sole cause of those prices.",
+   "zh": "美国商品期货交易委员会（CFTC）的经济学家，下结论时谨慎得多。他们发现，2005 年飓风过后，2007 年三月与四月的价差就已经高得罕见。那时候，Amaranth 还没开始大举囤积这组仓位。统计分析没能证明，2006 年整段价差的水平是这家基金造成的。两边的话都值得听。一个交易员能影响价格，并不等于那个价格全是他做出来的。",
+   "ja": "米商品先物取引委員会（CFTC）のエコノミストは、統計からそこまで踏み込まなかった。2007年3月物と4月物の差は、2005年のハリケーンのあと、すでに歴史的な大きさに達していた。アマランスがこの一組を大量に積み増す前のことだ。2006年の値差の水準全体がこのファンドのせいだとは分析から言えなかった。どちらの指摘も大切だ。トレーダーが価格に影響を及ぼすことと、その人だけでその値段をつくることには隔たりがある。"
+  },
+  {
+   "id": "100",
+   "kind": "p",
+   "en": "A market can possess genuine fundamental reasons to move, while a sufficiently large investor amplifies that movement. This leads to a particularly dangerous form of feedback. Imagine a fund that purchases a large position. Its purchases contribute to higher market prices.",
+   "zh": "供需本来就有理由把价格推向一边，大户顺势又把动静放大。两件事可以同时发生。接下来是一个尤其危险的循环。假想一家基金大举买入，买盘把行情推高了。",
+   "ja": "需給に値上がりの理由があって、大口投資家がその動きをさらに大きくする。両方が同時に起きうる。そこから、ひときわ危うい循環が生まれる。あるファンドが大量に買い、その買いで相場が上がったとしよう。"
+  },
+  {
+   "id": "104",
+   "kind": "p",
+   "en": "The higher prices improve the apparent value of its existing holdings. Its reported performance becomes more impressive. It acquires greater confidence and potentially greater capacity to increase its exposure.",
+   "zh": "价格一抬，它原来手上那一大堆仓位，按市价算，全值钱了。交出来的成绩单更漂亮，信心更足，也许又多了加仓的余力。",
+   "ja": "値上がりすれば、それまでに買い込んだ資産の評価額も膨らむ。運用成績は見栄えがよくなり、自信がつく。買い増す余力まで生まれるかもしれない。"
+  },
+  {
+   "id": "107",
+   "kind": "figure",
+   "art": "05-107.svg",
+   "en": "THE SELF-REINFORCING POSITION · Conceptual mechanism",
+   "zh": "自己给自己壮胆的仓位 · 示意",
+   "ja": "自分で自分の背中を押す持ち高 · 模式図",
+   "dim": [
+    340,
+    284
+   ],
+   "legend": {
+    "en": [
+     "Large position established",
+     "Trading may influence prices",
+     "Existing holdings appreciate",
+     "Confidence and capacity increase",
+     "A possible feedback loop, not an audited attribution of Amaranth's profits"
+    ],
+    "zh": [
+     "建立大额仓位",
+     "交易可能影响价格",
+     "原有持仓升值",
+     "信心和交易能力增强",
+     "一种可能的循环，无法据此断定 Amaranth 的利润来源"
+    ],
+    "ja": [
+     "大きな持ち高を築く",
+     "取引が価格を動かし得る",
+     "既存の持ち高の価値が上がる",
+     "自信と投資余力が増す",
+     "循環の一例。Amaranthの利益の源泉を立証する図ではない"
+    ]
+   },
+   "alt": {
+    "en": "Buying may lift the price of earlier purchases. A better-looking book can give the buyer room or confidence to buy again.",
+    "zh": "新买盘抬高旧仓的价格。账面一好看，又有了胆量或余力接着买。",
+    "ja": "買いで以前の持ち分まで値上がりし、評価益が次の買いへの自信や余力につながりうる。"
+   }
+  },
+  {
+   "id": "108",
+   "kind": "p",
+   "en": "The danger appears when the fund mistakes the market's response to its own activity for independent confirmation of its investment thesis. This is a problem every quantitative researcher should understand. A strategy tested on historical prices often assumes that those prices exist independently of the strategy. At sufficiently large scale, that assumption begins to fail.",
+   "zh": "要命的是，基金把自己搅出来的动静，当成市场独立投来的赞成票。做量化研究的人，得认得这个陷阱。拿历史价格回测，常常暗含一个假定，就算我当年真做了这笔交易，行情也原样不动。钱大到一定程度，这个假定就站不住了。",
+   "ja": "危ないのは、自分が動かした相場を、自分の見立てに市場が独立に賛成してくれた証拠だと取り違えることだ。クオンツなら知っておきたい落とし穴である。過去の価格で戦略を試すとき、自分がその取引をしても、同じ価格がそこにあったはずだと仮定しがちだ。規模があるところを超えると、その前提が崩れ始める。"
+  },
+  {
+   "id": "112",
+   "kind": "p",
+   "en": "The observer has entered the experiment. And the experiment is no longer independent of the observer.",
+   "zh": "观察的人走进了实验。实验的结果，就跟他脱不了干系了。",
+   "ja": "観察していた人が実験の中に入った。実験の結果はもう、その人から独立していない。"
+  },
+  {
+   "id": "114",
+   "kind": "h",
+   "en": "06 · Two Exchanges, One Animal",
+   "zh": "06　两个交易所，同一头鲸",
+   "ja": "06　二つの取引所に一頭の鯨"
+  },
+  {
+   "id": "115",
+   "kind": "p",
+   "en": "Amaranth traded natural gas derivatives across two important marketplaces. The first was the New York Mercantile Exchange, or NYMEX. The second was the Intercontinental Exchange, or ICE. These markets offered instruments that could provide economically similar exposure, even though their regulatory arrangements differed substantially in 2006.",
+   "zh": "Amaranth 做天然气衍生品，有两个重要的交易场所。一个是纽约商品交易所（NYMEX），另一个是洲际交易所（ICE）。2006 年，两边的监管安排差得很远，买到手的风险却可以很相近。",
+   "ja": "アマランスが天然ガスのデリバティブを取引した主な市場は二つある。ニューヨーク・マーカンタイル取引所（NYMEX）とインターコンチネンタル取引所（ICE）。2006年当時、規制の仕組みは大きく違ったが、経済的によく似た持ち高をどちらでもつくれた。"
+  },
+  {
+   "id": "119",
+   "kind": "p",
+   "en": "In August, NYMEX directed Amaranth to reduce certain positions in September and October natural gas futures contracts. Amaranth complied with the direction on NYMEX, but shifted corresponding exposure into ICE instruments, according to the Senate investigation. From the perspective of one trading venue, the position became smaller. From the perspective of the fund's overall economic exposure, much of the risk remained.",
+   "zh": "8 月，NYMEX 要求 Amaranth 把九月、十月天然气期货的部分仓位降下来。参议院调查说，它在 NYMEX 照办了，转身又在 ICE 做了相应的交易。站在一家交易所里看，仓位小了。站到基金的总账前一看，风险还在原处的有一大截。",
+   "ja": "8月、NYMEXがアマランスに天然ガス先物の9月限と10月限の持ち高の一部を減らすよう求めた。上院の調べでは、アマランスはNYMEXでは指示に従い、相当する持ち高をICEの商品に移した。一方の取引所から見れば規模は小さくなった。ファンドの帳簿を合わせてみると、リスクはかなり残っていた。"
+  },
+  {
+   "id": "123",
+   "kind": "figure",
+   "en": "THE REGULATORY BLIND SPOT · 2006\nNYMEX\nRegulated futures exchange\nCertain positions reduced following exchange direction\nICE\nElectronic energy market\nCorresponding economic exposure established\nOne consolidated portfolio\nChanging the venue does not necessarily change the underlying financial risk.",
+   "zh": "监管的盲点 · 2006 年\nNYMEX\n受监管的期货交易所\n依交易所指示减掉部分仓位\nICE\n电子能源交易市场\n建立经济效果相近的仓位\n合在一起，只有一本账\n换个地方交易，未必就改变了实际承担的风险。",
+   "ja": "監督の死角 · 2006年\nNYMEX\n規制下の先物取引所\n取引所の指示で一部の持ち高を削減\nICE\nエネルギーの電子市場\n同様の値動きにさらされる持ち高をつくる\n合算すれば一つのポートフォリオ\n取引の場所を移しても、負ったリスクまで変わるとはかぎらない。",
+   "layout": "compare",
+   "groups": [
+    1,
+    4,
+    7
+   ]
+  },
+  {
+   "id": "124",
+   "kind": "p",
+   "en": "For a modern FinTech engineer, this is an immediately recognizable problem. Suppose an internal trading system sets a separate $1 million limit per venue. A trader takes $1 million of exposure on Binance, then an economically equivalent $1 million in the same direction on OKX and another on Deribit. Each exchange-specific risk check might pass.",
+   "zh": "今天写交易系统的人，一眼就能认出这道题。假如你的内部风控，给每家交易所各设了 100 万美元的上限。交易员在币安开满 100 万，又去 OKX、Deribit 各做一笔方向相同、经济效果相当的 100 万。逐家查，笔笔都可能过关。",
+   "ja": "いま取引システムを書く人なら、すぐに見覚えがあるだろう。社内システムで取引所ごとに100万ドルの枠を設けたとする。トレーダーはバイナンスで100万ドル使い、OKXでもデリビットでも、同じ方向に同じ値動きを取る100万ドルの持ち高をつくった。取引所別の審査にはどれも通りうる。"
+  },
+  {
+   "id": "128",
+   "kind": "p",
+   "en": "The consolidated portfolio may nevertheless be carrying $3 million of substantially correlated exposure. The system has enforced a local constraint while failing to enforce the global one. Amaranth's experience became part of a broader debate about gaps in the oversight of electronic energy trading markets.",
+   "zh": "合起来，足足 300 万美元的风险，也许会朝同一个方向动。系统守住了每一道小门，漏掉了总闸。当年 Amaranth 的经历，也把电子能源市场的监管缺口推上了辩论桌。",
+   "ja": "合算すれば、ほぼ足並みをそろえて動く300万ドル分のリスクを負っているかもしれない。個々の上限は守らせた。全体には歯止めがない。アマランスをめぐる一件は、エネルギーの電子市場を監督する仕組みの隙間をめぐる議論にもつながった。"
+  },
+  {
+   "id": "131",
+   "kind": "quote",
+   "en": "A risk limit attached to an interface is not necessarily a risk limit attached to the underlying economic position.",
+   "zh": "给每个接口设了限，未必就给那笔生意设了限。",
+   "ja": "接続先にかけた上限が、取引の実体にもかかっているとはかぎらない。"
+  },
+  {
+   "id": "133",
+   "kind": "h",
+   "en": "07 · The Hurricane That Did Not Arrive",
+   "zh": "07　没来的飓风",
+   "ja": "07　来なかったハリケーン"
+  },
+  {
+   "id": "134",
+   "kind": "p",
+   "en": "The winter of 2005–2006 had been unusually mild. Natural gas inventories remained plentiful. By the summer of 2006, the market faced a very different supply-and-demand environment from the one that had rewarded energy traders during the previous hurricane season. As September approached, the enormous premium attached to winter delivery became increasingly difficult to sustain. The weather did not need to become extraordinarily unfavorable.",
+   "zh": "2005 年跨到 2006 年的那个冬天，暖得反常。天然气库里存货充足。等到 2006 年夏天，市面上的供需，跟上一个让能源交易员赚得盆满钵满的飓风季，已经两样了。九月将近，冬季交货那一大截溢价，越来越难撑住。天气压根用不着跟亨特过不去。",
+   "ja": "2005年から06年にかけては異例の暖冬だった。天然ガスの在庫は潤沢だ。2006年の夏を迎えた市場の需給は、エネルギーのトレーダーを潤した前年のハリケーンの季節とは様変わりしていた。9月が近づくにつれ、冬に渡すガスの値段についた大きな上乗せを保つのが難しくなった。天候がよほどハンターに不利になる必要などなかった。"
+  },
+  {
+   "id": "137",
+   "kind": "p",
+   "en": "It merely needed to be less favorable to the position than the market had already anticipated. And then the spreads began collapsing.",
+   "zh": "只消没好到行情里已经算进去的那个地步，就够了。紧接着，价差开始往下塌。",
+   "ja": "市場が値段に織り込んだほど、彼に都合よくならなければ、それで十分だった。そして値差が崩れ始めた。"
+  },
+  {
+   "id": "139",
+   "kind": "figure",
+   "series": [
+    [
+     2,
+     2.49
+    ],
+    [
+     3,
+     2.05
+    ],
+    [
+     4,
+     0.75
+    ]
+   ],
+   "en": "The price of winter evaporates\nMarch–April 2007 natural gas futures spread · USD/MMBtu\nAug 25: March minus April $2.49\nSep 1: March minus April $2.05\nMid-Sep: March minus April ≈$0.75\nAugust 25 spread · $2.49\nMid-September spread · ≈ $0.75\nChange in the spread · ≈ −69.9%\nLoss per matched standard spread · ≈ $17,400\nSelected observations from the Senate staff report and CFTC testimony. The final observation is approximate. The contract-level loss assumes unchanged positions and excludes costs.",
+   "zh": "冬天的身价蒸发了\n2007 年三月减四月的天然气期货价差 · 美元/MMBtu\n8 月 25 日 · 2.49 美元\n9 月 1 日 · 2.05 美元\n9 月中旬 · 约 0.75 美元\n8 月 25 日的价差 · 2.49 美元\n9 月中旬的价差 · 约 0.75 美元\n价差收窄 · 约 −69.9%\n每对标准合约亏损约 17,400 美元\n报价取自参议院工作人员报告和 CFTC 证词，最后一笔为约数。假设仓位不动，未扣费用。",
+   "ja": "冬の値打ちが消える\n天然ガス先物、2007年3月限から4月限を引いた差 · 米ドル/MMBtu\n8月25日 · 2.49ドル\n9月1日 · 2.05ドル\n9月半ば · 約0.75ドル\n8月25日の差 · 2.49ドル\n9月半ばの差 · 約0.75ドル\n値差の変化 · 約−69.9%\n標準契約一組あたり約1万7,400ドルの損\n上院スタッフ報告書とCFTCの証言から。最後の値は概数。持ち高を変えず、費用を除いて計算した。"
+  },
+  {
+   "id": "140",
+   "kind": "p",
+   "en": "Another important spread, between January 2007 and October 2006 delivery, was deteriorating simultaneously.",
+   "zh": "还有一组要紧的价差，2007 年一月交货减去 2006 年十月交货，也在同一时间往下掉。",
+   "ja": "もう一つの大事な組み合わせ、2007年1月物から2006年10月物を引いた差も、同じ時期に縮んでいた。"
+  },
+  {
+   "id": "141",
+   "kind": "figure",
+   "series": [
+    [
+     1,
+     4.68
+    ],
+    [
+     2,
+     4.15
+    ],
+    [
+     3,
+     3.52
+    ]
+   ],
+   "en": "January 2007 minus October 2006 · USD/MMBtu\nSep 1: Spread $4.68\nSep 11: Spread $4.15\nSep 15: Spread $3.52\nDown 24.8% in two weeks. Three observations from the Senate staff report, printed page 112.",
+   "zh": "2007 年一月减 2006 年十月 · 美元/MMBtu\n9 月 1 日 · 4.68 美元\n9 月 11 日 · 4.15 美元\n9 月 15 日 · 3.52 美元\n两周跌了 24.8%。据美国参议院工作人员报告正文第 112 页，选取三个观察日。",
+   "ja": "2007年1月物と2006年10月物の差 · 米ドル/MMBtu\n9月1日 · 4.68ドル\n9月11日 · 4.15ドル\n9月15日 · 3.52ドル\n2週間で24.8％縮小。米上院スタッフ報告書、本文112ページの3時点から。"
+  },
+  {
+   "id": "143",
+   "kind": "p",
+   "en": "A portfolio containing several different calendar spreads may appear diversified. But if those spreads all depend on similar expectations of winter scarcity, their risks can converge at precisely the wrong moment. We encountered the same phenomenon in LTCM. Different instruments. Different delivery dates. Different markets.",
+   "zh": "手里拿着好几组不同的跨期价差，看着够分散。可要是笔笔都指望冬天缺气，偏偏到最不该合流的时候，风险就合流了。LTCM 的故事里，我们见过这一幕。不同的合约。不同的交货日。不同的市场。",
+   "ja": "組み合わせの違うカレンダースプレッドをいくつも持てば、分散して見える。だがどれも冬のガス不足に頼っていれば、よりにもよっていちばん困るときにリスクが一つに重なる。LTCMで出会った光景だ。違う商品。違う受け渡し日。違う市場。"
+  },
+  {
+   "id": "147",
+   "kind": "p",
+   "en": "One common vulnerability.",
+   "zh": "同一个软肋。",
+   "ja": "弱点は一つ。"
+  },
+  {
+   "id": "148",
+   "kind": "h",
+   "en": "08 · The Mathematics of the Vanishing Billion",
+   "zh": "08　十亿美元怎样蒸发",
+   "ja": "08　十億ドルが消える計算"
+  },
+  {
+   "id": "149",
+   "kind": "p",
+   "en": "A standard Henry Hub natural gas futures contract represents 10,000 MMBtu. That means a price movement of just one dollar per MMBtu corresponds to $10,000 of profit or loss on a single contract. On 50,000 matched spreads, a one-dollar change in the difference between months moves half a billion dollars. Let us give the audience control of the machine.",
+   "zh": "一手标准亨利枢纽天然气期货，代表 10,000 MMBtu 的气。每 MMBtu 只动一美元，一手的盈亏就动一万美元。手上要有五万对合约，两个月份之间的价差动一美元，账上就动五亿美元。现在，机器交给你。",
+   "ja": "ヘンリーハブ天然ガス先物の標準契約1枚は1万MMBtu。1MMBtuあたり1ドル動くだけで、1枚の損益が1万ドル動く。五万組持っていれば、月と月の差が1ドル動くだけで、損益は5億ドル動く。今度はあなたが動かしてみてほしい。"
+  },
+  {
+   "id": "153",
+   "kind": "model",
+   "en": "The Amaranth Spread Machine",
+   "zh": "Amaranth 的价差算盘",
+   "ja": "アマランスの値差を計算する"
+  },
+  {
+   "id": "154",
+   "kind": "p",
+   "en": "At 50,000 matched spreads, a compression from $2.49 to $0.75 produces a gross modeled loss of $870 million. At 100,000 matched spreads, it becomes $1.74 billion. And this is only one hypothetical component of a much more extensive trading portfolio. The important insight is not the exact magnitude of our illustration.",
+   "zh": "五万对合约，价差从 2.49 美元缩到 0.75 美元，照模型算，没扣费用就亏 8.7 亿美元。换成十万对，亏 17.4 亿。这还只是从一个远为庞杂的组合里，假设抽出这么一笔来。别把眼睛全盯在那几个亿上。",
+   "ja": "五万組で2.49ドルの差が0.75ドルに縮むと、モデル上の損失は費用を引く前で8億7,000万ドル。十万組なら17億4,000万ドルになる。実際にははるかに多くの取引を含む運用の、仮の一部分にすぎない。ここで見てほしいのは、金額の正確な大きさ以上のことだ。"
+  },
+  {
+   "id": "158",
+   "kind": "p",
+   "en": "It is how rapidly a relatively ordinary-looking change in a commodity quotation can become an institutional-scale financial emergency. A market quote has no sense of proportion. It does not know whether you own one contract or one hundred thousand.",
+   "zh": "看一眼报价盘上平平无奇的一格变动，能有多快把一整家机构推到险境。报价不懂分寸。它不知道你有一手，还是十万手。",
+   "ja": "相場表の何でもなさそうな一つの動きが、どんな速さで一社まるごとの非常事態に変わるかを見てほしい。相場に加減などない。あなたが一枚持っているのか、十万枚持っているのかを知らない。"
+  },
+  {
+   "id": "161",
+   "kind": "p",
+   "en": "Your balance sheet knows.",
+   "zh": "你的资产负债表知道。",
+   "ja": "あなたの貸借対照表は知っている。"
+  },
+  {
+   "id": "162",
+   "kind": "h",
+   "en": "09 · The Hunter Becomes the Whale",
+   "zh": "09　亨特从猎手变成了鲸",
+   "ja": "09　狩人ハンター、鯨になる"
+  },
+  {
+   "id": "163",
+   "kind": "p",
+   "en": "During the summer, Amaranth had possessed an important advantage over smaller participants. It had the capital to maintain enormous positions. Traders who believed seasonal spreads were overpriced could nevertheless suffer serious losses if those spreads widened before eventually returning to more normal levels. Being fundamentally correct about natural gas did not necessarily make it financially comfortable to trade against Amaranth.",
+   "zh": "夏天，Amaranth 比小交易员多了一样要紧的本事。它有钱把巨大的仓位一直养着。看空季节价差的人也许判断得很准，可要是价差先往上窜一截，过些日子才回到常态，他可能已经赔惨了。天然气的供需看得再透，站到 Amaranth 对面，日子也未必好过。",
+   "ja": "夏の間、アマランスには小さな取引をする人に対する大きな強みがあった。巨大な持ち高を維持できるだけの資金だ。季節の値差が開きすぎだと見抜いた人でも、元に戻る前にもう一段開けば大損する。天然ガスの需給を正しく読めても、アマランスの向こうを張って懐が楽でいられるとはかぎらなかった。"
+  },
+  {
+   "id": "166",
+   "kind": "p",
+   "en": "But by September, the balance of power was changing. The fund was experiencing losses and substantial margin requirements. Its capacity to support its existing exposure was diminishing. Senate investigators describe a fund that could no longer keep adding to positions as it had that summer. To reduce risk, it even bought offsetting positions held by ABN Amro, the clearing firm that had taken over the portfolio of another distressed energy fund, MotherRock.",
+   "zh": "到了九月，强弱开始换位。亏损在扩大，保证金要交一大笔，连把现有仓位养下去的余力都在减少。参议院的调查说，再像夏天那样接着加仓，已经做不到了。为了减风险，Amaranth 甚至去买了一家同样陷入困境的能源基金 MotherRock 留下的反向仓位。卖给它的，是接过 MotherRock 组合的清算机构荷兰银行。",
+   "ja": "9月になると力関係が変わり始めた。損失が出て、多額の証拠金が要る。いまある持ち高を支える余力さえ衰えていく。上院の調べによれば、もう夏のように買い増し続けることはできなかった。リスクを減らすために、同じく苦境に陥ったエネルギーファンド、マザーロックが残した反対向きの持ち高まで買った。売り手は、その資産を引き取った清算会社のABNアムロだった。"
+  },
+  {
+   "id": "169",
+   "kind": "p",
+   "en": "There is something extraordinary about this sequence. One distressed financial creature attempts to improve its own chances of survival by absorbing positions from another.",
+   "zh": "多奇异的一幕。一头受了伤的金融动物，吞下另一头伤兽留下的仓位，好给自己多挣一点活路。",
+   "ja": "奇妙な光景だ。金融の森で傷を負った生き物が、別の傷ついた生き物の持ち高をのみ込み、自分が生き残る目を少しでも増やそうとする。"
+  },
+  {
+   "id": "171",
+   "kind": "p",
+   "en": "The forest is already changing. And suddenly, the defining characteristic of Amaranth is no longer its enormous purchasing power. It is its enormous need for liquidity.",
+   "zh": "林子里的风向已经变了。刚才说起 Amaranth，人们想到的是它有多大的买力。转眼间，让人一眼认出它的，是它有多么急切地需要现金和买家。",
+   "ja": "森の様子はすでに変わっていた。アマランスといえば、つい先ほどまで圧倒的な買い余力だった。いまや際立っているのは、現金と買い手を求める切実さだ。"
+  },
+  {
+   "id": "174",
+   "kind": "h",
+   "en": "The difference between a price and an exit",
+   "zh": "有报价，就能走吗",
+   "ja": "値がつけば逃げ出せるか"
+  },
+  {
+   "id": "175",
+   "kind": "p",
+   "en": "Consider a hypothetical portfolio containing 100,000 matched commodity spreads. A pricing system can value every position using the latest market quotation. But that valuation leaves unanswered a much more important question.",
+   "zh": "假定你有十万对商品跨期合约。系统取最新报价，一眨眼就能替每一笔持仓标好市值。有个更要紧的问题，它答不上来。",
+   "ja": "商品先物のカレンダースプレッドを十万組持っているとしよう。評価システムは直近の相場で一つひとつに時価をつけられる。それでも、ずっと大切な問いが一つ残っている。"
+  },
+  {
+   "id": "178",
+   "kind": "p",
+   "en": "How much money could the owner actually recover if the entire portfolio had to be closed?",
+   "zh": "如果今天得把整个组合平掉，主人手里真能收回多少钱？",
+   "ja": "全部手じまいすることになったら、持ち主の手元にいくら戻るのか。"
+  },
+  {
+   "id": "179",
+   "kind": "figure",
+   "art": "05-179.svg",
+   "en": "THE LIQUIDITY ILLUSION · Conceptual order book\nFictional order book explaining market impact. Actual historical Amaranth order-book depth has not been reconstructed.",
+   "zh": "流动性的错觉 · 模拟买盘\n虚构的订单簿，用来看大单怎样影响成交价。当年 Amaranth 眼前究竟有多厚的买盘，并未还原。",
+   "ja": "流動性の錯覚 · 仮の注文板\n大口の売りが約定値にどう響くかを見るために架空の板を使った。アマランスが当時見ていた注文の厚みを復元したものではない。",
+   "dim": [
+    340,
+    240
+   ],
+   "legend": {
+    "en": [
+     "$2.50",
+     "$2.45",
+     "$2.35",
+     "$2.20",
+     "$2.00",
+     "$1.75",
+     "BEST BID",
+     "INCREASING EXIT COST",
+     "Available buying interest at different prices"
+    ],
+    "zh": [
+     "$2.50",
+     "$2.45",
+     "$2.35",
+     "$2.20",
+     "$2.00",
+     "$1.75",
+     "最高买价",
+     "退出成本上升",
+     "各价位可承接的买盘"
+    ],
+    "ja": [
+     "$2.50",
+     "$2.45",
+     "$2.35",
+     "$2.20",
+     "$2.00",
+     "$1.75",
+     "最良買値",
+     "撤退費用の上昇",
+     "価格ごとの買い注文の厚み"
+    ]
+   },
+   "alt": {
+    "en": "The best bid is $2.50. More orders sit at lower bids down to $1.75. A large sale can reach well below the first quote.",
+    "zh": "最高买价 2.50 美元，往下各档直到 1.75 美元还有买单。卖得多了，成交价可能远低于头一笔。",
+    "ja": "最良買値は2.50ドル。下は1.75ドルまで買い注文が並ぶ。大きな売りは初めの気配を大きく下回る値段に届きうる。"
+   }
+  },
+  {
+   "id": "180",
+   "kind": "p",
+   "en": "For a small trader, the quoted market price may be a reasonable approximation of the executable price. For a very large trader, the distinction can become enormous. The first few contracts may find willing counterparties near the quoted price. The remaining contracts may require progressively less favorable terms. In an extreme situation, the market may not be able to absorb the desired transaction within the time available.",
+   "zh": "小户卖几手，屏幕上的报价，离最后能卖到的价钱大概不远。换个庞然大物，两者能隔出一条河。开头几手，附近有买家肯接。越往后卖，条件可能越苛刻。真到极端的时候，把时间用光，市场也未必吞得下你要卖的货。",
+   "ja": "小口なら、画面の値段に近いところで売れるかもしれない。桁違いに大きな売り手には、この差が途方もなく広がりうる。最初の数枚は気配の近くで引き取る人がいる。残りは進むほど条件を悪くしないと売れないかもしれない。ひどいときには、与えられた時間の中で、市場が注文をのみ込めない。"
+  },
+  {
+   "id": "184",
+   "kind": "p",
+   "en": "This is market liquidity risk. It meets its accomplice in funding liquidity risk. You may also be unable to find the cash to keep the position alive.",
+   "zh": "想卖卖不动，这叫市场流动性风险。它常有个同伙，叫融资流动性风险。你想先不卖，维持仓位所需的现金又筹不到。",
+   "ja": "売りたくても売れない。市場流動性リスクだ。これにはよく連れがいる。資金流動性リスクだ。売らずにしのごうにも、持ち続けるための現金が工面できない。"
+  },
+  {
+   "id": "186",
+   "kind": "p",
+   "en": "Amaranth was confronting both. The whale had not merely encountered a storm. It had discovered that the sea itself was too shallow.",
+   "zh": "两样都给 Amaranth 碰上了。鲸遇上了风暴，还发现，脚下这片海太浅。",
+   "ja": "アマランスは両方に出くわした。嵐の中で鯨は気づいた。そもそもこの海は浅すぎる。"
+  },
+  {
+   "id": "189",
+   "kind": "h",
+   "en": "10 · September 20. The Auction of Desperation.",
+   "zh": "10　9 月 20 日，绝境中的拍卖",
+   "ja": "10　9月20日、窮余の競売"
+  },
+  {
+   "id": "190",
+   "kind": "caption",
+   "en": "WEDNESDAY, SEPTEMBER 20, 2006",
+   "zh": "2006 年 9 月 20 日，星期三。",
+   "ja": "2006年9月20日、水曜日。"
+  },
+  {
+   "id": "191",
+   "kind": "p",
+   "en": "The film now moves away from weather reports and commodity quotations. It enters the world of investment banks, distressed-asset negotiations and emergency financing. Amaranth needs to dispose of its energy portfolio. Its founder, Nicholas Maounis, subsequently explains to investors that the transfer was necessary to prevent the termination of financing arrangements and the possibility of creditor-driven liquidation.",
+   "zh": "镜头离开天气预报和商品报价屏，转进投资银行，转进困境资产的谈判桌，转进四处找应急资金的房间。Amaranth 得把能源组合转出去。创办人毛尼斯后来向投资人解释，再不脱手，授信可能被抽掉。那时就轮到债主来平仓了。",
+   "ja": "カメラは天気予報と商品相場を離れ、投資銀行へ、窮地にある資産の引き取り交渉へ、緊急の資金を手配する現場へと移る。アマランスはエネルギーの持ち高を手放さなくてはならない。創業者マウニスはのちに出資者に説明した。融資枠が打ち切られ、債権者の手で処分される危険を避けるには、譲渡が必要だったと。"
+  },
+  {
+   "id": "195",
+   "kind": "p",
+   "en": "Ultimately, JPMorgan Chase and Citadel acquire the remaining energy positions. Here is the detail that makes this transaction so important to Visible Prey. According to Hilary Till's retrospective analysis, drawing on contemporary reporting, Amaranth transferred its remaining energy portfolio at a concession of approximately $2.15 billion relative to its September 19 mark-to-market valuation.",
+   "zh": "最终，摩根大通和城堡投资（Citadel）接走了余下的能源仓位。这笔交易为什么该写进《明牌猎物》？有个细节。研究者希拉里·蒂尔后来根据当时的报道梳理，跟 9 月 19 日按市价算的账面价值相比，Amaranth 转手时让出去约 21.5 亿美元。",
+   "ja": "最後に残ったエネルギーの持ち高を引き取ったのは、JPモルガン・チェースとシタデルだった。この取引が『姿をさらした獲物』に欠かせない理由を、一つの数字が教えてくれる。研究者ヒラリー・ティルが当時の報道をもとにまとめたところでは、9月19日の時価評価額から、アマランスは譲渡にあたって約21億5,000万ドルを譲ったという。"
+  },
+  {
+   "id": "198",
+   "kind": "figure",
+   "en": "THE PRICE OF AN EMERGENCY EXIT\n$2.15 billion\nReported discount to the previous day's marked portfolio value\nAmaranth\nNeeds immediate relief from financial obligations.\nJPMorgan Chase and Citadel\nPossess the resources and infrastructure to assume distressed positions.\nThe discount is a reported transaction estimate, not verified net profit for the acquiring institutions. They assumed subsequent market and execution risks.",
+   "zh": "紧急出口的价钱\n约 21.5 亿美元\n据报，较前一日组合市值让出的折价\nAmaranth\n眼下就得卸下履约的重担。\n摩根大通和城堡投资\n手里有钱，也有接住这批仓位的交易和清算条件。\n折价是报道中的估算。接手的人还得面对行情变化和实际成交的风险，不能把折价直接记成他们的净利润。",
+   "ja": "非常口の値段\n約21億5,000万ドル\n前日の時価からの値引きとされる額\nアマランス\n今すぐ支払いの重荷を下ろしたい。\nJPモルガン・チェースとシタデル\n持ち高を引き受ける資金も仕組みもある。\n値引き額は報道に基づく推計。引き受けた側にはその後の値動きや執行のリスクがあり、この額が純利益になったとは言えない。",
+   "layout": "compare",
+   "groups": [
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "id": "199",
+   "kind": "p",
+   "en": "Think about what has happened. The buyer is not merely acquiring financial instruments. The buyer is selling something that the distressed fund desperately needs.",
+   "zh": "想想刚才发生了什么。买家到这里来买金融合约，同时也在卖一样东西。卖给一家等着它救命的基金。",
+   "ja": "いま何が起きただろう。買い手は金融商品を買うのと同時に、あるものを売っている。このファンドが喉から手が出るほど欲しいものを。"
+  },
+  {
+   "id": "202",
+   "kind": "p",
+   "en": "An escape route. The price of that escape route can be extraordinarily high because the two sides face radically different constraints. One needs to complete a transaction almost immediately. The other can decide whether the transaction is sufficiently attractive.",
+   "zh": "一条退路。退路能卖出天价，因为两边受的约束实在相差太远。一边几乎非得立刻成交。另一边还有工夫想想，这笔买卖够不够诱人。",
+   "ja": "逃げ道だ。その値段がとてつもなく高くなりうるのは、両者の手を縛るものがまるで違うからだ。片方は今すぐにも取引をまとめる必要がある。もう片方には、そこまでして手を出すだけの魅力があるか、考える自由がある。"
+  },
+  {
+   "id": "206",
+   "kind": "p",
+   "en": "That is how liquidity is sold to a desperate owner. And here is one of the most important principles in our anthology.",
+   "zh": "在别人急着脱身时提供流动性，做的是这样一门生意。也由此引出这本书里最要紧的道理之一。",
+   "ja": "窮地の持ち主に流動性を提供する商売は、こうして成り立つ。そこで、本書を貫く大事な原則の一つに出会う。"
+  },
+  {
+   "id": "208",
+   "kind": "quote",
+   "en": "Liquidity has its own price, and that price becomes visible when someone can no longer afford to wait.",
+   "zh": "流动性自有它的价钱。等到有人再也等不起，价签就露出来了。",
+   "ja": "流動性にはそれ自体の値段がある。もう待てない人が現れたとき、その値札が見える。"
+  },
+  {
+   "id": "209",
+   "kind": "h",
+   "en": "11 · The Market After the Whale",
+   "zh": "11　鲸走之后",
+   "ja": "11　鯨が去った市場"
+  },
+  {
+   "id": "210",
+   "kind": "p",
+   "en": "There is an exquisite irony in the aftermath of Amaranth’s departure. Hilary Till took the fund’s documented September 14 positions and repriced them with historical futures data. The cumulative profit-and-loss line in that reconstruction hit bottom on September 21, the day after the final transfer, then began to recover.",
+   "zh": "鲸走之后，事情透出几分绝妙的讽刺。蒂尔把有记录可查的 9 月 14 日那批仓位定住不动，拿后来的期货行情逐日重估。重算出来的累计盈亏，恰恰在最后转仓的第二天，9 月 21 日，触底。随后，损失开始收窄。",
+   "ja": "鯨が去ったあと、なんとも皮肉なことが見えてくる。ティルは記録の残る9月14日の持ち高をそのまま置いて、その後の先物相場で日々評価し直した。再現した累積損益が底を打ったのは9月21日。最後の譲渡の翌日だった。それから損の一部が戻った。"
+  },
+  {
+   "id": "213",
+   "kind": "figure",
+   "series": [
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     -800000000
+    ],
+    [
+     4,
+     -1400000000
+    ],
+    [
+     5,
+     -1600000000
+    ],
+    [
+     6,
+     -1800000000
+    ],
+    [
+     7,
+     -2000000000
+    ],
+    [
+     8,
+     -1700000000
+    ],
+    [
+     9,
+     -1700000000
+    ],
+    [
+     10,
+     -1600000000
+    ],
+    [
+     11,
+     -1400000000
+    ]
+   ],
+   "en": "After the transfer\nApproximate reconstructed cumulative P&L of documented September 14 positions\nSep 14: Reconstructed P&L $0B\nSep 15: Reconstructed P&L −$0.8B\nSep 18: Reconstructed P&L −$1.4B\nSep 19: Reconstructed P&L −$1.6B\nSep 20: Reconstructed P&L −$1.8B\nSep 21: Reconstructed P&L −$2B\nSep 22: Reconstructed P&L −$1.7B\nSep 25: Reconstructed P&L −$1.7B\nSep 26: Reconstructed P&L −$1.6B\nSep 27: Reconstructed P&L −$1.4B\nApproximate readings from Hilary Till's published Figure 1. Fixed-position reconstruction, not audited Amaranth NAV or the acquiring institutions' actual returns.",
+   "zh": "转仓之后\n假设 9 月 14 日的仓位不动，重算累计盈亏 · 约数\n9 月 14 日 · 0 美元\n9 月 15 日 · −8 亿美元\n9 月 18 日 · −14 亿美元\n9 月 19 日 · −16 亿美元\n9 月 20 日 · −18 亿美元\n9 月 21 日 · −20 亿美元\n9 月 22 日 · −17 亿美元\n9 月 25 日 · −17 亿美元\n9 月 26 日 · −16 亿美元\n9 月 27 日 · −14 亿美元\n取自希拉里·蒂尔发表的图一，按图估读。仓位固定不动，算出的结果既非 Amaranth 经审计的净值，也不代表接手机构的实际收益。",
+   "ja": "譲渡のあと\n9月14日の持ち高を固定して再現した累積損益の概数\n9月14日 · 0ドル\n9月15日 · −8億ドル\n9月18日 · −14億ドル\n9月19日 · −16億ドル\n9月20日 · −18億ドル\n9月21日 · −20億ドル\n9月22日 · −17億ドル\n9月25日 · −17億ドル\n9月26日 · −16億ドル\n9月27日 · −14億ドル\nヒラリー・ティルの図1から読み取った概数。持ち高を固定した試算で、アマランスの監査済み純資産額や買い手の実際の損益を示すものではない。"
+  },
+  {
+   "id": "215",
+   "kind": "p",
+   "en": "We encountered a similar philosophical problem in the previous episode. A distressed portfolio can have value to a new owner that its original owner can no longer realize. The instruments have not necessarily changed.",
+   "zh": "上一章里，我们问过一道很相似的题。一批被迫出手的资产，新主人能从中拿回的价值，旧主人已经拿不到了。合约本身，未必有一丝改变。",
+   "ja": "前の話でもよく似た問いに出会った。売り急いだ資産に、元の持ち主にはもう取り出せなくても、新しい持ち主なら取り出せる価値がある。商品自体は少しも変わっていないかもしれない。"
+  },
+  {
+   "id": "218",
+   "kind": "p",
+   "en": "The financing has. The ownership has.",
+   "zh": "变的是融资。是主人。",
+   "ja": "資金の出どころが変わった。持ち主が変わった。"
+  },
+  {
+   "id": "220",
+   "kind": "p",
+   "en": "The ability to wait has. And that changes the economics of the investment. Amaranth's eventual losses are variously estimated at approximately $6 billion to $6.6 billion, depending on the source and reporting period.",
+   "zh": "是等不等得起。这一变，整笔投资的账都不一样了。Amaranth 最后赔了多少，各家估算、统计时段有别，大致在 60 亿到 66 亿美元之间。",
+   "ja": "待てるかどうかが変わった。投資の勘定は、それで変わる。アマランスの損失は、推計した人や集計期間によって違うが、およそ60億ドルから66億ドルとされる。"
+  },
+  {
+   "id": "223",
+   "kind": "figure",
+   "en": "THE DESTRUCTION OF AMARANTH\n≈ $6–6.6 billion\nReported losses across different assessments\nCFTC assessment\n$6B\nBanque de France assessment\n$6.4B\nHilary Till retrospective\n$6.6B\nDifferent reporting periods and estimates of the same disaster. These amounts are not additive.",
+   "zh": "Amaranth 的损失\n约 60 亿至 66 亿美元\n不同来源的估计\nCFTC\n60 亿美元\n法国央行\n64 亿美元\n希拉里·蒂尔事后回顾\n66 亿美元\n同一场灾难，不同的统计时段和估算，三笔数不能相加。",
+   "ja": "アマランスの損失\n約60億〜66億ドル\n資料ごとの推計\nCFTC\n60億ドル\nフランス銀行\n64億ドル\nヒラリー・ティルの回顧\n66億ドル\n同じ破綻について時点も出どころも異なる推計値。足し合わせることはできない。",
+   "layout": "ledger",
+   "groups": [
+    3,
+    5,
+    7,
+    9
+   ],
+   "series": [
+    [
+     4,
+     6
+    ],
+    [
+     6,
+     6.4
+    ],
+    [
+     8,
+     6.6
+    ]
+   ]
+  },
+  {
+   "id": "224",
+   "kind": "p",
+   "en": "But unlike LTCM eight years earlier, Amaranth's collapse did not require a comparable Federal Reserve-facilitated rescue of the fund. Private financial institutions absorbed its distressed energy positions. The broader natural gas market continued operating. The death of a very large animal need not destroy the entire ecosystem. Its interconnectedness matters as much as its size.",
+   "zh": "八年前 LTCM 那一回，美联储出面把救援各方召到一起。Amaranth 倒下，没有再来一场同样的救援。私人机构接住了它的能源仓位，天然气市场照常运转。一头庞然大物死去，整片林子未必就毁了。它有多大，跟旁人牵得有多深，两件事一样要紧。",
+   "ja": "八年前のLTCMのときのように、連銀が救済の話し合いを仲介する事態にはならなかった。民間の金融機関が窮地のエネルギー取引を引き受け、天然ガス市場は動き続けた。巨大な動物が一頭倒れても、生態系全体が滅びるとはかぎらない。大きさと同じくらい、ほかとどれだけつながっていたかがものをいう。"
+  },
+  {
+   "id": "228",
+   "kind": "h",
+   "en": "12 · The Hunter's Other Trial",
+   "zh": "12　亨特的另一场审判",
+   "ja": "12　ハンターのもう一つの裁判"
+  },
+  {
+   "id": "229",
+   "kind": "p",
+   "en": "Our story would be incomplete without an uncomfortable reversal. Brian Hunter’s trades also drew the attention of regulators. In 2009, Amaranth entities settled CFTC allegations of attempted manipulation of natural gas futures prices on two specific days, February 24 and April 26, 2006. The civil penalty was $7.5 million.",
+   "zh": "讲到这里，还有个叫人不大舒服的反转不能漏掉。布赖恩·亨特的交易也进入了监管机构的视线。CFTC 指控 Amaranth 旗下机构在 2006 年的两个交易日试图操纵天然气期货价格，日子很具体，2 月 24 日和 4 月 26 日。2009 年，涉事机构与 CFTC 和解，民事罚款 750 万美元。",
+   "ja": "ここで少々居心地の悪い逆転にも触れておきたい。ブライアン・ハンターの取引は、規制当局の目も引いていた。CFTCがアマランスの関係法人に対し、天然ガス先物の価格を操作しようとしたと申し立てたのは、2006年2月24日と4月26日の二日間の取引だった。2009年に関係法人は和解し、民事制裁金は750万ドルとなった。"
+  },
+  {
+   "id": "233",
+   "kind": "p",
+   "en": "In 2014, a separate CFTC settlement imposed a $750,000 penalty on Hunter and permanent restrictions on certain trading and registration activities. A $30 million penalty imposed by the Federal Energy Regulatory Commission had been set aside on jurisdictional grounds. What happened at those particular expiries and why a portfolio collapsed in September are different questions. None of these rulings shows that competitors engineered the collapse.",
+   "zh": "2014 年，亨特本人也与 CFTC 和解，罚款 75 万美元，部分交易和注册活动终身受限。另有一笔联邦能源监管委员会开出的 3,000 万美元罚款，此前已因管辖权问题被法院撤销。那两天合约到期时发生了什么，九月的组合又为什么垮掉，要分开问。这些裁决都不能证明是对手设计了九月的崩盘。",
+   "ja": "2014年にはハンター本人とCFTCの和解も成立し、75万ドルの制裁金に加え、一部の取引と登録に恒久的な制限が課された。別に連邦エネルギー規制委員会が科した3,000万ドルの制裁金は、それより前に管轄権の問題で取り消されていた。あの二回の取引最終日に何があったかと、9月になぜ運用が破綻したかは別の問いだ。これらの判断から、競争相手が破綻を仕組んだとは言えない。"
+  },
+  {
+   "id": "236",
+   "kind": "p",
+   "en": "But they introduce a fascinating dimension to our anthology. The same participant can exercise enormous market influence during one phase of its existence and become extraordinarily vulnerable during another.",
+   "zh": "可把这两件事放回书里，就有了一层有趣的意味。同一个人，这一阵子能左右行情，过一阵子，又可能脆弱得经不起一点风吹草动。",
+   "ja": "だが二つを一つの物語に置くと、面白い奥行きが出てくる。同じ人が、ある時期には市場を動かすほどの力を振るい、別の時期には驚くほどもろくなる。"
+  },
+  {
+   "id": "238",
+   "kind": "quote",
+   "en": "Predator and prey are not moral categories. They are positions within a changing structure of power.",
+   "zh": "猎手，猎物，说的是力量消长中各自站的位置。不是给谁评善恶。",
+   "ja": "狩人と獲物という呼び名に、善悪の判定は入っていない。変わっていく力関係の中で、いまどこにいるかだ。"
+  },
+  {
+   "id": "239",
+   "kind": "p",
+   "en": "And in September 2006, the structure changed dramatically.",
+   "zh": "2006 年 9 月，位置剧变。",
+   "ja": "2006年9月、その位置が激しく入れ替わった。"
+  },
+  {
+   "id": "241",
+   "kind": "h",
+   "en": "13 · The Engineering of an Exit",
+   "zh": "13　给自己设计一条退路",
+   "ja": "13　出口を設計する"
+  },
+  {
+   "id": "242",
+   "kind": "p",
+   "en": "For anyone entering quantitative finance, commodity trading or financial technology, Amaranth leaves a question to ask before the first live trade.",
+   "zh": "做量化、做商品、做金融科技，第一笔真金白银的交易下单之前，Amaranth 有一道题留给你。",
+   "ja": "クオンツの仕事でも、商品取引でも、フィンテックでも、初めて本物の金を動かす前に、アマランスが残した問いを考えてほしい。"
+  },
+  {
+   "id": "243",
+   "kind": "caption",
+   "en": "How large can this strategy become before its own size destroys its advantage?",
+   "zh": "这套策略能做到多大？再大一点，会不会恰好把自己的优势做没了？",
+   "ja": "どこまで運用を大きくできるか。どこからは、その大きさが自分の強みを食い尽くすのか。"
+  },
+  {
+   "id": "244",
+   "kind": "p",
+   "en": "This is known as strategy capacity. A trading strategy might generate extraordinary returns with $1 million and disappointing returns with $100 million. At $1 billion, it might become economically impossible to implement. The original signal need not deteriorate. The cost of acting upon it can consume the entire opportunity.",
+   "zh": "行里把这个叫策略容量。管 100 万美元，成绩惊艳。管到 1 亿美元，已经叫人失望。等到 10 亿美元，算算成本，根本没法做。发出买卖信号的那套规律，可能一点都没坏。把信号做成交易的价钱，已经把原来的好处全吃掉了。",
+   "ja": "これを戦略のキャパシティという。100万ドルで目を見張るような成績を残した戦略が、1億ドルでは期待外れに終わり、10億ドルともなれば採算が取れず実行できなくなる。売買のシグナルの精度は、ちっとも衰えていないかもしれない。実際に売買する費用で、うまみが全部消えてしまうのだ。"
+  },
+  {
+   "id": "248",
+   "kind": "p",
+   "en": "Let us construct a simple liquidity stress test.",
+   "zh": "我们来给流动性做个简单的压力测试。",
+   "ja": "流動性に簡単なストレステストをかけてみよう。"
+  },
+  {
+   "id": "249",
+   "kind": "model",
+   "en": "The Escape Route",
+   "zh": "退路有多宽",
+   "ja": "逃げ道の広さ"
+  },
+  {
+   "id": "250",
+   "kind": "p",
+   "en": "The most interesting part of this exercise is not the initial calculation. It is what happens when the market becomes stressed. Trading volume may change. Available counterparties may retreat. Bid–ask spreads may widen. Collateral requirements may increase. Your available funding runway becomes shorter at exactly the moment your required exit time becomes longer.",
+   "zh": "头一遍算出来的数，倒不见得多有意思。把市场往紧处推一推再看。成交量会变，对手可能收手，买卖差价拉大，抵押品要交得更多。你需要更多时间才能走掉的那一刻，手里的钱偏偏撑不了那么久了。",
+   "ja": "面白いのは最初の計算を終えてからだ。市場が荒れてきたらどうなるか。出来高が変わり、取引相手が引き、売りと買いの気配が離れ、求められる担保が増えるかもしれない。出口に着くまでの時間が長くなるちょうどそのときに、資金がもつ時間は短くなる。"
+  },
+  {
+   "id": "254",
+   "kind": "p",
+   "en": "That is the fatal intersection. For our work on Asymmetry I would give those two clocks a single, simple ratio.",
+   "zh": "两只钟走到交错的地方，就要命了。做 Asymmetry 这项研究，我想把这两段时间放进一个简单的比值里。",
+   "ja": "二つが交差するところが命取りになる。私たちの「Asymmetry」の研究で、この二つの時計を簡単な比にしてみたい。"
+  },
+  {
+   "id": "256",
+   "kind": "equation",
+   "en": "Exit coverage = funding survival time ÷ stressed exit time",
+   "zh": "退出覆盖倍数 ＝ 资金能撑的时间 ÷ 压力下退出所需的时间",
+   "ja": "撤退余力の倍率 ＝ 資金がもつ時間 ÷ 市場が荒れたときの撤退所要時間"
+  },
+  {
+   "id": "257",
+   "kind": "p",
+   "en": "A ratio below one indicates a potential inability to complete an orderly exit within the modeled funding horizon. It is a proposed diagnostic, not an established financial metric. Both inputs require conservative assumptions and independent stress testing. Nevertheless, it captures something that a conventional measure of leverage cannot fully express.",
+   "zh": "小于一，按你的假设，仓位还没来得及有序退完，钱可能就接不上了。这是我们提出来帮忙找问题的一把尺，算不上金融业的通用指标。分子分母都要往保守里估，各自经得起压力测试。即便如此，它还是能照见单看杠杆倍数看不全的东西。",
+   "ja": "一倍に届かなければ、その仮定のもとでは、順序よく手じまいする前に資金が尽きるおそれがある。問題を見つけるために私たちが提案する物差しで、業界に定着した指標ではない。どちらの時間も慎重に見積もり、それぞれにストレスをかけて試す必要がある。それでも、通常のレバレッジの倍率だけでは測りきれないものが見える。"
+  },
+  {
+   "id": "260",
+   "kind": "quote",
+   "en": "LTCM ran out of time. Amaranth ran out of space.",
+   "zh": "LTCM 耗尽了时间。Amaranth 用光了空间。",
+   "ja": "LTCMには時間が尽きた。アマランスには身動きする場所が尽きた。"
+  },
+  {
+   "id": "261",
+   "kind": "p",
+   "en": "A robust trading system must possess enough of both.",
+   "zh": "想让一套交易系统经得起风浪，两样都得留够。",
+   "ja": "荒波に耐える取引システムには、どちらも十分に要る。"
+  },
+  {
+   "id": "262",
+   "kind": "h",
+   "en": "Coda · The Ocean Was Never Infinite",
+   "zh": "尾声　海也有尽头",
+   "ja": "終幕　海にも果てがあった"
+  },
+  {
+   "id": "263",
+   "kind": "p",
+   "en": "Return to the gas fields of North America. Winter still arrives. Households still turn on their heating. Natural gas continues flowing through pipelines. Industrial companies continue hedging their production. Traders continue speculating on the difference between March and April.",
+   "zh": "再去一趟北美的气田。冬天照旧来，家家户户照旧开暖气。天然气照旧在管道里流。企业给要产出来的气做套期保值，交易员还在押三月和四月之间那道价差。",
+   "ja": "北米のガス田に戻ろう。冬はまた来る。人々は暖房をつける。パイプラインを天然ガスが流れる。生産者はこれから産出するガスの価格をヘッジし、トレーダーたちは今も3月と4月の差に賭ける。"
+  },
+  {
+   "id": "266",
+   "kind": "p",
+   "en": "The market survives. The institution that once dominated parts of it does not. There is something almost biological about the rise and fall of Amaranth. The creature grows because its environment rewards its particular abilities. Its size becomes an advantage. Smaller creatures become reluctant to challenge it.",
+   "zh": "市场活了下来。曾一度主宰其中几片水域的机构，没有。Amaranth 的兴衰，简直像一堂生物课。环境偏爱一种动物的某样本事，它就越长越大。大成了优势。小个子见了它，都不乐意上前较量。",
+   "ja": "市場は生き残った。かつてその一角を支配した組織は残らなかった。アマランスの盛衰には生き物の営みを思わせるところがある。環境がある生き物の得意なことに報いて、その生き物は大きくなる。大きさが武器になる。小さな生き物は勝負をためらう。"
+  },
+  {
+   "id": "270",
+   "kind": "p",
+   "en": "But the environment changes. And the enormous body that once represented strength becomes an obstacle to survival. The smaller creatures can escape through openings that the larger creature cannot enter. The whale has become a prisoner of its own magnificence.",
+   "zh": "可环境会变。曾经最值得夸耀的庞大身躯，忽然挡了活路。小鱼侧个身子就能穿过去的缝隙，鲸连挤都挤不进去。它被自己的壮观困住了。",
+   "ja": "ところが環境が変わる。強さのしるしだった巨体が、生き延びる邪魔になる。小魚が身をひるがえして抜けられる隙間に、鯨は入ることさえできない。鯨は自分の見事な大きさの囚人になった。"
+  },
+  {
+   "id": "274",
+   "kind": "p",
+   "en": "Perhaps the greatest mistake in financial engineering is to treat the market as an infinite environment in which an investment strategy can be scaled indefinitely. Every market has a carrying capacity. Every strategy has a saturation point.",
+   "zh": "做金融工程，最容易犯的大错，或许就是把市场当成一片没有边际的海，以为一套策略能一直放大下去。每片海有它养得起的分量。每套策略有它吃到饱的一天。",
+   "ja": "金融工学でいちばん大きな間違いは、市場を果てのない海と見て、戦略をどこまでも大きくできると思うことかもしれない。どんな海にも養える量がある。どんな戦略にも飽和するところがある。"
+  },
+  {
+   "id": "277",
+   "kind": "p",
+   "en": "Every position requires an exit.",
+   "zh": "每一笔仓位，都得有个出口。",
+   "ja": "どんな持ち高にも、出口が要る。"
+  },
+  {
+   "id": "278",
+   "kind": "quote",
+   "en": "Never measure your strength solely by the size of your position. Measure it by the amount of freedom you retain when you need to leave.",
+   "zh": "别光拿仓位有多大，量自己有多强。要量，就量非走不可的时候，你还剩多少自由。",
+   "ja": "持ち高の大きさだけで、自分の強さを測ってはいけない。去らねばならないとき、どれだけ自由が残っているかで測ってほしい。"
+  },
+  {
+   "id": "280",
+   "kind": "field",
+   "art": "05-280.svg",
+   "en": "The Captive Whale\nThe original hunter\nA dominant natural gas derivatives trader\nThe eventual prey\nAmaranth's concentrated energy portfolio\nThe visible weakness\nEnormous positions relative to market capacity\nThe catalyst\nCollapsing winter–spring price spreads\nThe fatal mechanism\nFunding pressure combined with insufficient exit liquidity\nThe beneficiaries\nInstitutions capable of absorbing distressed positions\nThe resolution\nPortfolio transfer at a substantial reported discount\nThe ocean does not become deeper\nmerely because the whale becomes larger.",
+   "zh": "被困的鲸\n原来的猎手\n在天然气衍生品市场举足轻重的交易员\n最后的猎物\nAmaranth 高度集中的能源头寸\n明处的软肋\n仓位远超市场轻松承接的能力\n导火索\n冬春价差骤缩\n致命的机关\n资金吃紧，想走又没有足够的买盘\n谁得了利\n能接手困境仓位的机构\n收场\n据报，组合以大幅折价转让\n鲸长大了。\n海并不会跟着变深。",
+   "ja": "囚われた鯨\n元の狩人\n天然ガスのデリバティブ市場を動かしたトレーダー\n最後の獲物\nエネルギーに集中したAmaranthの運用資産\n見える弱点\n市場の受け皿に比べて巨大な持ち高\n引き金\n冬物と春物の価格差の急縮小\n命取りになったもの\n資金繰りに窮し、売りたくても買い手が足りない\n恩恵を受けた者\n持ち高を引き取れる機関\n結末\n運用資産を大幅な値引きで譲ったとされる\n鯨が大きくなったからといって、\n海が深くなるわけではない。",
+   "dim": [
+    320,
+    150
+   ],
+   "legend": {
+    "en": [
+     "EXIT",
+     "DEPTH",
+     "WHEN SIZE BECOMES CAPTIVITY"
+    ],
+    "zh": [
+     "出口",
+     "深度",
+     "当规模成了牢笼"
+    ],
+    "ja": [
+     "出口",
+     "厚み",
+     "大きさが足かせになる時"
+    ]
+   },
+   "alt": {
+    "en": "A whale approaches a rising seabed. The remaining water is shallower than its body.",
+    "zh": "海床渐高，标出的出口水深已经容不下鲸的身体。",
+    "ja": "海底がせり上がる。出口に残った水深より、鯨の体のほうが厚い。"
+   }
+  },
+  {
+   "id": "291",
+   "kind": "tail",
+   "art": "05-291.svg",
+   "en": "",
+   "zh": "",
+   "ja": "",
+   "dim": [
+    320,
+    150
+   ],
+   "legend": {
+    "en": [],
+    "zh": [],
+    "ja": []
+   },
+   "alt": {
+    "en": "Many paths pass through the same narrow red point before they separate again.",
+    "zh": "许多条线挤过同一个红点，才又各自散开。",
+    "ja": "何本もの線が一つの狭い赤い点を抜け、再び分かれていく。"
+   }
+  },
+  {
+   "id": "letter",
+   "kind": "letter",
+   "en": "Different institutions. Different researchers. Different computers. Everyone believed they had discovered something unique. Then everyone tried to leave at the same time.\nDarling, this may be one of the most relevant stories for the age of AI agents. LTCM was a tragedy of leverage. Amaranth was a tragedy of scale. The Quant Meltdown was a tragedy of intellectual convergence.\nWhat happens when independent intelligent systems independently discover the same opportunity? Perhaps intelligence itself can become a crowded trade.",
+   "zh": "不同的机构，不同的研究员，不同的电脑。谁都以为自己找到了独门生意。然后，所有人一起夺门而出。\n亲爱的，在人工智能代理的年代，这个故事也许尤其值得一讲。LTCM 的悲剧出在杠杆，Amaranth 的悲剧出在规模。量化风暴的悲剧，出在聪明人想到了同一个地方。\n许多互不相干的智能系统，各自找到了同一个机会。接下来呢？也许，聪明本身也会变成一笔太多人在做的交易。",
+   "ja": "別々の会社。別々の研究者。別々のコンピューター。誰もが、自分だけの発見だと思っていた。それからいっせいに、出口に向かった。\nねえ、AIエージェントの時代を生きる私たちにこそ、この話は切実かもしれない。LTCMはレバレッジの悲劇。Amaranthは大きさの悲劇。クオンツ危機は、優れた頭脳が同じ答えに行き着いた悲劇だった。\n互いに独立した知能が、別々に同じ機会を発見したら、何が起きるだろう。知性そのものが、皆の殺到する取引になりうるのかもしれない。"
+  }
+ ],
+ "refs": [
+  [
+   "https://www.cftc.gov/PressRoom/SpeechesTestimony/opadunn-7",
+   "CFTC, July 9 2007 testimony, chief economist overview and Figs 1–3"
+  ],
+  [
+   "https://publications.banque-france.fr/sites/default/files/medias/documents/financial-stability-review-09_2006-12.pdf",
+   "Banque de France, Financial Stability Review, December 2006, Box 6"
+  ],
+  [
+   "https://www.cmegroup.com/education/courses/introduction-to-natural-gas/nat-gas-product-overview",
+   "CME Henry Hub contract unit"
+  ],
+  [
+   "https://www.hsgac.senate.gov/subcommittees/investigations/rep/investigations-subcommittee-releases-levin-coleman-report-on-excessive-speculation-in-the-natural-gas-market/",
+   "Senate investigation findings"
+  ],
+  [
+   "https://www.govinfo.gov/content/pkg/CHRG-110shrg36616/html/CHRG-110shrg36616.htm",
+   "Senate hearing transcript"
+  ],
+  [
+   "https://link.springer.com/article/10.1057/jdhf.2012.7",
+   "Academic study, Detecting price artificiality and manipulation in futures markets"
+  ],
+  [
+   "https://www.cftc.gov/sites/default/files/idc/groups/public/@swaps/documents/file/plstudy_38_psi.pdf",
+   "US Senate · Excessive Speculation in the Natural Gas Market, June 2007, esp. p. 112"
+  ],
+  [
+   "https://www.washingtonpost.com/archive/business/2006/09/22/amaranths-losses-top-6-billion/71f97116-c7d4-4e63-aa82-e0a8f39a9eaf/",
+   "Washington Post, September 21 2006, Amaranth's Losses Top $6 Billion"
+  ],
+  [
+   "https://www.premiacap.com/publications/II_07.pdf",
+   "Hilary Till · Amaranth Lessons, One Year Later, p. 3 and Figure 1"
+  ],
+  [
+   "https://www.cftc.gov/PressRoom/PressReleases/5692-09",
+   "CFTC Aug 12 2009 consent order summary"
+  ],
+  [
+   "https://www.cftc.gov/PressRoom/PressReleases/7000-14",
+   "CFTC Sep 15 2014 Hunter consent order summary"
+  ],
+  [
+   "https://www.nber.org/papers/w10755",
+   "Brunnermeier & Pedersen · Predatory Trading, NBER 10755"
+  ],
+  [
+   "https://amaranth.unm.edu/about/name-origins/",
+   "University of New Mexico · The unfading flower"
+  ],
+  [
+   "https://www.ferc.gov/sites/default/files/2020-05/711F.3d155.pdf",
+   "Hunter v. FERC, 711 F.3d 155, D.C. Circuit, March 15, 2013"
+  ]
+ ],
+ "trace": {
+  "en": "Put a finger on September 19 in [Hilary Till’s Figure 1][9]. Turn back to her account of the price of getting out. The distance between those two valuations is the point of the story.",
+  "zh": "在[希拉里·蒂尔的图 1][9]上用手指按住 9 月 19 日。回头读她写的那一段，真要把货交出去，得认什么价。故事的要害就在两个价之间。",
+  "ja": "[ヒラリー・ティルの図1][9]で9月19日を指で押さえてほしい。手じまいにいくらかかったか、本文に戻って読む。二つの値の開きに、この物語の肝がある。"
+ }
+}

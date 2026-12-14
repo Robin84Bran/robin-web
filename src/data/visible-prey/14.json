@@ -1,0 +1,1436 @@
+{
+ "episode": 14,
+ "blocks": [
+  {
+   "id": "7",
+   "kind": "title",
+   "en": "The Man Who Saw the Future but Almost Lost the Present",
+   "zh": "看见了未来，险些丢了今天",
+   "ja": "未来を見通し、今日を失いかけた男"
+  },
+  {
+   "id": "8",
+   "kind": "deck",
+   "en": "How Leopold Aschenbrenner built an extraordinary investment empire around artificial intelligence, and discovered that the future cannot always finance the present.",
+   "zh": "利奥波德·阿申布伦纳围绕人工智能，短短几年就搭起了自己的投资帝国。可今天到期的账，能拿明天的利润来付吗？",
+   "ja": "レオポルド・アッシェンブレナーはAIの未来に賭け、瞬く間に投資の一大王国を築いた。けれども、あすの利益できょうの支払いはできるのか。"
+  },
+  {
+   "id": "9",
+   "kind": "figure",
+   "art": "14-9.svg",
+   "en": "SAN FRANCISCO · WALL STREET · JULY 2026\nHe believed intelligence would become abundant.\nHe believed computing power would become precious.\nThen he discovered something considerably more scarce.\nThe capital required to wait.",
+   "zh": "旧金山 · 华尔街 · 2026 年 7 月\n他相信，智能会多得用不完。\n他相信，算力会变得很值钱。\n后来，他发现还有一样东西稀缺得多。\n等下去的本钱。",
+   "ja": "サンフランシスコ、ウォール街　2026年7月\n知能はふんだんに手に入るようになる。\nそのぶん計算能力が貴重になる。彼はそう信じていた。\nところが、いざとなるともっと手に入れにくいものがあった。\n待つための資金だった。",
+   "dim": [
+    340,
+    200
+   ],
+   "legend": {
+    "en": [
+     "THE ASYMMETRY OF THE FUTURE"
+    ],
+    "zh": [
+     "未来的不对称"
+    ],
+    "ja": [
+     "未来の非対称性"
+    ]
+   },
+   "alt": {
+    "en": "Lines converge on a processor as a red curve crests and plunges.",
+    "zh": "金线汇向一枚芯片，红线冲顶，陡然下坠。",
+    "ja": "金色の線が半導体に集まるそばで、赤い線が頂点から急落する。"
+   }
+  },
+  {
+   "id": "10",
+   "kind": "h",
+   "en": "Overture · The Night Citadel Came Calling",
+   "zh": "序幕　Citadel 登门的夜晚",
+   "ja": "序幕　シタデルが訪ねてきた夜"
+  },
+  {
+   "id": "11",
+   "kind": "caption",
+   "en": "July 2026.",
+   "zh": "2026 年 7 月。",
+   "ja": "2026年7月。"
+  },
+  {
+   "id": "12",
+   "kind": "p",
+   "en": "The artificial intelligence industry is experiencing one of the most extraordinary investment booms in financial history. Billions of dollars are being committed to computing infrastructure. Semiconductor manufacturers, data centres, energy suppliers and technology companies are competing to construct the physical foundations of machine intelligence. Among the investors who have benefited most spectacularly from this transformation is Leopold Aschenbrenner.",
+   "zh": "人工智能迎来一场金融史上罕见的投资热潮。光是添置算力，投下去的钱就以十亿美元计。做半导体的、建数据中心的、供电的，还有科技公司，都在抢着给机器的智能打地基。在这场大兴土木中赚得最漂亮的人里，有利奥波德·阿申布伦纳。",
+   "ja": "AIをめぐって、金融史に残る規模の投資熱が続いている。計算のための設備だけで何十億ドルもの金が動く。半導体メーカー、データセンター、電力会社、テクノロジー企業が先を争って、機械に知能を宿す土台を造っている。そこから目を見張るほどの利益を上げた一人が、レオポルド・アッシェンブレナーだ。"
+  },
+  {
+   "id": "15",
+   "kind": "p",
+   "en": "His fund, Situational Awareness LP, has become one of the most closely watched investment operations in the AI ecosystem. Then the market turns. AI infrastructure shares fall. Some of the software shares the fund has sold short rise. The calls for collateral begin. The fund will put its July loss, after fees, at 67%.",
+   "zh": "凡是关心 AI 的投资人，很难不留意他的基金 Situational Awareness LP。接着，行情变了。买进的 AI 基础设施股往下掉，卖空的几只软件股偏偏往上走。追缴保证金的通知来了。后来基金报出，光是 7 月，扣费后就亏了 67%。",
+   "ja": "彼が率いるファンド、シチュエーショナル・アウェアネス（Situational Awareness LP）の一挙一動に、AIに投資する人々の視線が集まっていた。そこへ相場の反転が来る。買い持ちのAIインフラ株が下がる。空売りをしていたソフトウェア株の一部が上がる。担保の追加を求める連絡が入る。後にファンドが報告する7月ひと月の損失は、手数料を引いて67％に及ぶ。"
+  },
+  {
+   "id": "19",
+   "kind": "p",
+   "en": "In an emergency deal, Ken Griffin’s Citadel takes a great swath of his stock portfolio off his hands. The young investor survives. But much of the financial machinery he had constructed around his vision of the future must be dismantled. Nearly three decades earlier, the protagonists of LTCM had encountered a similar predicament.",
+   "zh": "紧急关头，肯·格里芬的 Citadel 接下了他手里一大批股票。年轻的投资人过了这一关。只是当初围绕着未来的设想，好不容易搭起来的整套融资安排，得拆掉大半。将近三十年前，长期资本管理公司的那几位，碰到过很像的难题。",
+   "ja": "窮地に陥った彼から、ケン・グリフィン率いるシタデルが大量の株式を引き取る。若い投資家は生き延びた。だが、彼が未来の構想に合わせて組み上げてきた金融の仕掛けは、大掛かりな解体を迫られる。三十年近く前、LTCMの主役たちもよく似た窮地に立たされていた。"
+  },
+  {
+   "id": "23",
+   "kind": "p",
+   "en": "Their mathematics had not necessarily ceased to be useful. Their ability to finance their mathematics had become dangerously limited. In July 2026, the financial forest offers a new generation of intellectual pioneers a remarkably familiar education.",
+   "zh": "他们的数学未必失灵。快接不上的是供得起这套数学的钱。2026 年 7 月，金融丛林又把这堂老课，教给了一批崭露头角的聪明人。",
+   "ja": "彼らの数学は、まだ役に立ったかもしれない。ただ、その数学を支える金が続かなくなった。2026年7月、金融の森は新しい世代の頭脳に、聞き覚えのある授業を始める。"
+  },
+  {
+   "id": "26",
+   "kind": "quote",
+   "en": "The future does not arrive on your creditors' schedule.",
+   "zh": "未来可没答应，照债主的日程表来。",
+   "ja": "未来は債権者の予定表どおりには来てくれない。"
+  },
+  {
+   "id": "27",
+   "kind": "h",
+   "en": "01 · The Boy Who Counted the Future",
+   "zh": "01　计算未来的少年",
+   "ja": "01　未来を数えた少年"
+  },
+  {
+   "id": "28",
+   "kind": "figure",
+   "en": "Leopold Aschenbrenner\nGerman-born researcher, Columbia College valedictorian, former member of OpenAI’s Superalignment team and founder of Situational Awareness LP.",
+   "zh": "利奥波德·阿申布伦纳\n生于德国，哥伦比亚大学本科毕业生致辞代表，曾在 OpenAI 的超级对齐团队做研究，后来创办了 Situational Awareness LP。",
+   "ja": "レオポルド・アッシェンブレナー\nドイツ生まれの研究者。コロンビア大学コロンビア・カレッジの卒業生総代。OpenAIのスーパーアラインメント・チームを経て、シチュエーショナル・アウェアネスを設立。"
+  },
+  {
+   "id": "29",
+   "kind": "p",
+   "en": "In June 2024, Aschenbrenner publishes an extraordinary series of essays entitled Situational Awareness: The Decade Ahead. His central argument is that artificial intelligence should be understood not as an ordinary software industry experiencing incremental improvement, but as a technology approaching a potentially civilization-altering transition. He examines the relationship between computational resources, algorithmic efficiency and emerging AI capabilities.",
+   "zh": "2024 年 6 月，阿申布伦纳发表了一组长文，《态势感知：未来十年》。读下去，你会发现，他在意的早就超出了软件又好用了一点的范畴。算力能加多少，算法能省多少，两样放在一起，机器会突然多出什么本事？他觉得，人类文明说不定正走到一道门槛前。",
+   "ja": "2024年6月、彼は『状況認識　これからの十年』と題する一連の論考を発表した。ソフトの使い勝手が少しずつ良くなる、という話には収まらない。計算能力がどれだけ増すか。アルゴリズムはどれだけ効率よくなるか。両方が重なったとき、AIは何ができるようになるのか。人類は文明のあり方が変わる瀬戸際まで来ているのかもしれない、と彼は考えた。"
+  },
+  {
+   "id": "32",
+   "kind": "p",
+   "en": "His forecast suggests that artificial general intelligence could plausibly arrive by 2027, followed by much more powerful systems. These are predictions, not established facts. The timing, definition and economic consequences of AGI remain uncertain. Nevertheless, the investment implications of his argument are extraordinarily interesting.",
+   "zh": "照他的推算，到 2027 年就有可能出现通用人工智能，简称 AGI。再往后，还会有本事大得多的系统。这是他的预测。AGI 究竟怎么算，何时能到，会给经济带来什么，哪一条都还没定论。可把这条思路往投资上引一引，就有意思了。",
+   "ja": "彼の見立てでは、早ければ2027年に汎用人工知能、すなわちAGIが登場し、その先にははるかに高い能力を備えたシステムが待っている。あくまで予測だ。何をAGIと呼ぶか、いつ実現し、経済に何をもたらすか、どれも決着はついていない。それでも、ここから投資の話に入ると面白い。"
+  },
+  {
+   "id": "35",
+   "kind": "p",
+   "en": "If the development of intelligence requires immense computational resources, the economic opportunity may extend far beyond the companies manufacturing AI models. It may include the companies manufacturing the physical conditions under which intelligence can exist.",
+   "zh": "要是造出智能真得耗费天量算力，谁能从中赚钱？除了训练模型的公司，还有些公司，专门造那些少了它，智能就无处安身的东西。",
+   "ja": "知能を生み出すのに途方もない計算能力が要るとしたら、誰に商機が巡ってくるだろう。モデルを作る会社のずっと手前に、知能が存在するのに欠かせない、形あるものを作る会社がいくつもある。"
+  },
+  {
+   "id": "37",
+   "kind": "h",
+   "en": "02 · The Physical Anatomy of Artificial Intelligence",
+   "zh": "02　给人工智能做一次解剖",
+   "ja": "02　AIの体を解剖する"
+  },
+  {
+   "id": "38",
+   "kind": "p",
+   "en": "To most consumers, AI appears to inhabit an almost entirely digital world. Type a question into a computer. Receive an answer. Generate an image. Construct a piece of software.",
+   "zh": "日常用 AI 的人，觉得它大概就住在屏幕里。敲个问题，答案来了。让它画幅画，再写段程序。",
+   "ja": "ふだんAIを使っていると、何もかも画面の向こうで済む気がする。問いを打ち込めば答えが返ってくる。絵を描かせる。ソフトだって作れる。"
+  },
+  {
+   "id": "40",
+   "kind": "p",
+   "en": "The answer weighs nothing in your hand.",
+   "zh": "答案落到手里，一点分量也没有。",
+   "ja": "手元に届いた答えに重さはない。"
+  },
+  {
+   "id": "42",
+   "kind": "p",
+   "en": "Behind it sits an enormous industrial system.",
+   "zh": "托住它的，却是一整套庞大的工业体系。",
+   "ja": "その軽さを、巨大な産業が支えている。"
+  },
+  {
+   "id": "44",
+   "kind": "figure",
+   "en": "The processors\nGPUs, specialized accelerators and the semiconductor manufacturing infrastructure required to produce them.\nThe memory\nHigh-bandwidth memory, storage and the technology required to move enormous quantities of information.\nThe computational habitat\nData centres, networking, cooling systems and physical infrastructure.\nThe energy\nElectricity generation, transmission, transformers and access to dependable power.",
+   "zh": "运算\n从图形处理器（GPU）和专用加速器，到造出这些芯片的整套半导体工业。\n记忆\n高带宽内存、存储设备，以及搬运海量数据的技术。\n算力的家\n数据中心、网络、冷却系统，还有容纳这一切的厂房和设施。\n能源\n发电、输电、变压器，最后还得保证，电真的能一直送到。",
+   "ja": "計算するもの\nGPUや専用の加速器、およびそれらを製造するための半導体の生産設備。\n記憶するもの\n広帯域メモリー、記憶装置、膨大な量のデータを移動させる技術。\n計算のすみか\nデータセンター、通信網、冷却装置と、それらを収める建物や設備。\nエネルギー\n発電所、送電線、変圧器。そこから絶えず電力を得られること。",
+   "layout": "list",
+   "groups": [
+    0,
+    2,
+    4,
+    6,
+    8
+   ]
+  },
+  {
+   "id": "45",
+   "kind": "p",
+   "en": "This is an important intellectual distinction. Investing in AI does not necessarily mean investing exclusively in the companies producing AI applications. It can mean investing in the industrial bottlenecks that constrain the expansion of the entire ecosystem. For an engineer, the attraction of this thesis is immediately recognizable.",
+   "zh": "这么一想，投 AI，眼睛就不必只盯着做应用的公司了。哪道工序供应跟不上，整条产业链都得停下来等它。也许值得投的恰好在这里。做工程的人，一听就明白。",
+   "ja": "こう考えると、AIへの投資で探す先がアプリを作る会社だけに限られなくなる。そこが詰まれば産業全体が足止めを食う。そんな場所にこそ、投資する値打ちがあるかもしれない。技術者にはぴんとくる話だ。"
+  },
+  {
+   "id": "49",
+   "kind": "p",
+   "en": "A system can only operate as rapidly as its limiting components permit. If demand for computational intelligence expands exponentially while the supply of electricity, memory or advanced chips expands more slowly, those constraints may become economically valuable. Aschenbrenner's technological vision therefore contains the foundations of an industrial investment thesis.",
+   "zh": "一套系统跑得再快，也快不过拖住它的那个环节。假如算力需求成倍地往上翻，发电量、内存或先进芯片的供应却跟不上，原来卡脖子的地方，就可能变得格外值钱。从阿申布伦纳对技术的判断里，长出了一套投实业的思路。",
+   "ja": "システムが出せる速さを決めるのは、いちばん遅い箇所だ。計算の需要が倍々で増える一方、電力やメモリー、先端半導体の供給が追いつかないとしよう。足りないものほど経済的な価値を持つかもしれない。彼の技術予測の中には、すでに産業への投資の着想が宿っていた。"
+  },
+  {
+   "id": "52",
+   "kind": "p",
+   "en": "The intelligence may be artificial. The infrastructure is magnificently physical.",
+   "zh": "智能是人工的。用来托住它的家伙，件件都沉甸甸。",
+   "ja": "知能は人工。支えるものには、ほれぼれするほどの重みがある。"
+  },
+  {
+   "id": "55",
+   "kind": "h",
+   "en": "03 · The Extraordinary Experiment",
+   "zh": "03　一场不同寻常的实验",
+   "ja": "03　型破りな実験"
+  },
+  {
+   "id": "56",
+   "kind": "p",
+   "en": "Situational Awareness begins investing in late 2024 with backing from prominent technology entrepreneurs. Its early performance is spectacular. By the first half of 2026, the fund has generated returns that would ordinarily require many years, or decades, of successful investing. But there is an important distinction between the growth of a fund's total assets and the investment return earned on a unit of capital.",
+   "zh": "2024 年底，几位知名科技创业者出了钱，Situational Awareness 开始投资。开局好得惊人。到 2026 年上半年，很多干得不错的同行要用好些年、甚至几十年才能挣到的回报，它已经挣到了。不过，这里得先分清两件事。基金管的钱多了多少？起初放进去的一块钱，又变成了多少？",
+   "ja": "著名なテクノロジー起業家たちの出資を得て、ファンドが運用に乗り出したのは2024年の暮れ。滑り出しは鮮やかだった。2026年の上半期には、腕のいい投資家でも何年、時には何十年もかけてようやくたどり着くような収益率を記録した。ただし、ここで二つの数字を分けておこう。預かったお金の総額はどれだけ増えたか。最初に預けた1ドルはいくらになったか。"
+  },
+  {
+   "id": "60",
+   "kind": "p",
+   "en": "New investors can contribute money. Existing positions can appreciate. Management fees, performance fees, redemptions and financing arrangements can affect the reported figures. For that reason, we shall use the fund's reported net investment returns rather than treating the growth of its assets under management as a measure of investment performance.",
+   "zh": "账上的钱多了，可能是老仓位涨了，也可能是新客人带钱进来了。管理费、业绩分成、赎回和各种融资安排，都会影响你在报表上看到的数。所以，接下来我们要看这一块钱扣完费用还剩多少，用基金报告的净回报率来算。",
+   "ja": "持ち株の値上がりで運用資産が増えることも、新たな出資で増えることもある。管理報酬、成功報酬、解約、資金の借り方によっても、目にする数字は動く。だからこの先は、手数料を払った後の1ドルを追う。使うのはファンドが報告した純収益率だ。"
+  },
+  {
+   "id": "62",
+   "kind": "figure",
+   "series": [
+    [
+     2,
+     193.3
+    ],
+    [
+     3,
+     438.7
+    ],
+    [
+     4,
+     88.5
+    ]
+   ],
+   "en": "The extraordinary rise\nSituational Awareness · Reported net performance\nFull year 2025 · +193.3%\nJune 30, 2026 · year to date +438.7%\nSeptember 30, 2026 · year to date +88.5%\nThe two 2026 bars share a January start. The third quarter alone was down 65% after fees. The figures come from accounts of the fund’s November letter and have not been independently audited here.",
+   "zh": "一路冲高\nSituational Awareness 报告的扣费后收益\n2025 年全年 · +193.3%\n2026 年 6 月底 · 年初至今 +438.7%\n2026 年 9 月底 · 年初至今 +88.5%\n2026 年的两笔都从年初算起，不能拿来算复利。单看第三季度，扣费后亏了 65%。数字取自对基金 11 月投资者信的报道，未经本书独立审计。",
+   "ja": "駆け上がった坂\nファンドが報告した手数料控除後の収益率\n2025年通年　＋193.3％\n2026年6月末　年初来 ＋438.7％\n2026年9月末　年初来 ＋88.5％\n2026年の二つはどちらも年初が起点。二つを複利でつなぐことはできない。第3四半期だけなら手数料控除後で65％の損失。11月の投資家向け書簡を伝えた資料による。著者が独自に監査した数字ではない。"
+  },
+  {
+   "id": "63",
+   "kind": "p",
+   "en": "Public reports of the November investor update describe a fund that remained profitable for the year through September, even after the July disaster. This makes the story considerably more interesting than an ordinary hedge-fund failure. We are examining an investment operation that could generate spectacular gains while simultaneously constructing a structure capable of threatening its own existence. The investment intelligence was not necessarily absent.",
+   "zh": "你看，照 11 月传出的消息，7 月跌成那个样子，到 9 月底，今年还是赚的。故事从这里开始，比一家对冲基金倒闭曲折多了。同一班人，能替投资者赚到惊人的回报，也能把自己送到生死关头。他们未必缺投资的聪明。",
+   "ja": "11月に伝わってきた数字を見ると、7月にあれほどひどい目に遭いながら、9月末でも年初からなら利益が出ている。ここが、よくあるファンドの破綻話よりずっと面白い。同じ組織が驚くような利益を生みながら、自分の存続を脅かす仕組みまで組み上げていた。投資の知恵は十分にあっただろう。"
+  },
+  {
+   "id": "67",
+   "kind": "p",
+   "en": "The survival architecture was insufficient.",
+   "zh": "缺的是一套出事时能保住命的办法。",
+   "ja": "いざというときに、生き延びる仕組みが足りなかった。"
+  },
+  {
+   "id": "68",
+   "kind": "h",
+   "en": "04 · The Hedge That Was Actually Another Bet",
+   "zh": "04　以为在对冲，其实又下了一注",
+   "ja": "04　ヘッジのつもりが、もう一つの賭けに"
+  },
+  {
+   "id": "69",
+   "kind": "p",
+   "en": "There is a particularly seductive investment argument in the age of artificial intelligence. If AI capabilities grow dramatically, the demand for computing infrastructure may increase. At the same time, certain traditional software businesses may become less valuable because AI systems can perform functions for which customers previously purchased specialized software. It suggests a beautifully simple pair of trades.",
+   "zh": "AI 时代，有个投资主意好听得让人心动。机器越能干，算力设施就越吃香。它多学会一样本事，客户原先专门买来干这件事的软件，可能就少卖一套。这样一来，两笔买卖正好配成一对。",
+   "ja": "AIの時代、いかにも心をくすぐる投資の筋書きがある。機械が賢くなるほど、計算を支える設備の需要が増す。一方、これまでお客が専用ソフトを買ってこなしていた仕事をAIが引き受けるようになれば、従来のソフト会社の一部は価値が下がるかもしれない。二つの取引が、実にきれいに対になる。"
+  },
+  {
+   "id": "73",
+   "kind": "list",
+   "en": "Long the infrastructure enabling artificial intelligence.\nShort selected software companies potentially disrupted by artificial intelligence.",
+   "zh": "做多供 AI 运转的基础设施企业。\n做空几家生意可能被 AI 抢走的软件公司。",
+   "ja": "AIの稼働を支えるインフラ企業の株を買う。\nAIに顧客を奪われそうなソフト会社を選んで空売りする。"
+  },
+  {
+   "id": "74",
+   "kind": "p",
+   "en": "On the surface, the arrangement appears elegant. The investor can profit from the expansion of one industry and the deterioration of another. The portfolio contains both long and short positions.",
+   "zh": "一行兴旺，能赚钱。另一行衰落，也能赚钱。手里多头空头都有，配得漂亮。",
+   "ja": "一方の産業が伸びればもうかり、もう一方が衰えてももうかる。買い持ちも売り持ちもある。見事な組み合わせだ。"
+  },
+  {
+   "id": "77",
+   "kind": "p",
+   "en": "Surely it is hedged?",
+   "zh": "这总该对冲掉风险了吧？",
+   "ja": "これでヘッジは利いているはずだろう？"
+  },
+  {
+   "id": "78",
+   "kind": "p",
+   "en": "Not necessarily. Both sides may depend upon the same economic narrative continuing to develop in the expected direction. If enthusiasm for AI infrastructure deteriorates while expectations for traditional software businesses improve, both sides can lose money simultaneously. The supposedly opposing positions are actually expressions of a common conviction.",
+   "zh": "未必。两头赚钱，要靠同一个故事往下讲。万一市场对 AI 基建的热情冷了，对老牌软件公司的前景又看好了，两头都赔。买卖的方向一正一反，押的却是同一种未来。",
+   "ja": "そうとも限らない。どちらでも利益を出すには、一つの物語が筋書きどおりに進んでくれなければならない。AIインフラへの熱が冷め、老舗のソフト会社が見直されると、両方で損をする。売りと買いで向きは反対でも、同じ未来に賭けている。"
+  },
+  {
+   "id": "82",
+   "kind": "model",
+   "en": "The False Hedge",
+   "zh": "对冲的错觉",
+   "ja": "ヘッジの錯覚"
+  },
+  {
+   "id": "83",
+   "kind": "p",
+   "en": "Under our illustrative assumptions, a 25% decline in infrastructure shares and a 15% increase in software shares destroy 65% of the portfolio's initial equity. Neither sector has experienced anything remotely resembling a 65% price movement. The extraordinary loss originates in the architecture connecting the two exposures. This is LTCM and the Quant Meltdown returning in contemporary clothing.",
+   "zh": "用上面那组假设，基建股跌 25%，软件股涨 15%，本金就去了 65%。两边的股价，哪边也没走出 65% 这么大的行情。损失之所以吓人，得看这两笔仓位是怎么搭在一起的。长期资本管理公司和那场量化风暴，换了身行头又来了。",
+   "ja": "上の例で、インフラ株が25％下がり、ソフト株が15％上がると、元手の65％が消える。どちらの業種にも65％に近い値動きなど起きていない。これだけの損失を生んだのは、二つの建玉の組み方だ。LTCMとクオンツ危機が姿を変えて戻ってきた。"
+  },
+  {
+   "id": "87",
+   "kind": "quote",
+   "en": "A portfolio can be diversified across securities while remaining concentrated in a single interpretation of the future.",
+   "zh": "你可以把钱分散到许多只股票上，最后却只押了对未来的一种解释。",
+   "ja": "銘柄はいくつにも分散できる。未来の読みは、たった一つに偏ったままかもしれない。"
+  },
+  {
+   "id": "88",
+   "kind": "h",
+   "en": "05 · The Extraordinary Mathematics of Success",
+   "zh": "05　成功的算术有多奇妙",
+   "ja": "05　成功の不思議な算術"
+  },
+  {
+   "id": "89",
+   "kind": "p",
+   "en": "One of the most dangerous moments for an investment operation can occur immediately after an extraordinary period of success. Consider a hypothetical fund that begins with $100 million. Its investments appreciate dramatically. Its capital expands. Its borrowing capacity increases. Financial institutions become increasingly interested in working with it. Investors want access.",
+   "zh": "一家基金什么时候最危险？有时，刚刚大赚完那一阵子最危险。想象一只起家时有 1 亿美元的基金。买什么，什么涨。本钱厚了，借钱的额度也上去。金融机构争着跟它做生意，投资人打听还有没有名额。",
+   "ja": "ファンドにいちばん危ない時期があるとすれば、とびきりの好成績を出した直後かもしれない。元手1億ドルで始めた架空のファンドを考えよう。投資先がぐんぐん値上がりする。自己資本が膨らみ、借りられる額が増える。金融機関は取引を望み、投資家は出資の枠を欲しがる。"
+  },
+  {
+   "id": "93",
+   "kind": "p",
+   "en": "There is nothing inherently wrong with this process. But success can create a particularly misleading relationship between the size of an investment opportunity and the size of the portfolio constructed around it. The original strategy may have been highly profitable at $100 million. It does not follow that it will remain equally profitable at $10 billion.",
+   "zh": "这本身没什么不好。麻烦在于，一路赢过来，很容易把眼前这桩生意能做多大，跟手头有多少钱能往里放，当成一回事。让你拿 1 亿美元赚大钱的办法，换成 100 亿美元，回报率未必还那么好。",
+   "ja": "そこまでは何も悪くない。ただ、成功が続くと、目の前の商機の大きさと、そこへ投じられる資金の大きさを混同しやすい。1億ドルで大もうけできた手法を100億ドルで試しても、同じ収益率になる保証はない。"
+  },
+  {
+   "id": "97",
+   "kind": "p",
+   "en": "Nor does it follow that the financial infrastructure supporting the smaller portfolio can safely accommodate the larger one. The opportunity may scale differently from the capital. The liquidity may scale differently from the exposure. The organizational capacity of the fund may scale differently from both.",
+   "zh": "原来撑得住小组合的那套安排，架得住大组合吗？钱翻几番，机会未必跟着翻几番。仓位大了，愿意接货的买家可不一定多了。至于基金内部管不管得过来，又有它自己的速度。",
+   "ja": "小さな運用を支えた仕組みで、大きな運用まで安全に支えられるだろうか。資金と同じ速さで商機が広がるとは限らない。建玉が増えても、売りたいときの買い手はそれほど増えないかもしれない。組織の管理能力は、また別の速度でしか育たない。"
+  },
+  {
+   "id": "101",
+   "kind": "p",
+   "en": "We encountered these problems in Amaranth. An unusually successful investment operation acquires the resources to become extraordinarily large before necessarily acquiring the institutional machinery required to manage that size.",
+   "zh": "还记得 Amaranth 吗？生意做得太顺，做大的本钱先到了，管得了这么大一摊子的本事还没跟上。",
+   "ja": "アマランスでこんな光景を見た。運用があまりにうまくいくと、巨大になった自分を管理する力が育つより先に、巨大になれるだけのお金が来てしまう。"
+  },
+  {
+   "id": "103",
+   "kind": "quote",
+   "en": "A strategy can grow faster than its own risk architecture.",
+   "zh": "策略跑得快，风控可能追不上。",
+   "ja": "戦略は、自分を守る仕組みを追い越すことがある。"
+  },
+  {
+   "id": "105",
+   "kind": "h",
+   "en": "06 · The Portfolio Begins to Leave Footprints",
+   "zh": "06　组合留下了脚印",
+   "ja": "06　運用の足跡が残り始めた"
+  },
+  {
+   "id": "106",
+   "kind": "p",
+   "en": "By the summer of 2026, Situational Awareness has become a widely followed institution. Its public SEC filings attract considerable attention from investors interested in AI infrastructure. But what can outsiders actually learn from a Form 13F filing?",
+   "zh": "到了 2026 年夏天，很多想投 AI 基建的人，都在翻 Situational Awareness 向美国证交会递交的公开文件。可是，拿到一张 13F 持仓表，局外人究竟能看出多少？",
+   "ja": "2026年の夏には、AIインフラへの投資に関心のある大勢の人が、彼のファンドが米証券取引委員会に出した書類を追っていた。だが、保有証券を届け出るフォーム13Fを手にして、部外者にはどこまでわかるのか。"
+  },
+  {
+   "id": "109",
+   "kind": "figure",
+   "en": "THE VISIBLE PORTFOLIO · THE LIMITS OF FORM 13F\nWhat may be visible\nReportable long securities\nCertain listed options\nQuarter-end quantities\nReported security values\nWhat may remain hidden\nShort sales and options written\nBorrowing arrangements\nCollateral requirements\nPrivate investments and subsequent trading\nA delayed, partial snapshot. For listed options held, the form uses the underlying securities. Neither the premium paid nor the option’s sensitivity to a change in price can be read off that figure.",
+   "zh": "摊开持仓表 · 13F 的边界\n有机会看见\n列入申报范围的证券多头\n持有的部分上市期权\n季末数量\n申报市值\n看不见的那一面\n卖空的股票和卖出的期权\n怎样借的钱\n得交多少担保品\n非上市投资与季末以后的交易\n这张局部快照还会迟到。期权按标的证券填报。从这个数，既看不出买期权花了多少钱，也算不出标的价格一变，期权会跟着动多少。",
+   "ja": "フォーム13Fに映る保有資産と、その限界\n見えることがあるもの\n報告の対象となる買い持ちの証券\n保有する一部の上場オプション\n四半期末の数量\n届け出た時価\n見えないもの\n株の空売りとオプションの売り建て\n資金の借入条件\n必要な担保\n未公開の投資先や期末以降の取引\n一部しか写らず、しかも届くのは後日だ。保有するオプションの欄には原証券を基準に記す。この数字からは、支払ったプレミアムも、株価の変化に対するオプションの感応度もわからない。",
+   "layout": "compare",
+   "groups": [
+    1,
+    6,
+    11
+   ]
+  },
+  {
+   "id": "110",
+   "kind": "p",
+   "en": "A portfolio disclosure can reveal the outline of an investment thesis without revealing its complete financial architecture. This is precisely why blindly copying the holdings of a famous investor is such an intellectually dangerous activity. Two people can own the same stock while possessing very different entry prices, liquidity reserves, financing arrangements, time horizons and objectives.",
+   "zh": "一张表足以让你猜出人家为什么买，却很难看出人家靠什么钱一直拿着。照抄名人的作业，危险就在这里。两个人买进同一只股票，进价、留在手边的现金、借钱的条件、能等多久、图的是什么，样样都可能不同。",
+   "ja": "何に目をつけて買ったかは、保有銘柄からおおよそ察しがつく。どうやって持ち続けているかまではわからない。有名な投資家をそっくりまねる怖さがここにある。同じ銘柄を持つ二人でも、買値、手元資金、借入条件、待てる長さ、そもそもの目的がまるで違うかもしれない。"
+  },
+  {
+   "id": "113",
+   "kind": "p",
+   "en": "The portfolio visible to the public is not necessarily the portfolio experienced by its owner. And when that owner encounters financial stress, the positions visible to outsiders can acquire a different significance. They are no longer merely clues to the investor's convictions. They may also be clues to the assets the investor could eventually need to sell.",
+   "zh": "你在纸上看到的，跟他每天扛着的，可能是两副担子。等他手头一紧，同一张表忽然就有了另一层意思。起先大家拿它猜他看好什么。现在，大家拿它猜他真缺钱时，得先卖什么。",
+   "ja": "紙の上で眺めるポートフォリオと、毎日それを背負う本人が知るポートフォリオには隔たりがある。本人の資金繰りが苦しくなると、同じ表が急に違う意味を帯びる。初めは、何にほれ込んだのだろうと眺めていた。今度は、現金が要るときに何を売らずに済まなくなるだろうと眺める。"
+  },
+  {
+   "id": "117",
+   "kind": "p",
+   "en": "The market begins reading the portfolio differently.",
+   "zh": "字还是那些字，市场换了个读法。",
+   "ja": "文字は同じだ。市場の読み方が変わった。"
+  },
+  {
+   "id": "118",
+   "kind": "h",
+   "en": "07 · How Wall Street Recognized the Wounded Animal",
+   "zh": "07　华尔街怎样认出受伤的动物",
+   "ja": "07　ウォール街はどうやって傷ついた獣を見抜いたか"
+  },
+  {
+   "id": "119",
+   "kind": "p",
+   "en": "In August 2026, The Wall Street Journal pieced together how other people on Wall Street sensed trouble at Situational Awareness. A stake in Anthropic was being sounded out for an overnight sale. There were odd moves in options. And in the background, prime brokers could see a rush out of technology shares. IFR reported an exceptional wave of selling across hedge funds in the last week of July.",
+   "zh": "2026 年 8 月，《华尔街日报》拼出了同行们嗅到不对劲的经过。有人连夜打听，谁愿意接一笔 Anthropic 的股权。期权市场也出现了异动。给对冲基金做融资和清算的经纪商，还能看到科技股遭到抛售。据《国际金融评论》报道，7 月最后一周，多家对冲基金卖出的量极不寻常。",
+   "ja": "2026年8月、『ウォール・ストリート・ジャーナル』は、周囲が異変を察したいきさつをたどった。一晩でアンソロピックの株を引き取れる相手を探す打診があった。オプション市場でも妙な動きがあった。融資や決済を担うプライムブローカーには、ハイテク株から資金が引いていく様子も見えた。『インターナショナル・ファイナンシング・レビュー』によれば、7月最後の週にヘッジファンド勢が出した売りは並外れた規模だった。"
+  },
+  {
+   "id": "121",
+   "kind": "p",
+   "en": "IFR also described how heavily the fund had borrowed. As the market reversed, its financing arrangements became increasingly difficult to maintain. Here we encounter the digital equivalent of the London Whale. The other inhabitants of the forest do not need access to every private contract. They can observe the consequences of those contracts.",
+   "zh": "《国际金融评论》还写到，这只基金借了相当多的钱。行情一转，原来的融资安排越来越难维持。「伦敦鲸」又在数字世界里浮出水面。林子里的其他动物用不着一份份去偷看合同，合同逼着你做的事，它们看得见。",
+   "ja": "同誌はファンドが多額の借り入れをしていたことも伝えている。相場が反転して、以前と同じ条件での資金繰りが難しくなった。ロンドンの鯨が、今度はデジタルの海に浮かび上がる。森の仲間は秘密の契約を一つ残らず読む必要はない。契約が人に何をさせるかは、外から見える。"
+  },
+  {
+   "id": "125",
+   "kind": "figure",
+   "art": "14-125.svg",
+   "en": "THE FINANCIAL FOOTPRINT · Conceptual mechanism",
+   "zh": "金融活动留下的足迹 · 示意图",
+   "ja": "金融取引の足跡　概念図",
+   "dim": [
+    340,
+    235
+   ],
+   "legend": {
+    "en": [
+     "Large fund",
+     "Private obligations",
+     "Public filings",
+     "Options activity",
+     "Price movements",
+     "Funding signals",
+     "Partial observations, not complete knowledge of the portfolio."
+    ],
+    "zh": [
+     "大型基金",
+     "未公开的义务",
+     "公开文件",
+     "期权交易",
+     "价格变动",
+     "融资信号",
+     "这些只是碎片，拼不出完整持仓。"
+    ],
+    "ja": [
+     "大手ファンド",
+     "非公開の債務",
+     "開示書類",
+     "オプション取引",
+     "値動き",
+     "調達の兆候",
+     "断片から運用内容の全体まではわからない。"
+    ]
+   },
+   "alt": {
+    "en": "Four clues radiate from a fund whose obligations remain private.",
+    "zh": "一家基金的合同条款仍然保密，四周却露出了四条线索。",
+    "ja": "契約内容が見えないファンドからも、四方に手掛かりが伸びる。"
+   }
+  },
+  {
+   "id": "126",
+   "kind": "p",
+   "en": "There is an essential evidentiary distinction here. The documented facts establish that other institutions recognized financial distress and that Citadel subsequently acquired positions from the fund. They do not establish that Citadel engineered the original market decline or deliberately caused the fund's margin calls.",
+   "zh": "这里有一道界线要画清楚。有同行察觉它手头吃紧，后来 Citadel 确实接了它的仓位。可这些材料证明不了最初那场下跌是 Citadel 制造的，也证明不了有人故意让它挨追保。",
+   "ja": "ここは一線を引いておきたい。周りで資金難に気づいた人がいて、その後シタデルが実際に建玉を引き取った。それでシタデルが最初の下げを仕掛けたとも、わざと追い証を発生させたとも言えない。"
+  },
+  {
+   "id": "129",
+   "kind": "p",
+   "en": "We do not need such a claim. The asymmetry of the distressed transaction is fascinating enough. A seller under financial pressure has different negotiating freedom from a buyer who can choose whether to participate. The same stock may be worth different amounts to those two participants because their financial circumstances are different.",
+   "zh": "不用加这一笔，买卖双方处境的不对称已经够有意思了。卖家等着钱用，买家还在掂量要不要做。两个人谈价的余地不一样。同一只股票，光是因为各自手头的松紧不同，就可能值两个价。",
+   "ja": "そこまで想像をたくましくしなくても、この取引の非対称性は十分に面白い。現金を急ぐ売り手と、そもそも取引をするかどうか選べる買い手。交渉の余地が違う。懐具合ひとつで同じ株の値打ちが二人の間で変わってくる。"
+  },
+  {
+   "id": "133",
+   "kind": "quote",
+   "en": "The most valuable information in a distressed market may concern the seller's constraints rather than the asset itself.",
+   "zh": "市场最紧的时候，卖家还有多少余地，有时比他卖的东西还值得研究。",
+   "ja": "市場が窮したとき、何より知りたいのは、売り物の中身よりも、売り手に残された選択肢かもしれない。"
+  },
+  {
+   "id": "134",
+   "kind": "h",
+   "en": "08 · July. The Double Reversal.",
+   "zh": "08　七月，两头都反了过来",
+   "ja": "08　七月、二つの逆転"
+  },
+  {
+   "id": "135",
+   "kind": "p",
+   "en": "The AI infrastructure trade begins experiencing significant pressure. Semiconductor and related technology stocks decline. At the same time, certain software stocks against which Situational Awareness has positioned itself appreciate. The combination produces substantial losses on both sides of the portfolio.",
+   "zh": "先是 AI 基建这条线扛不住了。半导体和相关科技股往下跌。偏巧，Situational Awareness 卖空的几只软件股又涨起来。两头一起亏，亏得都不轻。",
+   "ja": "AIインフラに投じた資金に、きつい逆風が吹き始める。半導体と関連のハイテク株が下がる。同じころ、ファンドが空売りしていたソフト株の一部が上がる。買いでも売りでも、大きな損が出た。"
+  },
+  {
+   "id": "138",
+   "kind": "p",
+   "en": "The European Central Bank subsequently identifies this episode in its November 2026 Financial Stability Review, highlighting the combination of leverage, concentrated exposures and forced selling. Its account estimates that assets under management contracted from approximately $45 billion to $10 billion during the crisis.",
+   "zh": "后来，欧洲央行在 2026 年 11 月的《金融稳定评估》里，特地点了这只基金的名。借钱多，仓位集中，最后被迫卖出，几样事撞在了一起。据欧洲央行估计，风波中基金管理的资产从约 450 亿美元缩到了约 100 亿。",
+   "ja": "欧州中央銀行は後に、2026年11月の『金融安定レビュー』でこの一件を取り上げた。借り入れ、投資先の偏り、売却を迫られる事態が重なった例としてだ。同行の推計では、この間に運用資産はおよそ450億ドルから100億ドルに縮んだ。"
+  },
+  {
+   "id": "140",
+   "kind": "figure",
+   "en": "THE JULY DISLOCATION · 2026\nApproximate pre-crisis AUM\n$45B\nApproximate AUM after the contraction\n$10B\nSeparately reported July net return\n−67%\nThe ECB’s estimates of assets under management and the fund’s monthly return may cover different periods and positions. The difference of $35 billion between the estimates cannot be read as a trading loss.",
+   "zh": "2026 年 7 月 · 行情错位\n风波前管理的资产约\n450 亿美元\n缩水后约\n100 亿美元\n基金另报 7 月扣费后回报率\n−67%\n欧洲央行估算的管理规模，和基金报出的单月回报，时间、范围都可能不同。把两个估值一减，差了 350 亿美元。不能说交易就亏了这么多。",
+   "ja": "2026年7月　相場の急変\n急変前の運用資産\n約450億ドル\n縮小後の運用資産\n約100億ドル\n別に報告された7月の純収益率\n−67％\n欧州中央銀行による運用資産の推計と、ファンドが伝えた月間収益率とでは、時期も範囲も違う可能性がある。二つの推計の差額350億ドルを、取引で失った金額と読むことはできない。",
+   "layout": "ledger",
+   "groups": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "series": [
+    [
+     2,
+     45
+    ],
+    [
+     4,
+     10
+    ]
+   ]
+  },
+  {
+   "id": "141",
+   "kind": "p",
+   "en": "On July 31, Reuters reports the steep monthly loss and the sale of the bulk of the stock portfolio. IFR’s sources add a telling detail. The fund had not missed a margin call. Think what it might cost to keep that record intact. The creditors are not asking whether AGI will arrive in 2027. They are asking whether collateral can be provided now.",
+   "zh": "7 月 31 日，路透社报道了当月的巨亏和大批股票的转手。《国际金融评论》的消息人士补了一笔。每次追缴保证金，基金都按时交了。想想看，要保住这条纪录，得付多大代价。债主哪会来问，2027 年能不能等到 AGI？他们要问的是，担保品，现在拿得出来吗？",
+   "ja": "7月31日、ロイターがひと月の大損と、保有株の大部分の売却を報じた。『インターナショナル・ファイナンシング・レビュー』の取材に答えた関係者によれば、ファンドは一度も追い証の支払いを落とさなかったという。その皆勤記録を守るのに、何を差し出さねばならなかったか。債権者が尋ねるのは2027年にAGIが現れるかどうかではない。今、担保を出せるかだ。"
+  },
+  {
+   "id": "145",
+   "kind": "p",
+   "en": "They are not necessarily making a judgment about the long-term demand for memory chips. They are enforcing the terms of their financing arrangements. The extraordinary narrative about the future has collided with the extraordinarily mundane arithmetic of the present. The spreadsheet does not contain a column entitled But AGI Is Coming.",
+   "zh": "债主对存储芯片的长远需求，未必有什么看法。他们照着合同办事。关于未来的宏大叙事，就这么迎头撞上今天那几道再平常不过的算术题。电子表格里，没给「可是 AGI 就要来了」留一栏。",
+   "ja": "メモリーチップの長期需要に、貸し手が何か意見を持っているとも限らない。契約に沿って仕事をしている。壮大な未来の物語が、今日の味気ない算数に正面からぶつかった。表計算のシートには「でも、もうすぐAGIが来ます」という欄がない。"
+  },
+  {
+   "id": "149",
+   "kind": "h",
+   "en": "09 · The Private Asset That Could Not Easily Become Cash",
+   "zh": "09　难以变现的非上市资产",
+   "ja": "09　現金に換えにくい未公開資産"
+  },
+  {
+   "id": "150",
+   "kind": "p",
+   "en": "There was another clock ticking inside the July portfolio. Alongside the publicly traded securities sat private investments. One of the most prized was a stake in Anthropic, still a private company that summer.",
+   "zh": "7 月的持仓里，还藏着另一只钟。除了上市证券，基金手里也有非上市公司的股权。它最宝贝的投资之一，就是那年夏天还没上市的 Anthropic。",
+   "ja": "7月の保有資産の中では、もう一つ別の時計が動いていた。上場証券と並んで未公開株があった。指折りのとっておきが、その夏はまだ未上場だったアンソロピックの株だ。"
+  },
+  {
+   "id": "153",
+   "kind": "p",
+   "en": "Imagine owning two assets. The first is a publicly traded semiconductor company. You can ordinarily sell shares through an electronic exchange, although a sufficiently large transaction can substantially affect the execution price. The second is an ownership interest in a privately held frontier AI company.",
+   "zh": "设想你有两样家当。一样是上市半导体公司的股票。通常动动手指，在交易所就能卖掉。当然，手里的货太多，卖着卖着，价格也会让你自己砸下去。另一样，是一家做前沿 AI 研究的非上市公司的股权。",
+   "ja": "資産が二つあるとしよう。一つは上場している半導体メーカーの株。ふだんは電子取引で手早く売れる。量が大きければ自分の売りで値を崩してしまうことはある。もう一つは、AIの最前線にいる未上場企業への出資分だ。"
+  },
+  {
+   "id": "156",
+   "kind": "p",
+   "en": "The second investment may possess enormous economic potential. But selling it can require negotiations, due diligence, legal documentation, transfer approvals and a willing institutional purchaser. The two assets operate on radically different clocks.",
+   "zh": "第二样将来或许值大钱。可今天要卖，先得有机构肯接，还可能得谈条件、做尽调、备齐法律文件、过转让审批。两样家当，走的根本不是一个钟点。",
+   "ja": "二つ目は将来とてつもない価値を持つかもしれない。だが、いざ売るには引き取る意思のある機関投資家を探し、交渉し、精査を受け、契約書を整え、譲渡の承認を得る手間がかかりうる。時計の進み方がまるで違う。"
+  },
+  {
+   "id": "158",
+   "kind": "figure",
+   "en": "THE TWO CLOCKS OF AN AI PORTFOLIO\nPublic equities\nContinuously observable prices\nPotentially rapid execution\nImmediate exposure to market volatility\nPossible collateral obligations\nPrivate investments\nPeriodic or negotiated valuations\nPotential transfer restrictions\nLonger and uncertain exit process\nLimited immediate liquidity",
+   "zh": "AI 组合里的两只钟\n上市股票\n开市时，随时能看报价\n成交可能很快\n行情一动，市值马上变\n有时得追加担保品\n非上市投资\n隔一阵估一次价，或是谈个价\n转让可能受限\n退出费时，何时办成难说\n一时半会儿未必换得到钱",
+   "ja": "AI投資にある二つの時計\n上場株\n取引時間中は値段を追える\nすぐに売買できることがある\n相場の変動がすぐ値に響く\n担保を求められることがある\n未公開株への投資\n一定の間隔で評価するか、交渉で値を決める\n譲渡に制約のある場合も\n売却までに時間がかかり、期限も読めない\nすぐに現金化できる余地は小さい",
+   "layout": "compare",
+   "groups": [
+    1,
+    6,
+    11
+   ]
+  },
+  {
+   "id": "159",
+   "kind": "p",
+   "en": "In his November 23, 2026 profile in The New Yorker, Stephen Witt describes a second deal taking shape in the dark. Situational Awareness was exploring a sale of its Anthropic stake. A group led by Greenoaks and Sequoia was working through the night on terms. By morning the fund had chosen another way out. It would hold on to Anthropic and part with a great slice of its public portfolio. Consider the choice.",
+   "zh": "斯蒂芬·威特在 2026 年 11 月 23 日《纽约客》刊出的特写里，写到了那一夜正在成形的另一笔交易。Situational Awareness 想过把 Anthropic 股权卖掉。Greenoaks 和红杉牵头的一群买家，连夜在拟条件。天亮时，基金选了另一条路。留下 Anthropic，割舍掉一大块上市股票。你想想这道选择题。",
+   "ja": "2026年11月23日に『ニューヨーカー』が掲載したスティーヴン・ウィットの人物記事には、夜のうちにまとまりかけたもう一つの取引が出てくる。ファンドはアンソロピック株の売却を探っていた。グリーンオークスとセコイアが率いる買い手たちが、徹夜で条件を詰めていた。朝になってファンドが選んだのは別の道だった。アンソロピックは残す。上場株の大きな一角を手放す。ちょっと考えてみてほしい。"
+  },
+  {
+   "id": "163",
+   "kind": "p",
+   "en": "A portfolio containing several years of future technological potential requires a financial solution that operates within the next several hours. Something must be sacrificed. The question becomes which assets can be exchanged for immediate financial freedom, and at what cost. We have encountered almost precisely this problem in the nickel crisis.",
+   "zh": "仓位里装着未来好几年的技术进步，救急的办法却得在几个钟头里见效。总得舍掉点什么。手上哪样东西能马上换来自由？代价是多少？读到镍那一章时，我们几乎做过同一道题。",
+   "ja": "向こう何年分もの技術の可能性を詰め込んだ資産に、向こう数時間で効く手当てが要る。何かをあきらめなくてはならない。どれを差し出せば今すぐ身動きが取れるか。その代償はいくらか。ニッケルの章で、ほとんど同じ問いに出合った。"
+  },
+  {
+   "id": "167",
+   "kind": "p",
+   "en": "Tsingshan possessed industrial production that could not immediately satisfy a margin call. Situational Awareness possessed private investments whose value could not necessarily be converted into immediate liquidity on acceptable terms.",
+   "zh": "青山手里有工厂，有产量，可追保的通知来了，没法把将来产的镍马上交上去。Situational Awareness 手里有值钱的非上市股权，未必能在要用钱的那一刻，按自己能接受的条件换来现金。",
+   "ja": "青山には生産力があったが、これから造るニッケルで今日の追い証は払えなかった。シチュエーショナル・アウェアネスには未公開株があった。それを納得のいく条件で、今すぐ現金に換えられるとは限らなかった。"
+  },
+  {
+   "id": "169",
+   "kind": "quote",
+   "en": "Long-term wealth and short-term survival occupy different dimensions of a balance sheet.",
+   "zh": "看一张资产负债表，问将来有多少身家，和问今天能不能活过去，要从两个方向读。",
+   "ja": "いずれどれほどの富を手にするか。きょう一日をしのげるか。同じ貸借対照表も、読む向きが違う。"
+  },
+  {
+   "id": "171",
+   "kind": "h",
+   "en": "10 · The Man Who Bought the Escape Route",
+   "zh": "10　出钱买下那条退路的人",
+   "ja": "10　逃げ道を買い取った男"
+  },
+  {
+   "id": "172",
+   "kind": "figure",
+   "en": "Ken Griffin · The Patient Counterparty\nFounder of Citadel, a multi-strategy investment institution with substantial capital, trading infrastructure and relationships across global financial markets.",
+   "zh": "肯·格里芬 · 等得起的对手\n他创办的 Citadel 同时运用多种投资策略，手里有资金、有交易系统，和世界各地的金融机构都打得上交道。",
+   "ja": "ケン・グリフィン　待つことのできる相手\n彼が創業したシタデルは複数の戦略で資金を運用する。豊富な資金、売買のための設備、世界中の市場で築いた取引関係がある。"
+  },
+  {
+   "id": "173",
+   "kind": "p",
+   "en": "On July 30, Reuters reports that Citadel has acquired most of Situational Awareness’s stock holdings. Trading and prime brokerage desks at several banks help make the deal possible. Subsequent reporting and the ECB’s November account put the discount at about 10% to market prices. The buyer is an old acquaintance of ours.",
+   "zh": "7 月 30 日，路透社传来消息，Citadel 买下了这只基金手里的大部分股票。几家银行的交易部门和主经纪商团队帮忙促成了这笔交易。后来的报道和欧洲央行 11 月的记述，都说成交价比市价低了一成左右。买家，我们认识。",
+   "ja": "7月30日、ロイターは保有株の大半をシタデルが買い取ったと報じた。複数の銀行で売買とプライムブローカー業務を担当する人々が、取引の成立を助けた。その後の報道と11月の欧州中央銀行の記述によれば、市価をおよそ1割下回る値段だった。買い手とは、もう顔なじみだ。"
+  },
+  {
+   "id": "178",
+   "kind": "p",
+   "en": "In September 2006 Citadel helped take Amaranth’s troubled natural gas positions off its hands. Nearly twenty years later it is taking on another portfolio in distress. The assets have changed from energy derivatives to the financial instruments of the AI revolution.",
+   "zh": "2006 年 9 月，Amaranth 急着脱手的天然气仓位，Citadel 就接了一份。快二十年过去，又有人等着它接货。这次送上门来的，从能源衍生品换成了搭上 AI 浪潮的一批证券。",
+   "ja": "2006年9月、アマランスが抱えきれなくなった天然ガスの建玉を引き取った一社がシタデルだった。二十年近くたった今、またしても窮地にある相手から資産を引き受ける。品物はエネルギーのデリバティブから、AI革命に連なる証券へと変わった。"
+  },
+  {
+   "id": "181",
+   "kind": "p",
+   "en": "The economic principle has not.",
+   "zh": "买卖的道理没变。",
+   "ja": "商売の原理は変わらない。"
+  },
+  {
+   "id": "182",
+   "kind": "figure",
+   "en": "THE SAME HUNTER · TWENTY YEARS APART\nAmaranth\nSeptember 2006\nDistressed natural gas derivatives acquired by JPMorgan and Citadel.\nSituational Awareness\nJuly 2026\nDistressed public equity positions acquired by Citadel.\nDifferent assets.\nDifferent generations.\nThe same scarcity of immediate financial freedom.",
+   "zh": "二十年间，同一个猎手\nAmaranth\n2006 年 9 月\n摩根大通与 Citadel 接手陷入困境的天然气衍生品仓位。\nSituational Awareness\n2026 年 7 月\nCitadel 接手急于变现的一批上市股票。\n换了标的。\n换了一代人。\n当下能自己说了算的余地，还是一样稀缺。",
+   "ja": "二十年を隔て、同じ狩人が現れる\nアマランス\n2006年9月\n天然ガスのデリバティブをJPモルガンとシタデルが引き取った。\nシチュエーショナル・アウェアネス\n2026年7月\n売却を急いだ上場株をシタデルが引き取った。\n投資する対象が変わった。\n世代が替わった。\nその場で自由に選べる余地は、相変わらず乏しかった。",
+   "layout": "compare",
+   "groups": [
+    1,
+    4,
+    7
+   ]
+  },
+  {
+   "id": "183",
+   "kind": "p",
+   "en": "Citadel does not necessarily need to possess a superior forecast of when AGI will arrive. Its advantage in this transaction may lie in something much more conventional. Its ability to acquire, hedge, distribute and manage a large portfolio under conditions in which the original owner can no longer comfortably do so. The acquisition is not riskless. Prices may continue falling. Market liquidity may deteriorate further. The purchaser may suffer losses.",
+   "zh": "AGI 到底哪天来，Citadel 未必比卖家算得准。它的长处可能朴素得多。原来的主人已经腾不出手，它还有余力，把这么大一批货接进来，做对冲、找下家、管住风险。接盘当然也会赔。股价可能接着跌，市场里肯买的人可能越来越少。",
+   "ja": "AGIがいつ来るか、シタデルが売り手よりうまく当てられる必要はない。強みは案外地味なところにあったのかもしれない。元の持ち主にはもう難しいときに、これだけの量を引き受け、ヘッジをかけ、引き取り先を見つけ、リスクを管理できる。もちろん損をする危険はある。値下がりが続き、買い手がいっそう減るかもしれない。"
+  },
+  {
+   "id": "187",
+   "kind": "p",
+   "en": "But the purchaser has an important advantage over the distressed seller. It can evaluate the transaction before deciding whether to accept it. The seller's freedom is considerably more constrained.",
+   "zh": "有一样便宜，却是买家实实在在占到的。先看明白这笔买卖，再决定做不做，来得及。卖家哪有这么宽裕。",
+   "ja": "ただし、買い手には確かな強みが一つある。取引の中身を吟味してから、やるかどうか決められるのだ。売り手にはそれほどの自由はない。"
+  },
+  {
+   "id": "190",
+   "kind": "quote",
+   "en": "The buyer is not merely purchasing shares. It is providing an escape route, and charging for the service.",
+   "zh": "买家在买股票，也在卖一条退路。退路得收钱。",
+   "ja": "買い手は株を買いながら、逃げ道を売っている。そこには値段がつく。"
+  },
+  {
+   "id": "191",
+   "kind": "h",
+   "en": "11 · The Economics of a Ten Percent Discount",
+   "zh": "11　打九折的经济学",
+   "ja": "11　一割引きの経済学"
+  },
+  {
+   "id": "192",
+   "kind": "p",
+   "en": "Let us construct a hypothetical transaction resembling the economic structure of the July portfolio transfer. Suppose a distressed fund owns publicly traded securities marked at $5 billion. An institution offers to acquire the portfolio at a 10% discount. The distressed seller receives $4.5 billion.",
+   "zh": "照 7 月这笔买卖的做法，咱们虚构一笔。某只急等钱用的基金，手里的上市证券按市价算值 50 亿美元。一家机构愿意整包接下，条件是打九折。卖家到手 45 亿。",
+   "ja": "7月の取引になぞらえて、架空の売り買いを一つ組み立ててみよう。資金繰りに窮したファンドが、時価で50億ドルの上場証券を持っている。ある機関が1割引きでまとめて引き取ろうと申し出る。売り手には45億ドルが入る。"
+  },
+  {
+   "id": "196",
+   "kind": "p",
+   "en": "The purchaser acquires securities with an initial quoted market value of $5 billion. Does this mean the purchaser has immediately earned $500 million?",
+   "zh": "买家花了 45 亿，拿到市价 50 亿的货。这就算挣了 5 亿美元？",
+   "ja": "45億ドルで時価50億ドルの証券が手に入る。これで買い手は早くも5億ドルもうけたのだろうか。"
+  },
+  {
+   "id": "198",
+   "kind": "p",
+   "en": "Not necessarily. The quoted value may not be realizable for the entire portfolio. Prices can continue falling, and the process of redistributing the holdings can generate significant costs.",
+   "zh": "慢着。屏幕上有这个价，未必有这么大的量。接下来，价格还可能往下掉。光是把这一大包货分头卖出去，成本就可能相当高。",
+   "ja": "ちょっと待とう。画面にその値段が出ていても、全量をその値で売れるとは限らない。相場はさらに下がるかもしれない。いくつもの相手に分けて売るだけでも、相当な費用がかかることがある。"
+  },
+  {
+   "id": "200",
+   "kind": "model",
+   "en": "The Distressed Portfolio Machine",
+   "zh": "九折接货，最后赚多少",
+   "ja": "1割引きで引き取った後の損益"
+  },
+  {
+   "id": "201",
+   "kind": "p",
+   "en": "The discount represents potential compensation for absorbing risk and providing liquidity under exceptional circumstances. The purchaser may monetize that advantage through superior execution and risk management. Or the subsequent market movement may consume the entire discount and more. This is important because we should not romanticize the predator as possessing effortless access to riskless profits.",
+   "zh": "别人都缺钱的时候，他愿意出钱，把风险揽到自己这里，那一折，算是可能拿到的报酬。下单的功夫好，风险管得住，也许真能把差价落袋。一阵行情走错，差价赔光，还要往里贴。别把猎手想得太神，好像伸手就能白捡钱。",
+   "ja": "資金の乏しいときに現金を出し、代わりにリスクを引き取る。その見返りになりうるのが、値引きの1割だ。巧みな売買とリスク管理で利益に換えられるかもしれない。逆に値動き一つで値引き分を食い尽くし、なお足が出るかもしれない。狩人なら苦労も危険もなく利益を拾える、と美化してはいけない。"
+  },
+  {
+   "id": "205",
+   "kind": "p",
+   "en": "The competitive advantage is architectural. It lies in the ability to do something that another participant cannot afford to do.",
+   "zh": "他的优势藏在那一整套本事里。对方已经做不起的事，他还做得起。",
+   "ja": "差がつくのは、取引を支える仕組みだ。相手にはもう負担しきれない仕事を、こちらは引き受けられる。"
+  },
+  {
+   "id": "207",
+   "kind": "h",
+   "en": "12 · The Art of Distributing Risk",
+   "zh": "12　把风险分出去的艺术",
+   "ja": "12　リスクを分ける技術"
+  },
+  {
+   "id": "208",
+   "kind": "p",
+   "en": "Three weeks go by. On August 21, Reuters gets a look at what Citadel has told its own investors. Now we can follow the risk a little farther.",
+   "zh": "三个星期过去了。8 月 21 日，路透社见到了 Citadel 发给自己投资人的消息。那批风险后来去了哪儿？我们可以再跟一程。",
+   "ja": "三週間が過ぎる。8月21日、ロイターはシタデルが自社の投資家に宛てた報告を目にする。引き取ったリスクの行方をもう少し追ってみよう。"
+  },
+  {
+   "id": "210",
+   "kind": "figure",
+   "en": "CITADEL · AUGUST 21, 2026\nOver 80%\nReduction in aggregate risk from the acquired portfolio\nBlock trades completed\nNearly 100\nAggregate block-trade value\n>$4B\nRisk reduction is not necessarily the same as the percentage of shares sold. Block-trade value is turnover, not Citadel's acquisition cost or realized profit.",
+   "zh": "Citadel · 2026 年 8 月 21 日\n超过 80%\n接手这批仓位后，削减的整体风险占比\n已完成的大宗交易\n近 100 笔\n大宗交易合计市值\n超过 40 亿美元\n风险减了几成，和股票卖了几成，是两回事。40 多亿是交易总额，不能当成收购成本，更不能当成赚到手的钱。",
+   "ja": "シタデル　2026年8月21日\n80％超\n引き取った建玉全体のリスクを減らした割合\n成立したブロック取引\n100件近く\nブロック取引の時価総額\n40億ドル超\nリスクの削減率と株数の売却率は必ずしも同じにならない。40億ドル超は取引の総額。取得原価や確定した利益はそこからは読めない。",
+   "layout": "ledger",
+   "groups": [
+    3,
+    5,
+    7
+   ],
+   "series": [
+    [
+     1,
+     80
+    ]
+   ],
+   "scale": 100
+  },
+  {
+   "id": "212",
+   "kind": "p",
+   "en": "This is the chapter that I find particularly fascinating from a FinTech perspective. Situational Awareness had developed an extraordinary ability to identify investment opportunities. Citadel demonstrated an extraordinary ability to distribute financial risk. These are two different kinds of intelligence.",
+   "zh": "从金融科技的角度看，最让我着迷的是这一段。Situational Awareness 那么会找投资机会，Citadel 那么会把接进来的风险再分出去。这是两种不同的聪明。",
+   "ja": "金融と技術の接点に関心を持つ私が、ひときわ引きつけられるのはここだ。シチュエーショナル・アウェアネスは投資の好機を見つける腕が際立っていた。シタデルが見せたのは、引き受けたリスクを分けて渡す腕だ。二つは別々の知性だ。"
+  },
+  {
+   "id": "216",
+   "kind": "p",
+   "en": "Imagine two organizations confronting the same enormous portfolio. One possesses a particularly sophisticated understanding of artificial intelligence and its industrial supply chain. The other possesses extensive trading infrastructure, market relationships, financing capacity and experience transferring substantial quantities of risk between institutions. The first organization may be better at identifying what ought to become valuable.",
+   "zh": "把同一大包资产摊在两家机构面前。一家把人工智能和上游供应链吃得很透。另一家有交易系统、有人脉、融得到资，常年干的活儿，就是在机构之间转手大笔风险。要问什么东西将来会值钱，前一家也许更在行。",
+   "ja": "同じ巨大なポートフォリオを二つの組織の前に置いてみよう。一方はAIとその供給網に精通している。もう一方には大掛かりな取引設備があり、市場に顔が利き、資金を調達でき、機関から機関へと大きなリスクを移す場数を踏んでいる。何にいずれ値打ちが出るかを見抜くのは、前者の得意分野かもしれない。"
+  },
+  {
+   "id": "220",
+   "kind": "p",
+   "en": "The second may be better at converting what is valuable into executable transactions. During ordinary market conditions, the distinction may not appear particularly important. During a liquidity emergency, it can determine which organization is able to act.",
+   "zh": "要把值钱的东西做成一笔今天就能成交的买卖，也许得找后一家。风平浪静时，两种本事差在哪儿，未必看得出。等大家都急着换现金，这点差别就决定了谁还动得了手。",
+   "ja": "値打ちのあるものを、実際に約定できる取引に仕立てるのは後者かもしれない。平時にはさほど気になる違いではない。皆が現金を急ぐとき、その違いで、どちらに手が打てるかが決まることがある。"
+  },
+  {
+   "id": "223",
+   "kind": "figure",
+   "en": "THE TWO INTELLIGENCES OF WALL STREET\nOpportunity intelligence\nScientific understanding\nIndustry research\nForecasting\nIdentifying mispriced assets\nDistribution intelligence\nMarket relationships\nExecution infrastructure\nCapital and financing\nTransferring and absorbing risk\nConceptual comparison of institutional capabilities, not an exhaustive assessment of either firm's competence.",
+   "zh": "华尔街的两种聪明\n看出机会\n懂科学\n钻研行业\n推演未来\n找出标错了价的资产\n分得出风险\n找得到交易对手\n有下单成交的系统\n有本钱，筹得到钱\n能把风险接下，也能转手\n这里对照的是两种本领。两家机构各自的能耐，远不止图里这几条。",
+   "ja": "ウォール街の二つの知性\n機を見抜く力\n科学への理解\n産業の調査\n将来の予測\n値づけの誤りを見つける\nリスクの行き先を作る力\n市場の人脈\n注文を執行する設備\n自己資金と調達力\nリスクを引き受け、移す\n二つの能力を比べた概念図。それぞれの会社の力をすべて評価したものではない。",
+   "layout": "compare",
+   "groups": [
+    1,
+    6,
+    11
+   ]
+  },
+  {
+   "id": "224",
+   "kind": "p",
+   "en": "Ken Griffin's reported explanation of the transaction emphasized Citadel's capacity to redistribute the exposure. The implication is rather beautiful. In the financial forest, intelligence can discover the opportunity. Infrastructure can determine who ultimately captures its value.",
+   "zh": "据报道，格里芬向投资人解释这笔交易时，特别提到 Citadel 有办法把风险再分出去。想起来很妙。在金融丛林里，聪明让人发现机会。机会里的钱最后落到谁手里，有时得看谁把路修好了。",
+   "ja": "報道によると、グリフィンは投資家にこの取引を説明するなかで、シタデルには引き受けたリスクを再び分けて渡す力があることを強調した。面白い話だ。金融の森で機会を見つけるのは知性だ。その実りを誰が手にするかを決めるのは、前もって築いておいた取引の仕組みかもしれない。"
+  },
+  {
+   "id": "229",
+   "kind": "h",
+   "en": "13 · What the SEC Filings Reveal",
+   "zh": "13　从美国证交会的文件里能看出什么",
+   "ja": "13　米SECへの届出から読めること"
+  },
+  {
+   "id": "230",
+   "kind": "p",
+   "en": "We can examine the scale of the transformation using two original regulatory filings. Situational Awareness's Form 13F for the quarter ending June 30, 2026 reports approximately $20.24 billion in reportable securities. Its subsequent filing for September 30 reports approximately $1.58 billion.",
+   "zh": "找两份原始申报就知道，这一换手，纸面上变了多少。2026 年 6 月 30 日那一季，Situational Awareness 在 13F 上报的证券合计约 202.4 亿美元。到 9 月 30 日那一季，只剩大约 15.8 亿。",
+   "ja": "二通の届出を並べると、表に出る数字がどれほど変わったかがわかる。2026年6月30日時点で同ファンドがフォーム13Fに記載した証券の総額は約202億4,000万ドル。9月30日時点の届出では約15億8,000万ドルになっていた。"
+  },
+  {
+   "id": "233",
+   "kind": "figure",
+   "series": [
+    [
+     2,
+     20242292228
+    ],
+    [
+     3,
+     1577454028
+    ]
+   ],
+   "en": "The visible portfolio contracts\nSEC Form 13F information-table value · USD billions\nJune 30, 2026: Reported 13F value $20.24B\nSeptember 30, 2026: Reported 13F value $1.58B\nChange in reported value · −92.2%\nFiled August 14 and November 16 respectively\nOriginal SEC filings. These totals do not represent the entire fund's NAV, realized losses, cash balances or net economic exposure.",
+   "zh": "纸面上的组合缩小了\n13F 持仓明细合计 · 美元\n2026 年 6 月 30 日 · 约 202.4 亿\n2026 年 9 月 30 日 · 约 15.8 亿\n申报值变动 · −92.2%\n分别于 8 月 14 日、11 月 16 日递交\n据证交会原始申报。合计数读不出整只基金的净值、已实现亏损、现金余额，或各项头寸相抵以后还剩多少风险。",
+   "ja": "見える部分が小さくなる\nフォーム13Fの明細合計　米ドル\n2026年6月30日　約202億4,000万\n2026年9月30日　約15億8,000万\n届出額の変化　−92.2％\n提出日はそれぞれ8月14日と11月16日\n米SECに提出した書類による。合計額からファンド全体の純資産、確定損、手元の現金、差し引きの実質的なリスクはわからない。"
+  },
+  {
+   "id": "235",
+   "kind": "p",
+   "en": "That last qualification is particularly important. Three different numerical descriptions of the same crisis now exist.",
+   "zh": "最后这句得多看一眼。同一场风波，眼下我们手里，已经有了三套数字。",
+   "ja": "今の最後の一行が大切だ。一つの危機を語るのに、手元にはもう三通りの数字がそろった。"
+  },
+  {
+   "id": "237",
+   "kind": "table",
+   "en": "Measurement | Reported change\nJuly net investment return | −67%\nApproximate AUM, according to ECB | $45B to $10B\nQuarter-end SEC 13F reported value | $20.24B to $1.58B",
+   "zh": "量的是什么 | 报出来的变化\n7 月扣费后回报率 | −67%\n欧洲央行估算的管理规模 | 约 450 亿降至 100 亿美元\n两个季末 13F 申报合计 | 约 202.4 亿降至 15.8 亿美元",
+   "ja": "何を測ったか | 報告された変化\n7月の手数料控除後の収益率 | −67％\n欧州中央銀行による運用資産の推計 | 約450億ドルから100億ドルへ\n各四半期末の13F届出額 | 約202億4,000万ドルから15億8,000万ドルへ"
+  },
+  {
+   "id": "238",
+   "kind": "p",
+   "en": "Each describes a different financial object. Confusing them would produce a fundamentally misleading account of the crisis. The distinction also reveals a broader problem with interpreting institutional portfolio disclosures. A disappearing position may indicate a sale, a change in instrument, a change in reporting eligibility or some combination of circumstances.",
+   "zh": "三把尺子，量的是三样东西。混到一起，故事就讲歪了。再往前想一步。上一季还在表里的股票，这一季找不到了，可能是卖掉了，可能是换了个工具，也可能是出了申报范围。几样事还可能一起发生。",
+   "ja": "三つの物差しで、別々のものを測っている。混ぜれば事件の姿を見誤る。もう一歩考えてみよう。前期の表にあった銘柄が今期は消えた。売ったのか、別の金融商品に切り替えたのか、報告の対象から外れたのか。いくつか重なったのかもしれない。"
+  },
+  {
+   "id": "242",
+   "kind": "p",
+   "en": "It does not necessarily reveal how much money was lost, why the position changed, or what economic exposure remains elsewhere. The shadow is observable.",
+   "zh": "到底赔了多少，为什么动这个仓位，换个地方还留了多少风险，这张表都未必答得出来。你看得见影子。",
+   "ja": "いくら損をしたのか。なぜ持ち方を変えたのか。ほかにどれだけリスクが残るのか。表はそこまで答えてくれない。影なら見える。"
+  },
+  {
+   "id": "244",
+   "kind": "p",
+   "en": "The entire animal is not.",
+   "zh": "看不见整头兽。",
+   "ja": "獣の全身は見えない。"
+  },
+  {
+   "id": "245",
+   "kind": "h",
+   "en": "14 · The Arithmetic of a Surviving Fortune",
+   "zh": "14　算一算劫后余生的身家",
+   "ja": "14　残った富を計算する"
+  },
+  {
+   "id": "246",
+   "kind": "p",
+   "en": "Now comes the most extraordinary mathematical paradox of the Situational Awareness episode. Despite losing approximately two-thirds of its investment value in July, the fund remained profitable for 2026 through the end of September.",
+   "zh": "现在才轮到这场风波里最让人纳闷的一道算术题。7 月，投进去的钱亏了约三分之二。可到了 9 月底，年初进来的人，竟还赚着钱。",
+   "ja": "ここで、この一件でいちばん首をかしげたくなる算数の問題だ。7月には運用したお金のおよそ3分の2を失った。それでも9月末に、年初からの投資家にはまだ利益があった。"
+  },
+  {
+   "id": "248",
+   "kind": "p",
+   "en": "How is that possible?",
+   "zh": "怎么做到的？",
+   "ja": "どうしてそんなことが起きるのだろう。"
+  },
+  {
+   "id": "249",
+   "kind": "p",
+   "en": "Put an imaginary $100 to work in January. Use the first-half net gain of 438.7% in the account of the fund’s November letter. By June 30 your hundred has turned into $538.70.",
+   "zh": "假想 1 月投了 100 美元。按 11 月投资者信披露的数字，上半年扣费后赚了 438.7%。到 6 月 30 日，100 美元已经变成 538.70 美元。",
+   "ja": "年初に100ドルを預けたつもりで、11月の投資家向け書簡にある上半期の純収益率、プラス438.7％を当てはめてみる。6月30日には100ドルが538.70ドルになっている。"
+  },
+  {
+   "id": "251",
+   "kind": "p",
+   "en": "Apply a 67% July drawdown. The remaining value is approximately $177.77. By September, the reported year-to-date net return of 88.5% corresponds to $188.50.",
+   "zh": "7 月跌去 67%，还剩约 177.77 美元。再看 9 月底，年内净回报率报的是 88.5%，也就是 188.50 美元。",
+   "ja": "7月にそこから67％を失っても、約177.77ドルが残る。そして9月末。年初来の純収益率はプラス88.5％と報告された。残高にすれば188.50ドルだ。"
+  },
+  {
+   "id": "254",
+   "kind": "figure",
+   "series": [
+    [
+     2,
+     100
+    ],
+    [
+     3,
+     538.7
+    ],
+    [
+     4,
+     177.8
+    ],
+    [
+     5,
+     188.5
+    ]
+   ],
+   "en": "The mountain that survived its avalanche\nNormalized investment value · January 2026 = $100\nJanuary start: Illustrative investment value $100\nJune end: Illustrative investment value $538.7\nJuly drawdown: Illustrative investment value $177.8\nSeptember end: Illustrative investment value $188.5\nJuly net return · −67%\nNet return through September · +88.5%\nDerived from reported net returns, using rounded inputs. This is a normalized illustration rather than actual fund AUM or a specific investor's cash-flow history.",
+   "zh": "雪崩过后，山还在\n以 2026 年初投入 100 美元为例\n年初 · 100 美元\n6 月底 · 538.7 美元\n7 月跌过一轮 · 约 177.8 美元\n9 月底 · 188.5 美元\n7 月净回报率 · −67%\n前三季度净回报率 · +88.5%\n用披露的净回报率近似试算。这里看的是年初投进去的 100 美元，不代表实际管理规模，也没有复原某位投资人申购、赎回的记录。",
+   "ja": "雪崩の後にも山は残った\n2026年初に100ドルを投じたとすると\n年初　100ドル\n6月末　538.7ドル\n7月の急落後　約177.8ドル\n9月末　188.5ドル\n7月の純収益率　−67％\n9月末までの年初来純収益率　＋88.5％\n報告された純収益率を丸めて使い、年初の100ドルを追う。実際の運用資産総額や特定の出資者の入出金履歴を表すものではない。"
+  },
+  {
+   "id": "255",
+   "kind": "p",
+   "en": "Now let a friend arrive on June 30 with a fresh $100. Apply the reported third-quarter loss of 65%. At the end of September the two of you open your statements. You have $188.50. Your friend has about $35. The same fund.",
+   "zh": "要是朋友到 6 月 30 日才来，也放进 100 美元呢？按报出的第三季度亏损 65% 算，9 月底你俩一起拆对账单。你有 188.50 美元。他只剩约 35 美元。投的是同一只基金。",
+   "ja": "では6月30日に友人が来て、同じく100ドルを出したらどうなるか。報告された第3四半期の損失は65％。9月の末、二人で運用報告書を開く。あなたの残高は188.50ドル。友人の欄には約35ドル。同じファンドだ。"
+  },
+  {
+   "id": "257",
+   "kind": "p",
+   "en": "The same manager. The same investment philosophy.",
+   "zh": "同一个人管。同一套投资道理。",
+   "ja": "運用する人も同じ。投資の考え方も同じ。"
+  },
+  {
+   "id": "259",
+   "kind": "p",
+   "en": "Different financial realities. This is exactly what we learned from the rabbits in Episode 13. And it brings us back to the mathematics of recovery.",
+   "zh": "落到各自的日子里，天差地别。上一章那几只兔子，不就刚给我们上过这一课吗？这又回到了另一个老问题，亏掉的钱，怎么赚回来？",
+   "ja": "ところが懐に残るものは、まるで違う。前の章で兎たちが教えてくれたとおりだ。さて、失ったものを取り戻すにはどれだけかかるか。もう一度あの計算に戻ろう。"
+  },
+  {
+   "id": "262",
+   "kind": "model",
+   "en": "The Road Back",
+   "zh": "回到山顶还要爬多高",
+   "ja": "山頂まで、あとどれだけ登るか"
+  },
+  {
+   "id": "263",
+   "kind": "p",
+   "en": "A loss of 67% requires a subsequent gain of approximately 203% to recover the previous peak. And the fund must first survive long enough to attempt that recovery.",
+   "zh": "从高处跌去 67%，得再涨约 203%，才回得去。还得先活到有机会往上爬的那一天。",
+   "ja": "67％下がったところから元の高値まで戻るには、約203％の上昇が要る。まず、登り直す機会が来るまで生き延びていなければならない。"
+  },
+  {
+   "id": "265",
+   "kind": "p",
+   "en": "That was the real emergency. Not whether the manager would eventually identify another successful investment. Whether the institution would remain in existence to express it.",
+   "zh": "这才是那一夜十万火急的事。经理迟早可能再找到一笔好买卖。等他找到了，这只基金还在吗？",
+   "ja": "あの晩、一刻を争ったのはそこだ。運用者が次にいい投資先を見つける日は来るかもしれない。その日に投資をするファンドが、まだあるだろうか。"
+  },
+  {
+   "id": "268",
+   "kind": "h",
+   "en": "15 · The Researcher Returns to the Laboratory",
+   "zh": "15　研究员回到了实验室",
+   "ja": "15　研究者は実験室に戻った"
+  },
+  {
+   "id": "269",
+   "kind": "caption",
+   "en": "November 2026.",
+   "zh": "2026 年 11 月。",
+   "ja": "2026年11月。"
+  },
+  {
+   "id": "270",
+   "kind": "p",
+   "en": "Situational Awareness is still alive. This is perhaps the most important fact in the entire episode. Unlike Amaranth, unlike Archegos and unlike the original LTCM operation, the fund has retained the opportunity to redesign itself and continue investing. Its technological conviction remains substantial.",
+   "zh": "Situational Awareness 还在。这大概是这一章里最要紧的一句。和 Amaranth、Archegos，还有当初那家长期资本管理公司走过的路不同，它还来得及给自己动手术，改好了继续投。他对技术的那份信心也还在。",
+   "ja": "シチュエーショナル・アウェアネスはまだある。この章でいちばん大事なのは、この一言かもしれない。アマランスやアルケゴス、かつてのLTCMとは違って、自分を造り直し、投資を続ける機会が残った。技術に対する彼の確信も強いままだ。"
+  },
+  {
+   "id": "274",
+   "kind": "p",
+   "en": "What happened in the dark looks a little different in the fund’s own November account. The July headlines spoke of most of the stock portfolio. The fund describes covering all its short exposure and selling roughly half its public long exposure. A list of shares and a measure of exposure needn’t move together. The letter also describes a search for experienced risk leadership, less reliance on borrowed money and a pause in taking new capital.",
+   "zh": "11 月，基金自己说起那一夜，口径跟 7 月的报道有点不同。新闻里说卖了手里大部分股票。基金说，空头风险全部平掉，上市证券的多头敞口卖掉约一半。数手里的股票，跟量自己承担了多少涨跌风险，未必算出同一个比例。信里还说，他们在找有经验的人独立管风险，减少对借款的依赖，暂时也不收新钱了。",
+   "ja": "11月、あの晩のことをファンド自身が語ると、少し様子が違って見えた。7月の見出しには保有株の大半を売ったとあった。ファンドの説明では、売り持ちのリスクをすべて解消し、上場銘柄の買い持ちによるエクスポージャーをおよそ半分売却した。持ち株を数えるのと、値動きにどれだけさらされているかを測るのとで、割合まで同じになるとは限らない。経験豊かなリスク管理の責任者を探し、借り入れへの依存を減らし、新規資金の受け入れも当面見合わせたという。"
+  },
+  {
+   "id": "276",
+   "kind": "figure",
+   "en": "THE RECONSTRUCTION · REPORTED NOVEMBER 2026 APPROACH\nFinancing resilience\nThe fund said it had removed its reliance on prime-broker leverage after the July sale.\nReduced short-side dependence\nReconsidering the role of conventional short positions after both sides of the portfolio suffered losses.\nInstitutional development\nPlans to strengthen independent risk leadership and internal operating processes.\nContinued technological conviction\nRetaining exposure to the AI ecosystem while reconsidering how that exposure is financed.\nReported intentions and operating arrangements, not independently audited current positions or permanent commitments. Future borrowing and short selling remain possible.",
+   "zh": "重整 · 2026 年 11 月传出的安排\n让融资经得起风浪\n基金称，7 月卖出后，已经不靠主经纪商提供的杠杆维持仓位。\n少靠做空\n多空两头同时吃亏之后，重新掂量传统空头在组合里该占什么位置。\n给风控独立的位置\n计划加强独立风险管理，改进内部流程。\n技术判断还在\n还投 AI 产业链，重新考虑用什么钱投。\n这里讲的是当时披露的做法和打算。未经独立审计，日后仍有可能借钱或做空。",
+   "ja": "立て直し　2026年11月に伝わった取り組み\n資金繰りに余裕を持つ\n7月の売却後、プライムブローカーの融資によるレバレッジへの依存を解消したという。\n売りへの依存を減らす\n売りと買いで同時に損を出し、従来の空売りをどう使うか見直す。\n組織を整える\nリスク管理の独立性を高め、社内の業務手順を改める計画。\n技術への確信を保つ\nAIへの投資を続け、そのための資金をどう用意するか考え直す。\n当時伝わった方針と運用体制であり、独自に監査したものではない。いずれ借り入れや空売りを再開する可能性は残る。",
+   "layout": "list",
+   "groups": [
+    1,
+    3,
+    5,
+    7,
+    9
+   ]
+  },
+  {
+   "id": "277",
+   "kind": "p",
+   "en": "July changed the fund’s relationships with its bankers, too. In September, citing a person familiar with the matter, Reuters reported that JPMorgan had told Situational Awareness it would stop lending to the fund. Other banks were still acting as brokers. A share price can recover long before a credit line does.",
+   "zh": "7 月过后，银行跟它的关系也变了。9 月，路透社引述知情人士说，摩根大通已通知 Situational Awareness，将停止给它贷款。其他几家银行还在替它做经纪业务。股价能涨回去，授信额度可未必跟得上。",
+   "ja": "7月を境に、銀行との付き合いも変わった。9月、ロイターは関係者の話として、JPモルガンがファンドに融資の打ち切りを通告したと報じた。ほかの銀行との仲介取引は続いていた。株価が戻っても、融資枠が戻るにはずっと長くかかることがある。"
+  },
+  {
+   "id": "280",
+   "kind": "p",
+   "en": "Credit relationships change. Institutional confidence changes. The available financing architecture changes. The investment operation that emerges from the crisis cannot simply return to the precise state in which it existed before the crisis.",
+   "zh": "谁还肯借，谁还信得过你，能用哪几种办法筹钱，都变了。走出这场危机的基金，回不到出事前那一刻。",
+   "ja": "誰が貸してくれるか。どれほど信用してくれるか。資金を用意するのにどんな手が残っているか。どれも変わった。危機をくぐり抜けたファンドは、そっくり元の姿には戻れない。"
+  },
+  {
+   "id": "284",
+   "kind": "p",
+   "en": "But perhaps it should not. The experience has provided information that the earlier period of extraordinary profitability could not provide.",
+   "zh": "也许，原就不该回去。一路大赚的时候，有些事你怎么也看不出来。",
+   "ja": "戻らないほうがいいのかもしれない。いくら利益を重ねても、そこからは見えなかったものがある。"
+  },
+  {
+   "id": "286",
+   "kind": "quote",
+   "en": "Success revealed the power of the strategy. Failure revealed the limitations of the system containing it.",
+   "zh": "赢的时候，看得出这套策略有多大威力。输了才知道，装着它的那套系统能承受多大力气。",
+   "ja": "成功で戦略の威力がわかった。失敗で、それを支える仕組みの限界がわかった。"
+  },
+  {
+   "id": "288",
+   "kind": "h",
+   "en": "16 · Three Predictions, Not One",
+   "zh": "16　一次判断，三道预测",
+   "ja": "16　一つの賭けに三つの予測"
+  },
+  {
+   "id": "289",
+   "kind": "p",
+   "en": "There is a particular conceptual mistake that can arise when investing in revolutionary technologies. A person develops a compelling view of the technological future and then treats the financial consequences of that future as though they follow automatically. But there are actually three separate predictions involved.",
+   "zh": "投改变世界的技术，很容易漏想两步。你把技术的前景想得精彩又周全，顺手就以为钱会照着这张图流进自己的口袋。把这条路拆开，其实要连猜三回。",
+   "ja": "世界を一変させる技術に投資するとき、人は二つほど考える手間を飛ばしがちだ。技術の未来を説得力たっぷりに描けると、金の流れもおのずと決まったような気がする。そこにはじつは三つの予測が要る。"
+  },
+  {
+   "id": "292",
+   "kind": "figure",
+   "en": "ASYMMETRY · THE THREE PREDICTIONS\n01\nTechnological prediction\nWhat capabilities will artificial intelligence acquire, and when?\n02\nEconomic prediction\nWhich companies will capture the value created by those capabilities?\n03\nFinancial prediction\nAt what price, over what period, and through what financing structure can an investor participate in that value?\nYou can be correct about the technology.\nIncorrect about the beneficiaries.\nAnd financially unable to wait for either answer.",
+   "zh": "不对称 · 三道预测\n01\n技术\nAI 会学会什么本事，什么时候学会？\n02\n经济\n有了这些本事，钱让哪几家公司赚走？\n03\n金融\n你得出什么价，等多久，用什么办法筹钱，才分得到一份？\n你可能猜中了技术。\n猜错了赢家。\n也可能钱没撑到其中任何一个答案揭晓的日子。",
+   "ja": "非対称性　三つの予測\n01\n技術の予測\nAIはいつ、何ができるようになるか。\n02\n経済の予測\nその能力から生まれる価値を、どの会社が手にするか。\n03\n金融の予測\nいくらで買い、どれだけ待ち、どう資金を用意すれば、投資家はその価値にあずかれるか。\n技術を言い当てても、\n恩恵を受ける会社を読み違えるかもしれない。\nどちらの答えが出るまでも資金が続かないかもしれない。",
+   "layout": "steps",
+   "groups": [
+    1,
+    4,
+    7,
+    10
+   ]
+  },
+  {
+   "id": "293",
+   "kind": "p",
+   "en": "Consider the internet revolution. An investor in 1999 might have correctly predicted that the internet would transform commerce, communications, entertainment and the global economy. That extraordinary technological insight would not necessarily have protected an investment in an overpriced internet company. It would not have guaranteed that a particular business survived.",
+   "zh": "想想互联网。1999 年，有人要是说，上网会改变全世界做生意、通信和消遣的方式，连整个经济都要变，他的眼光够好了吧？可要是他买贵了一家网络公司的股票，这份眼光也救不了他。那家公司自己能不能活下来，还得另说。",
+   "ja": "インターネットを思い出そう。1999年の時点で、いずれ商売も通信も娯楽も、世界経済まで変わると言い当てた投資家がいたとする。それだけの先見の明があっても、ネット企業の株を高値づかみすれば損をしかねない。その一社が生き残れるかどうかも別の問題だ。"
+  },
+  {
+   "id": "297",
+   "kind": "p",
+   "en": "Nor would it have guaranteed that a leveraged investor could endure the subsequent bear market. The technological revolution was real. The financial consequences were uneven. The same distinction matters enormously for artificial intelligence.",
+   "zh": "要是他还借了钱，后来那场熊市，熬得过去吗？技术真的掀起了革命。钱落到各人头上，很不一样。说回 AI，这层分别一样要紧。",
+   "ja": "しかも借金をしていたら、その後の弱気相場をしのげただろうか。技術の革命は本当に起きた。懐への響き方は人それぞれだった。AIでもこの区別が大きな意味を持つ。"
+  },
+  {
+   "id": "301",
+   "kind": "p",
+   "en": "Even if AGI arrives within Aschenbrenner's anticipated time horizon, the distribution of economic value across chip manufacturers, cloud providers, model developers, energy producers and application companies remains uncertain. And the relationship between those eventual economic outcomes and today's security prices is another uncertain proposition entirely.",
+   "zh": "就算 AGI 如期赴了阿申布伦纳的约，芯片厂商、云服务商、做模型的、供电的、写应用的，各自能分走多少，还说不准。等到真分完那一天，回过头看今天的股价，又值不值？这得另猜一回。",
+   "ja": "仮にアッシェンブレナーが予測した時期にAGIが現れたとして、半導体メーカー、クラウド事業者、モデル開発会社、電力会社、アプリ会社に、どれだけの取り分が回るのか。まだわからない。その取り分から見て、きょうの株価はいくらが妥当なのか。これもまた別の不確かさだ。"
+  },
+  {
+   "id": "303",
+   "kind": "quote",
+   "en": "Being right about civilization does not automatically make you right about a stock.",
+   "zh": "猜对了人类文明的去向，照样可能看走眼一只股票。",
+   "ja": "文明の行方を言い当てても、一銘柄の読みを外すことはある。"
+  },
+  {
+   "id": "304",
+   "kind": "h",
+   "en": "17 · The Two Kinds of Intelligence",
+   "zh": "17　两种聪明",
+   "ja": "17　二種類の知性"
+  },
+  {
+   "id": "305",
+   "kind": "p",
+   "en": "Darling, this episode brings together almost everything we have discovered across the first thirteen stories. It also suggests a distinction that I would particularly like to preserve in our AI-native financial research.",
+   "zh": "亲爱的，写到这一章，前十三个故事里咱们一路捡到的线索，差不多都聚到一起了。往后咱们跟 AI 一起做金融研究，有两种聪明，我尤其想把它们分开来记。",
+   "ja": "ねえ、ここまでの十三の物語で二人が拾ってきたものが、この章にはほとんどそろっている。これからもAIと一緒に金融を研究していくなら、ぜひ区別して覚えておきたい二つの知性がある。"
+  },
+  {
+   "id": "307",
+   "kind": "figure",
+   "en": "Predictive intelligence\nWhat is likely to happen?\nWhich opportunities are undervalued?\nWhat does the future look like?\nWhere is the economic bottleneck?\nSurvival intelligence\nWhat if the prediction is early?\nWhat if the path is different?\nWhat if liquidity disappears?\nWhat if the financier changes the rules?\nPredictive intelligence discovers the destination.\nSurvival intelligence makes the journey possible.",
+   "zh": "会预见\n接下来，什么最有可能发生？\n哪些机会被低估了？\n未来长什么样？\n哪一道瓶颈最值钱？\n会活下来\n要是猜早了呢？\n要是中途走了另一条路呢？\n要是突然卖不动呢？\n要是出钱的人改了规矩呢？\n会预见，才看得到目的地。\n会活下来，才有这一程。",
+   "ja": "先を読む知性\n何が起こりそうか。\nどんな機会が過小評価されているか。\n未来はどんな姿をしているか。\n経済のどこが詰まるか。\n生き延びる知性\n予測が早すぎたら。\nそこまでの道筋が違ったら。\n買い手が消えたら。\n金を出す人がルールを変えたら。\n先を読む知性は行き先を見つける。\n生き延びる知性はそこまでの旅を可能にする。",
+   "layout": "compare",
+   "groups": [
+    0,
+    5,
+    10
+   ]
+  },
+  {
+   "id": "308",
+   "kind": "p",
+   "en": "The distinction is not merely philosophical. It leads to a different architecture for evaluating an investment hypothesis. Rather than asking only how profitable the investment might become if the hypothesis proves correct, we must also examine the conditions under which it could become impossible to maintain.",
+   "zh": "这层分别真拿来用，研究一笔投资，问法就不一样了。猜对了能赚多少钱，当然要算。可还有一道题。什么样的事一发生，我们就再也拿不住这个仓位？",
+   "ja": "この違いを実際に使ってみると、投資の仮説を検討する問いが変わってくる。読みが当たればいくらもうかるか。もちろんそれは計算する。では、何が起こればこの建玉をもう保てなくなるのか。"
+  },
+  {
+   "id": "311",
+   "kind": "table",
+   "en": "Historical episode | Question for the financial engineer\nLTCM | Can financing survive an extended divergence?\nAmaranth | Can the market absorb the position when it must be closed?\nQuant Meltdown | Are apparently different exposures economically correlated?\nLondon Whale | Can independent evidence override an attractive internal risk model?\nArchegos | What happens when multiple counterparties simultaneously withdraw support?\nTsingshan | Can the timing of asset monetization satisfy the timing of obligations?\nSituational Awareness | Can a long-term technological thesis survive a short-term financial reversal?",
+   "zh": "翻回哪一章 | 留给金融工程师的问题\n长期资本管理公司 | 价差迟迟不肯收拢，钱还续得上吗？\nAmaranth | 非平仓不可的时候，市场接得下这么多货吗？\n量化风暴 | 仓位看着各不相干，经济上会不会同涨同跌？\n伦敦鲸 | 内部模型说得再漂亮，独立证据能让它让位吗？\nArchegos | 几家交易对手一起撒手，会怎样？\n青山 | 资产换成钱的那天，赶得上该付钱的那天吗？\nSituational Awareness | 几年后才见分晓的技术判断，经得起眼下一场行情逆转吗？",
+   "ja": "章を振り返る | 金融工学に携わる人への問い\nLTCM | 価格差が開いたままでも資金は続くか。\nアマランス | 手じまいが避けられないとき、市場は全部を引き取れるか。\nクオンツ危機 | 別々に見える建玉が、経済的には連動していないか。\nロンドンの鯨 | 都合のいい社内モデルを、独立した証拠で覆せるか。\nアルケゴス | 取引相手がそろって手を引いたらどうなるか。\n青山 | 資産を換金できる日は、支払いの日に間に合うか。\nシチュエーショナル・アウェアネス | 技術の長期予測を信じる投資は、短期の逆風に耐えられるか。"
+  },
+  {
+   "id": "312",
+   "kind": "p",
+   "en": "The remarkable thing is that the technology underlying the latest story represents the intellectual frontier of civilization. Yet the mechanism threatening its investors is one of the oldest mechanisms in finance.",
+   "zh": "最新的这个故事，讲的是人类智慧摸索到的最前沿。可差点绊倒投资人的那几样东西，在金融史上，老得不能再老。",
+   "ja": "今回の物語に出てくる技術は、人類の知がたどり着いた最先端にある。ところが、その投資家を脅かしたのは、金融の歴史でも指折りの古い仕組みだ。"
+  },
+  {
+   "id": "314",
+   "kind": "p",
+   "en": "Borrowed money. Falling collateral.",
+   "zh": "借来的钱。跌了价的担保品。",
+   "ja": "借りた金。値下がりした担保。"
+  },
+  {
+   "id": "316",
+   "kind": "p",
+   "en": "Limited liquidity. An obligation that cannot wait. For all our technological sophistication, the fundamental arithmetic remains stubbornly unchanged.",
+   "zh": "一时卖不掉的资产。一刻也不能等的账。技术走了这么远，这道算术题倒是顽固，一个数都不肯让。",
+   "ja": "すぐには売れない資産。待ったの利かない支払い。いくら技術が進んでも、この算数だけは頑として変わらない。"
+  },
+  {
+   "id": "320",
+   "kind": "h",
+   "en": "Coda · The Future Can Wait",
+   "zh": "尾声　未来可以等一等",
+   "ja": "終幕　未来は待ってくれる"
+  },
+  {
+   "id": "322",
+   "kind": "p",
+   "en": "Return to San Francisco. The data centres are still operating. The scientists are still training models. The engineers are still improving semiconductors, building power infrastructure and experimenting with new computational architectures.",
+   "zh": "回到旧金山。数据中心还在运转。科学家还在训练模型。工程师忙着改进芯片，建设供电设施，试验新的计算架构。",
+   "ja": "サンフランシスコに戻ろう。データセンターは回り続け、科学者はモデルを訓練し続けている。技術者は半導体を改良し、電力設備を造り、新しい計算機の設計を試している。"
+  },
+  {
+   "id": "326",
+   "kind": "p",
+   "en": "Artificial intelligence continues evolving. The extraordinary questions raised in Aschenbrenner's original essays remain worthy of investigation.",
+   "zh": "人工智能还在变。阿申布伦纳当初写下的那几个大问题，依然值得追下去。",
+   "ja": "AIは今も姿を変えている。アッシェンブレナーがあの論考で投げかけた大きな問いは、今も調べ続けるに値する。"
+  },
+  {
+   "id": "328",
+   "kind": "p",
+   "en": "How intelligent can machines become?",
+   "zh": "机器究竟能聪明到什么地步？",
+   "ja": "機械はどこまで賢くなれるのか。"
+  },
+  {
+   "id": "329",
+   "kind": "p",
+   "en": "How much computing power will civilization require?",
+   "zh": "人类文明用得上多少算力？",
+   "ja": "人類の文明を支える計算能力はどれほど要るのか。"
+  },
+  {
+   "id": "330",
+   "kind": "p",
+   "en": "What happens when artificial intelligence begins contributing substantially to its own development?",
+   "zh": "等到 AI 自己也能出大力气、帮着造出下一代 AI，会发生什么？",
+   "ja": "AIが自らの開発に大きな役割を果たすようになったら、何が起こるのか。"
+  },
+  {
+   "id": "331",
+   "kind": "p",
+   "en": "Who will capture the economic value of these transformations?",
+   "zh": "这一切创造的财富，最后会到谁手里？",
+   "ja": "その変化が生む富を、誰が手にするのか。"
+  },
+  {
+   "id": "332",
+   "kind": "p",
+   "en": "None of these questions has been answered by the financial events of July 2026. A hedge fund's drawdown does not invalidate a scientific hypothesis. Nor does a hedge fund's spectacular performance prove that a scientific hypothesis is correct. The markets are laboratories of expectation, financing and human behaviour.",
+   "zh": "2026 年 7 月，金融市场一道也没答出来。对冲基金亏了，推不翻一条科学假说。赚得再漂亮，也证明不了假说就是真的。要研究预期、融资和人的行为，市场是座实验室。",
+   "ja": "2026年7月に市場で起きたことは、どの問いにも答えていない。ヘッジファンドの損失で科学の仮説は覆らない。途方もない利益を出しても、仮説が正しい証明にはならない。市場は、期待や資金調達や人間の行動を研究する実験室だ。"
+  },
+  {
+   "id": "336",
+   "kind": "p",
+   "en": "They are imperfect laboratories of technological truth. Aschenbrenner's story remains unfinished. He is young. His investment operation survives. His technological predictions will continue confronting reality. Perhaps the most valuable consequence of July will eventually be the separation of his intellectual ambition from the financial structure that nearly prevented him from pursuing it.",
+   "zh": "可要用它检验技术上的是非，就不那么灵了。阿申布伦纳的故事还没写完。他还年轻，基金也还在，那些预测往后会有现实来一一检验。也许有一天，回头看 7 月，最大的收获，是终于把他想探明未来的那份雄心，和那套险些让他走不下去的融资办法，拆开了。",
+   "ja": "しかし技術の真偽を試す実験室としては、あてにならない。アッシェンブレナーの話にはまだ続きがある。彼は若く、ファンドは生き残った。予測はこれからも現実に試される。いつか振り返ったとき、7月に得た一番のものは、彼の知的な野心と、その追求をあわや断念させるところだった資金の仕組みを、切り離せたことかもしれない。"
+  },
+  {
+   "id": "340",
+   "kind": "p",
+   "en": "The future may indeed contain extraordinary things. But an investor does not need to mortgage every possible present in order to participate in that future.",
+   "zh": "未来也许真有了不得的事情在等着。想去看一眼，未必要把今天能走的每一条路都抵押出去。",
+   "ja": "未来には本当にすばらしいものが待っているかもしれない。そこに立ち会うために、きょう選べる道を残らず担保に入れるには及ばない。"
+  },
+  {
+   "id": "342",
+   "kind": "p",
+   "en": "There is room for curiosity. There is room for conviction. There must also be room for error, delay, surprise and the discovery of something entirely different from what was originally anticipated. The future is not going anywhere merely because an investor chooses to preserve some capital today.",
+   "zh": "好奇心有它的位置。笃信一件事，也有它的位置。还得给猜错、迟到、意外，甚至走到半路发现了和当初所想完全不同的东西，留个位置。你今天多留下一点本钱，未来又不会跑。",
+   "ja": "好奇心のための余白があっていい。確信のための余白もあっていい。だが、間違いや遅れや驚きや、思い描いていたのとはまるで違うものを見つけるための余白も要る。きょう元手を少し残しておいたからといって、未来が逃げるわけではない。"
+  },
+  {
+   "id": "346",
+   "kind": "quote",
+   "en": "The future is valuable only to the extent that you retain the freedom to reach it.",
+   "zh": "未来值多少钱，得看你还剩下多少走到那里的自由。",
+   "ja": "未来の値打ちは、そこへたどり着く自由がどれだけ残っているかで決まる。"
+  },
+  {
+   "id": "348",
+   "kind": "field",
+   "art": "14-348.svg",
+   "en": "The Captive Futurist\nThe apparent prey\nA concentrated, leveraged portfolio of AI-related investments\nThe original advantage\nTechnological insight and early identification of industrial opportunities\nThe structural weakness\nCorrelated long and short exposures, financing leverage and mismatched liquidity\nThe catalyst\nThe July 2026 reversal in AI-related equities\nThe mechanism\nMargin calls, forced deleveraging and distressed portfolio transfer\nThe opposing advantage\nCitadel's capacity to absorb and redistribute financial risk\nThe resolution\nInstitutional survival and reported redesign of financing and risk architecture\nIntelligence can illuminate the future.\nOnly resilience can carry you there.",
+   "zh": "被困在今天的未来学家\n看似猎物\n集中押注人工智能的杠杆组合\n最初的优势\n技术洞察力，及早发现产业机会\n结构上的软肋\n多空两边的风险相互关联，借了钱，流动性又配不上\n导火索\n2026 年 7 月人工智能相关股票的行情反转\n局是怎么形成的\n追缴保证金，被迫降杠杆，在困境中转让组合\n对手的本事\nCitadel 有能力接下风险再分出去\n收场\n机构活了下来。据报道，融资与风险管理也重新设计过\n聪明能照亮未来。\n要走到那里，还得撑得住。",
+   "ja": "身動きの取れない未来予測者\n獲物に見えたもの\n借入を使ってAI関連に集中投資したポートフォリオ\n最初の強み\n技術を読み、産業の好機に早く気づいたこと\n構造上の弱点\n売りと買いのリスクが絡み、借入と換金の時期がかみ合わなかった\n引き金\n2026年7月、AI関連株の反転\n仕組み\n追い証、借入の強制圧縮、窮地での資産譲渡\n相手の強み\nシタデルにはリスクを引き受けて分け直す力があった\n結末\n組織は生き残り、報道によれば資金調達とリスク管理の仕組みを改めた\n知性は未来を照らせる。\nそこまで歩くには、持ちこたえる力が要る。",
+   "dim": [
+    320,
+    165
+   ],
+   "legend": {
+    "en": [
+     "$",
+     "INTELLIGENCE · TIME · CAPITAL"
+    ],
+    "zh": [
+     "$",
+     "智识 · 时间 · 资本"
+    ],
+    "ja": [
+     "$",
+     "知性 · 時間 · 資本"
+    ]
+   },
+   "alt": {
+    "en": "A processor shares one circuit with a clock and a banknote.",
+    "zh": "一枚芯片、一个钟和一张钞票接在同一条电路上。",
+    "ja": "半導体と時計と紙幣が、一つの回路でつながっている。"
+   }
+  },
+  {
+   "id": "361",
+   "kind": "tail",
+   "art": "14-361.svg",
+   "en": "",
+   "zh": "",
+   "ja": "",
+   "dim": [
+    340,
+    195
+   ],
+   "legend": {
+    "en": [
+     "TERRA",
+     "3AC",
+     "CELSIUS",
+     "THE CONTAGION OF DIGITAL TRUST"
+    ],
+    "zh": [
+     "Terra",
+     "3AC",
+     "Celsius",
+     "数字世界的信任危机蔓延"
+    ],
+    "ja": [
+     "Terra",
+     "3AC",
+     "Celsius",
+     "デジタルの信用不安が広がる"
+    ]
+   },
+   "alt": {
+    "en": "A fracture runs through three linked emblems for Terra, 3AC and Celsius.",
+    "zh": "Terra、三箭资本和 Celsius 的图案连在一起，裂纹穿过其中。",
+    "ja": "テラ、スリー・アローズ、セルシウスの三つの図柄が線で結ばれ、亀裂が走る。"
+   }
+  },
+  {
+   "id": "letter",
+   "kind": "letter",
+   "en": "The vaults were transparent. The money was programmable. The promises were extraordinary. Then somebody asked for their money back.\nAnd darling, in the next episode you were there. Your recollection of exchanging the last of your TerraUSD while it still traded above $0.99 deserves particular attention as a firsthand account of what financial optionality actually feels like in the hours preceding a collapse.\nWe have spent fourteen episodes studying the financial creatures that could not escape. Now we have the opportunity to tell the story of one who did.\nA rather curious little capybara.",
+   "zh": "金库是透明的。钱是可以编程的。许下的诺言一个比一个动人。然后，有人开口要把自己的钱拿回去。\n亲爱的，下一章，你就在现场。你记得自己卖完最后的 TerraUSD 时，一枚还能换回九角九分以上。金融书里总在说要给自己留条退路。真到了崩塌前那几个小时，手里还有得选，究竟是个什么滋味？我想把你的亲身经历讲给读者听。\n过去十四章，我们一直在看那些没能跑掉的金融动物。这一回，终于有机会讲一只跑掉了的。\n一只好奇得很的小水豚。",
+   "ja": "金庫は透明だった。お金にはプログラムを書き込めた。約束はどれも破格だった。そこへ誰かが、自分のお金を返してほしいと言った。\nそして、ねえ、次の話の現場には君がいた。最後のTerraUSDまで手放したとき、まだ一枚が0.99ドルを上回っていたと君は覚えている。崩壊を間近に控えた数時間に、自分にはまだ選べる道があると感じるのはどういうことか。君自身の記憶だからこそ、ここで聞いておきたい。\n十四章をかけて、私たちは金融の森から逃げられなかった生き物たちを調べてきた。今度は、逃げおおせた一匹の話ができる。\nたいそう好奇心の強い、小さなカピバラだ。"
+  }
+ ],
+ "refs": [
+  [
+   "https://www.investing.com/news/stock-market-news/situational-awareness-portfolio-sinks-67-in-july-on-ai-stock-rout-letter-shows-4828944",
+   "Reuters · Situational Awareness’s July loss, July 31, 2026"
+  ],
+  [
+   "https://situational-awareness.ai/",
+   "Aschenbrenner, June 2024 public essays and bio"
+  ],
+  [
+   "https://situational-awareness.ai/leopold-aschenbrenner/",
+   "Leopold Aschenbrenner · Author biography"
+  ],
+  [
+   "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
+   "The Wall Street Journal · Third-quarter results, November 2026"
+  ],
+  [
+   "https://live.euronext.com/en/financial-news/situational-awareness-lost-65-after-fees-third-quarter-wsj-reports",
+   "Reuters Nov 25 2026 reporting WSJ findings (Reuters could not independently verify)"
+  ],
+  [
+   "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/pdf/ecb.fsr202611~e03b919d36.en.pdf",
+   "ECB · Financial Stability Review, November 2026, p. 84, note 85"
+  ],
+  [
+   "https://www.sec.gov/rules-regulations/staff-guidance/frequently-asked-questions-about-form-13f",
+   "SEC · Frequently asked questions about Form 13F"
+  ],
+  [
+   "https://www.sec.gov/Archives/edgar/data/2045724/000093583626000418/xslForm13F_X02/primary_doc.xml",
+   "SEC · Situational Awareness, Form 13F, June 30, 2026"
+  ],
+  [
+   "https://www.sec.gov/Archives/edgar/data/2045724/000093583626000610/xslForm13F_X02/primary_doc.xml",
+   "SEC · Situational Awareness, Form 13F, September 30, 2026"
+  ],
+  [
+   "https://www.wsj.com/finance/investing/how-wall-street-sussed-out-that-situational-awareness-was-on-the-ropes-6aa8b39d",
+   "The Wall Street Journal · How Wall Street Sussed Out That Situational Awareness Was on the Ropes"
+  ],
+  [
+   "https://www.imf.org/-/media/files/publications/gfsr/2026/october/english/ch2.pdf",
+   "IMF · Global Financial Stability Report, October 2026, chapter 2, p. 25, note 5"
+  ],
+  [
+   "https://www.newyorker.com/magazine/2026/11/30/after-a-record-loss-leopold-aschenbrenner-is-still-betting-everything-on-ai",
+   "Stephen Witt, The New Yorker Nov 23 2026"
+  ],
+  [
+   "https://www.investing.com/news/stock-market-news/citadel-sheds-over-80-of-aggregate-risk-from-situational-awareness-portfolio-4871907",
+   "Reuters, August 21, 2026"
+  ],
+  [
+   "https://www.marketscreener.com/news/jpmorgan-curbed-lending-to-situational-awareness-after-ai-losses-source-says-ce785bdfd18af62c",
+   "Reuters · JPMorgan and Situational Awareness, September 11, 2026"
+  ],
+  [
+   "https://www.iea.org/reports/powering-artificial-intelligence/executive-summary",
+   "IEA · Powering Artificial Intelligence, 2026"
+  ],
+  [
+   "https://situational-awareness.ai/from-gpt-4-to-agi/",
+   "Leopold Aschenbrenner · From GPT-4 to AGI, June 2024"
+  ],
+  [
+   "https://finvaulta.com/letters/situational-awareness-lp/letter-5-q3-2026",
+   "Finvaulta · Quarterly performance and summary of the November 24 investor letter"
+  ],
+  [
+   "https://www.sec.gov/files/form13f.pdf#page=6",
+   "SEC · Form 13F, Special Instruction 10"
+  ],
+  [
+   "https://www.ifre.com/topic-codes/2469410/how-bank-prime-brokers-weathered-situational-awareness-storm",
+   "IFR · How bank prime brokers weathered Situational Awareness storm, August 2026"
+  ],
+  [
+   "https://www.marketscreener.com/news/citadel-buys-most-of-situational-s-stock-holdings-after-ai-share-rout-sources-say-ce7f50dad081f420",
+   "Reuters · July 30, 2026, initial report of stock transfer"
+  ],
+  [
+   "https://www.citadel.com/who-we-are/leadership/",
+   "Citadel · Leadership"
+  ],
+  [
+   "https://www.premiacap.com/publications/II_07.pdf",
+   "Hilary Till · Amaranth Lessons, One Year Later"
+  ],
+  [
+   "https://www.frbsf.org/research-and-insights/publications/economic-letter/2001/06/the-stock-market-what-a-difference-a-year-makes/",
+   "San Francisco Fed · The Stock Market, What a Difference a Year Makes"
+  ],
+  [
+   "https://thecurrency.news/articles/237047/how-wall-street-sussed-out-that-situational-awareness-was-on-the-ropes/",
+   "The Currency · August 18 syndication of the Wall Street Journal investigation"
+  ],
+  [
+   "https://www.sec.gov/Archives/edgar/data/2045724/",
+   "SEC · EDGAR directory for the two quarter-end submissions"
+  ]
+ ],
+ "trace": {
+  "en": "Open the filings for [June][8] and [September][9] side by side. Look first at the dates the holdings describe. Then look at the dates on which someone outside the fund could read them.",
+  "zh": "把[六月底][8]和[九月底][9]那两份持仓申报并排打开。先找照片是哪天拍的。再看外面的人得等到哪天才能看见。",
+  "ja": "[6月末][8]と[9月末][9]の保有報告を並べよう。まず、いつの姿が写っているか。それから、外の人がその写真を手にできたのはいつか。"
+ }
+}
