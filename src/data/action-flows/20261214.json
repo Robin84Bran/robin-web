@@ -1,0 +1,568 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "updated": "2026-12-14",
+  "signalCount": 8,
+  "briefingPath": "/ouroboros/202612/20261214/",
+  "actionItemPath": "/ouroboros/202612/20261214/action_item/",
+  "hero": "/daily-briefing/20261214/hero.webp",
+  "ogImage": "/daily-briefing/20261214/og.webp",
+  "actionHero": "/action-item/20261214/hero.webp",
+  "actions": [
+    {
+      "signal": 1,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "2026-12-10",
+      "visualLabel": "Provider and early-access results were not independently reproduced; diarization is limited to recordings under 15 minutes and accuracy varies by language and noise.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://deepmind.google/models/gemini-audio/ai-transcription/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://deepmind.google/models/model-cards/gemini-transcribe-1/"
+        }
+      ]
+    },
+    {
+      "signal": 2,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-10",
+      "visualLabel": "Purchase price, paid fleet size, full-shift yield and human intervention rates were not disclosed.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
+        }
+      ]
+    },
+    {
+      "signal": 3,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-07",
+      "visualLabel": "Weekly ETF flows measure fund-channel demand, not investor identity, network usage or causation.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://farside.co.uk/btc/"
+        },
+        {
+          "label": "Source 3",
+          "url": "https://farside.co.uk/eth/"
+        }
+      ]
+    },
+    {
+      "signal": 4,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "2026-12-07",
+      "visualLabel": "Production pilots do not establish a generally available service or quantified reduction in prefunded cash.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.lseg.com/en/media-centre/press-releases/lch/2026/lch-advances-tokenised-collateral-with-new-cash-and-non-cash-pilots"
+        }
+      ]
+    },
+    {
+      "signal": 5,
+      "deepDiveAvailable": true,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "2026-12-13",
+      "visualLabel": "No real publishable ticket, customer result or measured human-minute saving exists; scenes must remain explicitly fictional.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://iamrobin.ai/workflow/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://iamrobin.ai/research/council/"
+        },
+        {
+          "label": "Source 3",
+          "url": "https://iamrobin.ai/research/"
+        },
+        {
+          "label": "Action Item",
+          "url": "https://iamrobin.ai/ouroboros/202612/20261214/action_item/"
+        }
+      ]
+    },
+    {
+      "signal": 6,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-10",
+      "visualLabel": "The pause is not a cancellation, the complaint is not a power-delivery commitment, and the report remains attributed to Rowan's CEO.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://news.bloombergtax.com/artificial-intelligence/rowan-pauses-300-mw-texas-data-center-project-amid-grid-audit"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.ercot.com/about/governance/legal_notices"
+        }
+      ]
+    },
+    {
+      "signal": 7,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "2026-12-08",
+      "visualLabel": "The exploratory non-tissue comparison used 15 malignant and 5 benign cases; it does not establish clinical sensitivity, missed-cancer rate or permission to avoid biopsy.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.prnewswire.com/news-releases/pinkdx-raises-45-million-in-series-b-financing-302960670.html"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41945089/"
+        }
+      ]
+    },
+    {
+      "signal": 8,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-11",
+      "visualLabel": "The 78 percent is conditioned on names that later opened at least 1 percent away and is not a prospective win rate; overnight spreads were materially wider.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=dn2026-8"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://massive.com/blog/inside-the-first-week-of-23-5-overnight-trading"
+        }
+      ]
+    }
+  ],
+  "editions": {
+    "en": {
+      "title": "Daily Action Flow, December 14, 2026",
+      "description": "Eight bounded actions test transcription, factory robotics, capital allocation, tokenized collateral, execution-cost governance, power constraints, diagnostics and overnight equities.",
+      "centralJudgment": "The useful signal is not novelty alone, but whether a new capability survives a measurable operating constraint.",
+      "fieldLine": "Eight signals. Signal 5 asks what changes when the executor can expose the hidden price of an idea before work begins.",
+      "deepDiveTitle": "The Day Codex Sent the Ticket Back",
+      "reopen": "Reopen the cited source and preserve its stated evidence limit before acting.",
+      "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING.",
+      "inLanguage": "en",
+      "languageSlug": "",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "Frontier models",
+          "title": "Frontier models: Eight hours of audio can become addressable text in one request",
+          "why": "Councils, interviews and video research can become a timestamped retrieval layer, with the original audio reopened for the few lines that matter.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Take one 30-minute bilingual Council recording and pre-register 20 names, numbers and speaker labels that must be right. Compare hit rate, human correction minutes and total cost."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI: One supplier takes responsibility for the whole factory robot",
+          "why": "Physical AI needs one accountable owner for failures, rework and continuous improvement, rather than another factory photograph.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Wait for a customer-reported full shift and record only accepted parts, paid human-hours, interventions and rework."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto capital",
+          "title": "Crypto capital: Most of Strategy’s new money did not buy Bitcoin",
+          "why": "A treasury-company accumulation story belongs beside preferred-stock repurchases, cash and financing cost.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "In the next 8-K, calculate actual Bitcoin spending divided by net common-stock proceeds, alongside repurchases and cash."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 4,
+          "domain": "Payment rails",
+          "title": "Payment rails: Government bonds can move after the market clocks out",
+          "why": "A Hong Kong afternoon margin need can collide with Western settlement clocks. Movable bonds may reduce idle cash only when a recurring arrangement proves it.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Wait for the first recurring disclosure and record one field: cash avoided in one overnight margin window."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 5,
+          "domain": "The iamrobin.ai desk",
+          "title": "The iamrobin.ai desk: What if the executor could return the ticket?",
+          "why": "RobinOS is meant to reduce cross-thread reconstruction. One evidence-backed objection may save more time than completing the wrong work quickly.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Write The Day Codex Sent the Ticket Back. Label the scene as fictional, let the executor state maintenance cost, preserve the owner’s final decision, and judge build, simplify or return one week later using customer outcome and paid human minutes."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING.",
+          "deepDiveTitle": "The Day Codex Sent the Ticket Back"
+        },
+        {
+          "signal": 6,
+          "domain": "AI infrastructure",
+          "title": "AI infrastructure: A 400 MW campus broke ground and still waits for power",
+          "why": "For Token Factory and infrastructure strategy, the valuable question is who can convert the next capital expenditure into usable megawatts.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Follow the first substantive 60396 decision and extract only whether it supplies a dated, conditional power-delivery path."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 7,
+          "domain": "Late-stage private markets",
+          "title": "Late-stage private markets: $45 million behind a vaginal-swab test",
+          "why": "The financing thesis turns on a clinical validation gate. A strategic investor is not an acquisition commitment.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Read the multicenter result for cancers missed and confidence intervals before estimating commercial penetration."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 8,
+          "domain": "Overnight equities",
+          "title": "Overnight equities: Direction can arrive early while execution stays expensive",
+          "why": "The research question is how much early action is worth after spread and market movement, not whether 78% sounds predictive.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "On the next timestamped Asian-hours chip announcement, pre-register order size and compare the executable overnight price with the New York open after subtracting QQQ movement and spread."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "每日行动流，2026年12月14日",
+      "description": "八项有边界的行动，检验语音转写、工厂机器人、资本配置、代币化抵押品、执行成本治理、电力约束、诊断与隔夜股票。",
+      "centralJudgment": "真正有用的信号不只是新奇，而是新能力能否经受可测的运营约束。",
+      "fieldLine": "八个信号。信号5追问：当执行者能在动工前揭示一个点子的隐藏价格，会发生什么？",
+      "deepDiveTitle": "那天，Codex 把工单退了回来",
+      "reopen": "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+      "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。",
+      "inLanguage": "zh-Hans",
+      "languageSlug": "zh-hans",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型",
+          "title": "前沿模型：八小时录音可以一次转成可定位文本",
+          "why": "Council、访谈与视频研究可以先变成带时间戳的检索层，再由人回到原音核对最重要的句子。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "选一段30分钟中英混合 Council 录音，预先列出20个必须正确的人名、数字与说话人标签；只比较命中率、人工修订分钟数和总成本。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI：一个供应商开始对整套工厂机器人负责",
+          "why": "Physical AI 的关键不是机器人进过工厂，而是谁对失误、返工和持续改进承担同一份责任。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "等第一份客户整班数据，只记录合格件数、付薪人工小时、接管次数与返工数。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "加密资本",
+          "title": "加密资本：Strategy 融到的钱大部分没有买币",
+          "why": "财库公司的加仓叙事要与优先股回购、现金和融资成本放在同一张表里。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "下一份 8-K 继续计算实际买币金额除以普通股销售净款，并与回购和现金并列。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "支付轨道",
+          "title": "支付轨道：国债市场下班后，抵押品仍可移动",
+          "why": "香港下午的保证金需求可能遇到欧美结算时钟；能调动债券，才可能少留闲置现金。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "等首个常态业务披露，记录一个字段：一个夜间窗口少预存了多少现金。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 编辑台",
+          "title": "iamrobin.ai 编辑台：如果执行者可以把工单退回来",
+          "why": "RobinOS 想减少老板跨线程考古；一个有证据的反对意见，可能比快速完成错误工作更省时间。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "写 The Day Codex Sent the Ticket Back。场景明确标为虚构；让执行者给出维护成本，保留 owner 最终决定，并在一周后用客户结果与付薪人工分钟数判断“做、简化或退回”。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。",
+          "deepDiveTitle": "那天，Codex 把工单退了回来"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基建",
+          "title": "AI 基建：400 MW 园区动工后仍在等电",
+          "why": "Token Factory 与基建岗位的关键判断是，谁有权把下一笔资本支出变成可用兆瓦。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "跟踪60396首份实质决定，只摘录是否给出明确且附条件的送电日期。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "后期私募",
+          "title": "后期私募：4,500万美元押注一支阴道拭子",
+          "why": "这是一笔由临床验证门槛决定的资本故事，战略投资者的参与也不是收购承诺。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "WATCH。 等多中心结果，先看漏掉多少例癌症与置信区间，再讨论商业渗透。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "美股夜盘",
+          "title": "美股夜盘：方向常提前出现，成交价格仍然昂贵",
+          "why": "夜盘的研究问题应是“扣掉价差后，提前行动值多少钱”，而不是把78%当成胜率。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "# Robin’s Daily Signal Brief · Monday, December 14, 2026 · Hong Kong"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "每日行動流，2026年12月14日",
+      "description": "八項有邊界的行動，檢驗語音轉寫、工廠機器人、資本配置、代幣化抵押品、執行成本治理、電力約束、診斷與隔夜股票。",
+      "centralJudgment": "真正有用的訊號不只是新奇，而是新能力能否經受可測的營運約束。",
+      "fieldLine": "八個訊號。訊號5追問：當執行者能在動工前揭示一個點子的隱藏價格，會發生什麼？",
+      "deepDiveTitle": "那天，Codex 把工單退了回來",
+      "reopen": "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+      "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。",
+      "inLanguage": "zh-Hant",
+      "languageSlug": "zh-hant",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型",
+          "title": "前沿模型：八小時錄音可以一次轉成可定位文本",
+          "why": "Council、访谈與视频研究可以先变成帶時間戳的检索層，再由人回到原音核對最重要的句子。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "選一段30分鐘中英混合 Council 錄音，預先列出20個必须正確的人名、數字與說話人標签；只比較命中率、人工修訂分鐘數和总成本。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI：一個供應商開始對整套工廠機器人負責",
+          "why": "Physical AI 的關鍵不是機器人進過工廠，而是谁對失误、返工和持續改進承擔同一份責任。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "等第一份客戶整班資料，只记錄合格件數、付薪人工小時、接管次數與返工數。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "加密資本",
+          "title": "加密資本：Strategy 融到的錢大部分沒有買幣",
+          "why": "财庫公司的加仓叙事要與優先股回购、現金和融資成本放在同一張表里。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "下一份 8-K 繼續計算實際買幣金額除以普通股销售净款，並與回购和現金並列。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "支付軌道",
+          "title": "支付軌道：國債市場下班後，抵押品仍可移動",
+          "why": "香港下午的保證金需求可能遇到欧美结算時钟；能調動債券，才可能少留闲置現金。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "等首個常態業務披露，记錄一個字段：一個夜間窗口少預存了多少現金。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 編輯台",
+          "title": "iamrobin.ai 編輯台：如果執行者可以把工單退回來",
+          "why": "RobinOS 想减少老闆跨線程考古；一個有證據的反對意見，可能比快速完成錯誤工作更省時間。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "寫 The Day Codex Sent the Ticket Back。場景明確標為虚構；讓執行者給出維護成本，保留 owner 最终決定，並在一周後用客戶結果與付薪人工分鐘數判斷“做、簡化或退回”。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。",
+          "deepDiveTitle": "那天，Codex 把工單退了回來"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基建",
+          "title": "AI 基建：400 MW 園區動工後仍在等電",
+          "why": "Token Factory 與基建岗位的關鍵判斷是，谁有權把下一笔資本支出变成可用兆瓦。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "追蹤60396首份實質決定，只摘錄是否給出明確且附条件的送電日期。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "後期私募",
+          "title": "後期私募：4,500萬美元押注一支陰道拭子",
+          "why": "這是一笔由臨床驗證門槛決定的資本故事，戰略投資者的参與也不是收购承諾。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "WATCH。 等多中心結果，先看漏掉多少例癌症與置信區間，再讨论商業滲透。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "美股夜盤",
+          "title": "美股夜盤：方向常提前出現，成交價格仍然昂貴",
+          "why": "夜盤的研究問题應是“扣掉價差後，提前行動值多少錢”，而不是把78%當成勝率。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "# Robin’s Daily Signal Brief · Monday, December 14, 2026 · Hong Kong"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        }
+      ]
+    },
+    "ja": {
+      "title": "デイリー・アクション・フロー、2026年12月14日",
+      "description": "8つの限定行動で、文字起こし、工場ロボット、資本配分、トークン化担保、実装コスト統治、電力制約、診断、夜間株式を確かめる。",
+      "centralJudgment": "有用なシグナルは新奇さだけではなく、新しい能力が測定可能な運用制約に耐えるかどうかだ。",
+      "fieldLine": "8つのシグナル。シグナル5は、実行者が着手前にアイデアの隠れた価格を示せると何が変わるかを問う。",
+      "deepDiveTitle": "Codexがチケットを返した日",
+      "reopen": "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+      "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。",
+      "inLanguage": "ja",
+      "languageSlug": "ja",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "フロンティアモデル",
+          "title": "フロンティアモデル：8時間の音声を一度に検索可能な文章へ",
+          "why": "Council、インタビュー、映像研究を時刻付き検索層にし、重要な箇所だけ原音へ戻れる。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "30分の中英混在Council音声で、必ず正すべき名前・数字・話者20項目を先に固定し、命中率、人の修正時間、総費用を測る。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI：工場ロボット全体に一社が責任を持つ",
+          "why": "Physical AIには失敗、手直し、継続改善を同じ窓口で引き受ける主体が必要だ。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "顧客が一勤務分を開示するまで待ち、合格品、支払人時、介入、手直しだけを記録する。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 3,
+          "domain": "暗号資本",
+          "title": "暗号資本：Strategyの新資金の大半はBitcoinを買わなかった",
+          "why": "財務会社の蓄積物語は、優先株買戻し、現金、資金調達費用と同じ表で見るべきだ。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "次の8-Kで、実際のBTC購入額を普通株純収入で割り、買戻しと現金を並べる。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 4,
+          "domain": "決済レール",
+          "title": "決済レール：債券市場の終了後も担保は動ける",
+          "why": "香港午後の証拠金需要は欧米の決済時計と衝突する。債券を動かせれば待機現金を減らせる可能性がある。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "最初の恒常運用で、夜間窓口により事前準備を避けられた現金額を一つ記録する。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai編集部",
+          "title": "iamrobin.ai編集部：実行者がチケットを返せたら",
+          "why": "証拠ある異議は、誤った仕事を速く終えるより多くの時間を救うかもしれない。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "The Day Codex Sent the Ticket Backを書く。場面は架空と明示し、実行者が保守費を示し、ownerが最終決定を持つ。一週間後、顧客成果と支払人分でbuild、simplify、returnを評価する。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。",
+          "deepDiveTitle": "Codexがチケットを返した日"
+        },
+        {
+          "signal": 6,
+          "domain": "AIインフラ",
+          "title": "AIインフラ：400 MWキャンパスは着工後も電力を待つ",
+          "why": "Token Factoryとインフラ戦略では、次の設備投資を使用可能MWへ変えられる主体を見分けることが重要だ。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "60396の最初の実質判断から、条件付きの明確な送電日があるかだけを抜き出す。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 7,
+          "domain": "後期未公開市場",
+          "title": "後期未公開市場：膣スワブ検査に4,500万ドル",
+          "why": "投資仮説は臨床検証の門で決まる。戦略投資家の参加は買収約束ではない。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "多施設結果で見逃したがん数と信頼区間を先に読み、商業普及を後で考える。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 8,
+          "domain": "米国株夜間",
+          "title": "米国株夜間：方向は早く現れても執行は高い",
+          "why": "問うべきは78%の響きではなく、スプレッドと市場変動を引いた後に早期行動がいくら残すかだ。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "次のアジア時間の半導体ニュースで注文量を事前固定し、夜間の約定可能価格とNY寄り付きを、QQQ変動とスプレッド控除後で比べる。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        }
+      ]
+    }
+  }
+}
