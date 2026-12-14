@@ -26,6 +26,8 @@ globalThis.TitanExchange = ({ game, modal, ic, fmt, sign, coin, line, link, butt
       etf = sector === 'ETF';
     return `<span class="token" aria-hidden="true" style="--tint:${etf ? '#ffd164' : colors[i % colors.length]}">${i < 4 ? '<svg viewBox="0 0 40 40">' + badges[i] + '</svg>' : etf ? ic('chest') : ticker.slice(0, 2)}</span>`;
   }
+  const stamp = (date) =>
+    ['Mar', 'Jun', 'Sep', 'Dec'][Number(date.slice(5, 7)) / 3 - 1] + ' ' + date.slice(0, 4);
   function clock(book) {
     const tiles = E.worlds
       .slice(5)
@@ -37,8 +39,8 @@ globalThis.TitanExchange = ({ game, modal, ic, fmt, sign, coin, line, link, butt
           best = book.records[id];
         return `<button class="era" data-act="world:${id}" style="--tint:${colors[[2, 3, 4, 6][j]]}">
         <span class="orbit">${ic(['pulse', 'bolt', 'cloud', 'crown'][j])}</span>
-        <span><span class="label">${start.slice(0, 7)} → ${end.slice(0, 7)} · ${turns} turns</span><h4>${name}</h4>
-        <span class="explain">${blurb}</span>${book.slots[id].length ? `<small>${E.done(run) ? 'Finished' : 'Resume · ' + run.turn + '/' + turns}${best ? ' · Best ' + best[0] + '★ · ' + fmt(best[1]) : ''}</small>` : ''}</span>${ic('right')}</button>`;
+        <span><span class="label">${stamp(start)} → ${stamp(end)} · ${turns} turns</span><h4>${name}</h4>
+        <span class="explain">${blurb}</span>${book.slots[id].length || best ? `<small>${E.done(run) ? 'Finished' : !book.slots[id].length ? 'Replay' : 'Resume · ' + run.turn + '/' + turns}${best ? ' · Best ' + best[0] + '★ · ' + fmt(best[1]) : ''}</small>` : ''}</span>${ic('right')}</button>`;
       })
       .join('');
     modal(
@@ -165,7 +167,7 @@ globalThis.TitanExchange = ({ game, modal, ic, fmt, sign, coin, line, link, butt
         (filter === 'Dips' && !E.deal(s, i)) ||
         (filter === 'Mine' && !s.units[i] && s.auto !== i) ||
         (group && sector !== group) ||
-        !(name + ' ' + code).toLowerCase().includes(search)
+        !(name + ' ' + code + ' ' + universe[i][3]).toLowerCase().includes(search)
       )
         return [];
       const p = s.prices[i];

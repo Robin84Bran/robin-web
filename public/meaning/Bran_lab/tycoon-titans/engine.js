@@ -135,7 +135,10 @@ globalThis.Titans = (() => {
   const names = (s) => (stocks(s) ? stockNames : real(s) ? D.names : sectors);
   const built = (s) => s.level.filter(Boolean).length;
   const spread = (s) => s.units.filter((n) => n > 0).length;
-  const value = (s, i) => round(s.units[i] * s.prices[i]);
+  // Fractional slices can land a floating-point step below a half-cent after a top-up.
+  // Keep the exact v1 rounding rules for existing worlds.
+  const mark = (n) => Math.round(n * 100 + 1e-7) / 100;
+  const value = (s, i) => (stocks(s) ? mark : round)(s.units[i] * s.prices[i]);
   const invested = (s) => round(total(s.units.map((_, i) => value(s, i))));
   const worth = (s) => round(s.cash + invested(s) + s.capital);
   const income = (s) =>
@@ -262,10 +265,10 @@ globalThis.Titans = (() => {
       // The rival buys and exits SPY with the same cash contributions and sale dates.
       s.units.forEach((units, i) => {
         if (!units) return;
-        s.race.gain[i] = round(s.race.gain[i] + round(units * prices[i]) - value(s, i));
+        s.race.gain[i] = round(s.race.gain[i] + mark(units * prices[i]) - value(s, i));
         const mirror = s.race.units[i];
         s.race.benchmark = round(
-          s.race.benchmark + round(mirror * prices[spy]) - round(mirror * s.prices[spy]),
+          s.race.benchmark + mark(mirror * prices[spy]) - mark(mirror * s.prices[spy]),
         );
       });
     }
