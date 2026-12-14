@@ -419,5 +419,5 @@ Simplified Chinese and Japanese editions, the illustrated index, interactive
 experiments and three downloadable EPUBs.
 
 Robin requested publication. The release branch is `codex/visible-prey` from
-`1c567965070e9cd3c7946c4717d799b36a9619b0`. The [release review](https://github.com/Robin84Bran/robin-web/pulls?q=is%3Apr+head%3Acodex%2Fvisible-prey)
+`1c567965070e9cd3c7946c4717d799b36a9619b0`. The [release review #511](https://github.com/Robin84Bran/robin-web/pull/511)
 tracks the protected check and the production readback after Workers Builds.

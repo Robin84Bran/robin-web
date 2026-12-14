@@ -63,13 +63,13 @@ export function atlas(chs,l,ep=false){
   for(const b of ch.blocks){
    if(b.art){
     const thumbnail=ep?'':'<img alt="" loading="lazy" decoding="async" src="'+assets+l+'/'+b.art+'" width="'+b.dim[0]+'" height="'+b.dim[1]+'" />'
-    const badge='<small>'+num+' · '+pad(++i)+'</small>'
+    const badge='<small>'+num+' · '+pad(++i)+'</small> '
     groups[0].push('<a href="'+path+'#'+pictureId(b)+'">'+thumbnail+badge+cell(b.alt[l],'span')+'</a>')
    }
    if(b.kind==='model'||b.kind==='field'){
     const field=b.kind==='field',anchor=field?'field':'m-'+n+'-'+b.id
     const title=field?b[l].split('\n')[0]:b[l]
-    groups[field?2:1].push('<a href="'+path+'#'+anchor+'"><small>'+num+'</small>'+cell(title,'span')+'</a>')
+    groups[field?2:1].push('<a href="'+path+'#'+anchor+'"><small>'+num+'</small> '+cell(title,'span')+'</a>')
    }
   }
  }
@@ -126,7 +126,7 @@ function graphic(b,l,ep,n,seq){
    return '<div class="vp-mark">'+esc(name)+bar(values.get(i))+(paired.has(i)?bar(paired.get(i),true):'')+'</div>'
   }
   if(key&&(i===values.keys().next().value-1)){
-   return (b.seriesKey?'':cell(s,'p'))+'<p class="vp-key">'+key.map((t,j)=>'<span class="vp-key'+j+'">'+esc(t)+'</span>').join('')+'</p>'
+   return (b.seriesKey?'':cell(s,'p'))+'<p class="vp-key">'+key.map((t,j)=>'<span class="vp-key'+j+'">'+esc(t)+'</span>').join(' ')+'</p>'
   }
   if(i===b.seriesKey)return ''
   const numeric=/^(?:[−≈+<>£$€฿¥0-9⅔]|HK\$)/.test(original[i])&&original[i].length<26
@@ -158,7 +158,7 @@ function graphic(b,l,ep,n,seq){
    const start=b.groups[g],end=b.groups[g+1]
    let row=lines.slice(start,end).map(esc)
    let part=''
-   if(b.layout==='steps')part='<b>'+row.shift()+'</b>'
+   if(b.layout==='steps')part='<b>'+row.shift()+'</b> '
    if(b.layout==='ledger'){
     const amount=row.pop()
     const idx=g-from
