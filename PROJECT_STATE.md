@@ -647,6 +647,10 @@ In [Tycoon Titans](https://iamrobin.ai/tycoon), open Stocks and then My portfoli
 
 [Tycoon Titans](https://iamrobin.ai/tycoon) joins Meaning and the Curiosity Arcade. Build your first business to earn stamp 11. The game uses virtual coins and browser saves with JSON export and import. Only its game page can request fresh exchange rates from the European Central Bank when the player asks.
 
+## Bran Lab · Road to Legendary · 14 December 2026
+
+[Egg Empire](https://iamrobin.ai/egg) shows pet income, Speed, running shoes, treadmill upgrades and all five egg requirements on Command. The web game preserves a pre-upgrade copy alongside the existing device-local camp and rolling backup. Existing player URLs and the home-screen manifest stay the same. A rollback must support v4 saves.
+
 ## Bran Lab · Slipstream Circuit · 7 December 2026
 
 [Basecamp steal an egg adventure](https://iamrobin.ai/egg) adds five virtual treadmill courses, five pet-funded motor upgrades, an Epic Tempest Manticore and a Legendary Singularity Wyvern. Existing camps migrate at the same address. Race records, medals and the Circuit Crown save on the player’s device.

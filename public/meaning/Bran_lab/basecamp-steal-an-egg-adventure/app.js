@@ -65,7 +65,7 @@
     'Enter the gravity rift. The invincible Aegis Dragon lies dormant beyond its relays.',
   ];
   const biomeArt = ['vector-outpost', 'helios-forge', 'eventide-rift'];
-  const rarities = ['Common', 'Uncommon', 'Rare', 'Epic', 'Legendary'];
+  const rarities = E.RARITIES;
   let chosenCourse = 0,
     launchingBelt = false,
     activeBeltId = null;
@@ -78,7 +78,8 @@
   const scanIcon =
     '<svg viewBox="0 0 24 24" class="ico" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8V3h5m8 0h5v5m0 8v5h-5M3 16v5h5M2 12h5l3-5 4 10 3-5h5"/></svg>';
   const KEY = 'egg-empire-irl.v1',
-    BACKUP = KEY + '.backup';
+    BACKUP = KEY + '.backup',
+    BEFORE_V4 = KEY + '.before-v4';
   let screen = 'base',
     selected = 0,
     hunt = null,
@@ -87,7 +88,7 @@
     offset = 0;
   let lastSaved = null,
     lastBackup = null,
-    needsUpgrade = false,
+    migrationSource = null,
     storageOK = true,
     protectedSave = false,
     persistentNotice = '',
@@ -102,10 +103,31 @@
     lastMenuFocus = null;
   const clock = () => Date.now() + offset;
   const native = () => window.webkit?.messageHandlers?.eggMotion;
+  // restore() can repair individual fields in a camp or create a starter fleet.
+  // Never rotate a starter built from a broken record over a usable backup.
+  function readableCamp(value) {
+    return (
+      Number.isInteger(value?.version) &&
+      value.version >= 1 &&
+      value.version <= E.VERSION &&
+      Number.isSafeInteger(value.clock) &&
+      Number.isSafeInteger(value.shells) &&
+      value.shells >= 0 &&
+      Number.isInteger(value.gear?.training) &&
+      Number.isInteger(value.gear?.habitat) &&
+      Number.isInteger(value.gear?.trail) &&
+      Array.isArray(value.eggs) &&
+      Array.isArray(value.flocks) &&
+      value.flocks.some((f) => f?.speciesId === 'mosskip' && Number.isInteger(f.count) && f.count > 0)
+    );
+  }
   function loadCamp() {
     try {
-      const raw = [localStorage.getItem(KEY), localStorage.getItem(BACKUP)];
+      const raw = [localStorage.getItem(KEY), localStorage.getItem(BACKUP), localStorage.getItem(BEFORE_V4)];
+      lastSaved = null;
       lastBackup = raw[1];
+      migrationSource = null;
+      persistentNotice = '';
       const parsed = raw.map((value) => {
         if (value === null || value.length > 100000) return null;
         try {
@@ -115,13 +137,7 @@
         }
       });
       const future = parsed.some((value) => Number.isInteger(value?.version) && value.version > E.VERSION);
-      const good = parsed.findIndex(
-        (value) =>
-          Number.isInteger(value?.version) &&
-          value.version >= 1 &&
-          value.version <= E.VERSION &&
-          Array.isArray(value.flocks),
-      );
+      const good = parsed.findIndex(readableCamp);
       if (future) {
         protectedSave = true;
         persistentNotice = 'This camp uses a newer game version. Open it there to keep saving.';
@@ -130,10 +146,12 @@
         persistentNotice = 'The saved camp could not be read. A fresh camp is open for this session.';
       } else if (good === 1) {
         persistentNotice = 'Your camp was recovered from its last good save.';
+      } else if (good === 2) {
+        persistentNotice = 'Your recent saves could not be read. Your camp was recovered from before the update.';
       }
       if (good >= 0) {
         lastSaved = good === 0 ? raw[0] : null;
-        needsUpgrade = parsed[good].version < E.VERSION;
+        if (parsed[good].version < E.VERSION) migrationSource = raw[good];
         return E.restore(parsed[good], clock());
       }
     } catch {
@@ -146,13 +164,18 @@
     if (!storageOK || protectedSave) return;
     try {
       const raw = JSON.stringify(s);
+      // Keep the exact pre-upgrade camp outside the rolling backup. If storage
+      // is full, stop before changing either of the player's existing saves.
+      if (migrationSource !== null && localStorage.getItem(BEFORE_V4) === null) {
+        localStorage.setItem(BEFORE_V4, migrationSource);
+      }
       if (lastSaved !== null) {
         localStorage.setItem(BACKUP, lastSaved);
         lastBackup = lastSaved;
       }
       localStorage.setItem(KEY, raw);
       lastSaved = raw;
-      needsUpgrade = false;
+      migrationSource = null;
     } catch {
       storageOK = false;
     }
@@ -198,7 +221,11 @@
     actionQueue = pending.catch(() => {});
     return pending;
   }
-  if ((!lastSaved || needsUpgrade) && !protectedSave) save();
+  // Use the same cross-tab lock as a purchase or a hatch. A tab that finishes
+  // an action while we load must be re-read before committing the migration.
+  if ((!lastSaved || migrationSource) && storageOK && !protectedSave) {
+    transaction((camp, t) => E.tick(camp, t)).catch(() => notice('Could not save. Try again.'));
+  }
   function status() {
     return E.view(s, clock());
   }
@@ -335,80 +362,171 @@
   }
   const medalNames = ['Unranked', 'Bronze', 'Silver', 'Gold'];
   const courseTime = (ms) => (ms ? (ms / 1000).toFixed(1) + ' s' : '—');
-  function circuit(v) {
-    const { level, speed, courses } = v.belt;
-    const course = courses[chosenCourse];
-    const specimen = E.SPECIES.find((p) => p.id === course.speciesId);
-    const upgrade = v.upgrades.treadmill;
-    const golds = courses.filter((c) => c.medal === 3).length;
-    const ticks = Array.from(
-      { length: upgrade.max },
-      (_, i) => '<i class="' + (i < level ? 'lit' : '') + '"></i>',
-    ).join('');
-    const trackButtons = courses
-      .map(
-        (
-          c,
-          i,
-        ) => `<button class="route-tab rank-${c.rarity}" data-act="course:${i}" aria-pressed="${i === chosenCourse}">
-        <span class="course-num">${String(i + 1).padStart(2, '0')}</span><span><strong>${html(c.name)}</strong><small>${rarities[c.rarity]} · ${c.clears ? medalNames[c.medal] : c.unlocked ? 'Open' : 'Locked'}</small></span>${icon(c.unlocked ? 'chev' : 'lock')}</button>`,
-      )
-      .join('');
-    return (
-      pageIntro(
-        'Orbital Division / Drive lab',
-        'Slipstream Circuit',
-        'Pilot the virtual treadmill. Catch the egg courier, then carry its egg through the docking gate.',
-        v,
-        true,
-      ) +
-      (v.belt.delivery
-        ? `<div class="cargo-call"><span><strong>Docked cargo</strong> · ${rarities[v.belt.delivery.rarity]} egg waiting for a bay.</span>${v.eggs.length < v.capacity ? btn('Load egg', 'belt-claim', 'gold', 'egg') : btn('Free a bay', 'nursery', 'soft', 'egg')}</div>`
-        : '') +
-      `<div class="drive-grid"><section class="drive-machine"><div class="machine-photo">${img('slipstream-circuit', 'Magnetic treadmill lanes inside the orbital station')}</div>
-        <div class="machine-info"><div class="kicker">${icon('dash')} Virtual treadmill</div><h2>Slipstream <span>Mk ${level}</span></h2>
-        <div class="drive-stats"><div><b>${speed.toFixed(2)}×</b><small>Drive speed</small></div><div><b>${v.ratePerMinute}</b><small>Shells / min from pets</small></div></div><div class="motor-ticks" aria-label="Motor upgrade ${level} of ${upgrade.max}">${ticks}</div>
-        <p>${upgrade.cost === null ? 'Motor fully tuned. Race for faster times and gold medals.' : 'The next motor adds speed on the treadmill and out on a rover hunt.'}</p>
-        <button class="btn gold" data-act="buy:treadmill" ${upgrade.canBuy ? '' : 'disabled'}>${icon('tool')}${upgrade.cost === null ? 'Motor maxed' : 'Upgrade motor · ' + upgrade.cost.toLocaleString() + ' Shells'}</button>
-        ${upgrade.cost !== null && !upgrade.canBuy ? '<small class="drive-balance">Need <span data-live="motor-gap">' + (upgrade.cost - v.shells).toLocaleString() + '</span> more Shells</small>' : ''}</div></section>
-        <section class="course-console"><div class="console-heading"><h2>Course select</h2><span class="badge">${golds} / 5 gold</span></div>
-        <div class="route-list" aria-label="Treadmill courses">${trackButtons}</div><p class="crown-line">${icon('star')} ${v.belt.crownWon ? 'Circuit Crown earned' : 'Win five gold medals for the Circuit Crown · 750 Shells'}</p></section></div>
-        <section class="course-brief rank-${course.rarity}"><div class="course-spec">${img(specimen.id, specimen.name)}</div><div class="course-body"><span class="kicker">${rarities[course.rarity]} egg · ${html(course.name)}</span><h2>${html(specimen.name)}</h2><p>${html(specimen.description)}</p><div class="course-facts"><span>${icon('shell')}${specimen.ratePerMinute} Shells/min once hatched</span><span>${icon('star')}Best: ${courseTime(course.bestMs)} · ${medalNames[course.medal]}</span></div><p class="course-par">Gold target · No hits, two charge strips, ${courseTime(window.EggBelt.parMs(chosenCourse))} or faster.</p>${course.unlocked ? '' : '<p class="lock-reason">' + icon('lock') + html(course.reason) + '</p>'}</div>
-        <div class="course-launch"><button class="btn gold" data-act="belt-start" ${course.unlocked && !v.belt.delivery && v.eggs.length < v.capacity ? '' : 'disabled'}>${icon(course.unlocked ? 'dash' : 'lock')}${course.unlocked ? 'Race this course' : 'Course locked'}</button>
-        ${v.eggs.length >= v.capacity ? btn('Open full incubator', 'nursery', 'soft', 'egg') : btn('Open incubator', 'nursery', 'soft', 'egg')}</div></section>`
-    );
+  const speciesById = new Map(E.SPECIES.map((pet) => [pet.id, pet]));
+  const gearName = (key) => (key === 'training' ? 'Running shoes' : 'Treadmill');
+  const gearIcon = (key) => (key === 'training' ? 'boot' : 'belt');
+  const number = (n) => n.toLocaleString('en-US');
+
+  function homeStats(v) {
+    return `<div class="home-heading">
+      <h1>Mission control</h1>
+      <div class="pilot-stats">
+        <div>${icon('shell')}<span>Shells</span><b data-live="shells">${v.shells}</b></div>
+        <div>${icon('paw')}<span>Pet income</span><b>+${number(v.ratePerMinute)}<small>/min</small></b></div>
+        <div>${icon('dash')}<span>Speed</span><b>${v.belt.speedPoints}</b></div>
+      </div>
+    </div>`;
   }
 
-  function circuitBanner(v) {
-    const next =
-      v.belt.courses.find((c) => c.unlocked && !c.clears) || v.belt.courses.filter((c) => c.unlocked).at(-1);
-    return `<section class="circuit-banner">${img('slipstream-circuit', 'Virtual treadmill at the orbital station')}
-      <div class="circuit-overlay"><div class="kicker">${icon('belt')} Virtual treadmill · Mk ${v.belt.level}</div><h2>Slipstream Circuit</h2>
-        <p>Catch egg couriers at speed. Your pets earn the Shells that power your next motor.</p>
-        <div class="banner-actions">${btn('Enter circuit', 'circuit', 'gold', 'dash')}<span>${html(next.name)} · ${v.belt.speed.toFixed(2)}× speed</span></div></div></section>`;
+  // The clear order decides which race is next. A player can always inspect
+  // a later egg or go back to improve a previous medal.
+  function nextRace(courses) {
+    return courses.find((c) => !c.clears) || courses.find((c) => c.medal < 3) || courses.at(-1);
   }
+
+  function speedShop(v, target) {
+    const { speedPoints, courses } = v.belt;
+    const goal = target.plan.length ? target : courses.find((c) => c.plan.length);
+    const next = goal?.plan[0];
+    const upgradeRow = (key) => {
+      const u = v.upgrades[key];
+      const suggested = next?.key === key;
+      const label = u.cost === null ? 'Max' : `${u.canBuy ? 'Buy · ' : ''}${number(u.cost)}`;
+      return `<button class="gear-choice ${suggested ? 'suggested' : ''}" data-act="buy:${key}" ${u.canBuy ? '' : 'disabled'}>
+        ${icon(gearIcon(key))}<span><b>${gearName(key)} ${u.level < u.max ? u.level + 1 : u.max}</b>
+        <small>${u.cost === null ? 'Fully upgraded' : `+${u.speedGain} Speed · ${speedPoints} → ${u.nextSpeed}`}</small></span>
+        <strong>${label}${u.cost !== null ? icon('shell') : ''}</strong></button>`;
+    };
+    let advice;
+    if (next) {
+      const gap = Math.max(0, next.cost - v.shells);
+      const purchase = `${gearName(next.key)} ${next.level} · ${number(next.cost)} Shells`;
+      const route =
+        goal.plan.length === 1
+          ? `<p>${purchase}</p>`
+          : `<details class="speed-plan"><summary>Next up · ${purchase}</summary>
+        <ol>${goal.plan.map((step) => `<li>${gearName(step.key)} ${step.level} · ${number(step.cost)} Shells → ${step.speed} Speed</li>`).join('')}</ol></details>`;
+      advice = `<div class="speed-goal"><b>${rarities[goal.rarity]} needs ${goal.minSpeed} Speed</b>
+        ${route}
+        <div class="funding"><span data-funding="${next.cost}"></span></div>
+        <div class="funding-note">${
+          gap
+            ? `<span data-gap="${next.cost}">${number(gap)}</span> to go · Your pets earn ${number(v.ratePerMinute)} Shells/min`
+            : `Ready! Buy ${gearName(next.key).toLowerCase()} ${next.level} to reach ${next.speed} Speed.`
+        }</div></div>`;
+    } else {
+      advice = `<div class="speed-goal"><b>Fast enough for every egg!</b><p>${v.belt.crownWon ? 'Beat your fastest time on any course.' : 'Win each race in order and hatch the Epic pet. Go for five gold medals!'}</p></div>`;
+    }
+    return `<section class="speed-shop" id="speed-shop"><h2>Speed upgrades</h2>${advice}
+      <div class="gear-list">${upgradeRow('treadmill')}${upgradeRow('training')}</div>
+    </section>`;
+  }
+
+  function eggTrail(v, course) {
+    const cards = v.belt.courses
+      .map((c) => {
+        const pet = speciesById.get(c.speciesId);
+        const progress = c.clears ? medalNames[c.medal] : c.unlocked ? 'Open' : 'Locked';
+        return `<button class="egg-stop rank-${c.rarity}" data-act="course:${c.id}" aria-pressed="${c.id === course.id}"
+        aria-label="${rarities[c.rarity]}, ${pet.name}, ${c.minSpeed} Speed, +${pet.ratePerMinute} Shells per minute, ${progress}">
+        ${img(pet.id)}<span class="egg-name">${rarities[c.rarity]}</span>
+        <span class="egg-speed">${c.minSpeed} Speed</span>
+        <span class="egg-rate">+${pet.ratePerMinute}/min</span>
+        <span class="egg-state">${icon(c.clears ? 'check' : c.unlocked ? 'chev' : 'lock')}</span>
+      </button>`;
+      })
+      .join('');
+    return `<section class="egg-trail">
+      <div class="trail-heading"><h2>Road to Legendary</h2><p>Win in order. Hatch Epic to chase Legendary.</p></div>
+      <div class="egg-stops">${cards}</div>
+    </section>`;
+  }
+
+  function suggestedCourse(v) {
+    const next = nextRace(v.belt.courses);
+    const step = next.plan[0];
+    const canUpgrade = step && v.upgrades[step.key].canBuy;
+    const canHatch = v.eggs.some((e) => e.ready || (next.rarity === 4 && e.rarity === 3));
+    return next.unlocked || canUpgrade || canHatch ? next.id : next.id - 1;
+  }
+
+  function courseActions(v, course) {
+    const { delivery, courses } = v.belt;
+    const ready = v.eggs.find((e) => e.ready);
+    const hatch = ready ? btn('Hatch egg', 'hatch:' + ready.id, 'gold', 'egg') : '';
+    const nursery = btn('Incubator' + (v.eggs.length ? ' · ' + v.eggs.length : ''), 'nursery', 'soft', 'egg');
+    if (v.eggs.length >= v.capacity)
+      return hatch ? hatch + nursery : btn('Open full incubator', 'nursery', 'gold', 'egg');
+    if (delivery) return btn('Load docked egg', 'belt-claim', 'gold', 'egg') + nursery;
+    if (course.unlocked)
+      return (
+        btn(course.clears ? 'Race again' : 'Catch this egg', 'belt-start', ready ? 'soft' : 'gold', 'dash') +
+        (hatch || nursery)
+      );
+    const next = nextRace(courses);
+    if (next.rarity === 4 && !v.pets.some((p) => p.rarity === 3)) {
+      const epic = v.eggs.find((e) => e.rarity === 3);
+      if (epic)
+        return epic.ready
+          ? btn('Hatch Epic pet', 'hatch:' + epic.id, 'gold', 'egg')
+          : btn('Visit Epic egg', 'nursery', 'gold', 'egg');
+      return btn('Race for Epic', 'race-for:3', 'gold', 'dash') + nursery;
+    }
+    if (next.unlocked)
+      return btn('Race for ' + rarities[next.rarity], 'race-for:' + next.id, 'gold', 'dash') + nursery;
+    if (hatch) return hatch + nursery;
+    const step = course.plan[0];
+    if (step && v.upgrades[step.key].canBuy)
+      return btn('See upgrade', 'speed-shop', 'gold', 'tool') + nursery;
+    const open = next.id - 1;
+    return btn('Race for ' + rarities[open], 'race-for:' + open, 'gold', 'dash') + nursery;
+  }
+
+  function circuit(v) {
+    const { courses, delivery } = v.belt;
+    const course = courses[chosenCourse];
+    const pet = speciesById.get(course.speciesId);
+    const golds = courses.filter((c) => c.medal === 3).length;
+    const cue = course.unlocked
+      ? 'Catch the courier, then take the egg to the lit dock.'
+      : html(course.reason);
+    const medals = course.clears ? `${medalNames[course.medal]} · Best ${courseTime(course.bestMs)}` : '';
+    const cargo = delivery
+      ? `<div class="cargo-call">${rarities[delivery.rarity]} egg waiting at the dock. ${v.eggs.length < v.capacity ? 'Load it into the incubator.' : 'Free a bay to load it.'}</div>`
+      : '';
+    return `${cargo}<div class="run-board">
+      <section class="pursuit rank-${course.rarity}">
+        ${img('slipstream-circuit', '', 'pursuit-bg')}
+        ${img(pet.id, pet.name, 'prize-pet')}
+        <div class="prize-info">
+          <div class="kicker">${icon('belt')} ${course.name} · ${rarities[course.rarity]} egg</div>
+          <h2>${pet.name}</h2>
+          <p class="pet-yield">Hatch for <b>+${pet.ratePerMinute} Shells/min</b></p>
+          <p class="${course.unlocked ? 'run-hint' : 'lock-reason'}">${cue}</p>
+          <div class="run-actions">${courseActions(v, course)}</div>
+        </div>
+      </section>
+      ${eggTrail(v, course)}
+      ${speedShop(v, course)}
+    </div>
+    <div class="record-line"><span>${medals ? medals + ' · ' : ''}Gold in ${courseTime(window.EggBelt.parMs(course.id))} or less · 2 charge strips · 0 hits</span>
+    <span>${icon('star')}${v.belt.crownWon ? 'Circuit Crown earned!' : `${golds}/5 gold for the Circuit Crown · 750 Shells`}</span></div>`;
+  }
+
   function base(v) {
     const atlas = E.BIOMES.map(
       (name, i) => `<button class="trail ${i === selected ? 'selected' : ''}" data-act="trail:${i}">
       <div class="trail-photo">${img(biomeArt[i])}<span class="mono">S / 0${i + 1}</span></div>
       <div class="trail-copy"><div><h3>${name}</h3><small>${i >= v.biomeCount ? 'Permit required' : i === selected ? 'Selected sector' : 'Sector open'}</small></div>${icon(i >= v.biomeCount ? 'lock' : i === selected ? 'check' : 'chev')}</div></button>`,
     ).join('');
-    return (
-      pageIntro(
-        'Orbital Division / Pilot Bran',
-        'Mission control',
-        'Extract alien eggs. Build your fleet. Break through the rift.',
-        v,
-        true,
-      ) +
-      `${v.won ? circuitBanner(v) : ''}<div class="dashboard"><section class="hero">${img(biomeArt[selected], E.BIOMES[selected] + ' mission landscape')}
+    return `<div class="treadmill-home">${homeStats(v)}${circuit(v)}</div>${v.eggs.length ? incubatorStrip(v) : ''}
+      <div class="section-head" id="rover"><h2>Rover hunts</h2><span class="badge">${v.biomeCount} / 3 sectors open</span></div>
+      <div class="dashboard"><section class="hero">${img(biomeArt[selected], E.BIOMES[selected] + ' mission landscape')}
       <span class="flag mono"><i></i> Mission selected</span><div class="hero-content"><div class="kicker"><span class="sector-rule"></span> Sector 0${selected + 1} / 03</div>
       <h2>${E.BIOMES[selected]}</h2><p>${bios[selected]}</p><button class="btn gold" id="start-hunt" data-act="start">
       ${icon('compass')} Launch hunt ${icon('arrow')}</button></div></section>${signalRack(v)}</div>
-      ${v.won ? '' : circuitBanner(v)}${incubatorStrip(v)}<div class="section-head"><h2>Sector map</h2><span class="badge">${v.biomeCount} / 3 open</span></div>
-      <div class="trails">${atlas}</div>${trialCard(v)}
-      <div class="camp-strip">${img('mosskip', 'Vector Drake')}<div><b>Fleet income</b><p>${v.petCount} on station · ${v.ratePerMinute} Shells per minute, including time away.</p></div>${link('Open codex', 'guide')}</div>`
-    );
+      <div class="trails rover-trails">${atlas}</div>${trialCard(v)}
+      <div class="camp-strip">${img('mosskip', 'Vector Drake')}<div><b>Fleet income</b><p>${v.petCount} on station · ${v.ratePerMinute} Shells per minute, including up to 8 hours away.</p></div>${link('Open codex', 'guide')}</div>`;
   }
   function guide(v) {
     const cards = E.SPECIES.map((p) => {
@@ -419,13 +537,17 @@
         '"><div class="spec-art region' +
         p.biome +
         '">' +
-        img(p.id, found ? p.name : 'Unclassified specimen', found ? '' : 'silhouette') +
+        img(
+          p.id,
+          found || p.rarity >= 3 ? p.name : 'Unclassified specimen',
+          found || p.rarity >= 3 ? '' : 'silhouette',
+        ) +
         '</div><span class="mono">' +
         rarities[p.rarity] +
         ' · ' +
         E.BIOMES[p.biome] +
         '</span><h3>' +
-        (found ? p.name : 'Unclassified') +
+        (found || p.rarity >= 3 ? p.name : 'Unclassified') +
         '</h3><p>' +
         (found
           ? p.description + ' ' + found.count + ' in fleet · ' + found.totalRatePerMinute + ' Shells/min.'
@@ -434,7 +556,9 @@
               E.COURSES.find((c) => c.speciesId === p.id).name +
               ' in the Slipstream Circuit.'
             : 'Carry a ' + rarities[p.rarity].toLowerCase() + ' egg back from this sector.') +
-        '</p></article>'
+        '</p>' +
+        (p.rarity >= 3 ? btn('See egg path', 'target:' + p.rarity, 'soft', 'belt') : '') +
+        '</article>'
       );
     }).join('');
     return (
@@ -462,7 +586,7 @@
     treadmill: ['belt', 'Virtual treadmill', 'region2'],
     trail: ['map', 'Sector permits', 'region1'],
     habitat: ['nest', 'Incubator slots', ''],
-    training: ['boot', 'Rover tuning', 'region2'],
+    training: ['boot', 'Running shoes', 'region2'],
   };
   function workshop(v) {
     const cards = Object.entries(shops)
@@ -481,6 +605,7 @@
           title +
           '</h3><p>' +
           u.description +
+          (u.nextSpeed ? ' Speed ' + v.belt.speedPoints + ' → ' + u.nextSpeed + '.' : '') +
           '</p><button class="btn ' +
           (u.canBuy ? 'gold' : 'soft') +
           '" data-act="buy:' +
@@ -502,14 +627,16 @@
       pageIntro(
         'Orbital Division / Engineering',
         'Hangar',
-        'Spend your pets’ Shells on a faster treadmill, new sectors and reactor slots.',
+        'Treadmills and running shoes make you faster in every chase. Permits open rover sectors.',
         v,
         true,
       ) +
       '<div class="section-head"><p class="sub">' +
       v.ratePerMinute +
-      ' Shells/min from your fleet</p>' +
-      btn('Enter circuit', 'circuit', 'soft', 'belt') +
+      ' Shells/min from your pets · ' +
+      v.belt.speedPoints +
+      ' Speed</p>' +
+      btn('See egg trail', 'circuit', 'soft', 'belt') +
       '</div><div class="shops">' +
       cards +
       '</div>'
@@ -526,7 +653,12 @@
         '</div><h3>' +
         (e ? rarities[e.rarity] + ' egg' : 'Empty bay') +
         '</h3><p>' +
-        (e ? E.BIOMES[e.biome] : 'Ready for an extracted egg.') +
+        (e
+          ? speciesById.get(e.speciesId).name +
+            ' · +' +
+            speciesById.get(e.speciesId).ratePerMinute +
+            ' Shells/min'
+          : 'Ready for an extracted egg.') +
         '</p>' +
         (e ? nestProgress(e) : '') +
         (e
@@ -553,7 +685,7 @@
       '<div class="nests">' +
       slots +
       '</div><div class="section-head">' +
-      link('Mission control', 'base') +
+      btn('Race for eggs', 'circuit', 'gold', 'belt') +
       link('Expand bays', 'shop') +
       '</div>'
     );
@@ -579,7 +711,7 @@
       ? linked
         ? btn('Refresh reading', 'refresh', 'soft', 'walk') + ' ' + btn('Disconnect', 'disconnect', 'soft')
         : btn('Connect Apple Health', 'connect', 'gold', 'walk')
-      : '<p>Movement sync is available in the iPhone edition. You can play every trail and hatch every species here.</p>';
+      : '<p>You can reach every egg here with pet income, a treadmill and running shoes.</p>';
     return (
       pageIntro(
         'Training log',
@@ -595,13 +727,13 @@
       </div><div class="section-head"><h2>Movement training</h2></div>` +
       '<div class="movement"><article class="panel panel-highlight"><div class="kicker">' +
       icon('boot') +
-      ' Rover calibration</div><h2>Pilot rank ' +
+      ' Speed training</div><h2>Pilot rank ' +
       v.trainingRank +
-      '</h2><p>Real distance makes your rover quicker and your incubators warmer. Walking and running earn the same credit per metre.</p><div class="metrics"><div><strong>' +
+      '</h2><p>Walking credit adds to treadmill and rover Speed and warms your eggs. Walking and running earn the same credit per metre.</p><div class="metrics"><div><strong>' +
       v.walkMeters +
       ' m</strong><small>Credited distance</small></div><div><strong>+' +
-      Number((v.speedBonus * 100).toFixed(1)) +
-      '%</strong><small>Rover speed</small></div></div><p>' +
+      Math.floor(v.movementSpeedBonus * 100) +
+      '</strong><small>Speed from walking</small></div></div><p>' +
       (v.nextRankMeters
         ? 'Next rank at ' + v.nextRankMeters + ' m of lifetime credit.'
         : 'Highest pilot rank reached.') +
@@ -615,7 +747,7 @@
             motion.message ||
               'With a grown-up, connect the iPhone that holds your own walking and running distance.',
           )
-        : 'The iPhone app reads walking and running distance from your iPhone and a paired Apple Watch.') +
+        : 'This browser cannot read Apple Health. In a supported iPhone app, shared walking distance can increase Speed and warm eggs.') +
       '</p>' +
       reading +
       actions +
@@ -623,7 +755,7 @@
       v.todayMeters +
       ' m</strong><small>Game credit today · UTC</small></div></div><p>The game counts up to ' +
       v.dailyCap +
-      ' m per UTC day. Every little bit counts. There’s no streak to keep.</p></article><article class="panel"><h3>Phone away, eyes up</h3><p>Play the egg chase while sitting or standing still. The chase happens on screen. You can rest as long as you like.</p><p>The iPhone checks the last 14 UTC days when the game reopens. Your camp and its credits stay on this device.</p></article></div>'
+      ' m per UTC day. Every little bit counts. There’s no streak to keep.</p></article><article class="panel"><h3>Phone away, eyes up</h3><p>Play the egg chase while sitting or standing still. The chase happens on screen. You can rest as long as you like.</p><p>Your camp and its credits stay in this game on this device.</p></article></div>'
     );
   }
   let paintedKey = '';
@@ -645,6 +777,7 @@
       chosenCourse,
       screen === 'shop' ? v.shells : '',
       v.upgrades.treadmill.canBuy,
+      v.upgrades.training.canBuy,
       v.signal?.id,
       v.learning.math.level,
       v.learning.science.level,
@@ -660,13 +793,15 @@
     const v = status(),
       key = liveKey(v);
     if (force || key !== paintedKey) {
+      const expandedPlan = main.querySelector('.speed-plan[open]') && !force;
       const focused = document.activeElement?.closest?.('[data-act],[data-nav]');
       const restore = main.contains(focused)
         ? [focused.dataset.act ? 'act' : 'nav', focused.dataset.act || focused.dataset.nav]
         : null;
       main.className = '';
-      const view = { base, guide, shop: workshop, circuit, nursery, move: movementView }[screen];
+      const view = { base, guide, shop: workshop, nursery, move: movementView }[screen];
       main.innerHTML = view(v);
+      if (expandedPlan) main.querySelector('.speed-plan')?.setAttribute('open', '');
       if (persistentNotice || !storageOK) {
         const banner = document.createElement('p');
         banner.className = 'persist';
@@ -681,9 +816,25 @@
           .querySelector('[data-' + restore[0] + '="' + CSS.escape(restore[1]) + '"]')
           ?.focus({ preventScroll: true });
     }
-    main.querySelectorAll('[data-live="shells"]').forEach((el) => (el.textContent = v.shells));
-    main.querySelectorAll('[data-live="motor-gap"]').forEach((el) => {
-      el.textContent = Math.max(0, v.upgrades.treadmill.cost - v.shells).toLocaleString();
+    main.querySelectorAll('[data-live="shells"]').forEach((el) => {
+      const balance = String(v.shells);
+      if (balance === el.textContent) return;
+      el.textContent = balance;
+      if (el.closest('.pilot-stats') && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        el.animate?.(
+          [
+            { color: '#c5fa63', transform: 'translateY(-2px)' },
+            { color: '#fff', transform: 'none' },
+          ],
+          360,
+        );
+      }
+    });
+    main.querySelectorAll('[data-gap]').forEach((el) => {
+      el.textContent = number(Math.max(0, Number(el.dataset.gap) - v.shells));
+    });
+    main.querySelectorAll('[data-funding]').forEach((el) => {
+      el.style.width = Math.min(100, (100 * v.shells) / Number(el.dataset.funding)) + '%';
     });
     for (const e of v.eggs) {
       main
@@ -696,7 +847,7 @@
     showSaveStatus();
   }
   function navBar() {
-    const active = ['nursery', 'hunt', 'circuit', 'belt'].includes(screen) ? 'base' : screen;
+    const active = ['nursery', 'hunt', 'belt'].includes(screen) ? 'base' : screen;
     by('nav').innerHTML = Object.entries(tabs)
       .map(
         ([key, [glyph, title]]) =>
@@ -728,10 +879,10 @@
     closeModal();
     stopHunt();
     screen = dest;
+    if (dest === 'base') chosenCourse = suggestedCourse(status());
     navBar();
     render(true);
-    document.title =
-      'Egg Empire IRL · ' + (tabs[dest]?.[1] || (dest === 'circuit' ? 'Slipstream Circuit' : 'Incubator'));
+    document.title = 'Egg Empire IRL · ' + (tabs[dest]?.[1] || 'Incubator');
     window.scrollTo(0, 0);
     presentPending();
   }
@@ -767,7 +918,7 @@
     }
     closeModal();
     if (kind === 'belt-result') {
-      go('circuit');
+      go('base');
       return;
     }
     if (kind === 'win' || kind === 'lose') {
@@ -802,7 +953,7 @@
     pauseForSafety();
     openModal(
       'Flight manual',
-      '<ol class="help-list"><li>Launch a hunt. Tap an egg to drive to it, or steer with the arrow keys or WASD and press Space to grab it.</li><li>Return to BASE before the guardian catches you. Dash with Space or tap Dash to break free of a slow field.</li><li>Hatch eggs in the incubator. Every species earns Shells, including up to eight hours away.</li><li>Enter the Slipstream Circuit for a virtual treadmill hunt. Steer into boost pads, catch the egg courier, then reach the docking lane. Spend your fleet’s Shells on a faster motor to reach Epic and Legendary eggs.</li><li>Buy permits in the Hangar. Hatch the Vermilion Phoenix and Aegis Dragon to unlock the Godspeed Trial.</li><li>Math and science signals arrive between missions. A correct answer adds up to 60 seconds of heat to each warming egg, or pays 10 Shells if none need heat. You can skip any signal.</li></ol><p class="sub">The chase takes place on screen. Play while stationary.</p>',
+      '<ol class="help-list"><li>Catch an egg on the treadmill. Tap a lane or steer with ← and →. Boost with Space, catch the courier, then follow the docking lights.</li><li>Hatch your egg. Even two of the same pet both earn Shells, including up to eight hours away. Buy a treadmill or running shoes to gain Speed.</li><li>Win each race in order. Epic needs 118 Speed. Hatch the Epic Manticore and reach 130 Speed to race for Legendary.</li><li>For a rover hunt, choose Launch hunt. Tap an egg to drive to it, or steer with the arrow keys or WASD and press Space to grab it.</li><li>Return to BASE before the guardian catches you. Dash with Space or tap Dash to break free of a slow field.</li><li>Buy rover permits in the Hangar. Hatch the Vermilion Phoenix and Aegis Dragon to unlock the Godspeed Trial.</li><li>Math and science signals arrive between missions. A correct answer adds up to 60 seconds of heat to each warming egg, or pays 10 Shells if none need heat. You can skip any signal.</li></ol><p class="sub">The chase takes place on screen. Play while stationary.</p>',
       btn('Return', 'dismiss', 'gold'),
     );
   }
@@ -869,7 +1020,7 @@
     openModal(
       'Godspeed Trial',
       `<div class="trial-cover">${img('eventide-rift', 'Eventide Rift')}</div><span class="kicker">Eventide Rift / Apex contract</span>
-      <p class="explanation">${v.trialUnlocked ? 'Extract the gold egg, power the three numbered relays in order, then reach BASE. A patrol drone cuts across the route. Each relay restores your dash.' : 'Hatch the rare Vermilion Phoenix from Helios Forge and the rare Aegis Dragon from Eventide Rift to activate this contract.'}</p>
+      <p class="explanation">${v.trialUnlocked ? 'Extract the gold egg, power the three numbered relays in order, then reach BASE. A patrol drone cuts across the route. Each relay restores your dash.' : 'Hatch the Vermilion Phoenix from the Rare race or Helios Forge. Hatch the Aegis Dragon from Eventide Rift.'}</p>
       <p class="reward">${icon('star')} ${v.trialWon ? 'Bounty claimed · replay available' : 'First clear · 150 Shells'}</p>`,
       v.trialUnlocked
         ? btn('Launch trial', 'trial-start', 'gold', 'dash') + btn('Back', 'dismiss', 'soft')
@@ -979,8 +1130,7 @@
   }
 
   async function startBelt() {
-    if (launchingBelt || (screen !== 'circuit' && !(screen === 'belt' && modalKind === 'belt-result')))
-      return;
+    if (launchingBelt || (screen !== 'base' && !(screen === 'belt' && modalKind === 'belt-result'))) return;
     launchingBelt = true;
     const course = chosenCourse;
     const launchScreen = screen;
@@ -1003,7 +1153,7 @@
       const race = v.belt.courses[course];
       document.title = 'Egg Empire IRL · ' + race.name;
       main.className = 'hunt-page';
-      main.innerHTML = `<div class="hunt-wrap"><div class="line hunt-title"><div><div class="kicker">Slipstream · <span id="belt-stage">On the grid</span></div><h1>${html(race.name)}</h1></div><div class="hunt-tools">${btn('Pause', 'pause', 'soft', 'pause').replace('<button', '<button id="pause-game"')}${btn('Exit', 'leave', 'soft', 'home')}</div></div>
+      main.innerHTML = `<div class="hunt-wrap"><div class="line hunt-title"><div><div class="kicker">${v.belt.speedPoints} Speed · <span id="belt-stage">On the grid</span></div><h1>${html(race.name)}</h1></div><div class="hunt-tools">${btn('Pause', 'pause', 'soft', 'pause').replace('<button', '<button id="pause-game"')}${btn('Exit', 'leave', 'soft', 'home')}</div></div>
       <div class="hunt-frame belt-frame"><canvas id="belt-track" width="900" height="520" tabindex="0" aria-label="Three-lane virtual treadmill. Steer with left and right, or tap a lane. Space boosts."></canvas></div>
       <div class="belt-bar"><div><p id="belt-hint"></p><span class="key-guide">Tap a lane or use ← → to steer. Space boosts. P pauses.</span></div><div class="belt-controls">${btn('←', 'lane:left', 'soft').replace('<button', '<button aria-label="Move left"')}${btn('Boost', 'lane:boost', 'gold').replace('<button', '<button id="belt-boost"')}${btn('→', 'lane:right', 'soft').replace('<button', '<button aria-label="Move right"')}</div></div></div>`;
       const canvas = by('belt-track');
@@ -1040,7 +1190,7 @@
       activeBeltId = null;
       openModal(
         'Courier escaped',
-        '<p>Your fleet and Shells are safe. Watch the next gate and save a boost for a clear lane.</p>',
+        '<p>' + html(result.reason) + ' Your pets and Shells are safe.</p>',
         btn('Race again', 'belt-start', 'gold', 'dash') + btn('Return to circuit', 'circuit'),
         'belt-result',
       );
@@ -1050,14 +1200,14 @@
     if (hunt !== run) return;
     activeBeltId = null;
     if (!earned.ok) {
-      go('circuit');
+      go('base');
       notice(earned.message);
       return;
     }
     const c = E.COURSES[course];
     openModal(
       'Cargo docked!',
-      `<div class="center race-reward rank-${c.rarity}">${img('core-egg', 'Docked egg', 'reward-art')}<div class="kicker">${rarities[c.rarity]} egg · ${html(c.name)}</div><h2>${medalNames[result.medal]} · ${courseTime(result.timeMs)}</h2><p>${earned.pending ? 'Cargo is safe at the dock. Free an incubator bay, then load the egg from the circuit.' : 'Your egg is in the incubator.'}${earned.newBest ? ' New personal best!' : ''}</p>${earned.pending ? '' : '<span class="reward">' + icon('shell') + ' +' + earned.reward + ' Shells</span>'}${earned.crownNow ? '<p class="crown-line">' + icon('star') + ' Circuit Crown earned! +' + earned.crownReward + ' Shells</p>' : ''}</div>`,
+      `<div class="center race-reward rank-${c.rarity}">${img('core-egg', 'Docked egg', 'reward-art')}<div class="kicker">${rarities[c.rarity]} egg · ${html(c.name)}</div><h2>${medalNames[result.medal]} · ${courseTime(result.timeMs)}</h2><p>${earned.pending ? 'Cargo is safe at the dock. Free an incubator bay, then load the egg from the circuit.' : speciesById.get(c.speciesId).name + ' will earn +' + speciesById.get(c.speciesId).ratePerMinute + ' Shells/min after hatching.'}${earned.newBest ? ' New personal best!' : ''}</p>${earned.pending ? '' : '<span class="reward">' + icon('shell') + ' +' + earned.reward + ' Shells</span>'}${earned.crownNow ? '<p class="crown-line">' + icon('star') + ' Circuit Crown earned! +' + earned.crownReward + ' Shells</p>' : ''}</div>`,
       btn('Visit incubator', 'nursery', 'gold', 'egg') + btn('Return to circuit', 'circuit'),
       'belt-result',
     );
@@ -1221,14 +1371,29 @@
       return;
     }
     if (action === 'circuit') {
-      go('circuit');
+      go('base');
       return;
     }
-    if (action === 'course') {
+    if (action === 'speed-shop') {
+      by('speed-shop').scrollIntoView({ block: 'center' });
+      by('speed-shop').querySelector('.suggested:enabled')?.focus({ preventScroll: true });
+      return;
+    }
+    if (action === 'course' || action === 'target') {
       const n = Number(arg);
       if (Number.isInteger(n) && E.COURSES[n]) {
+        if (screen !== 'base') go('base');
         chosenCourse = n;
         render(true);
+        if (document.querySelector('.pursuit').getBoundingClientRect().top < 0) window.scrollTo(0, 0);
+      }
+      return;
+    }
+    if (action === 'race-for') {
+      const id = Number(arg);
+      if (Number.isInteger(id) && status().belt.courses[id]?.unlocked) {
+        chosenCourse = id;
+        await startBelt();
       }
       return;
     }
@@ -1279,7 +1444,10 @@
       return;
     }
     if (action === 'back' || action === 'nursery') {
+      const seeGear =
+        modalKind === 'hatch' && action === 'back' && status().belt.courses.some((c) => c.plan.length);
       go(action === 'back' ? 'base' : 'nursery');
+      if (seeGear) by('speed-shop').scrollIntoView({ block: 'nearest' });
       return;
     }
     if (action === 'goto') {
@@ -1287,7 +1455,7 @@
       return;
     }
     if (action === 'leave') {
-      askLeave(screen === 'belt' ? 'circuit' : 'base');
+      askLeave('base');
       return;
     }
     if (action === 'pause') {
@@ -1326,12 +1494,34 @@
       }
       selected = n;
       go('base');
+      by('rover').scrollIntoView({ block: 'start' });
       return;
     }
     if (action === 'buy') {
-      const r = await transaction((camp, t) => E.buy(camp, arg, t));
+      const before = status();
+      const r = await transaction((camp, t) => {
+        if (camp.gear[arg] !== before.upgrades[arg]?.level)
+          return { ok: false, message: 'Your gear changed. Check the new price.' };
+        return E.buy(camp, arg, t);
+      });
       tone(r.ok ? 'buy' : 'tap');
-      notice(r.message);
+      const now = status();
+      if (r.ok && before.upgrades[arg].speedGain) {
+        const opened = now.belt.courses.find((c) => c.unlocked && !before.belt.courses[c.id].unlocked);
+        if (opened) {
+          chosenCourse = opened.id;
+          if (screen === 'base') window.scrollTo(0, 0);
+        }
+        notice(
+          'Speed ' +
+            before.belt.speedPoints +
+            ' → ' +
+            now.belt.speedPoints +
+            (opened
+              ? ' · ' + rarities[opened.rarity] + ' egg unlocked!'
+              : ' · ' + gearName(arg) + ' upgraded!'),
+        );
+      } else notice(r.message);
       render(true);
       if (r.ok) presentPending();
       return;
@@ -1344,6 +1534,12 @@
         return;
       }
       tone('hatch');
+      const now = status();
+      const gain = r.incomeGain;
+      const next = now.belt.courses.find((c) => c.plan.length)?.plan[0];
+      const hint = next
+        ? `${gearName(next.key)} ${next.level} costs ${number(next.cost)} Shells and gets you to ${next.speed} Speed.`
+        : 'You have the Speed for every egg!';
       openModal(
         r.fleetWonNow
           ? 'Slipstream fleet complete!'
@@ -1361,17 +1557,25 @@
           '</div><h2>' +
           r.species.name +
           '</h2><p>' +
-          r.species.description +
-          '</p><p>Earns ' +
-          r.species.ratePerMinute +
-          ' Shells a minute.</p><span class="reward">' +
+          (gain
+            ? `This ${r.isNew ? 'pet' : 'extra pet'} earns ${gain} Shells a minute.`
+            : 'This pet group is full.') +
+          '</p><div class="income-jump">Pet income ' +
+          (now.ratePerMinute - gain) +
+          ' → ' +
+          now.ratePerMinute +
+          '/min</div><p>' +
+          hint +
+          '</p><span class="reward">' +
           icon('shell') +
           ' +' +
           r.reward +
           ' Shells</span>' +
           (r.wonNow ? '<p>You discovered all nine species across the three trails.</p>' : '') +
           '</div>',
-        btn('Open codex', 'goto:guide', 'gold', 'book') + btn('Mission control', 'back'),
+        btn(next ? 'Speed upgrades' : 'Back to races', 'back', 'gold', 'dash') +
+          btn('Open codex', 'goto:guide', 'soft', 'book'),
+        'hatch',
       );
       return;
     }
@@ -1413,7 +1617,7 @@
     }
   });
   window.addEventListener('storage', (e) => {
-    if (e.key === KEY || e.key === BACKUP) {
+    if (e.key === null || e.key === KEY || e.key === BACKUP) {
       refreshFromDisk();
       if (!hunt) render(true);
     }
@@ -1470,6 +1674,7 @@
       hunt: screen === 'hunt' ? hunt?.state() || null : null,
     });
   };
+  chosenCourse = suggestedCourse(status());
   navBar();
   render(true);
   presentPending();
