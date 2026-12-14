@@ -1348,3 +1348,379 @@ body .site-controls button:hover {
     width: 70px;
   }
 }
+
+/* Time Machine */
+nav [data-act='trips'] {
+  color: var(--gold);
+}
+.head {
+  gap: clamp(10px, 3vw, 42px);
+}
+.head nav {
+  gap: clamp(10px, 1.45vw, 22px);
+}
+.portals,
+.exchange {
+  gap: 12px;
+}
+.intro strong {
+  font: 700 24px/1.2 var(--display);
+  color: var(--gold);
+  text-transform: uppercase;
+}
+.intro p {
+  margin-top: 5px;
+}
+.era,
+.ticker {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  min-width: 0;
+  gap: 13px;
+  padding: 13px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: #162733;
+}
+.era {
+  background: linear-gradient(110deg, color-mix(in srgb, var(--tint) 14%, #12212c), #12212c 80%);
+}
+.era:hover,
+.ticker:hover:enabled {
+  border-color: var(--cyan);
+  background-color: #1d3646;
+}
+.era h4 {
+  color: var(--tint);
+  margin: 3px 0 4px;
+  font-size: 25px;
+}
+.era small {
+  display: block;
+  color: var(--gold);
+  margin-top: 4px;
+}
+.era > .ico,
+.ticker > .ico {
+  flex-shrink: 0;
+  color: var(--muted);
+  width: 15px;
+}
+.era > .ico {
+  margin-left: auto;
+}
+.orbit,
+.token {
+  width: 46px;
+  height: 46px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  color: #10222d;
+  background: linear-gradient(150deg, #ffffff70, transparent 54%, #0002), var(--tint);
+  box-shadow:
+    inset 0 2px 1px #fffc,
+    inset 0 -4px 0 #0003,
+    0 3px 7px #0004;
+  border-radius: 14px;
+  font: 700 22px var(--display);
+}
+.orbit {
+  border-radius: 100%;
+  outline: 1px dashed var(--tint);
+  outline-offset: 3px;
+  margin: 5px;
+}
+.orbit .ico {
+  height: 25px;
+  width: 25px;
+  stroke-width: 2.4;
+}
+.token svg {
+  width: 100%;
+  height: 100%;
+}
+.token .ico {
+  color: #543509;
+  width: 26px;
+  height: 26px;
+}
+.pickhead {
+  gap: 14px;
+}
+.pickhead .token {
+  width: 60px;
+  height: 60px;
+}
+.pickhead h3 {
+  font-size: 26px;
+  margin-top: 3px;
+}
+.explain {
+  color: #c9d8df;
+  font-size: 14px;
+  line-height: 1.35;
+}
+.finder {
+  display: grid;
+  gap: 10px;
+}
+.searchrow {
+  display: grid;
+  grid-template-columns: 1fr 115px;
+  gap: 8px;
+}
+.searchrow input,
+.searchrow select {
+  min-width: 0;
+  font:
+    500 16px Bricolage,
+    system-ui,
+    sans-serif;
+  color: var(--fg);
+  background: #0b1922;
+  border: 1px solid #426077;
+  border-radius: 8px;
+  height: 44px;
+  padding: 0 10px;
+}
+.searchrow input::placeholder {
+  color: var(--muted);
+}
+#results {
+  display: grid;
+  gap: 6px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  max-height: clamp(220px, 48dvh, 480px);
+  padding: 3px;
+  margin: -3px;
+}
+.ticker {
+  padding: 9px 11px;
+  gap: 11px;
+  border-radius: 9px;
+}
+.company {
+  flex: auto;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.ticker-price {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}
+.ticker small {
+  display: block;
+  font-size: 12px;
+  line-height: 1.25;
+  font-weight: 550;
+  color: var(--muted);
+}
+.ticker:enabled .ticker-price small {
+  color: var(--gold);
+}
+.ticker em,
+.ticker b {
+  font-size: 12px;
+}
+.ticker b {
+  display: inline-block;
+  margin-left: 6px;
+}
+.content b.lime,
+.receipt {
+  color: var(--lime);
+}
+.content b.red {
+  color: #ff919a;
+}
+.receipt {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  font-weight: 700;
+}
+.race,
+.spark {
+  display: grid;
+  gap: 9px;
+  background: #0c1822;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 14px;
+}
+.spark svg {
+  width: 100%;
+  max-height: 90px;
+}
+.spark strong {
+  color: var(--fg);
+}
+.ledger summary {
+  color: var(--cyan);
+  cursor: pointer;
+}
+.ledger .statline {
+  margin-top: 10px;
+}
+.content a {
+  text-decoration: underline;
+  color: var(--cyan);
+}
+@media (max-width: 1150px) {
+  .head nav {
+    gap: 10px;
+  }
+  nav button {
+    gap: 4px;
+  }
+  .head {
+    gap: 10px;
+  }
+}
+@media (max-width: 960px) {
+  .head {
+    gap: 0;
+  }
+}
+@media (max-width: 560px) {
+  .head nav {
+    gap: 2px;
+  }
+  nav button {
+    font-size: 13px;
+    gap: 3px;
+  }
+  nav .ico {
+    width: 15px;
+  }
+  .market-card .token {
+    width: 32px;
+    height: 32px;
+    font-size: 16px;
+    border-radius: 9px;
+  }
+  .market-card strong {
+    overflow-wrap: anywhere;
+  }
+  .market-card .smalltext b {
+    display: block;
+  }
+  .ticker {
+    gap: 8px;
+    padding: 8px;
+    font-size: 14px;
+  }
+  .ticker-price b {
+    display: block;
+  }
+  .ticker > .ico {
+    display: none;
+  }
+  .ticker .token {
+    width: 36px;
+    height: 36px;
+    font-size: 18px;
+    border-radius: 10px;
+  }
+  .searchrow {
+    grid-template-columns: 1fr 100px;
+  }
+  .searchrow input,
+  .searchrow select {
+    padding: 0 6px;
+  }
+  .era {
+    gap: 10px;
+    padding: 10px;
+  }
+  .era h4 {
+    font-size: 22px;
+  }
+  .era .label {
+    font-size: 10px;
+    letter-spacing: 0.4px;
+  }
+  .era .orbit {
+    width: 34px;
+    height: 34px;
+  }
+  .era .orbit .ico {
+    width: 20px;
+    height: 20px;
+  }
+  .era > .ico {
+    display: none;
+  }
+  .explain {
+    font-size: 13px;
+  }
+  .pickhead h3 {
+    font-size: 21px;
+  }
+  .pickhead .token {
+    width: 46px;
+    height: 46px;
+  }
+  .pickhead {
+    gap: 10px;
+  }
+  .finder .choices {
+    gap: 5px;
+  }
+  .finder .choices .btn {
+    padding: 6px;
+    min-height: 40px;
+  }
+}
+@media (max-width: 410px) {
+  .head nav .ico {
+    display: none;
+  }
+}
+
+#tabs {
+  grid-auto-flow: column;
+  grid-template-columns: none;
+  grid-auto-columns: 1fr;
+}
+.receipt .shortcut {
+  margin-left: auto;
+}
+#clock .num {
+  white-space: nowrap;
+}
+@media (max-width: 460px) {
+  #clock .num {
+    font-size: 20px;
+  }
+  #clock .num small {
+    font-size: 11px;
+  }
+  #clock .btn {
+    font-size: 16px;
+    padding: 10px;
+    min-width: 125px;
+  }
+  #tabs .btn {
+    font-size: 13px;
+    padding-inline: 2px;
+  }
+}
+@media (max-width: 365px) {
+  #clock .btn {
+    font-size: 14px;
+    min-width: 102px;
+    padding: 8px;
+  }
+  #clock {
+    padding: 10px;
+    gap: 6px 8px;
+  }
+  #clock .num {
+    font-size: 18px;
+  }
+}
