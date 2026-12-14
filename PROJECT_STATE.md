@@ -898,3 +898,9 @@ Open human step: Bing Webmaster sign-in and Search Console import.
 Codex built the static results page at `/research/innocent-confession/`, delegated by Claude within Robin's Study 14 authorization. It has seven accessible SVGs, exact interval tables, a hub card, sitemap/SEO registration and render/discovery regressions. H1 failed on the harmed-world guard. The frontier cohorts are descriptive, and amendments C1, C2, C3 and C3.1 are disclosed. Claude reviewed the page against the results. Claude rounded intervals and bounds to three places, named the Qwen subjects through data-backed labels, and checked the page at phone width and in Night mode in a browser.
 
 The full offline `release:check` passed (exit 0). The number check passed for 349 rendered analysis facts and 38 provenance/rule records (`docs/research/innocent-confession-number-check.txt`). Still UNKNOWN: the Codex subject's returned identity and effort (720/720), and the engineering model ID.
+
+## Binary BUILD story — identity seams, 14 December 2026
+
+The source-hash-keyed Binary candidate `A $1.54 transcript needs 32 identity seams.` turns the 15-minute diarization boundary into an inspectable archive design: evidence, identity and interpretation stay on separate reversible rails. Four language editions, a seven-page reviewed carousel and original static artwork are complete. The source Special remains pinned by SHA-256 `d054797f705ce2bccb5e90aabc9e7d1d5ea51afb2f2bf1f57db24b35cb2b696f`.
+
+The candidate preserves the limits of the evidence: the architecture is proposed, the arithmetic is reproducible, and accuracy, review effort and cross-segment identity quality remain unmeasured. Release still requires protected PR verification, protected merge, the existing Cloudflare Workers Build and live four-route plus asset readback. No direct deployment path is authorized.

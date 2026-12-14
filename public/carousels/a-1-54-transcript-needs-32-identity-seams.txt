@@ -1,0 +1,15 @@
+Eight hours of audio can now receive a first transcription pass for about $1.54.
+
+The same recording creates at least 32 identity seams.
+
+Google documents an eight-hour request limit for transcription and word-level timestamps in Gemini Transcribe 1. Speaker diarization has a fifteen-minute request limit. So 480 minutes becomes 32 segments and 31 joins.
+
+The economics of words have collapsed. The architecture of identity has become the interesting part. Speaker 1 in one segment can appear as Speaker 3 in the next. A durable archive needs a separate identity ledger that records each mapping, its evidence, reviewer and correction history.
+
+My preferred design uses three connected rails: preserved audio and verbatim timestamps; a governed speaker-identity ledger; and a readable transcript or research note that links back to exact passages. A later correction can improve the identity mapping while keeping the source evidence traceable.
+
+The first acceptance test should measure names, numbers, timestamps, cross-segment speaker consistency, unresolved identities and human review minutes per audio hour. Those figures will reveal the real operating cost behind the $1.54 estimate.
+
+Full story and sources: https://iamrobin.ai/binary/stories/a-1-54-transcript-needs-32-identity-seams/
+
+#AIInfrastructure #Transcription #InstitutionalMemory #Provenance
