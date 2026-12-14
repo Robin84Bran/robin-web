@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#09131f"/>
+      <stop offset="0.55" stop-color="#13283a"/>
+      <stop offset="1" stop-color="#071018"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8ea6b4" stop-opacity="0.35"/>
+      <stop offset="0.53" stop-color="#d8c087"/>
+      <stop offset="0.58" stop-color="#f0dfaa"/>
+      <stop offset="1" stop-color="#8ea6b4" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g stroke="#88a0ad" stroke-width="1" opacity="0.18">
+    <path d="M120 112V518M150 112V518M180 112V518M210 112V518M240 112V518M270 112V518M300 112V518M330 112V518"/>
+    <path d="M360 112V518M390 112V518M420 112V518M450 112V518M480 112V518M510 112V518M540 112V518M570 112V518"/>
+    <path d="M600 112V518M630 112V518M660 112V518M690 112V518M720 112V518M750 112V518M780 112V518M810 112V518"/>
+    <path d="M840 112V518M870 112V518M900 112V518M930 112V518M960 112V518M990 112V518M1020 112V518M1050 112V518"/>
+  </g>
+  <rect x="660" y="112" width="30" height="406" rx="15" fill="#d8c087" opacity="0.1"/>
+  <path d="M120 315C145 315 150 270 175 270C200 270 205 370 230 370C255 370 260 287 285 287C310 287 315 346 340 346C365 346 370 242 395 242C420 242 425 390 450 390C475 390 480 297 505 297C530 297 535 352 560 352C585 352 590 260 615 260C640 260 645 385 670 385C695 385 700 230 725 230C750 230 755 365 780 365C805 365 810 280 835 280C860 280 865 350 890 350C915 350 920 250 945 250C970 250 975 372 1000 372C1025 372 1030 300 1050 315" fill="none" stroke="url(#wave)" stroke-width="7" stroke-linecap="round"/>
+  <g fill="none" stroke="#d8c087" stroke-width="2" opacity="0.58">
+    <path d="M675 315C675 225 620 184 545 166"/>
+    <path d="M675 315C735 250 814 231 886 255"/>
+    <path d="M675 315C625 375 565 421 494 445"/>
+    <path d="M675 315C744 365 795 416 865 455"/>
+  </g>
+  <g fill="#d8c087">
+    <circle cx="675" cy="315" r="12"/>
+    <circle cx="545" cy="166" r="8" opacity="0.8"/>
+    <circle cx="886" cy="255" r="8" opacity="0.8"/>
+    <circle cx="494" cy="445" r="8" opacity="0.8"/>
+    <circle cx="865" cy="455" r="8" opacity="0.8"/>
+  </g>
+</svg>

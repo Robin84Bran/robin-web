@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#09131f"/>
+      <stop offset="0.55" stop-color="#13283a"/>
+      <stop offset="1" stop-color="#071018"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8ea6b4" stop-opacity="0.35"/>
+      <stop offset="0.53" stop-color="#d8c087"/>
+      <stop offset="0.58" stop-color="#f0dfaa"/>
+      <stop offset="1" stop-color="#8ea6b4" stop-opacity="0.35"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="905" cy="451" r="158" fill="#d8c087" opacity="0.055" filter="url(#glow)"/>
+  <g stroke="#88a0ad" stroke-width="1" opacity="0.18">
+    <path d="M160 170V730M200 170V730M240 170V730M280 170V730M320 170V730M360 170V730M400 170V730M440 170V730"/>
+    <path d="M480 170V730M520 170V730M560 170V730M600 170V730M640 170V730M680 170V730M720 170V730M760 170V730"/>
+    <path d="M800 170V730M840 170V730M880 170V730M920 170V730M960 170V730M1000 170V730M1040 170V730M1080 170V730"/>
+    <path d="M1120 170V730M1160 170V730M1200 170V730M1240 170V730M1280 170V730M1320 170V730M1360 170V730M1400 170V730"/>
+  </g>
+  <rect x="880" y="170" width="40" height="560" rx="20" fill="#d8c087" opacity="0.1"/>
+  <path d="M160 451 C190 450 200 389 230 389 C260 389 269 522 300 522 C332 522 341 414 372 414 C404 414 412 477 443 477 C475 477 484 356 515 356 C547 356 556 548 587 548 C619 548 628 426 659 426 C691 426 700 486 731 486 C763 486 772 378 803 378 C835 378 844 536 875 536 C907 536 916 340 947 340 C979 340 988 503 1019 503 C1051 503 1060 403 1091 403 C1123 403 1132 489 1163 489 C1195 489 1204 367 1235 367 C1267 367 1276 521 1307 521 C1339 521 1348 429 1400 451" fill="none" stroke="url(#wave)" stroke-width="8" stroke-linecap="round"/>
+  <g fill="none" stroke="#d8c087" stroke-width="2" opacity="0.58">
+    <path d="M900 451C900 333 831 271 728 250"/>
+    <path d="M900 451C979 364 1085 338 1180 370"/>
+    <path d="M900 451C831 530 757 595 660 629"/>
+    <path d="M900 451C992 518 1058 586 1152 640"/>
+  </g>
+  <g fill="#d8c087">
+    <circle cx="900" cy="451" r="14"/>
+    <circle cx="728" cy="250" r="9" opacity="0.8"/>
+    <circle cx="1180" cy="370" r="9" opacity="0.8"/>
+    <circle cx="660" cy="629" r="9" opacity="0.8"/>
+    <circle cx="1152" cy="640" r="9" opacity="0.8"/>
+  </g>
+  <g fill="#9bb0bc" opacity="0.7">
+    <circle cx="248" cy="238" r="4"/><circle cx="314" cy="682" r="4"/><circle cx="438" cy="285" r="4"/>
+    <circle cx="535" cy="670" r="4"/><circle cx="1260" cy="238" r="4"/><circle cx="1344" cy="666" r="4"/>
+  </g>
+</svg>
