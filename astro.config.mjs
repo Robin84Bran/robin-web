@@ -1,3 +1,4 @@
+import { visiblePreyRoutes } from './src/data/visible-prey/copy.mjs';
 import { defineConfig } from 'astro/config';
 import { readFileSync } from 'node:fs';
 import sitemap from '@astrojs/sitemap';
@@ -42,6 +43,7 @@ export default defineConfig({
           '/intelligence/council/what-the-summary-left-out/',
           '/research/', '/research/honestagent/', '/research/work-or-proof/', '/research/signal-or-silence/', '/research/receipt-gap/', '/research/three-rules-one-lunch/', '/research/bridge-or-bus/', '/research/useful-core/', '/research/portable-self/', '/research/one-door-many-hands/',
           '/asymmetry/btc-cycle-hypothesis/', '/asymmetry/quant_lab/', '/asymmetry/flash-crash-lab/', '/asymmetry/flash-crash-lab/the-alligator/',
+          ...visiblePreyRoutes,
           '/asymmetry/bitfire-bitcoin-overlay-lab/',
           '/', '/about/', '/identity/', '/network/', '/asymmetry/btc_probability_atlas/', '/resonance/eval/ai_berkshire/', '/intelligence/three-rule-swarm/', '/intelligence/one-door/', '/intelligence/receipt-gap/', '/intelligence/portable-self/', '/intelligence/signal-or-silence/', '/intelligence/useful-core/', '/intelligence/bridge-or-bus/', '/intelligence/work-or-proof/', '/intelligence/checkpoint-or-restart/', '/intelligence/your-queue-or-mine/', '/intelligence/one-strong-clue-or-many/', '/intelligence/work-or-mend/', '/intelligence/show-or-finish/',
           '/zh-hans/', '/zh-hans/about/', '/zh-hans/network/',

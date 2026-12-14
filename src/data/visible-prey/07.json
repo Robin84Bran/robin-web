@@ -1,0 +1,1329 @@
+{
+ "episode": 7,
+ "blocks": [
+  {
+   "id": "1",
+   "kind": "title",
+   "en": "The London Whale",
+   "zh": "伦敦鲸",
+   "ja": "ロンドンの鯨"
+  },
+  {
+   "id": "2",
+   "kind": "deck",
+   "en": "How one of the world's most powerful banks discovered that its greatest vulnerability was visible to everyone except itself.",
+   "zh": "这家银行的软肋，隔着大西洋都看得清。偏偏坐在银行里的人看不见。",
+   "ja": "海の向こうからも見える大銀行の急所が、行内からは見えなかった。"
+  },
+  {
+   "id": "4",
+   "kind": "caption",
+   "en": "CANARY WHARF, LONDON · SPRING 2012",
+   "zh": "伦敦，金丝雀码头 · 2012 年春",
+   "ja": "ロンドン、カナリー・ワーフ　2012年春"
+  },
+  {
+   "id": "5",
+   "kind": "quote",
+   "en": "The smaller fish could not see the whale.\nThey could see the waves.\nAnd eventually, they understood that the enormous creature moving beneath them could no longer turn around without disturbing the entire ocean.",
+   "zh": "小鱼看不见鲸。\n它们看得见浪。\n后来它们才明白，水底下那头庞然大物要想掉个头，得把整片海都搅动。",
+   "ja": "小魚には、鯨の姿は見えなかった。\n波は見えた。\nやがて小魚たちにもわかってきた。足もとの大きな生き物は、もう海じゅうに波を立てずには向きさえ変えられないのだ。"
+  },
+  {
+   "id": "6",
+   "kind": "h",
+   "en": "Overture · A Tempest in a Teapot",
+   "zh": "序幕　茶壶里的风暴",
+   "ja": "序幕　ティーポットの中の嵐"
+  },
+  {
+   "id": "7",
+   "kind": "caption",
+   "en": "April 13, 2012.",
+   "zh": "2012 年 4 月 13 日。",
+   "ja": "2012年4月13日。"
+  },
+  {
+   "id": "8",
+   "kind": "p",
+   "en": "JPMorgan Chase is one of the most formidable financial institutions on Earth. It has survived the global financial crisis in considerably better condition than many of its competitors. Its chairman and chief executive, Jamie Dimon, enjoys a reputation for understanding financial risk. Yet something peculiar is happening inside the international market for credit derivatives.",
+   "zh": "摩根大通在全球金融危机里熬了过来，日子比许多同行好过得多。如今论实力，放眼全世界，能跟它叫板的银行也没几家。董事长兼首席执行官杰米·戴蒙，一向以懂得拿捏风险著称。偏在这时候，国际信用衍生品市场上出了件怪事。",
+   "ja": "世界金融危機をくぐり抜けたとき、ＪＰモルガン・チェースの足取りは多くの同業他社に比べてずっと確かだった。いまや世界でも指折りの大銀行である。会長兼最高経営責任者のジェイミー・ダイモンは、リスクの扱いにかけては一家言のある人物だ。その折も折、世界の信用デリバティブ市場で妙なことが起きていた。"
+  },
+  {
+   "id": "11",
+   "kind": "p",
+   "en": "Traders are observing unusual movements in the prices of instruments tied to the creditworthiness of American corporations. The movements appear to bear the footprint of an extraordinarily large participant. Financial journalists begin investigating.",
+   "zh": "有一批合约，价钱跟美国企业的信用挂钩。交易员盯着盘面，越看越觉得蹊跷。能把价格推成这样的，得是个多大的买家或卖家？跑金融线的记者也开始四处打听。",
+   "ja": "米国企業の信用力を売買する市場で、値の動きに違和感を覚えるトレーダーが出てきた。これだけの跡を残すとは、いったいどれほどの大口が動いたのか。金融記者たちが取材に走った。"
+  },
+  {
+   "id": "14",
+   "kind": "p",
+   "en": "A nickname emerges.",
+   "zh": "市面上已经有了个绰号。",
+   "ja": "すでにあだ名がついていた。"
+  },
+  {
+   "id": "15",
+   "kind": "quote",
+   "en": "The London Whale.",
+   "zh": "伦敦鲸。",
+   "ja": "ロンドンの鯨。"
+  },
+  {
+   "id": "16",
+   "kind": "p",
+   "en": "On an earnings call, Dimon waves the controversy away as a tempest in a teapot. Less than a month later, the bank publicly acknowledges trading losses of approximately $2 billion. By the end of the year the tally will stand at $6.2 billion. And when the United States Senate investigates, it will uncover something considerably more disturbing than an unsuccessful trading strategy.",
+   "zh": "业绩电话会上，戴蒙说，这不过是茶壶里的一场风暴。还不到一个月，银行就得当众承认，交易已经亏了约 20 亿美元。等这一年过完，窟窿会扩大到 62 亿。后来美国参议院查下去，发现比押错方向更叫人不安的事。",
+   "ja": "決算説明の電話会議で、ダイモンは「ティーポットの中の嵐さ」と一蹴する。ひと月もたたずに、銀行は約20億ドルの取引損失を公表することになる。年が暮れるころには62億ドルだ。のちに米上院の調査が浮かび上がらせたのは、相場を読み違えた一件よりもずっと気味の悪い話だった。"
+  },
+  {
+   "id": "20",
+   "kind": "p",
+   "en": "A division responsible for managing financial risk had accumulated enormous new risks. Its measurement systems had failed. Its warnings had been repeatedly disregarded. Its internal valuations had diverged from those of other market participants. The whale was inside the bank.",
+   "zh": "负责替银行挡风险的部门，自己攒下了惊人的风险。尺子失了准，警报响了一遍又一遍，没人好好理会。同样的东西，按行里的价钱算，跟外面已经差出老远。鲸在银行里面。",
+   "ja": "銀行のリスクを引き受けて管理する部署が、自分で途方もないリスクをつくっていた。計器は狂い、警告は幾度となく聞き流される。同じものに行内でつけた値と、市場の値が離れていく。鯨は銀行の中にいた。"
+  },
+  {
+   "id": "22",
+   "kind": "p",
+   "en": "The hunters were outside. But perhaps the most dangerous creature of all was the institution's own inability to recognize what it had become.",
+   "zh": "猎手在外面。可要论凶险，也许最要命的还是这家银行已经认不出镜子里的自己。",
+   "ja": "狩人は外にいた。もっとも恐ろしいのは、自分がどんな姿をしているのか、銀行そのものに見えなくなっていたことかもしれない。"
+  },
+  {
+   "id": "24",
+   "kind": "h",
+   "en": "01 · The Division That Was Supposed to Protect the Bank",
+   "zh": "01　本该守护银行的部门",
+   "ja": "01　銀行を守るはずの部署"
+  },
+  {
+   "id": "25",
+   "kind": "figure",
+   "en": "Ina Drew · The Chief Investment Officer\nResponsible for the division managing the deployment of the bank's surplus funds and aspects of its financial risk.",
+   "zh": "伊娜·德鲁 · 首席投资官\n她掌管的部门负责安置银行多余的资金，也替银行管一部分风险。",
+   "ja": "アイナ・ドリュー　最高投資責任者\n銀行の余剰資金を運用し、リスク管理の一端を担う部署を率いた。"
+  },
+  {
+   "id": "27",
+   "kind": "figure",
+   "en": "Bruno Iksil · The Whale\nA London-based credit derivatives trader whose transactions became sufficiently large to attract attention throughout the market.",
+   "zh": "布鲁诺·伊克西尔 · 鲸\n在伦敦做信用衍生品交易，手笔大到整个市场都注意到了他。",
+   "ja": "ブルーノ・イクシル　鯨\nロンドンで信用デリバティブを取引するうちに、売買の規模が市場じゅうの耳目を集めるまでになった。"
+  },
+  {
+   "id": "29",
+   "kind": "figure",
+   "en": "Jamie Dimon · The Captain\nThe chief executive ultimately responsible for an institution whose scale made the unfolding disaster financially survivable, but whose reputation made it extraordinarily embarrassing.",
+   "zh": "杰米·戴蒙 · 船长\n坐在首席执行官的位子上，最终得由他负责。凭银行的家底，这场祸事扛得住。凭银行的名望，这个脸可丢大了。",
+   "ja": "ジェイミー・ダイモン　船長\n最高経営責任者として最後に責任を負う。銀行には、この災難に耐えられるだけの体力があった。失うものがあまりに多いほどの名声もあった。"
+  },
+  {
+   "id": "30",
+   "kind": "p",
+   "en": "To understand the peculiar nature of the London Whale, we must first understand where the trading operation was located. It was not an independent hedge fund. It was not even part of JPMorgan's conventional investment-bank trading operation. It belonged to the Chief Investment Office, or CIO.",
+   "zh": "鲸的来历奇就奇在它住的地方。它没住在外头哪家对冲基金里，甚至也没住在摩根大通投资银行部平常做交易的那一层。顺着这笔买卖找过去，门牌上写着首席投资办公室，简称 CIO。",
+   "ja": "この鯨のいわくを知るには、まず棲みかを訪ねるのがいい。独立系のヘッジファンドを探してもいない。ＪＰモルガンの投資銀行部門でおなじみのディーリングルームにもいない。行き着く先の表札には、最高投資責任者室、略してＣＩＯとある。"
+  },
+  {
+   "id": "34",
+   "kind": "p",
+   "en": "Among its responsibilities was the investment of surplus bank deposits. Inside this division operated a trading book called the Synthetic Credit Portfolio, or SCP. Its stated purpose included protecting the bank against adverse credit-market conditions. Imagine an enormous insurance company employing a department to purchase insurance against catastrophes.",
+   "zh": "银行吸收的存款，一时用不完的那一部分就交给这里打理。办公室里有本账叫「合成信用组合」，简称 SCP。按当初的说法，它有一项任务，信用市场一旦变脸，替银行挡上一挡。你可以想象一家大保险公司，专门设了个部门，替自己买巨灾保险。",
+   "ja": "集めた預金のうち、すぐに貸し出すあてのない分の運用もここが手がける。ここに合成クレジット・ポートフォリオ、通称ＳＣＰという勘定があった。信用市場が荒れたときに銀行を守るのが、設置の目的の一つだ。巨大な保険会社が、みずからを天災から守るために保険を買う部署を置いたとしよう。"
+  },
+  {
+   "id": "37",
+   "kind": "p",
+   "en": "Now imagine that department becoming so successful at trading insurance contracts that it begins developing increasingly complex positions of its own. Eventually, the institution discovers that the department responsible for protecting it against catastrophe has become a potential catastrophe itself. That is the central irony of our story.",
+   "zh": "这个部门买卖保单做出了名堂，渐渐地，自己也搭起一层比一层复杂的头寸。忽然有一天，公司发觉，替自己防大灾的部门，眼看就要成一场大灾。这便是这出戏最讽刺的地方。",
+   "ja": "ところがこの部署、保険契約の売り買いがやけにうまい。仕掛けはいつしか独り歩きを始め、持ち高の組み合わせも複雑になる。やがて会社は気づく。災いに備えて置いた部署が、次の大災害になりかかっている。この一件で何より皮肉なところだ。"
+  },
+  {
+   "id": "40",
+   "kind": "h",
+   "en": "02 · The Insurance Policy You Can Trade",
+   "zh": "02　可以买卖的保险",
+   "ja": "02　売り買いできる保険"
+  },
+  {
+   "id": "41",
+   "kind": "p",
+   "en": "Before we enter the whale's underwater world, we need to understand one of modern finance's most fascinating inventions. The credit default swap, or CDS. Suppose a bank lends $100 million to a large corporation. The corporation promises to repay the debt, but the bank knows there is some probability that it will fail.",
+   "zh": "下水找鲸之前，先看一件现代金融里相当有趣的发明，信用违约互换，简称 CDS。假设银行借给一家大企业 1 亿美元。企业写了欠条，到期照还。银行心里明白，世上哪有十拿九稳的欠条。",
+   "ja": "鯨を追って潜る前に、現代金融の発明品を一つ見ておこう。クレジット・デフォルト・スワップ、ＣＤＳだ。銀行がある大企業に1億ドル貸したとする。返すという約束は取りつけた。もちろん、約束どおりいかないこともある。"
+  },
+  {
+   "id": "45",
+   "kind": "p",
+   "en": "The bank can purchase credit protection from another financial institution. It pays a regular premium. If a contractually defined credit event occurs, the protection seller must compensate the protection buyer according to the agreement.",
+   "zh": "银行可以另外找一家金融机构，按期交钱，买一份信用保护。万一发生合同列明的信用事件，卖保护的一方就得按约赔付。",
+   "ja": "そこで別の金融機関から信用保証を買い、定期的に保証料を払う。契約に定めた信用事由が起きたら、保証を売った側が取り決めに従って買い手に支払う。"
+  },
+  {
+   "id": "47",
+   "kind": "figure",
+   "art": "07-47.svg",
+   "en": "THE CREDIT DEFAULT SWAP · Simplified mechanism\nProtection buyer\nWants protection against default\nProtection seller\nAccepts credit risk in return for premiums",
+   "zh": "信用违约互换 · 简图\n保护买方\n想防着债务人违约\n保护卖方\n收取费用，承担信用风险",
+   "ja": "ＣＤＳの基本的な仕組み\n保証の買い手\n債務不履行に備えたい\n保証の売り手\n保証料を受け取り、信用リスクを引き受ける",
+   "layout": "compare",
+   "groups": [
+    1,
+    3,
+    5
+   ],
+   "dim": [
+    340,
+    110
+   ],
+   "legend": {
+    "en": [
+     "Regular premium payments",
+     "Payment following a covered credit event",
+     "Contract terms determine actual settlement"
+    ],
+    "zh": [
+     "定期支付保护费",
+     "约定的信用事件发生后赔付",
+     "结算以合同为准"
+    ],
+    "ja": [
+     "定期的に保証料を支払う",
+     "契約上の信用事由が生じた時の支払い",
+     "実際の決済は契約次第"
+    ]
+   },
+   "alt": {
+    "en": "Fees flow from buyer to seller. A covered event can trigger settlement in the other direction.",
+    "zh": "买方向卖方付费。发生约定的信用事件，清偿的箭头转向买方。",
+    "ja": "保証料は買い手から売り手へ。信用事由が起きると支払いの矢印が逆を向く。"
+   }
+  },
+  {
+   "id": "48",
+   "kind": "p",
+   "en": "The instrument resembles insurance economically, although its legal structure and trading mechanics differ from ordinary insurance. And here is the particularly interesting part. A market participant can acquire or sell credit protection without necessarily owning the underlying corporate bond. This makes credit risk independently tradable.",
+   "zh": "论用途，它很像保险，法律关系和交易办法却另有讲究。妙处在这里，手里哪怕一张那家公司的债券都没有，你照样可能买卖它的信用保护。信用风险从债券上拆了下来，自己有了价钱。",
+   "ja": "経済的な働きは保険に似ている。法律上の仕立てや取引の方法は違う。面白いのは、対象企業の社債を一枚も持っていなくても保証を売り買いできることだ。信用リスクが債券から離れ、それだけで商いになる。"
+  },
+  {
+   "id": "52",
+   "kind": "p",
+   "en": "A trader who believes a company's financial condition will deteriorate can buy protection. A trader who believes the market is exaggerating the company's credit risk can sell protection. The price of that protection changes as the market reassesses the probability and potential severity of default. When credit spreads widen, existing protection can become more valuable to its buyer and more costly to its seller. When spreads narrow, the opposite generally happens.",
+   "zh": "看坏一家公司的家底，就可以买保护。嫌市场把它看得太坏，便可以卖。它有多大可能还不上钱？真还不上又会损失多少？大家一改口，保护的价钱就跟着变。信用利差一走阔，早先买下的保护往往更值钱，卖家则要多背一笔账。利差收窄，情形通常倒过来。",
+   "ja": "あの会社は危ないと思えば保証を買う。世間が怖がりすぎだと思えば売る。返せなくなる見込みはどれほどか。そのとき、いくら取りはぐれるか。見立てが変わるたびに保証の値が動く。信用スプレッドが広がると、先に買っておいた保証の値打ちはたいてい上がり、売った側にはそれだけ重荷になる。縮まればおおむね逆だ。"
+  },
+  {
+   "id": "56",
+   "kind": "p",
+   "en": "The trader does not need to wait for an actual bankruptcy to experience significant gains or losses.",
+   "zh": "一家公司都还没倒，买卖双方的账上已经能差出一大笔钱。",
+   "ja": "一社も倒産しないうちから、大きな損益が生じる。"
+  },
+  {
+   "id": "57",
+   "kind": "quote",
+   "en": "The market trades the changing price of fear itself.",
+   "zh": "市场把恐惧标上了价，连这份恐惧的涨跌也拿来交易。",
+   "ja": "恐れに値がつき、その値動きに相場が立つ。"
+  },
+  {
+   "id": "58",
+   "kind": "h",
+   "en": "03 · How to Buy and Sell the Fear of an Entire Economy",
+   "zh": "03　怎么买卖一个经济体的恐惧",
+   "ja": "03　経済全体の不安を売買するには"
+  },
+  {
+   "id": "59",
+   "kind": "p",
+   "en": "Financial engineers eventually took the concept one step further. Rather than purchasing protection against a single company, investors could trade standardized indices referencing baskets of corporate borrowers. One such index was the CDX North American Investment Grade Series 9, commonly known as IG9. It referenced a basket originally containing 125 investment-grade corporate names. Series 9 originated in 2007 and remained tradable long after newer series had been introduced.",
+   "zh": "金融工程师顺势又走了一步。想买保护，何必一家一家地挑？把一篮子企业编成标准指数，整篮就能成交。其中有一只叫 CDX 北美投资级信用指数第九系列，熟人都叫它 IG9。2007 年问世，起初装进了 125 家投资级企业。后来指数一代代更新，老九还在市面上流通。",
+   "ja": "金融の技術者はさらに先へ行った。いちいち一社ずつ保証を買う手間を省き、何社もの信用を束ねて規格をそろえ、指数ごと売買できるようにした。その一つが北米の投資適格企業を対象にしたＣＤＸの第9シリーズ、通称ＩＧ９。2007年の発足時には125社が名を連ねていた。新しいシリーズがいくつ出ても、この第9シリーズには取引があった。"
+  },
+  {
+   "id": "63",
+   "kind": "p",
+   "en": "Different index series, maturity dates and credit qualities could therefore develop different prices, liquidity characteristics and risk sensitivities. A sophisticated trader could attempt to profit from the relationships between them. For example, protection on investment-grade companies might appear expensive relative to protection on less creditworthy companies. An older index series might appear mispriced relative to a newer one.",
+   "zh": "新旧不同，到期日不同，信用等级不同，各有各的价钱，各有各的买卖深浅，行情一动，各自的反应也不一样。高手盯的是它们之间的关系。跟信用差些的企业相比，投资级的保护费是不是贵过了头？拿新一代的价钱一比，老一代是不是定错了价？",
+   "ja": "新旧の別、満期までの長さ、信用格付け。どれが違っても、値段も、売買のしやすさも、相場が動いたときの反応も変わってくる。腕に覚えのある者はその間に商機を探す。格付けの低い会社に比べて投資適格の保証料が高すぎないか。新しいシリーズに照らせば古い方は割安ではないか。"
+  },
+  {
+   "id": "66",
+   "kind": "p",
+   "en": "The possibilities are intellectually seductive. But every additional relationship introduces another assumption about how different parts of the market will behave together. In this respect, we have returned to the world of LTCM. The financial instrument is different.",
+   "zh": "动脑筋的乐趣足以叫人上瘾。可多搭上一重关系，就得多赌一件事，赌市场的这头一动，那头会怎样跟着动。绕了一圈，又绕回了长期资本管理公司的世界。换了件乐器罢了。",
+   "ja": "頭を使う楽しみには事欠かない。ただし、関係を一つ組み込むたびに、こちらが動けばあちらもこう動くだろう、という前提が一つ増える。気がつけば、またＬＴＣＭの世界にいる。扱う商品こそ違う。"
+  },
+  {
+   "id": "70",
+   "kind": "p",
+   "en": "The temptation is familiar. A portfolio constructed from offsetting positions can appear well protected against one type of risk while remaining extraordinarily vulnerable to another. And the vulnerability may only become apparent when those previously reliable relationships cease behaving as expected.",
+   "zh": "诱惑还是那一个。头寸两两相抵，防某一种风险防得滴水不漏，碰上另一种，也许轻轻一碰就垮。偏要等到一向靠得住的关系乱了套，软肋才露出来。",
+   "ja": "誘いの手口には覚えがある。反対向きの持ち高を重ねれば、ある危険には万全に見える。別の危険には驚くほどもろい。しかも弱みが顔を出すのは、頼みにしていた関係が崩れてからだ。"
+  },
+  {
+   "id": "74",
+   "kind": "h",
+   "en": "04 · The Hedge That Grew Into a Monster",
+   "zh": "04　对冲长成了怪物",
+   "ja": "04　怪物に育ったヘッジ"
+  },
+  {
+   "id": "75",
+   "kind": "p",
+   "en": "In late 2011, JPMorgan's management instructed the CIO to reduce its risk-weighted assets, or RWA. Risk-weighted assets are a regulatory measure used in determining the capital a bank needs to support its activities. The instruction was understandable. The bank was preparing for changing capital requirements under Basel III.",
+   "zh": "2011 年底，摩根大通管理层要 CIO 把风险加权资产，也就是 RWA，降下来。监管部门看银行得拿多少资本垫底，要看这项数。眼看《巴塞尔协议 III》的资本新规要来了，行里下这道命令不难理解。",
+   "ja": "2011年末、ＪＰモルガンの経営陣はＣＩＯにリスク加重資産、ＲＷＡを減らすよう指示した。銀行がどれだけの自己資本を備えるべきか、当局が計算のよりどころにする数字である。バーゼルⅢで資本規制が変わる。備えておきたいのはもっともだ。"
+  },
+  {
+   "id": "78",
+   "kind": "p",
+   "en": "But the portfolio's traders faced competing objectives. They were expected to reduce regulatory capital consumption, limit trading costs and preserve certain profitable credit exposures. Rather than simply closing existing positions, the team pursued an approach involving additional offsetting derivatives.",
+   "zh": "落到交易员手里，难办的地方才显出来。监管资本要少占，平仓又不能太贵，手上几笔赚钱的买卖还想留着。他们没把老仓一笔笔了结，决定再做一批衍生品，让新仓去抵老仓。",
+   "ja": "ところが、注文を受けたトレーダーは板挟みだった。所要自己資本を減らせ。取引費用は抑えろ。利益の出る信用取引は一部残せ。一つずつ既存の取引を畳む代わりに、新たなデリバティブを積んで古い分を打ち消しにかかった。"
+  },
+  {
+   "id": "80",
+   "kind": "p",
+   "en": "The outcome was extraordinary.",
+   "zh": "账本于是长成了这样。",
+   "ja": "その結果、帳簿はずいぶんと立派に育った。"
+  },
+  {
+   "id": "81",
+   "kind": "figure",
+   "series": [
+    [
+     2,
+     4000000000
+    ],
+    [
+     3,
+     51000000000
+    ],
+    [
+     4,
+     157000000000
+    ]
+   ],
+   "en": "The growth of the Synthetic Credit Portfolio\nHistorical net notional milestones · USD billions\nEnd 2010: Net notional $4B\nEnd 2011: Net notional $51B\nEnd Mar 2012: Net notional $157B\nGrowth during Q1 2012 · 3.08×\nIncrease in net notional · $106B\nSource: US Senate Permanent Subcommittee on Investigations. Notional measures contractual reference amounts, not cash invested, conventional debt or maximum potential loss.",
+   "zh": "合成信用组合是怎样长大的\n各期净名义本金 · 十亿美元\n2010 年末　40 亿美元\n2011 年末　510 亿美元\n2012 年 3 月末　1,570 亿美元\n2012 年第一季末为期初的 3.08 倍\n净增 1,060 亿美元\n据美国参议院常设调查小组委员会。名义本金是合同据以计算的金额，跟投入的现金、一般借款和最大可能损失各是一码事。",
+   "ja": "合成クレジット・ポートフォリオの膨張\nネット想定元本の推移　単位は10億ドル\n2010年末　40億ドル\n2011年末　510億ドル\n2012年3月末　1,570億ドル\n2012年第1四半期末には期首の3.08倍\nネット想定元本の増加額　1,060億ドル\n米上院常設調査小委員会による。想定元本は契約の計算の基になる金額。投じた現金とも、通常の借金とも、損失の上限とも違う。"
+  },
+  {
+   "id": "83",
+   "kind": "p",
+   "en": "Consider the extraordinary organizational paradox. A department has been instructed to reduce its risk-weighted assets. Within three months, the net notional size of its synthetic credit book has more than tripled. Different measures of financial risk need not move together, and increasing notional is not necessarily proof of increasing economic risk.",
+   "zh": "上头叫你把风险加权资产压下去。三个月一过，你手里合成信用组合的净名义本金却翻到了三倍多。这两把尺子量的东西不同，读数也未必同涨同跌。名义本金涨了，凭这一条还定不了经济风险的高下。",
+   "ja": "リスク加重資産を落とせと言われた部署で、たった三カ月のうちに合成クレジットのネット想定元本が3倍を超えた。もちろん物差しが違えば針は逆に振れることもある。想定元本が増えたという一点で、経済的なリスクまで増えたとは決められない。"
+  },
+  {
+   "id": "87",
+   "kind": "p",
+   "en": "But in this particular case, the bank's subsequent investigation found that the portfolio had become larger, more complex and more exposed to adverse changes in market relationships. The means had gradually displaced the objective. The task was supposed to be reducing risk. The activity became optimizing the representation of risk.",
+   "zh": "可事后银行自己查出来，这本账确实越长越大，越缠越紧，市场上几样东西的相互关系稍一变坏，它就比从前更经不起折腾。手段悄悄接管了目的。起初要减的是风险，做着做着，心思全花在怎样把风险报得好看了。",
+   "ja": "だが銀行があとで調べたところ、実際に持ち高は膨らみ、仕組みは複雑になり、相場どうしの関係が不利に変わったときの傷も深くなっていた。いつのまにか手段が目的の席に座っていた。リスクを減らす仕事が、リスクを表す数字を整える仕事になっていたのだ。"
+  },
+  {
+   "id": "91",
+   "kind": "p",
+   "en": "For a financial engineer, there is an important lesson hiding inside that distinction.",
+   "zh": "做金融工程的人，值得在这里停一停。",
+   "ja": "金融の仕組みをつくる人には、ここで少し立ち止まってほしい。"
+  },
+  {
+   "id": "92",
+   "kind": "quote",
+   "en": "When a numerical measure becomes the objective, the system may learn to improve the number rather than the reality it represents.",
+   "zh": "一旦把刻度上的数当成目标，系统就可能学会怎么拨动指针，至于底下那台机器，照旧。",
+   "ja": "目盛りの数字を目標にすると、仕組みのほうが、実態をそのままにして針だけ動かす術を覚えてしまう。"
+  },
+  {
+   "id": "93",
+   "kind": "p",
+   "en": "We will encounter that problem again, in a considerably more dramatic form.",
+   "zh": "待会儿，这件事还要再演一回。下一回，戏更足。",
+   "ja": "同じことがもう一度起こる。今度は、もっと劇的に。"
+  },
+  {
+   "id": "94",
+   "kind": "h",
+   "en": "05 · The $65 Billion Footprint",
+   "zh": "05　650 亿美元的足迹",
+   "ja": "05　650億ドルの足跡"
+  },
+  {
+   "id": "95",
+   "kind": "p",
+   "en": "There is a wonderful distinction between an animal that is hidden and an animal that is invisible. A whale can remain beneath the surface of the ocean. But it cannot necessarily conceal the displacement of water caused by its movement.",
+   "zh": "躲起来和不留痕迹，是两回事。鲸可以潜在水面以下。它往前游一步，挤开的海水往哪儿藏？",
+   "ja": "姿を隠すのと、気配を消すのとは別のことだ。鯨は水面の下に潜っていられる。だが、泳ぐたびに押しのけるあの水を、どこへ隠せばいいのか。"
+  },
+  {
+   "id": "98",
+   "kind": "p",
+   "en": "By late February 2012, JPMorgan's exposure to the ten-year IG9 credit index alone had reached approximately $65 billion in net notional, according to the subsequent CFTC investigation. The bank was predominantly selling credit protection on that index.",
+   "zh": "美国商品期货交易委员会后来查明，到了 2012 年 2 月下旬，单是十年期 IG9 一项，摩根大通净卖出的信用保护，名义本金就已达约 650 亿美元。",
+   "ja": "米商品先物取引委員会がのちに調べたところ、2012年2月も終わりに近づいたころ、ＪＰモルガンが売り越していた保証は、10年物のＩＧ９だけで想定元本およそ650億ドルに達していた。"
+  },
+  {
+   "id": "99",
+   "kind": "figure",
+   "art": "07-99.svg",
+   "en": "THE FOOTPRINT · FEBRUARY 2012\n$65 billion\nNet notional exposure to IG9 ten-year credit derivatives\nConceptual illustration. Notional exposure is not the amount of money immediately at risk.",
+   "zh": "留下的浪 · 2012 年 2 月\n650 亿美元\n十年期 IG9 信用衍生品的净名义本金\n示意图。这个数字不能当成眼下就可能赔进去的钱。",
+   "ja": "波紋　2012年2月\n650億ドル\n10年物ＩＧ９のネット想定元本\n模式図。この全額が直ちに損失にさらされるわけではない。",
+   "dim": [
+    340,
+    155
+   ],
+   "legend": {
+    "en": [
+     "The market observes the disturbance before it identifies the source."
+    ],
+    "zh": [
+     "市场先看见水花，才认出是谁在游动。"
+    ],
+    "ja": [
+     "波が先に見える。誰が立てた波かは、後でわかる。"
+    ]
+   },
+   "alt": {
+    "en": "A whale passes under a line of ripples. The number above is the size of the exposure.",
+    "zh": "水纹下面有鲸游过。上方金额表示头寸规模。",
+    "ja": "水面に波紋を残して鯨が通る。上の数字は取引の規模を示す。"
+   }
+  },
+  {
+   "id": "100",
+   "kind": "p",
+   "en": "To understand why this scale matters, consider a much smaller hypothetical credit derivatives position. Suppose a trader sells protection on $1 billion of corporate debt. Assume that the contract has a risky spread duration of five years. A widening in credit spreads of just one basis point could produce an approximate mark-to-market loss of $500,000. Ten basis points could mean $5 million.",
+   "zh": "先把这宗买卖缩小些。假设你卖出 10 亿美元的企业债信用保护，利差每动一点，价格受多大影响，要看一项叫利差久期的数。这里假定风险调整后的久期是五年。利差只消走阔一个基点，按市价算，你就亏了约 50 万美元。十个基点，500 万。",
+   "ja": "まずは小ぶりの取引で手触りを確かめよう。社債10億ドル分の保証を売る。信用スプレッドの変化に対する値の動きやすさを表すデュレーションを、信用事由の可能性も考慮して5年と置く。スプレッドがたった1ベーシスポイント広がれば、時価で約50万ドルの損。10なら500万ドルになる。"
+  },
+  {
+   "id": "104",
+   "kind": "p",
+   "en": "Now consider the sensitivity of a position sixty-five times larger. The financial implications become extraordinary even before a single company actually defaults.",
+   "zh": "现在把头寸放大 65 倍。还没一家企业违约，账面的动静就已经吓人了。",
+   "ja": "その取引を65倍にしてみる。まだ一社も支払いを怠っていないのに、勘定は恐ろしい振れ方をする。"
+  },
+  {
+   "id": "106",
+   "kind": "model",
+   "en": "The Whale's Sensitivity",
+   "zh": "巨鲸受得起多大的浪",
+   "ja": "鯨を揺らす値動き"
+  },
+  {
+   "id": "107",
+   "kind": "p",
+   "en": "Set the notional to $65 billion, the duration to five years and the widening to twenty basis points. The model puts the seller’s loss at $650 million. Twenty basis points.",
+   "zh": "把名义本金拨到 650 亿美元，久期五年，利差走阔二十个基点。照这个模型，卖家就得亏 6.5 亿美元。二十个基点。",
+   "ja": "想定元本を650億ドル、デュレーションを5年、スプレッドの拡大を20ベーシスポイントとしてみよう。試算では売り手に6億5千万ドルの損が出る。20ベーシスポイントである。"
+  },
+  {
+   "id": "109",
+   "kind": "p",
+   "en": "One fifth of a percentage point. The market does not need to move very far when the animal is sufficiently large.",
+   "zh": "五分之一个百分点。鲸长到这个个头，海面哪用得着起大风。",
+   "ja": "わずか0.2パーセントポイント。これほど体が大きくなると、ほんのさざ波で足りる。"
+  },
+  {
+   "id": "111",
+   "kind": "h",
+   "en": "06 · The Smaller Fish Begin to Circle",
+   "zh": "06　小鱼开始围上来",
+   "ja": "06　小魚が周りを泳ぎ始めた"
+  },
+  {
+   "id": "112",
+   "kind": "p",
+   "en": "The London Whale is one of the clearest examples in our anthology of how an institution's market footprint can become valuable information to its competitors. On April 6, 2012, The Wall Street Journal reported that hedge funds had taken substantial opposing positions in the credit derivatives market. The original contemporary article is preserved in the Senate hearing record.",
+   "zh": "要看一家机构留在市场里的痕迹，怎样变成对手手里的情报，伦敦鲸大概是书里最传神的一例。2012 年 4 月 6 日，《华尔街日报》报道，对冲基金已在信用衍生品市场的另一头下了重注。那天的报道，后来收进了参议院听证会的记录。",
+   "ja": "大口が市場に残した跡は、どんなふうにして相手方の情報になるのか。この本の中でも、ロンドンの鯨ほどよくわかる例は少ない。2012年4月6日付のウォール・ストリート・ジャーナルは、複数のヘッジファンドが信用デリバティブで大きな反対売買を仕掛けていると伝えた。紙面はのちに上院の公聴会記録に収められた。"
+  },
+  {
+   "id": "114",
+   "kind": "p",
+   "en": "Among the investors publicly associated with the opportunity was Boaz Weinstein, founder of Saba Capital. Contemporary reporting in Fortune records that Weinstein had discussed buying IG9 credit protection as an attractive investment idea as early as February. This is an important narrative detail. The potential opportunity was identifiable before the whale's identity became widely publicized.",
+   "zh": "被报章点到名的有萨巴资本的创办人博阿兹·温斯坦。据当时的《财富》杂志报道，早在 2 月，他就公开谈过，买入 IG9 信用保护是笔值得做的生意。留意这个月份。鲸是谁，外面还没几个人叫得出名字，生意已经有人看见了。",
+   "ja": "名前が挙がった一人が、サバ・キャピタルを興したボアズ・ワインスタインだ。当時の『フォーチュン』によれば、彼は早くも2月に、ＩＧ９の保証を買うのが面白いと人前で話していた。この2月というのがいい。鯨の正体が広く知れ渡るよりも先に、商機のほうは姿を現していた。"
+  },
+  {
+   "id": "118",
+   "kind": "p",
+   "en": "The smaller fish could already see that something unusual was happening in the water.",
+   "zh": "小鱼早就看见水面不对劲了。",
+   "ja": "小魚には、とっくに波の立ち方がおかしいとわかっていた。"
+  },
+  {
+   "id": "119",
+   "kind": "figure",
+   "en": "THE ASYMMETRY OF THE HUNT\nThe whale\nEnormous existing exposure\nLimited ability to adjust rapidly\nRisk and valuation pressure\nIncreasing public visibility\nThe opposing investors\nDiscretion over whether to enter\nPotentially attractive relative prices\nPotentially smaller individual exposures\nAbility to reassess as events unfold\nConceptual comparison of strategic constraints. Individual hedge-fund positions, financing arrangements and profits are not established here.",
+   "zh": "这场围猎里，谁有多少余地\n鲸\n身上已经背着巨额头寸\n急于调头，也转不动\n要应付风险限额和估值压力\n一举一动越来越招眼\n做反向交易的人\n可以挑要不要入场\n相对价格也许很合算\n摊到每家头上的仓位可能小些\n水势有变，随时可以重估\n图里比的是双方可能面对的约束。各家基金究竟押了多少，怎样融资，赚没赚钱，不能从图里读出来。",
+   "ja": "狩りをめぐる自由度の差\n鯨\nすでに抱えた巨額の持ち高\n急に方向を変えにくい\nリスクの限度と値付けの両方に追われる\nますます目立ってくる\n反対側に立つ投資家\nまず参加するかどうかを選べる\nほかと比べて有利な値がついている可能性\n一社ごとの持ち高は小さくてすむこともある\n成り行きを見て考え直せる\n両者を縛る条件の見取り図。各ファンドの実際の持ち高、資金繰り、利益は示していない。",
+   "layout": "compare",
+   "groups": [
+    1,
+    6,
+    11
+   ]
+  },
+  {
+   "id": "120",
+   "kind": "p",
+   "en": "The opposing investors do not necessarily need to possess a better forecast of American corporate bankruptcies. They may recognize that the price of credit protection has been influenced by an exceptionally large seller. They may also recognize that the seller faces institutional constraints on its ability to maintain or unwind that exposure.",
+   "zh": "买保护的人未必更会猜哪家美国公司要倒。他们也许只看准两点，眼下的价钱是个卖得特别多的人压出来的，而这个人背后的机构有规矩，手里的仓想留就留、想撤就撤，未必由得他。",
+   "ja": "保証を買う側に、米国企業の倒産を見通す特別な眼力がいるとは限らない。ひときわ大きな売り手が保証料を押し下げたことに気づけばいい。その売り手には勤め先の都合があり、持ち続けるにも手じまうにも自由が利かないと読めるかもしれない。"
+  },
+  {
+   "id": "123",
+   "kind": "p",
+   "en": "Of course, the trade can still fail. A large bank may retain the capital and authority to hold its position for much longer than its opponents anticipate. But the important point is that the two sides are no longer trading solely on their opinions about credit risk. They are also trading on their understanding of one another.",
+   "zh": "猜中了也可能赔钱。大银行钱够，行里也肯点头，耗得住的日子也许比对手算的长得多。可到这时，桌上两边除了在赌企业的信用，还在猜彼此的底。",
+   "ja": "それでも負けることはある。資本に余裕があり行内の許しも出れば、大銀行は相手の読みよりはるかに長く待てる。大事なのは、ここまで来ると双方とも、企業の信用に加えて、向かいに座る人間の事情まで値踏みしていることだ。"
+  },
+  {
+   "id": "126",
+   "kind": "quote",
+   "en": "The counterparty has become part of the investment thesis.",
+   "zh": "你决定做这笔买卖的理由里，写进了跟你做买卖的那个人。",
+   "ja": "取引をする理由の中に、取引の相手が入ってきた。"
+  },
+  {
+   "id": "127",
+   "kind": "p",
+   "en": "This is precisely the territory we wanted Visible Prey to explore.",
+   "zh": "这正是我们写《明牌猎物》时，一直想走到的地方。",
+   "ja": "『姿をさらした獲物』で私たちがたどり着きたかったのは、まさにここだ。"
+  },
+  {
+   "id": "128",
+   "kind": "h",
+   "en": "07 · The Thermometer That Changed the Temperature",
+   "zh": "07　这支温度计会改变体温",
+   "ja": "07　体温を変える体温計"
+  },
+  {
+   "id": "129",
+   "kind": "caption",
+   "en": "Monday, January 30, 2012.",
+   "zh": "2012 年 1 月 30 日，星期一。",
+   "ja": "2012年1月30日、月曜日。"
+  },
+  {
+   "id": "130",
+   "kind": "p",
+   "en": "Our film now travels backward several months. The portfolio is already experiencing losses. Its growing positions have breached important risk limits. Among those limits is a measure called Value at Risk, or VaR. A conventional one-day VaR calculation attempts to estimate a loss threshold that a portfolio is not expected to exceed on most trading days, under the assumptions of a particular statistical model.",
+   "zh": "把胶片往回倒几个月。这本账已经在亏，仓位越积越多，几道重要的风险限额已经被撞穿。其中一道叫风险价值，英文缩写 VaR。最常见的单日 VaR，要按一套统计模型的假设，画出一条在大多数交易日里损失不会超过的线。",
+   "ja": "フィルムを数カ月巻き戻そう。勘定はすでに赤字だ。膨らむ持ち高はいくつもの重要なリスク限度を超えていた。その一つがバリュー・アット・リスク、ＶａＲである。通常の1日ＶａＲでは、ある統計モデルの前提のもとで、大抵の取引日にはこれ以上の損はしないだろうという線を引く。"
+  },
+  {
+   "id": "134",
+   "kind": "p",
+   "en": "For example, a one-day 95% VaR of $100 million means that the model estimates a 5% probability of losing more than $100 million during a day. It does not mean that $100 million is the maximum possible loss. It does not tell us how severe losses beyond that threshold might become. And it is only as reliable as the underlying model, data and implementation.",
+   "zh": "比方说，置信度 95% 的单日 VaR 是 1 亿美元。模型估计，一天亏过 1 亿的概率还有 5%。万一越了线，究竟要多赔一块还是多赔十亿，它都没说。更别把这 1 亿当成赔钱的上限。模型、喂给模型的数据、把它写成程序的那双手，哪一环靠不住，这条线也就靠不住。",
+   "ja": "たとえば信頼水準95％の1日ＶａＲが1億ドルなら、その日の損が1億ドルを超える確率をモデルは5％と見ている。1億ドルは損の上限ではない。線の向こうでどれだけ深く落ちるかもわからない。そもそもモデル、使ったデータ、計算の実装のどこかが危うければ、線もそれだけ頼りない。"
+  },
+  {
+   "id": "138",
+   "kind": "p",
+   "en": "At JPMorgan, the existing VaR calculation was producing uncomfortable results. A new model was approved.",
+   "zh": "摩根大通原来那套算法算出的数，叫人坐立不安。这天，新模型获批。",
+   "ja": "ＪＰモルガンでは、従来の計算が居心地の悪い数字をはじき出していた。この日、新しいモデルの使用が承認された。"
+  },
+  {
+   "id": "140",
+   "kind": "p",
+   "en": "The effect was almost miraculous.",
+   "zh": "结果简直是个奇迹。",
+   "ja": "まるで奇跡だった。"
+  },
+  {
+   "id": "141",
+   "kind": "figure",
+   "en": "JANUARY 27 POSITIONS · MODEL APPROVED JANUARY 30, 2012\nPrevious CIO VaR model\n$132M\nNew CIO VaR model\n$66M\nImmediate reduction in reported VaR\n−50%\nThe Senate report, pp. 180 and 182, compares two estimates for the same day. The economic exposure did not halve when the measure changed.",
+   "zh": "2012 年 1 月 27 日的头寸 · 新模型 1 月 30 日获批\nCIO 旧模型估计的 VaR\n1.32 亿美元\nCIO 新模型估计的 VaR\n6,600 万美元\n报表上的风险价值变动\n−50%\n参议院报告第 180、182 页，用同一天的头寸对照两种算法。数字减半，这笔买卖背的风险并没有跟着减半。",
+   "ja": "2012年1月27日の持ち高　新モデルは1月30日承認\nＣＩＯの旧モデルによるＶａＲ\n1億3,200万ドル\n新モデルによるＶａＲ\n6,600万ドル\n報告値の変化\n−50％\n上院報告書180、182頁。同じ日の持ち高を二通りの方法で測った。測り方を変えても、現に負ったリスクまで半分にはならない。",
+   "layout": "ledger",
+   "groups": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "series": [
+    [
+     2,
+     132
+    ],
+    [
+     4,
+     66
+    ]
+   ]
+  },
+  {
+   "id": "143",
+   "kind": "p",
+   "en": "Imagine an engineer inspecting a bridge. The instrument indicates that the bridge is experiencing dangerously high structural stress.",
+   "zh": "设想你是个验桥的工程师。仪器告诉你，桥身承受的应力已经到了危险的地步。",
+   "ja": "橋を点検する技師になったつもりで考えてほしい。橋に働く応力が危険なところまで来ていると、計器が知らせている。"
+  },
+  {
+   "id": "145",
+   "kind": "p",
+   "en": "There are several possible responses. Reduce the load. Reinforce the structure. Investigate the measurement. Independently validate the instrument. But what if the measurement instrument is replaced, produces a reassuringly lower number, and allows more traffic onto the bridge before its reliability has been established?",
+   "zh": "你可以少放几辆车上桥，可以加固桥梁，也可以回头查查读数，另请人来校验仪器。可要是换只表，新表读数低了，大家放下心来，还没弄清这只表准不准，就又放了一批车上去呢？",
+   "ja": "通す車を減らす。橋を補強する。測り方を調べ直す。別の専門家に計器を確かめてもらう。手はある。では、計器を取り替え、低い数字が出たので一安心し、その計器が正確か確かめもしないうちに通す車を増やしたらどうなるか。"
+  },
+  {
+   "id": "148",
+   "kind": "p",
+   "en": "The bridge itself has not necessarily become safer. The number has become more convenient. A legitimate improvement in risk measurement is entirely possible. Old models can be wrong, excessively conservative or poorly calibrated. The tragedy here was that JPMorgan subsequently discovered substantial problems in the implementation of its new model and returned to the previous one in May.",
+   "zh": "桥未必牢靠了一丁点儿，只是读数顺眼多了。改进风险计量，当然是件正经事。老模型有可能算错，过于保守，参数也有可能没调准。偏偏后来摩根大通发现，新模型实际运行起来有严重毛病。到了 5 月，又换回了旧表。",
+   "ja": "橋の強度はさっきと変わらないのに、数字はぐっと都合よくなった。もちろん、測り方を改めて精度が上がることはある。古いモデルが間違っていたり、用心に傾きすぎていたり、調整が甘かったりもする。だがＪＰモルガンがあとで見つけたのは、新しいモデルの実装にあった重大な不具合だった。5月には古い計器に戻した。"
+  },
+  {
+   "id": "152",
+   "kind": "quote",
+   "en": "Changing the measurement is not the same thing as changing the measured reality.",
+   "zh": "换一把尺子容易。桥上的车，一辆也没少。",
+   "ja": "物差しを替えても、橋の上の車は一台も減らない。"
+  },
+  {
+   "id": "154",
+   "kind": "h",
+   "en": "08 · Three Hundred and Thirty Warnings",
+   "zh": "08　三百三十次警报",
+   "ja": "08　三百三十回の警告"
+  },
+  {
+   "id": "155",
+   "kind": "p",
+   "en": "This is the part of the story that I find most disturbing. It is tempting to imagine that JPMorgan suffered a catastrophe because nobody had built an adequate warning system. In fact, the institution possessed numerous sophisticated warning systems.",
+   "zh": "全篇叫我最不安的，是下面这一段。摩根大通出了这么大的事，人很容易猜，准是预警没做好。其实行里预警的装置一套又一套，样样精密。",
+   "ja": "ここからが、私にはいちばん落ち着かない。大事故が起きたと聞けば、きちんと危険を知らせる仕組みがなかったのだろうと思いたくなる。ところが、この銀行にはよくできた警報装置がいくつもあった。"
+  },
+  {
+   "id": "158",
+   "kind": "p",
+   "en": "They were producing warnings. Repeatedly. The Senate investigation counted more than 330 breaches of CIO risk limits and advisories between January 1 and April 30, 2012.",
+   "zh": "而且都在响。一声接一声。参议院查了 2012 年 1 月 1 日至 4 月 30 日的记录，单是 CIO 触碰风险限额和预警线，就超过 330 次。",
+   "ja": "しかも鳴っていた。何度も何度も。上院が数えたところ、2012年1月1日から4月30日までに、ＣＩＯのリスク限度や注意水準を超えた回数は330回を上回った。"
+  },
+  {
+   "id": "161",
+   "kind": "figure",
+   "art": "07-161.svg",
+   "en": "THE ALARM THAT NEVER STOPPED RINGING\n330+\nRecorded limit and advisory breaches over four months\nOne rectangle per breach for the first 330. Several could fall on a single day. The grid shows the count alone.",
+   "zh": "响个不停的警报\n330 多次\n四个月里，越过限额和预警线的次数\n头 330 次，每次画一个方格。一天可能响好几声。格子只记次数，不排日期。",
+   "ja": "鳴りやまない警報\n330回超\n4カ月で限度や注意水準を超えた回数\n初めの330回を一つ一つ、四角で表した。同じ日にいくつも重なることがある。並びは時系列によらない。",
+   "dim": [
+    330,
+    130
+   ],
+   "legend": {
+    "en": [],
+    "zh": [],
+    "ja": []
+   },
+   "alt": {
+    "en": "Ten rows of 33 red marks stand for 330 of the recorded breaches.",
+    "zh": "十排红格，每排 33 个，标出记录中的 330 次越线。",
+    "ja": "赤い四角が1列に33個、10列で記録のうち330回を表す。"
+   }
+  },
+  {
+   "id": "162",
+   "kind": "p",
+   "en": "The firm monitored a range of risk measures, including credit-spread sensitivity, stress losses, VaR and stop-loss advisories. Different instruments were asking different questions about the same portfolio. And the answers were increasingly uncomfortable. Yet warnings could be met with criticism of the measurement methodology, temporary increases in limits or inadequate corrective action.",
+   "zh": "行里看信用利差一动要赔多少，看极端情形下会亏多深，也看 VaR，看止损预警。同一本账，不同仪器各问一句，答复越来越难听。有人反过来挑算法的毛病，有人临时把限额往上挪，有时虽有补救，也没补到要害。",
+   "ja": "スプレッドが動いたらいくら響くか。危機のさなかにいくら失うか。ＶａＲもあれば損切りの注意水準もある。いくつもの計器が一冊の帳簿に別々の問いを投げ、答えはしだいに耳の痛いものになった。ところが、問われた側は測り方の難点を挙げたり、限度を一時的に引き上げたりした。手当てをしても足りないことがあった。"
+  },
+  {
+   "id": "166",
+   "kind": "p",
+   "en": "Consider what happens to an organization when this becomes normal. The first warning is an emergency. The twentieth warning becomes a discussion. The hundredth warning becomes an administrative task.",
+   "zh": "设想一家公司把这过成了日常。第一声警报，十万火急。第二十声，开个会吧。第一百声，填张表吧。",
+   "ja": "これが日常になると、組織はどうなるか。最初の一回は一大事だ。二十回目には会議の議題になる。百回目には書類仕事だ。"
+  },
+  {
+   "id": "170",
+   "kind": "p",
+   "en": "Eventually, the organization may develop the ability to tolerate the warning without resolving the underlying danger. This is a form of institutional adaptation, but in precisely the wrong direction. The organization is adapting to the alarm rather than to the hazard. For our Asymmetry framework, I would call this Risk-Control Habituation.",
+   "zh": "日子一长，危险原封不动，组织倒练出一身忍受警报的本事。它确实在适应，只可惜适应的是铃声。在「不对称」这本笔记里，我想给这毛病起个名字，叫风控警报听惯了。",
+   "ja": "そのうち組織は、危険を取り除かなくても警報に耐えていられるようになる。たしかに適応した。ただし、耳がベルに慣れたのだ。「非対称性」を考える私のノートには、これを「リスク警報への慣れ」と書いておきたい。"
+  },
+  {
+   "id": "174",
+   "kind": "p",
+   "en": "It is a proposed description of an organizational failure mode, not an established quantitative metric. The implications extend far beyond banking. A software system that repeatedly encounters failed tests, a trading agent that repeatedly violates its operating constraints, or an AI model that repeatedly receives adverse evaluation results can present the same danger if its operators gradually become accustomed to the failures. The warning system remains operational.",
+   "zh": "这只是我给一种组织病取的名字，并没有现成的一套数能把它量出来。银行外头，这毛病也常有机会发作。软件老过不了测试，交易智能体老越界，人工智能模型一次次考砸。盯着它们的人渐渐觉得见怪不怪。报警装置还好好地在工作。",
+   "ja": "組織のつまずき方に私がつけた名前で、確立された尺度があるわけではない。銀行を一歩出ても似たことは起こる。試験に落ち続けるソフト。運用上の決まりを何度も破る取引エージェント。繰り返し悪い評価を受けるＡＩモデル。扱う人間が「またか」と思うようになったら危ない。警報装置は働いている。"
+  },
+  {
+   "id": "178",
+   "kind": "p",
+   "en": "Its authority has disappeared.",
+   "zh": "它说话已经不算数了。",
+   "ja": "ただ、もう人を動かす力がない。"
+  },
+  {
+   "id": "179",
+   "kind": "quote",
+   "en": "An alarm that can be ignored indefinitely is not a control. It is an ornament.",
+   "zh": "一只永远可以不理的警铃，挂在那里也就是件摆设。",
+   "ja": "いつまでも聞き流せる警報器は、飾りだ。"
+  },
+  {
+   "id": "180",
+   "kind": "h",
+   "en": "09 · The Two Prices of Reality",
+   "zh": "09　同一个现实，两种标价",
+   "ja": "09　一つの現実に二つの値札"
+  },
+  {
+   "id": "181",
+   "kind": "p",
+   "en": "Now we arrive at the accounting dimension of the catastrophe. Unlike a share of Apple or an actively traded Bitcoin futures contract, many complex credit derivatives do not possess a single continuously observable transaction price. There may be quotations from dealers. There may be indicative bids and offers. There may be theoretical valuations derived from models. The institution must determine a defensible fair value for its positions.",
+   "zh": "说到账，又有一重麻烦。苹果的股票、成交活跃的比特币期货，随时有最近一笔成交价可查。换成复杂的信用衍生品，许多时候就没这么痛快了。交易商报个数，买卖双方各递个意向价，模型又算出个理论价。到头来，行里得挑一个经得起追问的公允价值入账。",
+   "ja": "ここで勘定のつけ方が問題になる。アップルの株や売買の盛んなビットコイン先物なら、直近でいくらで取引が成立したかが次々にわかる。複雑な信用デリバティブの多くには、そんな値はない。ディーラーの気配値がある。売りたい値、買いたい値の目安があり、モデルが出す理論値がある。銀行はここから、人に根拠を示せる公正価値を決めなければならない。"
+  },
+  {
+   "id": "185",
+   "kind": "p",
+   "en": "This requires judgment. And judgment creates room for discretion. Imagine a hypothetical asset for which a dealer is willing to pay $95 and another party is willing to sell at $99.",
+   "zh": "要人判断，就有斟酌的余地。比方说有件东西，交易商开价 95 美元肯收，另一个人要 99 美元才肯卖。",
+   "ja": "人の判断が要る。そこに裁量の余地が生まれる。たとえば、ある品物を95ドルなら買おうというディーラーがいて、99ドルなら売るという人がいる。"
+  },
+  {
+   "id": "188",
+   "kind": "p",
+   "en": "The midpoint is $97. If the institution values a long holding at $99, its balance sheet looks more attractive than if it uses $97. But that does not mean the asset can actually be sold for $99.",
+   "zh": "正中间是 97。你手里正好有一件，按 99 入账，资产负债表当然比写 97 好看。可真抱着它去卖，谁肯给你 99 呢？",
+   "ja": "真ん中は97ドルだ。一つ持っているなら、97ドルより99ドルで帳簿につけたほうが貸借対照表の見栄えはいい。では99ドルで引き取ってくれる人はいるだろうか。"
+  },
+  {
+   "id": "191",
+   "kind": "figure",
+   "art": "07-191.svg",
+   "en": "THE VALUATION SPECTRUM · Hypothetical long asset",
+   "zh": "同一件资产可以标几个价 · 假设持有多头",
+   "ja": "一つの資産にいくつの値がつくか　買い持ちの例",
+   "dim": [
+    340,
+    130
+   ],
+   "legend": {
+    "en": [
+     "$95",
+     "Bid",
+     "$97",
+     "Midpoint",
+     "$99",
+     "Ask",
+     "The appropriate fair value depends on the circumstances."
+    ],
+    "zh": [
+     "$95",
+     "买价",
+     "$97",
+     "中间价",
+     "$99",
+     "卖价",
+     "公允价值怎样定，要看具体情况。"
+    ],
+    "ja": [
+     "$95",
+     "買値",
+     "$97",
+     "仲値",
+     "$99",
+     "売値",
+     "何を公正価値とするかは状況による。"
+    ]
+   },
+   "alt": {
+    "en": "A line joins a $95 bid and a $99 ask, with $97 halfway between them.",
+    "zh": "买方出 95 美元，卖方要 99，中间是 97。",
+    "ja": "買い気配95ドル、売り気配99ドル。ちょうど間が97ドル。"
+   }
+  },
+  {
+   "id": "192",
+   "kind": "p",
+   "en": "There is no universal requirement that every financial instrument must always be valued at the exact midpoint. Fair-value accounting is more nuanced. The problem arises when valuations are chosen systematically to conceal losses rather than represent economic reality. The SEC's 2013 enforcement findings establish that JPMorgan's valuation controls failed to prevent traders from overstating the value of the portfolio.",
+   "zh": "当然，不能立条规矩，叫天下所有金融工具一律按中间价记账。公允价值的讲究多得很。麻烦出在，有人次次往一个方向挑价，专挑能把亏损遮住的价。美国证交会 2013 年的执法记录认定，摩根大通没能管住这一关，交易员把组合的价值报高了。",
+   "ja": "金融商品は何でも真ん中の値で帳簿につけよ、という一律の決まりはない。公正価値の会計にはいくつも考慮すべき点がある。問題は、損失を隠すためにいつも同じ側に寄せて値を選ぶときだ。2013年、米証券取引委員会は、ＪＰモルガンの評価管理がトレーダーによる持ち高の過大評価を防げなかったと認定した。"
+  },
+  {
+   "id": "195",
+   "kind": "p",
+   "en": "Two different groups inside the same bank could apply materially different valuations to comparable instruments. External counterparties, meanwhile, valued certain positions approximately $500 million below the CIO's marks. The disagreement contributed to collateral demands.",
+   "zh": "一家银行里，两个部门给相近的合约估价，已经能差出一大截。再问问门外的交易对手，有一批头寸，人家算下来比 CIO 账上低了约 5 亿美元。补交抵押品的要求跟着就来了。",
+   "ja": "同じ銀行の二つの部署でも、似通った商品にずいぶん違う値をつけていた。外の取引相手に至っては、一部の持ち高をＣＩＯの帳簿より約5億ドル低く見ていた。差額は追加担保の請求となって戻ってきた。"
+  },
+  {
+   "id": "197",
+   "kind": "figure",
+   "en": "THE DISAGREEMENT WITH REALITY\nAdditional first-quarter losses implied by Investment Bank valuations\n$750M\nValuation gap on certain positions with external counterparties\n$500M\nSeparate findings disclosed by the SEC. These amounts concern different valuation comparisons and must not be added together.",
+   "zh": "两道价差\n改用行内投行部的估值，第一季还得多记损失约\n7.5 亿美元\n一批头寸与外部交易对手的估值相差约\n5 亿美元\n美国证交会披露了两组不同的对照，金额不能相加。",
+   "ja": "食い違った二つの値付け\n行内の投資銀行部門の評価なら、第1四半期に増える損失はおよそ\n7億5千万ドル\n一部の持ち高で、外部の相手方との評価差はおよそ\n5億ドル\n米証券取引委員会が明らかにした別々の比較。二つの額は合算できない。",
+   "layout": "compare",
+   "groups": [
+    1,
+    3,
+    5
+   ],
+   "series": [
+    [
+     2,
+     750
+    ],
+    [
+     4,
+     500
+    ]
+   ]
+  },
+  {
+   "id": "198",
+   "kind": "p",
+   "en": "There is a particularly cruel feature of financial markets that becomes apparent here. You may be able to persuade an internal accounting system that your portfolio is worth a certain amount. You cannot necessarily persuade your counterparty. When two institutions exchange collateral against a derivatives contract, disagreements about valuation can become demands for actual money.",
+   "zh": "市场有一点尤其冷酷。你说这本账值这么多，行里的会计系统也许认。签了合约的对家，可不一定认。衍生品两头要按市值交抵押品的时候，争的那几个小数点能变成一张要真金白银的催款单。",
+   "ja": "市場の容赦のないところが、ここに出る。うちの持ち高にはこれだけの値打ちがある。そう言って社内の会計を通すことはできるかもしれない。だが契約の向こうにいる人までうなずくとは限らない。時価に応じて担保を差し入れる取引では、意見の違いが現金の請求書になる。"
+  },
+  {
+   "id": "202",
+   "kind": "p",
+   "en": "The spreadsheet can be negotiated. The cash obligation cannot always be negotiated away.",
+   "zh": "表格里的数，有商量。到点要交的钱，未必商量得掉。",
+   "ja": "表計算の数字なら話し合える。払うべき金まで話し合いで消えるとは限らない。"
+  },
+  {
+   "id": "204",
+   "kind": "h",
+   "en": "10 · The Anatomy of a $6.2 Billion Loss",
+   "zh": "10　62 亿美元是怎么亏掉的",
+   "ja": "10　62億ドルはどう消えたか"
+  },
+  {
+   "id": "205",
+   "kind": "p",
+   "en": "On March 23, Ina Drew’s office orders the traders to curtail trading. But stopping a strategy does not make its outstanding positions disappear. This is an important distinction for anyone building automated financial systems. A kill switch can prevent new positions from being opened.",
+   "zh": "3 月 23 日，伊娜·德鲁掌管的办公室下令收手。策略叫停了，老仓可不会凭空消失。做自动交易系统的人尤其得记住这个分别。紧急开关一按，确实可以拦下新的开仓指令。",
+   "ja": "3月23日、アイナ・ドリューの率いるＣＩＯが取引に歯止めをかけた。だが、戦略を止めても持ち高は消えない。取引の自動化に携わる人には、とりわけ大切な区別だ。非常停止のスイッチを押せば、新たな建玉を防げる。"
+  },
+  {
+   "id": "209",
+   "kind": "p",
+   "en": "It cannot necessarily eliminate the risk embedded in existing positions. JPMorgan still owns an enormous collection of credit derivatives. Those instruments continue changing in value. They still require management, collateral and, eventually, an orderly exit. In early April, the whale becomes a public phenomenon. On April 13, the chief executive dismisses the controversy.",
+   "zh": "可原来那些合约里的风险，开关未必管得了。摩根大通手里还有一大把信用衍生品，分分秒秒在变价。还得有人看，还得交抵押品，早晚还得想个办法有秩序地退出来。4 月初，伦敦鲸上了报。4 月 13 日，戴蒙说，别大惊小怪。",
+   "ja": "すでに引き受けたリスクまでは止まらない。ＪＰモルガンの手元には大量の信用デリバティブが残り、刻々と値を変えている。管理する人も担保も要る。いずれは混乱を起こさずに手じまわなければならない。4月初め、鯨が紙面をにぎわせる。13日、ダイモンは騒ぐほどのことはないと答える。"
+  },
+  {
+   "id": "213",
+   "kind": "p",
+   "en": "On April 30, corporate risk management takes control of the portfolio. On May 10, JPMorgan announces approximately $2 billion in second-quarter trading losses to date. On July 13, the bank reveals that its first-quarter financial statements require restatement. The accounting damage and the economic damage are finally becoming visible together.",
+   "zh": "4 月 30 日，集团风险管理部门接管这本账。5 月 10 日，摩根大通公布，第二季开季到这一天，大约已经亏去 20 亿美元。7 月 13 日，又宣布第一季的财务报表得重做。账是怎么记坏的，钱是怎么亏出去的，两件事终于一道浮出了水面。",
+   "ja": "4月30日、グループのリスク管理部門が勘定を引き継いだ。5月10日、銀行は第2四半期に入ってすでに約20億ドルを失ったと公表する。7月13日、今度は第1四半期決算を訂正すると発表した。帳簿の傷と、取引そのものの傷が、ようやく一緒に水面に出た。"
+  },
+  {
+   "id": "217",
+   "kind": "figure",
+   "series": [
+    [
+     1,
+     700000000
+    ],
+    [
+     2,
+     1400000000
+    ],
+    [
+     3,
+     5800000000
+    ],
+    [
+     4,
+     6200000000
+    ]
+   ],
+   "en": "THE EXPANDING LOSS · Historical reporting milestones\nQ1 original mark: Cumulative trading loss $0.7B\nQ1 revised: Cumulative trading loss $1.4B\nFirst half: Cumulative trading loss $5.8B\nFull year: Cumulative trading loss $6.2B\nFirst-quarter valuation adjustment · $660M\nReduction in reported revenue\nFirst-quarter net income adjustment · $459M\nAfter-tax reduction\nThe original and revised first-quarter figures refer to the same period. These are cumulative milestones and must not be added together. Sources: Senate investigation, SEC enforcement record and JPMorgan's July 2012 disclosures.",
+   "zh": "亏损怎样扩大 · 先后披露的累计数\n第一季，原估值　亏 7 亿美元\n第一季，修订后　亏 14 亿美元\n上半年　亏 58 亿美元\n全年　亏 62 亿美元\n第一季估值调整　6.6 亿美元\n营业收入调减额\n第一季净利润调整　4.59 亿美元\n税后调减额\n前两项说的是同一季，四个累计数不能相加。资料来自参议院调查、美国证交会执法文件和摩根大通 2012 年 7 月的披露。",
+   "ja": "膨らむ損失　公表された累計額を追う\n第1四半期、当初の評価　7億ドルの損\n第1四半期、訂正後　14億ドルの損\n上半期　58億ドルの損\n通年　62億ドルの損\n第1四半期の評価修正　6億6千万ドル\n収益の減額\n第1四半期の純利益修正　4億5,900万ドル\n税引き後の減額\n初めの二つは同じ四半期。いずれも累計額で足し合わせることはできない。上院の調査、米証券取引委員会の処分資料、ＪＰモルガンの2012年7月の開示による。"
+  },
+  {
+   "id": "219",
+   "kind": "p",
+   "en": "The second-quarter loss alone amounts to approximately $4.4 billion. By December, the total reaches $6.2 billion. And yet the most extraordinary aspect of the ending is still to come.",
+   "zh": "单是第二季就亏掉约 44 亿美元。12 月，全年合计 62 亿。可结局里最叫人意外的一笔，还没写呢。",
+   "ja": "第2四半期だけで約44億ドルを失った。12月には年間の損失が62億ドルに達した。だが、この結末でいちばん驚くところはまだ先だ。"
+  },
+  {
+   "id": "222",
+   "kind": "p",
+   "en": "JPMorgan survives. Indeed, it reports record annual net income of approximately $21.3 billion for 2012.",
+   "zh": "摩根大通活了下来。2012 年全年还赚了约 213 亿美元，净利润创下纪录。",
+   "ja": "ＪＰモルガンは生き残った。しかも2012年の純利益は約213億ドル。過去最高だった。"
+  },
+  {
+   "id": "224",
+   "kind": "figure",
+   "en": "THE SCALE OF THE INSTITUTION · 2012\nLondon Whale trading losses\n$6.2B\nJPMorgan annual net income\n$21.3B\nTrading losses are compared with consolidated after-tax net income solely to illustrate scale. These are different accounting measures, not an additive P&L bridge.",
+   "zh": "这是一家多大的银行 · 2012 年\n伦敦鲸交易亏损\n62 亿美元\n摩根大通全年净利润\n213 亿美元\n把交易损失跟集团税后净利润放在一起，给读者一点大小的概念。两者口径不同，不能拿来加减倒推利润。",
+   "ja": "銀行の大きさ　2012年\nロンドンの鯨による取引損失\n62億ドル\nＪＰモルガンの年間純利益\n213億ドル\n取引損失と連結税引き後純利益を並べたのは、規模をつかむため。会計上の性質が違うので、足し引きして利益を逆算することはできない。",
+   "layout": "compare",
+   "groups": [
+    1,
+    3,
+    5
+   ],
+   "series": [
+    [
+     2,
+     6.2
+    ],
+    [
+     4,
+     21.3
+    ]
+   ]
+  },
+  {
+   "id": "225",
+   "kind": "p",
+   "en": "This separates the London Whale from LTCM and Amaranth. Those institutions lost their independent existence. JPMorgan possessed sufficient capital, diversified earnings and institutional capacity to absorb the catastrophe.",
+   "zh": "这便是伦敦鲸跟 LTCM、跟Amaranth的分野。后两家再也没能独立做下去。摩根大通资本厚，挣钱的门路多，整个机构有足够的余力吞下这笔损失。",
+   "ja": "ここがＬＴＣＭやアマランスと違う。あの二社は独立したまま商売を続けられなかった。ＪＰモルガンには厚い自己資本といくつもの収益源があり、組織にこの損を吸収する力が残っていた。"
+  },
+  {
+   "id": "228",
+   "kind": "p",
+   "en": "The whale was mortally wounded. The ocean liner carrying it continued sailing.",
+   "zh": "鲸受了致命伤。载它的远洋巨轮还在往前开。",
+   "ja": "鯨は致命傷を負った。鯨を載せた客船は、そのまま航海を続けた。"
+  },
+  {
+   "id": "231",
+   "kind": "h",
+   "en": "11 · The Trial of the Machine",
+   "zh": "11　风控系统坐上被告席",
+   "ja": "11　裁かれるリスク管理の仕組み"
+  },
+  {
+   "id": "232",
+   "kind": "caption",
+   "en": "Washington, March 15, 2013.",
+   "zh": "华盛顿，2013 年 3 月 15 日。",
+   "ja": "ワシントン、2013年3月15日。"
+  },
+  {
+   "id": "233",
+   "kind": "p",
+   "en": "Our film moves from the glass towers of Canary Wharf into a congressional hearing room. The United States Senate's Permanent Subcommittee on Investigations has spent nine months examining the trades. The resulting investigation does not merely document a failed investment. It examines the systems that were supposed to prevent such a failure.",
+   "zh": "镜头从金丝雀码头的玻璃大楼，切到美国国会的一间听证室。参议院常设调查小组委员会已经追了九个月。亏钱的交易固然要查，原先设计出来防着这种事发生的整套装置，也得一件一件拆开来看。",
+   "ja": "カナリー・ワーフのガラス張りのビルから、米議会の公聴会場に画面が切り替わる。上院の常設調査小委員会がこの取引を調べ始めて九カ月。目の前に積み上がったのは、失敗した投資の記録に加えて、失敗を防ぐための仕組みを一つずつ分解した記録だった。"
+  },
+  {
+   "id": "237",
+   "kind": "figure",
+   "en": "The investigators\nSenators Carl Levin and John McCain led the bipartisan investigation into the trading losses, valuation practices, regulatory oversight and management failures.",
+   "zh": "查案的人\n卡尔·莱文和约翰·麦凯恩两位参议员领衔两党调查，追问交易损失、估值办法、监管和管理层的失职。",
+   "ja": "調べた人々\nカール・レビン、ジョン・マケイン両上院議員が超党派の調査を率い、取引損失や評価方法、当局の監督、経営陣の不手際を追った。"
+  },
+  {
+   "id": "238",
+   "kind": "p",
+   "en": "Their findings transform the story from a trading-floor drama into an institutional autopsy. The risk models had not been silent. The valuation disagreements had not been invisible. The trading positions had not expanded without leaving records.",
+   "zh": "一出交易室里的惊险戏，到这里变成给整家机构做解剖。风险模型说过话。估值分歧，摊开来就看得见。仓位怎样一天天长胖，沿路全有记录。",
+   "ja": "トレーディングルームの活劇は、ここから一つの組織を解剖する話になる。リスクモデルは声を上げていた。値付けの食い違いは目に見えた。持ち高が膨らむ一部始終に記録が残っていた。"
+  },
+  {
+   "id": "242",
+   "kind": "p",
+   "en": "The institution possessed considerable evidence that something was wrong. Yet the evidence had not reliably produced corrective action.",
+   "zh": "出了问题的证据，银行手里一抓一大把。从看见到动手改，偏偏中间那一段老是接不上。",
+   "ja": "具合が悪いことを示す材料なら、行内にいくらでもあった。それを手当てに結びつけるところで、たびたび糸が切れた。"
+  },
+  {
+   "id": "244",
+   "kind": "p",
+   "en": "The regulatory consequences followed.",
+   "zh": "接着，监管机构的罚单到了。",
+   "ja": "やがて当局の処分が下った。"
+  },
+  {
+   "id": "245",
+   "kind": "figure",
+   "en": "THE REGULATORY AFTERMATH · 2013\nSeptember 19 · Coordinated settlement\nSEC, Federal Reserve, OCC and UK Financial Conduct Authority\n$920M\nOctober 16 · CFTC settlement\nSeparate enforcement action concerning conduct in the swaps market\n$100M\nCombined announced penalties across these actions\n$1.02 billion\nThe SEC's $200M penalty is already included in the $920M coordinated settlement. Penalties are separate from the trading losses.",
+   "zh": "事后的罚单 · 2013 年\n9 月 19 日 · 多家机构联合公布和解\n美国证交会、美联储、美国货币监理署和英国金融行为监管局\n约 9.2 亿美元\n10 月 16 日 · 美国商品期货交易委员会和解\n互换市场交易行为另案处理\n1 亿美元\n上述各案公布的罚金合计\n约 10.2 亿美元\n前一笔已含美国证交会罚的 2 亿美元。罚金和交易损失另算。",
+   "ja": "当局の処分　2013年\n9月19日　各当局が歩調を合わせて和解を公表\n米証券取引委員会、米連邦準備制度理事会、米通貨監督庁、英金融行為規制機構\n約9億2千万ドル\n10月16日　米商品先物取引委員会との和解\nスワップ市場での行為をめぐる別件の処分\n1億ドル\n以上の処分で公表された制裁金の合計\n約10億2千万ドル\n米証券取引委員会の2億ドルは最初の9億2千万ドルに含まれる。取引そのものの損失は別勘定。",
+   "layout": "time",
+   "groups": [
+    1,
+    4,
+    7
+   ]
+  },
+  {
+   "id": "247",
+   "kind": "p",
+   "en": "JPMorgan admitted wrongdoing in its settlement with the SEC. In the separate CFTC proceeding, the bank admitted reckless conduct associated with trading in the credit derivatives market. This matters to the predator–prey narrative. The bank was not merely an innocent victim of sophisticated hedge funds. Its own trading conduct and internal control failures became the subject of regulatory action.",
+   "zh": "跟美国证交会和解时，摩根大通承认了过错。商品期货交易委员会另案处理，银行也承认交易员在信用衍生品市场行事鲁莽。讲猎手和猎物的故事，这一页不能跳过。若只讲精明的对冲基金怎样围攻一家无辜的大银行，便把银行自己因何受罚，做了些什么，又放任了些什么，统统漏掉了。",
+   "ja": "米証券取引委員会との和解で、ＪＰモルガンは自らの非を認めた。商品先物取引委員会との別件でも、信用デリバティブ市場でトレーダーが無謀な行為に及んだと認めている。狩人と獲物の話をするなら、ここを飛ばせない。したたかなファンドに善良な銀行が狙われたという筋書きでは、銀行みずからの取引と、それを許した内部管理が処分を受けた事実が抜け落ちる。"
+  },
+  {
+   "id": "251",
+   "kind": "p",
+   "en": "The creature that had exercised substantial influence over the market eventually found itself exposed to the consequences of that influence. Once again, the categories of predator and prey prove remarkably unstable.",
+   "zh": "能把整个市场推着走的那头巨兽，到头来还得承受自己推出来的浪。谁是猎手，谁是猎物，这两个称呼又一次站不住脚了。",
+   "ja": "市場を動かす力を持つ巨体に、自分の立てた波が返ってきた。ここでも、狩人と獲物の名札はすぐに入れ替わる。"
+  },
+  {
+   "id": "253",
+   "kind": "h",
+   "en": "12 · When the Whale Cannot See Itself",
+   "zh": "12　鲸看不见自己",
+   "ja": "12　自分の姿が見えない鯨"
+  },
+  {
+   "id": "254",
+   "kind": "p",
+   "en": "The London Whale introduces an entirely new dimension to our anthology. Amaranth's tragedy was that its position had become larger than its escape route. JPMorgan's tragedy was that an enormous position had become recognizable to outsiders while its internal reporting mechanisms were producing an increasingly unreliable representation of its risk. This creates a particularly dangerous form of information asymmetry.",
+   "zh": "伦敦鲸替这本书添了一重意思。Amaranth 的悲剧在于，仓位长得比出口还大。摩根大通的悲剧在于，门外的人已经一眼认得出它那副大身躯，门里的报表却把它的风险越画越走样。信息不对称到这个地步，尤其险。",
+   "ja": "ロンドンの鯨がこの本にもう一つの視点を加えてくれた。アマランスの悲劇は、出口より大きな体になってしまったことだ。ＪＰモルガンでは、その巨体を外から見分けられるようになる一方で、中から上がっていく報告が、しだいに実際の危うさから遠ざかっていった。情報の差がこういうつき方をすると怖い。"
+  },
+  {
+   "id": "258",
+   "kind": "figure",
+   "en": "THE INVERTED INFORMATION ASYMMETRY\nOutside the institution\nObservable market footprint\nIndependent credit prices\nCounterparty valuations\nGrowing awareness of concentration\nInside the institution\nUnderstated risk measurements\nFavorable portfolio marks\nRepeated limit breaches\nInadequate escalation\nThe paradox\nThe institution possesses more information about its own portfolio than any outsider, yet its internal interpretation of that information can be less reliable.",
+   "zh": "倒过来的信息差\n门外\n市场上看得见的足迹\n独立的信用报价\n交易对手的估值\n越看越清楚，仓位集中在一处\n门内\n风险量小了\n账面价格偏有利\n接连越过限额\n严重性没能充分传到上层\n怪就怪在这里\n最知道这本账里装了什么的，当然是银行自己。可要问这些东西意味着什么，银行自己的解释竟可能最靠不住。",
+   "ja": "情報格差の逆転\n外から見えるもの\n市場に残った跡\n独立した信用取引の値段\n相手方の評価\n一点への集中が見えてくる\n中から見えるもの\n低く出たリスクの値\n都合のよい帳簿の値段\n相次ぐ限度超過\n深刻さが上まで届きにくい\nねじれ\n持ち高の中身をいちばん詳しく知るのは銀行自身だ。その意味を読み解く段になると、外の人間のほうが確かなことをつかんでいる場合がある。",
+   "layout": "compare",
+   "groups": [
+    1,
+    6,
+    11
+   ]
+  },
+  {
+   "id": "259",
+   "kind": "p",
+   "en": "It would be an exaggeration to claim that hedge funds understood every dimension of JPMorgan's portfolio better than the bank itself. But they did not need to. A competitor observing an unusual credit spread might possess a more useful piece of information than a senior executive receiving an elaborate but misleading risk report. The quality of intelligence is not simply a function of the quantity of information available.",
+   "zh": "若说对冲基金比银行自己更懂它的每一笔仓位，未免说过了头。可人家哪用懂这么多？对手只看见一处不寻常的利差，也许就比行长手上那份精美周到、一路把人往偏处引的报告更管用。情报的好坏，不能光数手里有多少页纸。",
+   "ja": "ファンドが銀行以上に取引の隅々まで知っていたというのは言いすぎだ。そこまで知る必要もない。競争相手が見つけた一カ所の妙なスプレッドのほうが、経営幹部の読む、精巧ながら人を誤らせる報告書より役に立つことがある。情報の質は、手に入れた量だけでは決まらない。"
+  },
+  {
+   "id": "263",
+   "kind": "p",
+   "en": "It also depends on whether the institution is capable of accepting what that information reveals.",
+   "zh": "还得看纸上写的事，这个机构肯不肯认。",
+   "ja": "そこに書かれていることを、組織が受け入れられるかどうかにもよる。"
+  },
+  {
+   "id": "264",
+   "kind": "quote",
+   "en": "An organization can possess the truth without allowing the truth to govern its decisions.",
+   "zh": "一家机构可以把真相握在手里，却始终不让真相插手它的决定。",
+   "ja": "真実を手にしながら、何を決めるにも真実に口を出させない。組織にはそういうことができる。"
+  },
+  {
+   "id": "266",
+   "kind": "h",
+   "en": "13 · The Engineering of an Honest Risk System",
+   "zh": "13　如何让风控系统说实话",
+   "ja": "13　正直にものを言うリスク管理の設計"
+  },
+  {
+   "id": "267",
+   "kind": "p",
+   "en": "Fourteen years after the London Whale, we are entering an age in which increasingly sophisticated financial systems may be operated by artificial intelligence. An AI agent can propose a strategy.",
+   "zh": "伦敦鲸过去十四年了。越来越精密的金融系统，往后可能由人工智能掌管。一个智能体可以想出一套策略。",
+   "ja": "ロンドンの鯨から14年。精緻さを増す金融の仕組みを、ＡＩに任せる時代が来ようとしている。あるエージェントが取引戦略を思いつく。"
+  },
+  {
+   "id": "269",
+   "kind": "p",
+   "en": "It can implement that strategy. It can evaluate its performance.",
+   "zh": "它能把策略写出来，跑起来，也能给自己的表现打分。",
+   "ja": "その戦略を形にして運用し、成績をつけることまでできる。"
+  },
+  {
+   "id": "271",
+   "kind": "p",
+   "en": "It can explain unexpected losses. It can recommend modifications to its own risk model. And, if granted inappropriate authority, it might even modify the criteria by which its performance and safety are judged. The London Whale provides a historical warning about this architecture.",
+   "zh": "亏得出乎意料，它能写出解释，能建议修改自己的风险模型。权力给得再多一点，它甚至可能亲手改掉评判自己是否称职、是否安全的标准。伦敦鲸的故事里，就有一声警报是打给这种设计的。",
+   "ja": "予想外の損には理由をつけられる。自分のリスクモデルの改良を提案することもできる。権限の渡し方を誤れば、出来栄えと安全を採点する基準さえ、自分で書き換えかねない。ロンドンの鯨は、こんな設計にまで警鐘を鳴らしている。"
+  },
+  {
+   "id": "275",
+   "kind": "p",
+   "en": "The problem does not require artificial intelligence to emerge. Humans have already demonstrated it quite magnificently. Consider the following distinction.",
+   "zh": "这事当然用不着等人工智能来发明。人已经表演得相当精彩了。请看下面几件事怎样分家。",
+   "ja": "もっとも、ＡＩの発明を待つまでもなかった。人間だけで、じつに見事にやってのけた。そこで仕事をこう分けてみる。"
+  },
+  {
+   "id": "277",
+   "kind": "figure",
+   "art": "07-277.svg",
+   "en": "THE ARCHITECTURE OF FINANCIAL ACCOUNTABILITY",
+   "zh": "金融系统里，谁来向谁交代",
+   "ja": "金融の仕組みの中で、誰が誰に説明するのか",
+   "dim": [
+    340,
+    320
+   ],
+   "legend": {
+    "en": [
+     "Strategy intelligence",
+     "Proposes opportunities and positions",
+     "Independent risk intelligence",
+     "Evaluates exposure and survival constraints",
+     "Execution authority",
+     "Acts only within authorized boundaries",
+     "External reality",
+     "Market prices, collateral, actual fills and P&L",
+     "INDEPENDENT VERIFICATION",
+     "Proposed defensive architecture, not a regulatory standard"
+    ],
+    "zh": [
+     "策略判断",
+     "寻找机会，提出仓位方案",
+     "独立的风险判断",
+     "估算敞口，评估能否撑住",
+     "执行权限",
+     "只在授权范围内行动",
+     "外部事实",
+     "行情、抵押品、实际成交与损益",
+     "独立核实",
+     "一种防御性设计，非监管标准"
+    ],
+    "ja": [
+     "戦略の立案",
+     "機会と持ち高を提案",
+     "独立したリスク評価",
+     "リスクの量と持続の条件を検討",
+     "執行権限",
+     "認められた範囲でのみ執行",
+     "外部の事実",
+     "時価、担保、約定、実損益",
+     "独立検証",
+     "防御のための設計案。規制基準とは異なる"
+    ]
+   },
+   "alt": {
+    "en": "Strategy, independent risk assessment and execution each answer to external prices, fills, collateral and results.",
+    "zh": "策略、独立风控与执行职责分开，都要拿市场报价、实际成交、抵押品和损益来核对。",
+    "ja": "戦略、独立したリスク評価、執行を分け、相場、約定、担保、実損益に照らして確かめる。"
+   }
+  },
+  {
+   "id": "278",
+   "kind": "p",
+   "en": "The strategy should be free to innovate. The risk system should be free to disagree. Neither should possess unlimited authority to redefine the evidence by which it is evaluated. For financial engineers, I would take seven lessons from the whale.",
+   "zh": "做策略的人要有出新招的自由。管风险的人要有唱反调的自由。拿来检验他们的证据算不算数，两边谁都不能随心所欲地改口。给做金融工程的同行，我从鲸身上记下七条。",
+   "ja": "戦略をつくる側には工夫する自由を。リスクを見る側には異を唱える自由を。自分を評価する証拠の定義まで好きに変える権限は、どちらにも与えない。金融の技術者へ、鯨から学んだことを七つ書き留めておく。"
+  },
+  {
+   "id": "282",
+   "kind": "table",
+   "en": "Failure exposed by the London Whale | Defensive engineering principle\nA hedge becomes a speculative position | Measure actual hedge effectiveness against its intended objective.\nRisk models produce reassuring but misleading outputs | Independently validate new models and run old and new versions in parallel.\nRepeated risk-limit breaches become normalized | Require explicit escalation, remediation and time-bounded exceptions.\nInternal valuations diverge from external prices | Reconcile against independent pricing and actual execution evidence.\nA trading halt leaves outstanding exposure | Separate stopping new trades from safely managing existing positions.\nConcentration becomes visible to competitors | Stress-test market impact and available exit liquidity.\nManagement receives incomplete information | Preserve auditable observations, decisions, approvals and exceptions.",
+   "zh": "伦敦鲸露出的破绽 | 设计时怎样防\n对冲做成了投机 | 对照原先要保的东西，量一量究竟保住了多少。\n风险模型报喜，给人错觉 | 新模型交给独立一方验证，新旧并行算一段时间。\n越限成了家常便饭 | 交代清楚报给谁、谁来补救、特许哪天到期。\n账面估值偏离外部价格 | 同独立报价和真正做成的买卖对账。\n下令停手，老仓还在 | 不再开新仓和处置旧仓，分两件事来办。\n对手看得出仓位集中 | 试算撤退时自己会把价钱推多远，还有多少人接。\n上层听到的消息残缺 | 当时看见什么，谁做决定，谁批准过例外，都留得下查得着。",
+   "ja": "鯨がさらした弱み | 設計でどう備えるか\nヘッジが投機に変わる | 守るはずだった対象に戻って、実際の効き目を測る。\n安心させる数字でモデルが判断を誤らせる | 新モデルは別の手で検証し、新旧を並行して動かす。\n限度超過が日常になる | 報告先と是正の手順を定め、例外には期限をつける。\n帳簿の値が外の値と離れる | 独立した気配値、実際の約定と突き合わせる。\n取引を止めても持ち高が残る | 新規取引を止める仕事と、残った持ち高を安全に管理する仕事を分ける。\n相手に集中を見抜かれる | 売買が値を動かす幅と出口の流動性を厳しい条件で試す。\n経営陣に情報が届ききらない | 観測、判断、承認、例外の経緯をあとからたどれるようにする。"
+  },
+  {
+   "id": "283",
+   "kind": "p",
+   "en": "There is a deeper philosophical principle underneath all seven.",
+   "zh": "七条底下，压着同一个道理。",
+   "ja": "七つの根には、同じ考えがある。"
+  },
+  {
+   "id": "284",
+   "kind": "quote",
+   "en": "The system generating the hypothesis should not have unrestricted authority over the system judging the hypothesis.",
+   "zh": "出题的人要是连判卷的规矩也能一手包办，谁来告诉他题做错了？",
+   "ja": "仮説を立てた側に、その仮説を判定する仕組みまで一任してはいけない。"
+  },
+  {
+   "id": "285",
+   "kind": "p",
+   "en": "For anyone building a Quant Lab, an autonomous investment agent or an AI-powered financial institution, this separation is not merely administrative. It is part of the architecture of survival.",
+   "zh": "无论你在搭一间量化实验室，写一个能独立做投资决定的智能体，还是把整家金融机构交给人工智能去运转，这条分界画在哪儿，关乎它活不活得下来。",
+   "ja": "クオンツの研究室を立ち上げる人にも、自律して投資するエージェントやＡＩで動く金融機関をつくる人にも、この一線は生き残るための設計の一部になる。"
+  },
+  {
+   "id": "288",
+   "kind": "h",
+   "en": "Coda · The Whale Was Never Invisible",
+   "zh": "尾声　鲸一直都在那里",
+   "ja": "終幕　鯨は初めから見えていた"
+  },
+  {
+   "id": "289",
+   "kind": "p",
+   "en": "Return to Canary Wharf. The lights continue burning inside the glass towers. JPMorgan continues operating. The credit derivatives market continues trading. A new generation of financial engineers enters the industry. The whale has become a story told in business schools, congressional hearings and risk-management textbooks.",
+   "zh": "再回金丝雀码头看看。玻璃楼里灯还亮着。摩根大通照常开门，信用衍生品照常成交，又一届金融工程师来报到。鲸的故事进了商学院的课堂，进了国会听证记录，进了风险管理的教科书。",
+   "ja": "カナリー・ワーフに戻ろう。ガラスの塔には今夜も明かりがついている。ＪＰモルガンは営業を続け、信用デリバティブには値がつき、新人の金融技術者がやって来る。鯨の話は、経営大学院の教室や議会の公聴会、リスク管理の教科書で語られるようになった。"
+  },
+  {
+   "id": "293",
+   "kind": "p",
+   "en": "But something about that story remains extraordinarily contemporary. The whale did not disappear because its mathematics became insufficiently sophisticated. It did not fail because the institution lacked computers, capital or intelligent personnel. Its greatest vulnerability arose in the widening distance between the financial reality it inhabited and the financial reality it reported to itself.",
+   "zh": "可它离今天近得叫人心惊。鲸落到这一步，数学并不浅，电脑、资本、聪明人，一样也不缺。它最脆弱的地方，是它身处的那个金融世界，跟它一天一天汇报给自己的那个金融世界，离得越来越远。",
+   "ja": "それなのに、どうしてこれほど今日の話に聞こえるのか。鯨には高度な数学もコンピューターも資本も、頭の切れる人間もそろっていた。いちばんの弱みは、自分が泳いでいる金融の世界と、毎日自分に報告して聞かせる金融の世界との間に、広がり続ける隔たりがあったことだ。"
+  },
+  {
+   "id": "297",
+   "kind": "p",
+   "en": "Other creatures had begun observing its movements. Its own instruments had begun issuing warnings. Its counterparties had begun challenging its valuations. Reality was providing evidence from every direction.",
+   "zh": "旁的鱼在看它怎样游。自家的仪表在报警。对手追问它凭什么标这个价。现实从四面八方递来了证据。",
+   "ja": "ほかの魚はその泳ぎ方を見ていた。手元の計器は警告を発していた。相手方は値付けに異議を申し立てた。現実は四方八方から証拠を届けてくれていた。"
+  },
+  {
+   "id": "301",
+   "kind": "p",
+   "en": "The institution struggled to turn that evidence into action. Perhaps the most dangerous form of blindness in finance is not the inability to see. Perhaps it is the ability to see and the authority to look away.",
+   "zh": "这家银行却迟迟没能把这些证据变成行动。金融世界里，最危险的一种眼盲，也许是看得见，又恰好有权把脸转开。",
+   "ja": "それを行動に移すのが、この銀行には難しかった。金融でいちばん恐ろしいのは、見えていながら、目をそらす権限まで持っていることかもしれない。"
+  },
+  {
+   "id": "304",
+   "kind": "quote",
+   "en": "The market does not care how your risk is reported. It cares how your obligations are settled.",
+   "zh": "市场不管你怎么报风险。到结账那天，它看你拿什么付。",
+   "ja": "市場が問うのは、リスクをどう報告したかではない。期日にどう決済するかだ。"
+  },
+  {
+   "id": "306",
+   "kind": "field",
+   "art": "07-306.svg",
+   "en": "The Self-Blinded Whale\nThe original predator\nA dominant credit derivatives trading operation\nThe eventual prey\nAn enormous, increasingly constrained synthetic credit portfolio\nThe visible weakness\nObservable market footprint and concentrated index exposure\nThe internal weakness\nUnreliable measurement, valuation and escalation\nThe mechanism\nAdverse spread movements, constrained exit and collateral pressure\nThe opposing participants\nHedge funds recognizing opportunities on the other side\nThe resolution\nBank-managed risk reduction, restatement and regulatory enforcement\nThe smaller fish could see the waves.\nThe whale had forgotten to look at the ocean.",
+   "zh": "蒙住自己眼睛的鲸\n原来的捕食者\n占尽优势的信用衍生品交易部门\n最后的猎物\n体量庞大、转身越来越难的合成信用组合\n明处的软肋\n交易留下痕迹，风险集中在少数指数上\n内部的软肋\n计量、估值、逐级上报都不可靠\n局是怎么形成的\n利差朝不利方向变动，平仓受限，抵押品压力上升\n对手\n看出反向交易机会的对冲基金\n收场\n银行自行削减风险、重述业绩，监管机构执法\n小鱼都看见了浪。\n鲸却忘了看看海。",
+   "ja": "自分の目をふさいだ鯨\n元の狩人\n大きな力を持つ信用デリバティブ部門\n最後の獲物\n巨額で、身動きの取れなくなった合成クレジットの持ち高\n見える弱点\n市場に残した足跡と指数への集中\n内部の弱点\n計測、値付け、上層部への報告が頼りにならなかった\n仕組み\n信用スプレッドが不利に動き、手じまいが難しくなり、担保を求められる\n反対側にいた者\n逆の売買に機会を見たヘッジファンド\n結末\n銀行によるリスクの削減、決算の訂正、当局の処分\n小魚には波が見えていた。\n鯨は海を見るのを忘れていた。",
+   "dim": [
+    320,
+    150
+   ],
+   "legend": {
+    "en": [
+     "THE ASYMMETRY OF SELF-KNOWLEDGE"
+    ],
+    "zh": [
+     "自知之明的不对称"
+    ],
+    "ja": [
+     "自己認識の非対称性"
+    ]
+   },
+   "alt": {
+    "en": "The rings spreading above the whale are easier to see than the whale below.",
+    "zh": "鲸在水下，头顶的涟漪一圈圈传得老远。",
+    "ja": "水中の鯨よりも、水面に広がる波紋が先に目に入る。"
+   }
+  },
+  {
+   "id": "318",
+   "kind": "tail",
+   "art": "07-318.svg",
+   "en": "",
+   "zh": "",
+   "ja": "",
+   "dim": [
+    345,
+    150
+   ],
+   "legend": {
+    "en": [],
+    "zh": [],
+    "ja": []
+   },
+   "alt": {
+    "en": "Six tall buildings tip one after another over the same waterline.",
+    "zh": "同一条水线上，六座楼一座接一座倾斜。",
+    "ja": "同じ水際に立つ六つのビルが順に傾いていく。"
+   }
+  },
+  {
+   "id": "letter",
+   "kind": "letter",
+   "en": "One family office. Several of the most powerful banks on Earth. Billions of dollars of exposure hidden between their separate balance sheets. When the margin calls arrived, the lenders discovered that their greatest enemies were one another.\nDarling, our next story is practically a ready-made Hollywood thriller about the prisoner’s dilemma. Archegos will introduce a new species of financial predator. The creditor who must escape before the other creditors do.\nAnd with that episode, we will complete Act II. The fall of the financial gods.",
+   "zh": "一家家族办公室，几家世界上最有势力的银行。几十亿美元的风险，藏在一张张彼此隔开的资产负债表之间。等追保通知来了，债主们才发现，最大的对手是别的债主。\n亲爱的，拿囚徒困境拍一部好莱坞惊险片，下一章几乎是现成的剧本。到了 Archegos 这一案，金融森林里还会跑出一种新猎手。非得赶在别的债主前面脱身的债主。\n讲完它，第二幕就落幕了。金融诸神的黄昏。",
+   "ja": "一族の資産を管理する会社が一つ。世界有数の銀行が何行も。別々の貸借対照表の隙間に、何十億ドルものリスクが隠れていた。追加担保を求める段になって、貸し手は悟る。いちばんの敵はほかの貸し手だった。\nねえ、次の話はそのままハリウッドで映画にできそうだよ。囚人のジレンマを描いたスリラー。Archegosで登場する新種の狩人は、ほかの債権者より先に逃げなくてはならない債権者だ。\nこの話で第二幕の幕が下りる。金融の神々の黄昏だ。"
+  }
+ ],
+ "refs": [
+  [
+   "https://www.govinfo.gov/content/pkg/CHRG-113shrg80222/html/CHRG-113shrg80222.htm",
+   "Senate hearing · March 15, 2013, including contemporary reporting in the exhibits"
+  ],
+  [
+   "https://www.sec.gov/Archives/edgar/data/19617/000001961712000248/jpmc2q12exhibit993.htm",
+   "JPMorgan CIO Task Force update, July 13 2012, SEC-filed slides"
+  ],
+  [
+   "https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/REPORT%20-%20JPMorgan%20Chase%20Whale%20Trades%20(3-15-13).pdf",
+   "US Senate · JPMorgan Chase Whale Trades, March 15, 2013, pp. 32, 35, 180 and 182"
+  ],
+  [
+   "https://www.hsgac.senate.gov/subcommittees/investigations/rep/senate-investigations-subcommittee-holds-hearing-and-releases-report-on-jpmorgan-chase-whale-trades/",
+   "US Senate · JPMorgan Chase Whale Trades, investigation summary"
+  ],
+  [
+   "https://www.cftc.gov/PressRoom/PressReleases/6737-13",
+   "CFTC release 6737-13, October 16 2013"
+  ],
+  [
+   "https://www.fortune.com/2012/05/16/the-hedge-funds-that-are-profiting-off-jpmorgans-bad-trade/",
+   "Fortune, Stephen Gandel, May 16 2012"
+  ],
+  [
+   "https://elischolar.library.yale.edu/journal-of-financial-crises/vol1/iss2/4/",
+   "Zeissler and Metrick, Yale London Whale C, 2019"
+  ],
+  [
+   "https://www.sec.gov/newsroom/press-releases/2013-187",
+   "SEC release 2013-187, September 19 2013"
+  ],
+  [
+   "https://www.sec.gov/Archives/edgar/data/19617/000001961712000264/jpm-2012063010q.htm",
+   "JPMorgan Q2 2012 Form 10-Q"
+  ],
+  [
+   "https://www.fca.org.uk/publication/final-notices/jpmorgan-chase-bank.pdf",
+   "FCA · Final notice, September 18, 2013, §§ 2 and 4"
+  ],
+  [
+   "https://www.sec.gov/Archives/edgar/data/19617/000119312512301391/d379832dex991.htm",
+   "JPMorgan restatement announcement July 13 2012"
+  ],
+  [
+   "https://www.jpmorganchase.com/ir/news/2013/id-733786",
+   "JPMorgan full-year earnings, January 16 2013"
+  ],
+  [
+   "https://elischolar.library.yale.edu/journal-of-financial-crises/vol1/iss2/2/",
+   "Yale London Whale A and B, 2019"
+  ],
+  [
+   "https://www.nber.org/papers/w10755",
+   "Brunnermeier & Pedersen · Predatory Trading, NBER 10755"
+  ],
+  [
+   "https://www.fdic.gov/system/files/2024-07/2012-ad-95-96-97_c_1116.pdf#page=60",
+   "Senate report in the FDIC record · IG9 structure and the launch of Series 9, p. 32"
+  ]
+ ],
+ "trace": {
+  "en": "On page 182 of the [Senate staff report][3], find the two readings for January 27. What changed between them was the instrument used to measure danger.",
+  "zh": "翻到[美国参议院调查报告][3]第 182 页。1 月 27 日，同一批头寸，两次读数。换掉的，是量危险的那把尺。",
+  "ja": "[米上院スタッフ報告書][3]の182ページで1月27日の二つの数値を探そう。同じ日の同じ建玉。取り替えたのは危険を測る物差しだった。"
+ }
+}

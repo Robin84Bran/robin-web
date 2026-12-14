@@ -1,0 +1,1495 @@
+{
+ "episode": 15,
+ "blocks": [
+  {
+   "id": "11",
+   "kind": "title",
+   "en": "The Summer of Glass Vaults",
+   "zh": "玻璃金库之夏",
+   "ja": "ガラスの金庫の夏"
+  },
+  {
+   "id": "12",
+   "kind": "deck",
+   "en": "How the collapse of an algorithmic dollar exposed the hidden architecture of digital finance, and how Robin Xie left while a dollar was still almost a dollar.",
+   "zh": "千方百计守住一美元的算法，裂开了一道缝。趁一美元还差不多值一美元，Robin Xie 走出了金库。缝隙里露出了数字金融的另一面。",
+   "ja": "アルゴリズムで価値を保つドルが揺れ、デジタル金融の奥が透けて見えた。まだ1ドルがほぼ1ドルで通るうちに、Robin Xieは金庫を出た。"
+  },
+  {
+   "id": "13",
+   "kind": "figure",
+   "art": "15-13.svg",
+   "en": "MAY–NOVEMBER 2022\nThe vaults were transparent.\nThe money was programmable.\nThe promises were extraordinary.\nThen somebody asked for their money back.",
+   "zh": "2022 年 5 月至 11 月\n金库是透明的。\n钱是可以编程的。\n许下的回报好得惊人。\n后来，有人来取钱了。",
+   "ja": "2022年5月から11月\n金庫は透き通っていた。\nお金はプログラムで動いた。\n約束された見返りは目を見張るものだった。\nやがて、預けた金を返してほしいと人が来た。",
+   "dim": [
+    340,
+    210
+   ],
+   "legend": {
+    "en": [
+     "TERRA",
+     "3AC",
+     "CELSIUS",
+     "THE CONTAGION OF DIGITAL TRUST"
+    ],
+    "zh": [
+     "Terra",
+     "3AC",
+     "Celsius",
+     "数字世界的信任危机蔓延"
+    ],
+    "ja": [
+     "Terra",
+     "3AC",
+     "Celsius",
+     "デジタルの信用不安が広がる"
+    ]
+   },
+   "alt": {
+    "en": "Cracks cross three linked vaults marked Terra, 3AC and Celsius.",
+    "zh": "三座相连的金库上爬满裂纹，分别标着 Terra、3AC 和 Celsius。",
+    "ja": "テラ、スリー・アローズ、セルシウス。つながる三つの金庫にひびが走る。"
+   }
+  },
+  {
+   "id": "14",
+   "kind": "h",
+   "en": "Overture · The Last Half Cent",
+   "zh": "序幕　最后半美分",
+   "ja": "序幕　最後の半セント"
+  },
+  {
+   "id": "15",
+   "kind": "caption",
+   "en": "Monday, May 9, 2022.",
+   "zh": "2022 年 5 月 9 日，星期一。",
+   "ja": "2022年5月9日、月曜日。"
+  },
+  {
+   "id": "16",
+   "kind": "p",
+   "en": "Half a cent. That is how far a dollar had slipped when Robin Xie decided to let it go. As she remembers that Monday, one TerraUSD could still fetch about $0.995. To someone idly watching the market, half a cent might hardly register. To someone looking after money, it might be something else entirely.",
+   "zh": "半美分。按 Robin Xie 的记忆，那个星期一，她决定放手的时候，一枚 TerraUSD 还能换到约 0.995 美元。离一美元就差这么点。随手看看行情的人，眼睛一眨也许就过去了。替钱把关的人，看到的却可能是另一回事。",
+   "ja": "半セント。Robin Xieがそのドルを手放すと決めたとき、足りなかったのはそれだけだった。あの月曜日、テラUSDはまだ1枚およそ0.995ドルで換えられたと、彼女は覚えている。相場をぼんやり眺めていたら、目にも留まらない差だ。お金を守る立場にいると、別のものに見えることがある。"
+  },
+  {
+   "id": "20",
+   "kind": "p",
+   "en": "A warning. TerraUSD is sold as a stablecoin. It aims to be worth one US dollar. A savings protocol built around it has been offering a yield close to twenty percent. Billions have come in. Promising a dollar is one thing. Having a dollar there when somebody asks for it is another.",
+   "zh": "警讯。TerraUSD 卖的是「稳定」二字，一枚币，目标是稳在一美元。围绕它做的一门储蓄生意，给过接近两成的年收益。几十亿美元被吸引进来。可说好给你一美元，和你伸手来要的时候，真有一美元等着你，是两回事。",
+   "ja": "警告だ。テラUSDの売り文句は、価値の安定した通貨、ステーブルコイン。一枚が米ドルの1ドルに連動することを目指す。それを預かる仕組みが、年に2割近い利回りをうたってきた。何十億ドルものお金が集まった。1ドルを約束することと、返してくれと言われたときにその1ドルを用意できることには、距離がある。"
+  },
+  {
+   "id": "24",
+   "kind": "p",
+   "en": "Robin Xie decides to leave. She does not need to know precisely when the system will collapse. She does not need to establish that the entire mechanism is fraudulent. She does not need to wait for the market to confirm her suspicions.",
+   "zh": "Robin 决定走了。用不着算准这套东西哪一刻会垮。用不着拿出证据，证明从头到尾都是骗局。也用不着等市场来替她证实那点不安。",
+   "ja": "Robinはここで出る。いつ仕組みが崩れるか、時刻まで当てる必要はない。すべてが詐欺だと立証する必要もない。心配したとおりだったと、市場が裏づけてくれるまで待たなくてもいい。"
+  },
+  {
+   "id": "28",
+   "kind": "p",
+   "en": "Is the interest still to come worth the chance of finding the door locked? She remembers parting with the last of her UST that day, at about $0.995. One of the most ambitious monetary experiments in the history of cryptocurrency is coming apart. How much time separated her exit from the worst of the run?",
+   "zh": "剩下那点利息，值不值得拿本金有一天取不出来的风险去换？她记得，就在那天，手里最后的 UST 以大约 0.995 美元卖掉了。加密货币史上野心最大的一场货币实验，正在散架。从她出门到挤兑最凶的那一段，中间隔了多久？",
+   "ja": "この先もらえる利息のために、扉に鍵がかかって元手を取り出せなくなる危険を引き受けるか。彼女の記憶では、その日のうちに手元のUSTを最後の一枚まで約0.995ドルで売った。暗号資産の歴史でもひときわ野心的な通貨実験が、ほどけ始めていた。彼女が出た時と、取り付けが激しさを増す時の間に、どれだけの隔たりがあったか。"
+  },
+  {
+   "id": "32",
+   "kind": "p",
+   "en": "Perhaps only hours.",
+   "zh": "照她回想，也许就几个钟头。",
+   "ja": "思い返せば、ほんの数時間だったかもしれない。"
+  },
+  {
+   "id": "34",
+   "kind": "h",
+   "en": "01 · The Man Who Wanted to Reinvent the Dollar",
+   "zh": "01　想重新发明美元的人",
+   "ja": "01　ドルを一からつくり直そうとした男"
+  },
+  {
+   "id": "35",
+   "kind": "figure",
+   "en": "Do Kwon · The Architect of Terra\nCo-founder of Terraform Labs and one of the principal figures behind an ambitious attempt to construct a decentralized monetary ecosystem.",
+   "zh": "权道亨（Do Kwon）· Terra 的设计者\nTerraform Labs 联合创始人，想建一个去中心化的货币世界。他是这场实验的主角之一。",
+   "ja": "ド・クォン　テラの設計者\nテラフォーム・ラボの共同創業者。分散型の通貨圏をつくろうとした大がかりな実験の中心人物の一人。"
+  },
+  {
+   "id": "36",
+   "kind": "p",
+   "en": "The intellectual ambition of Terra was substantial. Traditional stablecoins generally attempt to maintain a fixed value through reserves consisting of assets such as cash and government securities. TerraUSD, commonly known as UST, pursued a different architecture. Its value depended primarily upon a programmable conversion relationship with another cryptocurrency, LUNA.",
+   "zh": "Terra 想做的事，胆子很大。常见的法币储备型稳定币，靠现金、政府债券之类的资产，争取把币价稳住。TerraUSD，简称 UST，主要靠一段写进程序里的兑换关系，另一头连着一种加密货币，叫 LUNA。",
+   "ja": "テラが目指したものは大きかった。法定通貨を裏付けにする一般的なステーブルコインは、現金や国債などを準備資産として価格を保とうとする。テラUSD、通称USTが主に頼ったのは、プログラムに書き込んだ交換の仕組みだ。その相手はLUNAというもう一つの暗号資産だった。"
+  },
+  {
+   "id": "40",
+   "kind": "p",
+   "en": "The system was intended to maintain monetary stability through economic incentives rather than through a conventional dollar reserve backing every outstanding token. The promise was extraordinarily attractive. A digital dollar that could expand with demand. A financial system operating continuously.",
+   "zh": "每发一枚币，不必照例往库里存一美元。只要把生意设计得让人有利可图，自然会有人来帮你把币价推回一美元。多诱人的许诺。要的人多了，就能跟着多发的数字美元。一套昼夜不停的金融系统。",
+   "ja": "一枚を発行するたびに1ドルを金庫へ入れなくてもいい。得になる売買の機会をつくっておけば、取引をする人の手で価格が1ドルに戻ってくるはずだ。なんとも魅力的な約束だった。需要に合わせて増やせるデジタルのドル。昼も夜も止まらない金融の仕組み。"
+  },
+  {
+   "id": "44",
+   "kind": "p",
+   "en": "An ecosystem in which monetary stability could emerge from mathematical rules and market participation. For an engineer, there was something genuinely fascinating about the experiment. For a risk manager, there was an equally fascinating question. What happened if the market participants upon whom the mathematical rules depended collectively lost confidence?",
+   "zh": "数学定好规矩，众人入场交易，一种货币就能自己稳下来。做工程的人怎能不好奇？管风险的人也好奇，问的却是另外一句。要是数学指望的那群人，忽然一起不信了呢？",
+   "ja": "数学で規則を決め、人々が取引に加わる。そこから通貨の安定がおのずと生まれる。技術者なら興味を引かれるだろう。リスクを預かる者にも同じくらい気になる問いがある。数学があてにしているその人たちが、一斉に信じるのをやめたらどうなるか。"
+  },
+  {
+   "id": "48",
+   "kind": "h",
+   "en": "02 · The Two Coins That Held Each Other Up",
+   "zh": "02　两枚互相撑着的币",
+   "ja": "02　支え合う二枚のコイン"
+  },
+  {
+   "id": "49",
+   "kind": "p",
+   "en": "The original Terra protocol allowed participants to exchange one UST for approximately one dollar's worth of LUNA through its conversion mechanism, subject to applicable parameters and costs. Under ordinary circumstances, this provided an incentive to correct deviations from the dollar peg.",
+   "zh": "按 Terra 原先的规则，1 枚 UST 可以通过协议换成价值大约 1 美元的 LUNA，实际还要看当时的参数和费用。平常币价只要偏离一美元，就给了别人赚差价、顺手把币价扳回来的机会。",
+   "ja": "当初のテラには、手数料やその時点の条件はあるものの、1 USTをほぼ1ドル相当のLUNAと交換できる仕組みがあった。平時なら1ドルとのずれが利ざやを稼ぐ機会になり、差を縮める方向に売買を促す。"
+  },
+  {
+   "id": "51",
+   "kind": "figure",
+   "en": "THE ALGORITHMIC PEG · Simplified intended mechanism\n$1.02\nUST above the peg\nLUNA can be burned to create UST.\nAdditional UST supply may bring its price down.\n$0.98\nUST below the peg\nUST can be burned in exchange for LUNA.\nReduced UST supply may help restore its price.\nIntended economic mechanism, not a guaranteed redemption into actual US dollars. Real execution depended on protocol capacity, market prices, spreads and liquidity.",
+   "zh": "算法怎样守住一美元 · 设计原理简图\n1.02 美元\nUST 高于一美元\n销毁 LUNA，换出新的 UST。\nUST 多了，价格有望回落。\n0.98 美元\nUST 低于一美元\n销毁 UST，换出 LUNA。\n市面上的 UST 少了，价格有望回升。\n这是设计者的算盘，协议并不保证兑付真美元。换得成多少，还要看系统处理能力、市价、买卖差价和市场里有多少人愿意接。",
+   "ja": "アルゴリズムで1ドルを保つ　設計のあらまし\n1.02ドル\nUSTが1ドルを上回る\nLUNAを消却してUSTを新たに発行できる。\nUSTの供給が増えれば値下がりが期待できる。\n0.98ドル\nUSTが1ドルを下回る\nUSTを消却してLUNAに換えられる。\nUSTの供給が減れば値が戻るかもしれない。\nあくまで設計上の働き。米ドルで払い戻す保証はない。実際に換えられる量は処理能力、市場価格、売買の値差、流動性にも左右される。",
+   "layout": "compare",
+   "groups": [
+    1,
+    5,
+    9
+   ]
+  },
+  {
+   "id": "52",
+   "kind": "p",
+   "en": "There is an extraordinary subtlety hidden in the design. The system does not necessarily give a distressed UST holder an actual dollar. It gives the holder an amount of another cryptocurrency calculated to be worth a dollar under the mechanism. The holder must then be able to realize that value.",
+   "zh": "微妙就微妙在这一美元上。着急脱身的 UST 持有人，换回来的可能是另一种币。程序算了算，说这么多枚，值一美元。可你还得找得到买家，真肯拿一美元来换。",
+   "ja": "微妙なのは、この1ドルだ。USTを手放したい一心で交換しても、手にするのは別の暗号資産かもしれない。プログラムの計算では、これだけの枚数が1ドル分だという。次に、実際に1ドル出して買ってくれる人が要る。"
+  },
+  {
+   "id": "56",
+   "kind": "p",
+   "en": "This distinction becomes critical during a crisis. If confidence in UST deteriorates, the conversion mechanism increases the supply of LUNA. If the market cannot absorb that additional LUNA without substantial price declines, progressively larger quantities of LUNA may be required to support further conversions. The mechanism designed to preserve the stability of one asset can destabilize the other asset upon which that stability depends.",
+   "zh": "一出事，这点差别就要命。对 UST 没了信心，大家争着换，LUNA 越发越多。要是市场吃不下，价格就往下掉。下一枚 UST 再来换，得多发些 LUNA 才凑得够一美元。原本为了稳住前一种币的办法，动摇了它赖以站稳的后一种币。",
+   "ja": "危機になると、この差が決定的になる。USTへの信用が揺らぎ、交換が増えると、LUNAが増発される。それだけの量を市場で吸収できずに価格が下がると、次の1 USTを交換するにはもっと多くのLUNAが要る。一方の通貨を支える仕組みが、頼みの綱であるもう一方を揺るがす。"
+  },
+  {
+   "id": "60",
+   "kind": "p",
+   "en": "The Richmond Federal Reserve's post-mortem identifies precisely this feedback as central to the collapse.",
+   "zh": "里士满联储事后复盘时，点出的崩盘关键，正是这个循环。",
+   "ja": "リッチモンド連銀が事後の分析で崩壊の鍵に挙げたのも、この循環だった。"
+  },
+  {
+   "id": "61",
+   "kind": "quote",
+   "en": "The two coins were connected by mathematics. They were also connected by confidence.",
+   "zh": "牵着两枚币的，一根线是数学，另一根叫信心。",
+   "ja": "二枚のコインを結んでいたのは数学だった。もう一本、信用という糸でもつながっていた。"
+  },
+  {
+   "id": "62",
+   "kind": "h",
+   "en": "03 · The Most Expensive Twenty Percent in Finance",
+   "zh": "03　金融史上最贵的两成利息",
+   "ja": "03　金融史上もっとも高くついた二割の利回り"
+  },
+  {
+   "id": "63",
+   "kind": "p",
+   "en": "Now enter Anchor Protocol. Anchor drew billions of UST into its lending market by offering depositors close to 20% a year. Imagine that earlier rate, around 19.5% a year, on something presented to you as the equivalent of a dollar. The yield resembles the return of a highly successful investment fund.",
+   "zh": "轮到 Anchor 登场了。把 UST 放进这套借贷协议，曾经一年能赚将近两成。数十亿枚 UST 就这样进了 Anchor。想想早先那个年化 19.5% 左右的数字。人家说你存的是个差不多等于美元的东西，给的回报却像一只做得相当漂亮的投资基金。",
+   "ja": "ここでアンカーの登場だ。USTを預けると年に2割近い利回りがつく。そうして何十億枚ものUSTがこの貸し借りの仕組みに集まった。当初うたっていた年に約19.5％という数字を考えてみよう。ドル同然といわれるものを預けて、大成功を収めたファンド並みの収益が得られる。"
+  },
+  {
+   "id": "67",
+   "kind": "p",
+   "en": "The displayed price resembles cash. And the withdrawal interface resembles an ordinary savings account. Those three characteristics produce a remarkably persuasive financial experience. But they do not necessarily belong together.",
+   "zh": "看报价，像现金。点开提款那一页，像银行活期账户。三样拼在一起，很难不心动。可凭什么三样好处能生在同一个地方？",
+   "ja": "値段の表示は現金のようだ。引き出しの画面は見慣れた普通預金のようだ。三つそろうと、実に心を動かされる。だが、そもそも三つが同居できる道理はどこにあるだろう。"
+  },
+  {
+   "id": "71",
+   "kind": "model",
+   "en": "The seduction of stablecoin yield",
+   "zh": "稳定币利息有多诱人",
+   "ja": "ステーブルコインの利回りの誘惑"
+  },
+  {
+   "id": "72",
+   "kind": "p",
+   "en": "The economically important question is not simply whether the protocol has paid the advertised yield in the past. It is where the money supporting that yield originates.",
+   "zh": "以前有没有按说好的数付过利息，当然要问。更值得往下问一句，那笔付息的钱，打哪儿来？",
+   "ja": "約束したとおりの利息をこれまで払ったか。それを聞いたら、もう一歩踏み込みたい。払った金はどこから来たのか。"
+  },
+  {
+   "id": "74",
+   "kind": "p",
+   "en": "Borrower interest?",
+   "zh": "借钱的人付的利息？",
+   "ja": "借り手が払う利息か。"
+  },
+  {
+   "id": "75",
+   "kind": "p",
+   "en": "Staking income?",
+   "zh": "质押挣来的奖励？",
+   "ja": "ステーキングの報酬か。"
+  },
+  {
+   "id": "76",
+   "kind": "p",
+   "en": "Subsidies?",
+   "zh": "补贴？",
+   "ja": "補助金か。"
+  },
+  {
+   "id": "77",
+   "kind": "p",
+   "en": "A reserve that must periodically be replenished?",
+   "zh": "隔一阵就得往里添钱的储备？",
+   "ja": "たびたび補充の要る準備金か。"
+  },
+  {
+   "id": "78",
+   "kind": "p",
+   "en": "An assumption of continually expanding participation?",
+   "zh": "还是指望进来的人一直越来越多？",
+   "ja": "それとも、新しく入る人が増え続けるのをあてにしているのか。"
+  },
+  {
+   "id": "79",
+   "kind": "p",
+   "en": "Anchor used a combination of borrowing-related income, staking rewards and reserve subsidies. Its attractive deposit rate was not evidence that its underlying economics could support the same return indefinitely. Researchers subsequently identified concerns about its sustainability as contributing to the run. This is where Robin’s firsthand recollection becomes particularly interesting. Her discomfort had existed for months, she recalls.",
+   "zh": "Anchor 把借款人付的利息、质押奖励和储备金里的补贴凑在一起。今天付得出这么高的收益，不能证明这门生意长年做得下去。事后的研究发现，大家对它能撑多久的疑虑，推了挤兑一把。听到这里，Robin 记得的一个细节就很有意思了。这份不踏实，在她心里搁了好几个月。",
+   "ja": "アンカーでは、借り手からの金利収入やステーキングの報酬に、準備金からの補填を加えていた。今これだけ払えても、長く続けられるとは限らない。後の研究によると、先行きを危ぶむ声が取り付けの一因になった。ここでRobinの話に、気になるところがある。胸に引っかかるものは、何カ月も前からあったという。"
+  },
+  {
+   "id": "82",
+   "kind": "p",
+   "en": "It concerned the relationship between the exceptional yield and the apparent promise of monetary stability. The alarm was not yet a prediction. It was an unanswered economic question.",
+   "zh": "钱说是这么稳，利息怎么会这么高？那时她还说不上会出什么事。只是一笔账，没人给她算明白。",
+   "ja": "そんなに安定したお金に、どうしてそれほどの利息がつくのか。何が起こるかを予見していたわけではない。ただ、つじつまの合わない勘定が一つ残っていた。"
+  },
+  {
+   "id": "85",
+   "kind": "quote",
+   "en": "A yield is a number. Its source is the investment.",
+   "zh": "收益率只是一串数。你投的，是生出这串数的那门生意。",
+   "ja": "利回りは数字だ。投資する先は、その数字を生む商売のほうだ。"
+  },
+  {
+   "id": "86",
+   "kind": "h",
+   "en": "04 · The Bank Run That Everyone Could Watch",
+   "zh": "04　人人都看得见的挤兑",
+   "ja": "04　誰もが見られる取り付け騒ぎ"
+  },
+  {
+   "id": "87",
+   "kind": "p",
+   "en": "Traditional bank runs have a peculiar informational structure. A depositor may see people queuing outside a bank. A journalist may hear rumours about its financial condition. An institutional creditor may receive information unavailable to ordinary customers. But most depositors cannot continuously observe the transactions of every other depositor. Blockchain technology changes that architecture.",
+   "zh": "从前银行闹挤兑，消息走的路很有意思。储户走过银行门口，看见有人排队。记者听到一点银行手头不灵的风声。机构债权人也许还知道些普通客户听不到的事。可要让一个储户时时刻刻看见别的储户怎么动钱，哪有那么容易？区块链把这件事改了。",
+   "ja": "昔ながらの銀行の取り付けでは、情報の伝わり方に癖がある。預金者には店の前の行列が見える。記者の耳には資金繰りの噂が入る。大口の債権者は普通の客に届かない情報を得ることもある。だが、一預金者がよその預金者の出し入れをずっと眺めることは、まずできない。ブロックチェーンで、その事情が変わる。"
+  },
+  {
+   "id": "91",
+   "kind": "p",
+   "en": "Transactions can be publicly observable. Large withdrawals can leave traces. Liquidity pools can reveal changes in their composition. This transparency is often celebrated as an improvement over conventional finance. Yet it also creates a fascinating paradox. If everyone can observe everyone else's attempt to escape, the information itself can accelerate the escape.",
+   "zh": "交易记录摊在外面。大额提款留着脚印。池子里哪种币多了，哪种币少了，盯着就能看见。人们常说，比起老金融，这样透明是件好事。奇妙之处也在这儿。一个人想跑，其他人全看得见。光是看见，就能叫人跑得更快。",
+   "ja": "取引が公開され、大口の引き出しに跡が残る。交換用にためた資金の中で、どの通貨が増え、どれが減ったかも追える。従来の金融より透明になった、とたたえられる理由だ。ところが、ここに逆説がある。誰かが逃げようとすれば、ほかの人にも見える。見えたこと自体が逃げ足を速める。"
+  },
+  {
+   "id": "95",
+   "kind": "p",
+   "en": "Economists Jiageng Liu, Igor Makarov and Antoinette Schoar subsequently investigated Terra using blockchain and exchange data. Their research identifies large withdrawals on May 7, followed by an accelerating run across the ecosystem. Two large addresses withdrew a combined 375 million UST from Anchor on that day.",
+   "zh": "后来，经济学家 Jiageng Liu、Igor Makarov 和 Antoinette Schoar 把链上记录和交易所数据拼在一起。5 月 7 日，光两个大地址，就从 Anchor 提走了合计 3.75 亿枚 UST。接着，挤兑在整个生态里越跑越快。",
+   "ja": "後に経済学者のJiageng Liu、Igor Makarov、Antoinette Schoarが、ブロックチェーンと取引所のデータを突き合わせた。5月7日、大口のアドレス二つだけで合計3億7,500万USTをアンカーから引き出していた。そこから取り付けは仕組み全体に広がり、加速した。"
+  },
+  {
+   "id": "97",
+   "kind": "p",
+   "en": "Their broader analysis suggests the collapse was unlikely to have been caused by a single coordinated external manipulator. Concerns about sustainability and the observable behaviour of other investors played important roles.",
+   "zh": "三人的研究认为，整场危机由单一外力蓄意操纵而起的可能性不大。这门生意还能做多久，旁边的人已经在做什么，两样都很要紧。",
+   "ja": "三人の分析では、外部の一者が狙って相場を操り、この危機を起こした可能性は低い。仕組みが長持ちするかという疑念と、周囲の人の行動が目に入ることが大きく響いたという。"
+  },
+  {
+   "id": "98",
+   "kind": "figure",
+   "art": "15-98.svg",
+   "en": "THE TRANSPARENCY PARADOX",
+   "zh": "透明的悖论",
+   "ja": "透明性の逆説",
+   "dim": [
+    340,
+    275
+   ],
+   "legend": {
+    "en": [
+     "Large holders withdraw",
+     "Transactions become publicly observable",
+     "Other holders reassess their exposure",
+     "Confidence and available liquidity decline",
+     "Additional withdrawals occur",
+     "The signal becomes stronger",
+     "The run accelerates",
+     "Individual protection creates collective stress",
+     "Conceptual feedback based on documented run dynamics."
+    ],
+    "zh": [
+     "大户提款",
+     "交易公开可见",
+     "其他持有人重新估量风险",
+     "信心和流动性下降",
+     "更多人提款",
+     "信号越来越强",
+     "挤兑加速",
+     "个人自保，群体承压",
+     "根据挤兑记录绘制的反馈示意图"
+    ],
+    "ja": [
+     "大口保有者が引き出す",
+     "取引が外から見える",
+     "他の保有者がリスクを見直す",
+     "信用と流動性が低下",
+     "さらに引き出しが続く",
+     "兆しがはっきりする",
+     "取り付けが加速",
+     "個々の自衛が全体を追い込む",
+     "記録された取り付けの経過に基づく概念図"
+    ]
+   },
+   "alt": {
+    "en": "Large withdrawals can be seen, prompting reassessment, further withdrawals and a faster run.",
+    "zh": "大户提款，旁人看见后重新权衡，更多人跟着取钱，挤兑加速。",
+    "ja": "大口の引き出しを見て周囲が考え直す。出金が重なり、取り付けが加速する。"
+   }
+  },
+  {
+   "id": "99",
+   "kind": "p",
+   "en": "Remember Episode 08, darling?",
+   "zh": "亲爱的，还记得第八章吗？",
+   "ja": "ねえ、第8章を覚えている？"
+  },
+  {
+   "id": "100",
+   "kind": "p",
+   "en": "The creditors of Archegos held a telephone conference. The holders of Terra did not necessarily need one. The blockchain itself could become a communication channel.",
+   "zh": "Archegos 的债主们还得约个电话会。Terra 的持有人也许连电话都用不着。区块链本身就是传话的地方。",
+   "ja": "アルケゴスの債権者たちは電話会議を開いた。テラを持つ人たちには、その必要すらなかったかもしれない。ブロックチェーンそのものが連絡網になる。"
+  },
+  {
+   "id": "103",
+   "kind": "p",
+   "en": "The transactions were the messages. And the messages were becoming increasingly alarming.",
+   "zh": "一笔交易，就是一句话。越往下读，越叫人心惊。",
+   "ja": "一つの取引が一つの伝言だった。読み進めるほど、胸騒ぎが大きくなる。"
+  },
+  {
+   "id": "105",
+   "kind": "quote",
+   "en": "Transparency can improve accountability while simultaneously accelerating financial contagion.",
+   "zh": "看得清楚，出了事容易追究责任。也因为看得清楚，恐慌可能传得更快。",
+   "ja": "中が見えれば責任を問いやすくなる。同じ透明さが、金融不安の伝わる速さを増すこともある。"
+  },
+  {
+   "id": "106",
+   "kind": "p",
+   "en": "That is the peculiar nature of a glass vault. Everyone can see the cracks. Everyone can also see everyone else running toward the door.",
+   "zh": "玻璃金库的妙处就在这儿。人人看得见裂缝。人人也看得见，别人都在往门口跑。",
+   "ja": "ガラスの金庫とは妙なものだ。誰の目にもひびが映る。扉へ駆け出す人の姿も映る。"
+  },
+  {
+   "id": "109",
+   "kind": "h",
+   "en": "05 · The Weekend Before the End",
+   "zh": "05　崩盘前的周末",
+   "ja": "05　崩壊前の週末"
+  },
+  {
+   "id": "110",
+   "kind": "p",
+   "en": "Here is the weekend as the Richmond Fed reconstructs it. On May 7–8 UST slipped off its peg, trading as low as about $0.985 before bidding back up to roughly $0.995 on Binance. About a fifth of Anchor’s deposits left in that interval. The Luna Foundation Guard announced plans to deploy $1.5 billion in reserves to defend the peg. If you looked only at the latest price, there was something reassuring about that little bounce.",
+   "zh": "里士满联储这样还原了那个周末。5 月 7 日到 8 日，UST 脱了锚，一度跌到约 0.985 美元。几个钟头后，在币安又回到约 0.995。两天里，Anchor 的存款走了大约五分之一。Luna Foundation Guard 宣布，准备动用 15 亿美元储备保住汇价。光看最后那笔报价，这一小截反弹，真能让人松口气。",
+   "ja": "リッチモンド連銀がたどったあの週末の経過を見よう。5月7日から8日にかけてUSTは1ドルを割り込み、一時約0.985ドルまで下げた。数時間後にはバイナンスで約0.995ドルまで戻った。その間にアンカーから預け入れ総額の約5分の1が出ていった。ルナ財団（Luna Foundation Guard）は1ドルを守るため15億ドル分の準備資産を使う方針を発表した。最後の値段だけを見れば、あのわずかな反発にほっとしたくなる。"
+  },
+  {
+   "id": "114",
+   "kind": "p",
+   "en": "The system had encountered stress. The system had responded.",
+   "zh": "遇到了麻烦，也拿出了办法。",
+   "ja": "ひずみが出た。対策も出た。"
+  },
+  {
+   "id": "116",
+   "kind": "p",
+   "en": "The dollar was almost a dollar again. Yet the restoration of a price does not necessarily establish the restoration of the financial architecture supporting that price. There is a difference between repairing the underlying mechanism and temporarily defending its observable output. Hong Kong's intervention in 1998 provides a particularly interesting contrast.",
+   "zh": "一美元又差不多值一美元了。可价钱回到原处，撑着它的东西也修好了吗？暂时托住人人看得见的那个数，和修好底下的机关，是两码事。回头看一眼 1998 年的香港，挺有意思。",
+   "ja": "1ドルはまた、ほぼ1ドルになった。値が戻ったとき、それを支える仕組みまで直っただろうか。目に見える値を一時支えることと、裏で動く仕掛けを直すことは別だ。1998年の香港と並べてみると面白い。"
+  },
+  {
+   "id": "120",
+   "kind": "p",
+   "en": "The Hong Kong authorities possessed substantial external resources and institutional flexibility. Terra's defensive resources were themselves exposed to the cryptocurrency market, and its principal conversion mechanism remained dependent on confidence in LUNA. The currency commitments were both visible. Their survival architectures were very different.",
+   "zh": "香港有雄厚的外部储备，制度上也有变通的余地。Terra 用来救急的家底，本身就跟着加密市场涨跌。最主要的兑换渠道，还得靠人们肯信 LUNA。守在哪儿，两边都写得明明白白。靠什么守，差得可远了。",
+   "ja": "香港には潤沢な外貨資産があり、制度の運用にも手を打つ余地があった。テラが防衛に使う資産は、それ自体が暗号資産市場の浮き沈みにさらされ、肝心の交換の仕組みはLUNAへの信用に頼っていた。何を守るかは、どちらも公にしていた。どう守り抜けるかには大きな違いがあった。"
+  },
+  {
+   "id": "124",
+   "kind": "h",
+   "en": "06 · Robin and the Half-Cent Decision",
+   "zh": "06　Robin 和那半美分的决定",
+   "ja": "06　Robinと半セントの決断"
+  },
+  {
+   "id": "125",
+   "kind": "figure",
+   "art": "15-125.svg",
+   "en": "MAY 2022\nThe capybara leaves the glass vault\n$0.995\nRobin Xie’s account of her UST exit, rounded. The price is a recollection, not an independently verified fill.",
+   "zh": "2022 年 5 月\n水豚走出了玻璃金库\n0.995 美元\nRobin Xie 回忆的 UST 卖出价，取近似数。未以独立成交记录核实。",
+   "ja": "2022年5月\nカピバラはガラスの金庫を出た\n0.995ドル\nRobin Xieの記憶に基づくUSTの概算売値。別の約定記録との照合はできていない。",
+   "dim": [
+    340,
+    160
+   ],
+   "legend": {
+    "en": [
+     "The exit was still open."
+    ],
+    "zh": [
+     "那时，门还开着。"
+    ],
+    "ja": [
+     "まだ出口は開いていた。"
+    ]
+   },
+   "alt": {
+    "en": "A little capybara steps away from the cracked glass vault.",
+    "zh": "一只小水豚走出裂了缝的玻璃金库。",
+    "ja": "小さなカピバラがひびの入ったガラスの金庫から離れていく。"
+   }
+  },
+  {
+   "id": "126",
+   "kind": "p",
+   "en": "Robin remembers several things about that decision. She had been questioning the sustainability of the unusually high yield for some time. She recognized the small deviation from parity as potentially significant. She was watching technology equities, too. What if weakness there reached Bitcoin and eroded the very reserves on which Terra might have to draw?",
+   "zh": "说起那次决定，Robin 还记得几件事。利息高到这个地步，能发多久？这问题她已经琢磨了一阵。离一美元只差一点点，她觉得也许大有关系。她还盯着科技股。万一那边的跌势传到比特币，Terra 准备拿来救急的家底，岂不跟着薄了？",
+   "ja": "あのときの判断について、Robinはいくつか覚えている。あれほどの高利をいつまで払えるのかと、前から考えていた。1ドルとのわずかなずれにも、何か意味がありそうだった。ハイテク株も見ていた。あちらの下げがビットコインにまで及んだら、いざというときにテラが頼る準備資産まで目減りするのではないか。"
+  },
+  {
+   "id": "130",
+   "kind": "p",
+   "en": "The question could wait for a definitive answer. The price on the screen might not. Then she watched the collapse unfold from outside.",
+   "zh": "这个问题，可以慢慢等答案。屏幕上的价钱，可不见得会等。后来，她站在门外，看着里面塌了。",
+   "ja": "問いの答えなら、いつまでも待てる。画面の値段は待ってくれないかもしれない。それから彼女は、外に立って崩れていく様子を見た。"
+  },
+  {
+   "id": "132",
+   "kind": "p",
+   "en": "There are two clocks in this scene.",
+   "zh": "这一幕里，也有两只钟。",
+   "ja": "この場面にも時計が二つある。"
+  },
+  {
+   "id": "133",
+   "kind": "figure",
+   "en": "The exit and the run\nRobin’s recollection\nShe reports selling the remaining UST near $0.995 on May 9.\nThe market record\nPressure was already building on May 7–8 and intensified on May 9.",
+   "zh": "出门与挤兑\nRobin 记得的那一天\n5 月 9 日，她以约 0.995 美元卖完了余下的 UST。\n市场留下的时间表\n5 月 7 日到 8 日，压力已经浮现。到了 9 日，挤兑加剧。",
+   "ja": "出口と取り付け\nRobinの記憶\n5月9日、残りのUSTを約0.995ドルで売り切ったという。\n市場の記録\n5月7日から8日にはすでに圧力がかかり、9日に取り付けが激しくなった。",
+   "layout": "compare",
+   "groups": [
+    1,
+    3,
+    5
+   ]
+  },
+  {
+   "id": "134",
+   "kind": "p",
+   "en": "That last distinction makes the story stronger. Robin does not claim to have left before the first depeg. She remembers getting out after the early warning signs but before the catastrophic phase, while conversion near parity remained possible. That is a very different achievement from claiming to have predicted the exact moment of the collapse.",
+   "zh": "我觉得，分清这两只钟，故事反倒更好。Robin 没说自己赶在第一次脱锚之前就跑了。照她记得的先后次序，警讯已经出现，最糟的那一段还没来，手里的币还能按接近一美元的价钱卖出去，她就在这个当口走了。这和掐指算准哪一刻要崩，大不一样。",
+   "ja": "二つを分けたほうが、かえってこの話のよさがわかる。最初に1ドルを割る前に逃げたと、Robinは言っていない。彼女の記憶では、最初の兆しが出た後、いちばんひどい崩れ方をする前、まだ1ドルに近い値で手放せる間に出た。崩壊の時刻をぴたりと当てたという話とは、ずいぶん違う。"
+  },
+  {
+   "id": "138",
+   "kind": "p",
+   "en": "What, precisely, tipped the balance? When the question came up later, Robin couldn’t put her finger on a single indicator. Prices, liquidity, movements on the blockchain, perhaps something else. She was quite certain she hadn’t got it from Twitter. You couldn’t turn that memory into a trading algorithm. It is the account of a human judgment made with several imperfect signals.",
+   "zh": "到底是哪一下，让天平偏过去的？后来再聊，Robin 说不出是哪一个指标。价格，流动性，链上的动静，也许还有别的。有一点她倒记得很清楚，消息没从推特来。这段记忆，写不成一套能照着跑的交易程序。几个都不够准的信号摆在一块，一个人做了个判断。",
+   "ja": "最後のひと押しは何だったのか。後でその話になったとき、Robinは指標を一つに絞れなかった。値段、流動性、チェーン上の動き、ほかにも何かあったかもしれない。ツイッターで見たのではない。それだけは、はっきりしていた。あの記憶を売買のアルゴリズムには書き直せない。いくつもの不完全な手掛かりを前に、人が一つの判断をした話だ。"
+  },
+  {
+   "id": "142",
+   "kind": "p",
+   "en": "The extraordinary thing about the decision is its simplicity. She did not need to prove the system would fail. She needed to decide whether continuing to hold it was worth the risk.",
+   "zh": "这件事让我觉得了不起的地方，是它原来可以这么简单。她犯不着证明这套东西一定会垮。她只要问，继续拿下去，值吗？",
+   "ja": "私が感心するのは、その判断の簡潔さだ。この仕組みが必ず倒れると証明しなくていい。持ち続けるだけの見返りがあるかを決めればいい。"
+  },
+  {
+   "id": "145",
+   "kind": "quote",
+   "en": "She was willing to surrender the remaining yield in exchange for the freedom to leave.",
+   "zh": "她愿意拿还没赚到的利息，换走得了的自由。",
+   "ja": "彼女はこれからの利息を手放して、出られるうちに出る自由を取った。"
+  },
+  {
+   "id": "146",
+   "kind": "h",
+   "en": "07 · The Price of Leaving Too Early",
+   "zh": "07　走早了，代价有多大",
+   "ja": "07　早く出すぎる代償"
+  },
+  {
+   "id": "147",
+   "kind": "p",
+   "en": "Put yourself in the shoes of a UST holder that Monday. Anchor had already cut its quoted annual yield to 18% on May 1. Keep the bid in our example at $0.995. Selling means accepting a half-percent discount to the intended dollar value, before accumulated interest and trading costs.",
+   "zh": "要是你那天手里有 UST 呢？5 月 1 日，Anchor 已经把挂牌年化收益率调低到 18%。咱们假设有人肯出 0.995 美元接货。先不算已经攒下的利息和交易费用，照这个价卖，每一美元就少了 0.5%。",
+   "ja": "あの月曜日、自分がUSTを持っていたらどうだろう。アンカーは5月1日にすでに表示利回りを年18％に下げていた。ここでは0.995ドルの買い値がついているとしよう。それまでについた利息や取引費用を除けば、売ると額面の1ドルから0.5％をあきらめることになる。"
+  },
+  {
+   "id": "151",
+   "kind": "p",
+   "en": "To an investor who believes the peg will recover, that may seem unnecessary. Why surrender the remaining yield? Why accept a loss on an asset that is supposed to be worth one dollar?",
+   "zh": "相信价格会回到一美元的人，多半觉得这钱花得冤。利息干吗不要了？本来该值一块的东西，何苦自己认个亏？",
+   "ja": "1ドルに戻ると信じている人なら、もったいないと思うだろう。どうして利息をあきらめるのか。1ドルのはずのものを、なぜわざわざ損をして売るのか。"
+  },
+  {
+   "id": "153",
+   "kind": "p",
+   "en": "But the potential downside is extraordinarily asymmetric.",
+   "zh": "可把两头的输赢摆在一起，分量差得太远了。",
+   "ja": "だが、取り戻せる額と失いかねない額を、天秤にかけてみよう。"
+  },
+  {
+   "id": "154",
+   "kind": "model",
+   "en": "The Half-Cent Decision",
+   "zh": "半美分的决定",
+   "ja": "半セントの決断"
+  },
+  {
+   "id": "155",
+   "kind": "p",
+   "en": "On a hypothetical one-million-token position, selling at $0.995 means surrendering $5,000 relative to parity. Selling later at $0.20 means surrendering $800,000. The first decision purchases something quite valuable. The elimination of exposure to Terra's continued survival.",
+   "zh": "假设有 100 万枚。0.995 美元卖，和一美元相比，少收 5,000 美元。等到 0.20 美元再卖，少收 80 万。头一笔钱，替你买了样很值钱的东西。Terra 能不能活下去，从此不必再由你的本金来担。",
+   "ja": "仮に100万枚を持っていたとする。0.995ドルで売れば額面より5,000ドル少ない。0.20ドルまで待って売れば80万ドル少ない。最初の5,000ドルで手に入れたものは大きい。もう元手の行方をテラの生き死にに委ねなくてよくなる。"
+  },
+  {
+   "id": "159",
+   "kind": "p",
+   "en": "Here is the arithmetic in miniature. Take $0.995 now, or wait for either $1 or nothing. Call the chance of total collapse p. Set aside interest, costs and every outcome in between. The two expected values match at (1 − p) × $1 + p × $0 = $0.995. That takes a p of just 0.5%. It tells you nothing about the actual probability that Terra would fail.",
+   "zh": "把账再简化一点。现在拿 0.995 美元走人，或者再等，等到一美元，或是归零。把归零的概率叫作 p。利息、费用和中间各种可能都先撇开。两种选择的期望值相等时，（1 − p）× 1 美元 ＋ p × 0 美元 ＝ 0.995 美元。算出来，p 只要 0.5%。Terra 当时究竟有多大可能崩盘，这道题没说。",
+   "ja": "もっと小さな計算にしてみよう。今0.995ドルを取るか、待って1ドルに戻るかゼロになるかの二つに賭けるか。ゼロになる確率をpとする。利息も費用も途中の値段も無視しよう。両者の期待値が等しくなるのは、（1 − p）× 1ドル ＋ p × 0ドル ＝ 0.995ドルのとき。pはわずか0.5％だ。テラが実際に破綻する確率は、この計算からはわからない。"
+  },
+  {
+   "id": "163",
+   "kind": "p",
+   "en": "It is an illustration of how little upside remained relative to the potential downside. The investor did not need to possess extraordinary confidence that the system would collapse. The investor only needed to recognize that the reward for remaining exposed had become remarkably small.",
+   "zh": "它只告诉你，跟可能赔掉的钱相比，等下去还能多拿到的，实在太少了。你用不着有十足把握说它要垮。看清楚那半美分有多小，就够了。",
+   "ja": "わかるのは、失いかねないものに比べて、待って増やせる取り分がどれほど小さいかだ。崩壊を強く確信している必要はない。半セントの小ささがわかればいい。"
+  },
+  {
+   "id": "166",
+   "kind": "quote",
+   "en": "Sometimes the best financial decision is the willingness to pay half a cent for the right to stop being right.",
+   "zh": "有时候，最划算的一笔买卖，是花半美分，买下从此不必再猜对的权利。",
+   "ja": "ときには、半セント払って、もう正しくあり続けなくてもいい権利を買うのが、いちばん割のいい取引になる。"
+  },
+  {
+   "id": "167",
+   "kind": "h",
+   "en": "08 · The Death Spiral",
+   "zh": "08　死亡螺旋",
+   "ja": "08　死のスパイラル"
+  },
+  {
+   "id": "168",
+   "kind": "p",
+   "en": "By late May 9, the run on Anchor intensifies. As UST holders seek to escape, increasing quantities of LUNA enter circulation through the conversion mechanism.",
+   "zh": "到了 5 月 9 日晚些时候，Anchor 的挤兑越来越急。持有 UST 的人争着出去。每换一批，又有新发的 LUNA 流进市场。",
+   "ja": "5月9日も遅くなると、アンカーの取り付けが激しさを増す。USTを持つ人が出口に向かい、交換のたびに新しいLUNAが市場に出回る。"
+  },
+  {
+   "id": "170",
+   "kind": "p",
+   "en": "LUNA's price declines. The quantity of LUNA required to support additional conversions increases.",
+   "zh": "LUNA 跌了。下一笔兑换，要发的 LUNA 更多了。",
+   "ja": "LUNAが値下がりする。次の交換にはさらに多くのLUNAが要る。"
+  },
+  {
+   "id": "172",
+   "kind": "p",
+   "en": "More selling pressure arrives. The mechanism begins consuming the economic value upon which its own operation depends.",
+   "zh": "卖盘又重了一层。这套机关，开始吃掉自己赖以运转的那点价值。",
+   "ja": "売り圧力がもう一段増す。仕組みが自分を動かすのに必要な価値を、自ら食い始めた。"
+  },
+  {
+   "id": "174",
+   "kind": "figure",
+   "art": "15-174.svg",
+   "en": "THE DEATH SPIRAL · Conceptual feedback",
+   "zh": "死亡螺旋 · 反馈示意图",
+   "ja": "死のスパイラル　悪循環の仕組み",
+   "dim": [
+    340,
+    325
+   ],
+   "legend": {
+    "en": [
+     "UST loses its dollar peg",
+     "UST redemptions create more LUNA",
+     "LUNA supply expands rapidly",
+     "LUNA price and confidence decline",
+     "The peg becomes harder to restore",
+     "ENDOGENOUS COLLATERAL FAILURE"
+    ],
+    "zh": [
+     "UST 与美元脱钩",
+     "赎回 UST 增发 LUNA",
+     "LUNA 供应量急剧膨胀",
+     "LUNA 价格与信心齐跌",
+     "恢复锚定越来越难",
+     "内生担保失灵"
+    ],
+    "ja": [
+     "USTがドルとの連動を失う",
+     "USTの償還でLUNAを増発",
+     "LUNAの供給量が急増",
+     "LUNAの価格と信用が下がる",
+     "ペッグの回復が難しくなる",
+     "内部の担保機能が破綻"
+    ]
+   },
+   "alt": {
+    "en": "UST redemptions swell LUNA supply. As LUNA weakens, the peg slips further out of reach.",
+    "zh": "赎回 UST 增发了 LUNA。LUNA 越弱，守住一美元越难。",
+    "ja": "USTの償還でLUNAが増える。LUNAが弱るほど1ドルへの復帰が遠のく。"
+   }
+  },
+  {
+   "id": "175",
+   "kind": "p",
+   "en": "The New York Fed's retrospective documents the extraordinary expansion in LUNA supply.",
+   "zh": "纽约联储事后记下了这几天里，LUNA 究竟多出了多少。",
+   "ja": "あの数日でLUNAがどれほど増えたか、後にニューヨーク連銀が数字を残した。"
+  },
+  {
+   "id": "176",
+   "kind": "figure",
+   "en": "The destruction of monetary scarcity\nHistorical LUNA supply observations\nMay 9, 2022\n365M\nLUNA tokens\nMay 13, 2022\n6T+\nLUNA tokens\nIncrease in supply\n>16,400×\nBased on New York Fed's historical observations. Token supply expansion is not equivalent to an increase in economic value.",
+   "zh": "稀缺性消失的四天\nLUNA 供应量\n2022 年 5 月 9 日\n3.65 亿\n枚 LUNA\n2022 年 5 月 13 日\n超过 6 万亿\n枚 LUNA\n供应量变成原来的\n16,400 倍以上\n据纽约联储的历史数据。币造得多了，不会凭空多出那么多财富。",
+   "ja": "希少性が消えた四日間\nLUNAの供給量\n2022年5月9日\n3億6,500万\nLUNA\n2022年5月13日\n6兆超\nLUNA\n供給量の倍率\n1万6,400倍超\nニューヨーク連銀の記録による。枚数が増えても、それだけ富が増えるわけではない。",
+   "layout": "compare",
+   "groups": [
+    2,
+    5,
+    8
+   ]
+  },
+  {
+   "id": "178",
+   "kind": "p",
+   "en": "The monetary machine had created extraordinary quantities of tokens. But it could not create the corresponding quantity of purchasing power. This is a distinction worth remembering in an age of programmable finance. A protocol may possess the technical authority to create units of an asset.",
+   "zh": "这台造币机器造出了天文数字的代币，造不出相应的购买力。到了钱可以编程的年代，这个区别很值得记住。程序里确实可以写上，准许它发币。",
+   "ja": "通貨を造る機械は、天文学的な数のコインを造り出した。見合うだけの購買力までは造れなかった。お金をプログラムできる時代に覚えておきたい違いだ。新しい単位を発行する権限を仕組みに与えることはできる。"
+  },
+  {
+   "id": "182",
+   "kind": "p",
+   "en": "It cannot compel the outside world to assign those units a particular economic value. The computer was capable of producing LUNA. The market was no longer willing to value it sufficiently.",
+   "zh": "你可没法写上一句，叫外面的人照指定的价钱收。电脑还造得出 LUNA，市场已经不肯出那么多钱来买了。",
+   "ja": "だが外の世界に、その単位にいくらの値打ちを認めろとは命令できない。コンピューターはLUNAを造れた。市場はもう、必要な値をつけてくれなかった。"
+  },
+  {
+   "id": "185",
+   "kind": "quote",
+   "en": "The algorithm could manufacture the denominator. It could not manufacture demand.",
+   "zh": "分母，算法造得出来。买家，它造不出来。",
+   "ja": "分母はアルゴリズムで作れる。需要は作れない。"
+  },
+  {
+   "id": "186",
+   "kind": "h",
+   "en": "09 · Eighty Thousand Bitcoins",
+   "zh": "09　八万枚比特币",
+   "ja": "09　八万枚のビットコイン"
+  },
+  {
+   "id": "187",
+   "kind": "p",
+   "en": "There is one final complication in the Terra defense. The Luna Foundation Guard had accumulated substantial Bitcoin reserves in an attempt to provide additional resources for maintaining UST's peg. A forensic report prepared by JS Held, dated November 9, 2022, records reserves of approximately 80,395 BTC on May 7.",
+   "zh": "Terra 守这一美元，还有一层曲折。为了多备一手，Luna Foundation Guard（LFG）囤了不少比特币。J.S. Held 在 2022 年 11 月 9 日出具的专项调查报告里写道，5 月 7 日，LFG 的储备里有约 80,395 枚比特币。",
+   "ja": "テラの1ドル防衛には、もう一つ事情があった。いざというときに備え、ルナ財団（LFG）はかなりの量のビットコインをためていた。調査会社J.S.ヘルドの2022年11月9日付の報告書によれば、5月7日、LFGにはおよそ8万395 BTCの準備資産があった。"
+  },
+  {
+   "id": "190",
+   "kind": "p",
+   "en": "The investigators trace roughly 80,000 BTC and substantial reserves of USDT and USDC into the effort to defend the peg. The report identifies Dentons US LLP as the firm that retained the investigators and Terraform as the one that paid them. Their assignment was to trace transactions. It was not a financial-statement audit.",
+   "zh": "调查人员追踪到的护盘资金里，有约 8 万枚比特币，还有大笔 USDT 和 USDC。报告写明，委托调查的是 Dentons US LLP 律师事务所，付费的是 Terraform。调查人员接的活儿是追查交易去向，不是审计财务报表。",
+   "ja": "調査によれば、1ドルを守るために使ったのは約8万BTCと大量のUSDT、USDC。報告書は、依頼したのが法律事務所デントンズUS、費用を負担したのがテラフォームだと明かしている。取引の足取りを追う調査で、財務諸表の監査とは目的が異なる。"
+  },
+  {
+   "id": "191",
+   "kind": "figure",
+   "en": "THE LUNA FOUNDATION GUARD · RESERVE DEFENSE\n≈ 80,000 BTC\nBitcoin resources used in the defense, according to the commissioned forensic report\nAdditional USDT used\n26.28M USDT\nAdditional USDC used\n23.56M USDC\nAmounts reported by J.S. Held in November 2022. These are units deployed. They cannot tell us that every UST was fully backed or what investors finally lost.",
+   "zh": "LFG · 拿储备守汇价\n约 8 万枚比特币\n受托调查报告所列的比特币用量\n另动用 USDT\n约 2,628 万枚\n另动用 USDC\n约 2,356 万枚\n据 J.S. Held 2022 年 11 月报告。这些数字说的是动用了多少枚币。每枚 UST 背后是否有十足储备，投资人最后赔了多少，不能从这里读出来。",
+   "ja": "LFG　準備資産を投じた防衛\n約8万 BTC\n受託調査によるビットコインの使用量\nこのほかに使ったUSDT\n約2,628万枚\nこのほかに使ったUSDC\n約2,356万枚\nJ.S.ヘルドの2022年11月の報告による。使われた枚数を示す。USTすべてに十分な裏付けがあったか、投資家が最終的にいくら失ったかは、ここからはわからない。",
+   "layout": "ledger",
+   "groups": [
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "id": "192",
+   "kind": "p",
+   "en": "Now we can understand why Robin’s thoughts on May 9 ran beyond the price of UST itself. A large part of the reserve was Bitcoin. Bitcoin was exposed to broader financial conditions. If riskier assets weakened together, the purchasing power of the reserves might shrink precisely when the foundation needed it most.",
+   "zh": "这下就明白了，为什么 5 月 9 日，Robin 的目光会从 UST 移到别处。储备里好大一块是比特币。外头的金融市场有风浪，比特币也躲不过。万一风险资产一起跌，等到基金会最得靠这笔储备的时候，这笔钱的购买力恰好缩水了。",
+   "ja": "これで、5月9日にRobinがUSTの値段の先まで考えたわけがわかる。準備資産の大きな部分を占めるビットコインは、金融市場全体の動きにさらされていた。リスクの高い資産がそろって下がれば、財団がいちばん準備資産を必要とするときに、その購買力が落ちかねない。"
+  },
+  {
+   "id": "196",
+   "kind": "p",
+   "en": "This is the same wrong-way risk we encountered in Archegos. The assets available to support the system could become less valuable during the conditions in which support became most necessary. The Bitcoin reserve was a source of additional resilience, but it was not an unlimited supply of dollars. Nor did its existence remove the structural dependency between UST and LUNA.",
+   "zh": "这就是在 Archegos 见过的错向风险。越需要支撑，拿来撑场面的东西越不值钱。多备一笔比特币，的确多一分底气。可比特币换不出无穷无尽的美元。有了它，UST 和 LUNA 之间那根线也没有解开。",
+   "ja": "アルケゴスでも出合った、いわゆる誤方向リスクだ。支えの要るときほど、支えにするものの価値が下がる。ビットコインの備えがあれば、たしかに余力は増す。だがドルが際限なく湧くわけではない。USTとLUNAをつなぐ糸がほどけるわけでもない。"
+  },
+  {
+   "id": "200",
+   "kind": "p",
+   "en": "A defense can consume enormous quantities of valuable assets without repairing the mechanism that made the defense necessary.",
+   "zh": "一场保卫战，可以烧掉很多真金白银，偏偏烧不掉当初非打这一仗不可的缘由。",
+   "ja": "防衛に大金をつぎ込んでも、そもそも防衛が必要になった原因は残りうる。"
+  },
+  {
+   "id": "202",
+   "kind": "h",
+   "en": "10 · The Hedge Fund Behind the Next Door",
+   "zh": "10　隔壁那家对冲基金",
+   "ja": "10　隣の扉の向こうのヘッジファンド"
+  },
+  {
+   "id": "203",
+   "kind": "figure",
+   "en": "Three Arrows Capital · 3AC\nFounded by Su Zhu and Kyle Davies, the cryptocurrency hedge fund had become a substantial borrower within the digital-asset financial ecosystem.",
+   "zh": "三箭资本 · 3AC\n朱苏（Su Zhu）和凯尔·戴维斯创办的加密资产对冲基金，后来成了数字资产市场的借款大户。",
+   "ja": "スリー・アローズ・キャピタル（3AC）\nスー・ジューとカイル・デイビスが共同で設立した暗号資産のヘッジファンド。やがてこの市場の大口の借り手になった。"
+  },
+  {
+   "id": "204",
+   "kind": "p",
+   "en": "The collapse of Terra does not remain confined to Terra. Among the institutions suffering losses is Three Arrows Capital, a fund whose financial relationships extend throughout the cryptocurrency lending industry. Like Archegos, 3AC operates through multiple counterparties. Like LTCM, it possesses investments whose financial support becomes increasingly difficult to maintain during a severe market reversal.",
+   "zh": "Terra 塌下来，砸到的远不止自己。三箭资本也赔了钱。顺着它的借贷关系往外找，几乎能摸遍整个加密借贷圈。跟 Archegos 一样，它同时跟许多对手做交易。跟长期资本管理公司一样，一遇行情急转，撑着它那些投资的钱越来越难接上。",
+   "ja": "テラの崩壊はテラの中に収まらなかった。損失を被った一社が3ACだ。借り入れの線をたどると、暗号資産の貸し借りの世界に広く行き渡っている。アルケゴスと同じく、取引相手がいくつもあった。LTCMと同じく、相場が激しく逆転すると、投資を支える資金のやりくりが厳しくなる。"
+  },
+  {
+   "id": "208",
+   "kind": "p",
+   "en": "And like Amaranth, its ability to dispose of certain positions depends upon the availability of buyers in a distressed market. On June 27, 2022, a British Virgin Islands court orders the liquidation of Three Arrows Capital. The Chicago Federal Reserve subsequently reconstructs some of the relationships connecting the fund to other financial institutions.",
+   "zh": "又跟 Amaranth 一样，有些头寸想脱手，得看满街都要出货时，还有没有人肯接。2022 年 6 月 27 日，英属维尔京群岛法院下令清算三箭资本。后来，芝加哥联储把其中几条借贷关系理了出来。",
+   "ja": "そしてアマランスと同じく、いくつかの建玉を手放せるかどうかは、皆が売りたいときに買い手がいるかどうかにかかっていた。2022年6月27日、英領バージン諸島の裁判所が3ACに清算を命じる。シカゴ連銀は後に、ほかの金融機関との貸し借りの一部を明らかにした。"
+  },
+  {
+   "id": "211",
+   "kind": "figure",
+   "en": "The creditors of Three Arrows Capital\nSelected reported loan amounts · USD billions\nGenesis\n$2.4B\nBlockFi\n$1.0B\nVoyager Digital\n$0.678B\nCelsius\n$0.075B\nChicago Fed retrospective. Voyager's loan consisted of $350M USDC and 15,250 BTC, valued at approximately $328M in July 2022. These are reported loan amounts, not realized creditor losses or a complete exposure ledger.",
+   "zh": "谁借钱给了三箭资本\n部分贷款的报道金额 · 美元\nGenesis\n24 亿\nBlockFi\n10 亿\nVoyager Digital\n约 6.78 亿\nCelsius\n7,500 万\n据芝加哥联储回顾。Voyager 借出 3.5 亿枚 USDC，另有 15,250 枚比特币，后者按 2022 年 7 月的价格约值 3.28 亿美元。这里只列部分贷款金额，债权人最终的亏损得另算。",
+   "ja": "3ACに貸したのは誰か\n主な融資の報告額　米ドル\nジェネシス\n24億\nブロックファイ\n10億\nボイジャー・デジタル\n約6億7,800万\nセルシウス\n7,500万\nシカゴ連銀の回顧による。ボイジャーは3億5,000万USDCと1万5,250 BTCを融資した。後者は2022年7月の価格で約3億2,800万ドル。融資の一部を示したもので、各社が最終的に失った金額とは違う。",
+   "series": [
+    [
+     3,
+     2400
+    ],
+    [
+     5,
+     1000
+    ],
+    [
+     7,
+     678
+    ],
+    [
+     9,
+     75
+    ]
+   ],
+   "joinLabels": true
+  },
+  {
+   "id": "213",
+   "kind": "p",
+   "en": "And suddenly, darling, we have arrived at 火烧连环船 again. Fire among the chained ships. The ships are different this time. The chains are composed of Bitcoin, stablecoins, collateral arrangements and private lending contracts. But the fire behaves in remarkably familiar ways.",
+   "zh": "亲爱的，你看，转了一圈，又是火烧连环船。这回换了一批船。拴船的链子，是比特币、稳定币、抵押安排和私下签的借款合同。火是怎么烧过去的，我们可太熟悉了。",
+   "ja": "ねえ、ここでまた「火焼連環船」だ。つないだ船を火が走る。今度は船が違う。鎖になったのはビットコイン、ステーブルコイン、担保の取り決め、相対の貸し借りの契約だ。火の移り方には見覚えがある。"
+  },
+  {
+   "id": "217",
+   "kind": "figure",
+   "art": "15-217.svg",
+   "en": "THE CONTAGION NETWORK · SUMMER 2022",
+   "zh": "火是怎样传开的 · 2022 年夏",
+   "ja": "火はどう燃え移ったか　2022年夏",
+   "dim": [
+    340,
+    290
+   ],
+   "legend": {
+    "en": [
+     "TERRA / LUNA",
+     "Asset losses",
+     "3AC",
+     "Borrower in distress",
+     "Genesis",
+     "BlockFi",
+     "Voyager",
+     "Celsius",
+     "Customers and other creditors",
+     "Selected relationships; not a complete causal or exposure map."
+    ],
+    "zh": [
+     "Terra / LUNA",
+     "资产损失",
+     "3AC",
+     "借款人陷入困境",
+     "Genesis",
+     "BlockFi",
+     "Voyager",
+     "Celsius",
+     "客户与其他债权人",
+     "部分关系示意，未涵盖所有因果与风险敞口。"
+    ],
+    "ja": [
+     "Terra / LUNA",
+     "資産の損失",
+     "3AC",
+     "窮地の借り手",
+     "Genesis",
+     "BlockFi",
+     "Voyager",
+     "Celsius",
+     "顧客と他の債権者",
+     "主な関係のみ。因果やリスクの全体像は含まない。"
+    ]
+   },
+   "alt": {
+    "en": "From losses on Terra to 3AC and four lenders with a common borrower. Their customers and other creditors stand downstream.",
+    "zh": "Terra 的损失波及三箭资本。四家平台借钱给同一个借款人，身后还有客户和其他债权人。",
+    "ja": "テラの損失が3ACに及ぶ。同じ借り手に貸した四社の先には、それぞれの顧客とほかの債権者がいる。"
+   }
+  },
+  {
+   "id": "218",
+   "kind": "p",
+   "en": "The customer of a cryptocurrency lending platform may believe that his investment is generating interest through a diversified collection of financial activities. What he may not realize is that several apparently independent platforms have lent substantial resources to the same borrower. The diversification exists at the interface level. The concentration exists at the economic level.",
+   "zh": "你把币放在借贷平台吃利息，心里想的也许是，平台拿着这些钱，分头做了许多门生意。你不一定知道，看上去各管各的几家平台，都借了一大笔给同一个人。分散在手机屏幕上，集中在同一张借条的另一头。",
+   "ja": "暗号資産を預けて利息を受け取る人は、業者がいろいろな事業に資金を振り分けて稼いでくれていると思うかもしれない。一見独立した複数の業者が同じ借り手に大金を貸しているとは気づかない。画面では分散している。金の行き先は一つに集中している。"
+  },
+  {
+   "id": "222",
+   "kind": "p",
+   "en": "Owning accounts at four different institutions does not necessarily mean possessing four independent sources of financial security.",
+   "zh": "有四个地方可以登录，未必就有四份彼此独立的保障。",
+   "ja": "四つの会社に口座を持つことと、別々の安全網を四つ持つことは違う。"
+  },
+  {
+   "id": "224",
+   "kind": "h",
+   "en": "11 · The Vault That Locked from the Inside",
+   "zh": "11　从里面锁上的金库",
+   "ja": "11　内側から鍵をかけた金庫"
+  },
+  {
+   "id": "225",
+   "kind": "caption",
+   "en": "Sunday, June 12, 2022.",
+   "zh": "2022 年 6 月 12 日，星期日。",
+   "ja": "2022年6月12日、日曜日。"
+  },
+  {
+   "id": "226",
+   "kind": "p",
+   "en": "Celsius Network suspends customer withdrawals. Hundreds of thousands of customers discover that the cryptocurrency balances displayed in their accounts cannot be freely withdrawn. According to the Department of Justice's subsequent account, approximately $4.7 billion in customer assets becomes inaccessible when the withdrawals are halted. Celsius files for bankruptcy on July 13.",
+   "zh": "Celsius Network 暂停客户提款。几十万人这才发现，账户上那些明明白白写着的币，自己取不出来了。据美国司法部事后披露，暂停提款的那一刻，客户有约 47 亿美元资产动弹不得。7 月 13 日，Celsius 申请破产。",
+   "ja": "セルシウス・ネットワークが顧客の引き出しを停止する。何十万もの人が、口座に数字が出ているのに自分の暗号資産を自由に動かせないと知る。後の米司法省の発表によると、このとき引き出せなくなった顧客資産は約47億ドル。7月13日、セルシウスは破産法の適用を申請した。"
+  },
+  {
+   "id": "230",
+   "kind": "figure",
+   "en": "CELSIUS NETWORK · JUNE 2022\n$4.7 billion\nCustomer assets inaccessible at the withdrawal suspension\nWithdrawal suspension\nJune 12\nBankruptcy filing\nJuly 13\nInaccessible balances are not necessarily equivalent to ultimate realized customer losses following bankruptcy distributions.",
+   "zh": "Celsius Network · 2022 年 6 月\n47 亿美元\n暂停提款时，客户无法动用的资产约值\n暂停提款\n6 月 12 日\n申请破产\n7 月 13 日\n当时被困住的钱，和破产分配后客户最终损失的钱，未必相等。",
+   "ja": "セルシウス・ネットワーク　2022年6月\n約47億ドル\n出金停止で顧客が動かせなくなった資産\n出金停止\n6月12日\n破産法の適用申請\n7月13日\nその時点で取り出せなかった残高と、破産手続きで配当を受けた後の最終損失は一致するとは限らない。",
+   "layout": "ledger",
+   "groups": [
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "id": "231",
+   "kind": "p",
+   "en": "A different door has closed. At Terra the immediate danger was what somebody would pay for the token. At Celsius there is a question to answer before you can even offer yours for sale. Do you have the right, and the means, to get it out?",
+   "zh": "这次关上的是另一扇门。Terra 出事，先怕的是手里的币没人肯出价。到了 Celsius，想卖币，还得先过一关。法律上你有权把它拿走吗？有权，又拿得出来吗？",
+   "ja": "今度は違う扉が閉まった。テラで真っ先に心配したのは、コインにいくらの買い値がつくかだった。セルシウスでは売りに出す前に問わなければならない。持ち出す権利があるか。実際に持ち出せるか。"
+  },
+  {
+   "id": "234",
+   "kind": "p",
+   "en": "A Bitcoin balance in a lending app may be a claim on a company. It matters what you agreed to. In January 2023 the US bankruptcy court read the terms that governed Celsius’s Earn accounts and ruled that the assets in those accounts belonged to the bankruptcy estates. Now compare that position with controlling the keys yourself.",
+   "zh": "借贷软件里写着你有比特币，背后可能只是这家公司欠你一笔。你当初同意的条款，真有分量。2023 年 1 月，美国破产法院读过 Celsius 的 Earn 生息账户条款，裁定这类账户中的资产属于破产财产。再想一想，私钥要是自己拿着，情形有什么不同？",
+   "ja": "貸し借りのアプリに出るビットコインの残高は、会社に対する債権かもしれない。同意した規約には重みがある。2023年1月、米破産裁判所はセルシウスの利回り商品「Earn」の利用規約に照らし、その口座内の資産を破産財団に属する財産と判断した。自分で秘密鍵を管理する場合と比べてみよう。"
+  },
+  {
+   "id": "237",
+   "kind": "p",
+   "en": "The interface can appear identical. The underlying economic relationship can be radically different.",
+   "zh": "屏幕可以长得一模一样。你跟钱的关系，却可能差得很远。",
+   "ja": "画面はそっくりでも、自分とお金の関係は根本から違いうる。"
+  },
+  {
+   "id": "239",
+   "kind": "figure",
+   "en": "TWO BALANCES · TWO FINANCIAL REALITIES\nIndependently controlled asset\n1 BTC\nControl depends on keys, network operation and successful execution.\nIntermediary account\n1 BTC\nRecovery also depends on legal ownership, contractual terms and the institution's ability to perform.\nConceptual comparison. Self-custody has its own operational and security risks, and custodial arrangements differ.",
+   "zh": "两笔余额，两回事\n自己掌握的资产\n1 BTC\n能不能转走，还得看密钥、网络运转和交易能否成功。\n中介账户\n1 BTC\n还要看法律上的归属、合同条款，以及机构有没有能力履约。\n概念对照。自己保管也有操作和安全风险，各家的托管条款也不尽相同。",
+   "ja": "残高は同じでも、手にしているものは違う\n自分で管理する資産\n1 BTC\n鍵を使えるか、ネットワークが動き、送金が無事に完了するかが問題になる。\n仲介業者の口座\n1 BTC\n取り戻せるかは、法律上の帰属、契約条件、業者の支払能力にも左右される。\n概念上の比較。自分で保管するにも操作や安全管理のリスクがあり、預かり方も業者によって異なる。",
+   "layout": "compare",
+   "groups": [
+    1,
+    4,
+    7
+   ]
+  },
+  {
+   "id": "240",
+   "kind": "p",
+   "en": "The cryptocurrency industry had spent years celebrating the elimination of financial intermediaries. It subsequently constructed an entire ecosystem of new financial intermediaries. Many of them reproduced the ancient vulnerabilities of banking while operating under different protections, disclosures and regulatory arrangements.",
+   "zh": "加密行业花了好些年庆祝，金融中介终于可以省掉了。转过身，又亲手搭出一整套新的金融中介。银行早就吃过的亏，许多新机构又吃了一遍。只是这一次，客户享有的保护、能看到的披露、背后的监管，都换了样。",
+   "ja": "暗号資産の世界は長年、金融の仲介者をなくせたと祝ってきた。その手で今度は新しい仲介業者の世界を丸ごと築いた。多くの業者が、銀行業につきまとう昔ながらの弱点を再現した。利用者の保護も情報開示も規制の仕組みも、銀行とは違う環境でのことだ。"
+  },
+  {
+   "id": "243",
+   "kind": "p",
+   "en": "The technology was new. The financial fragility was not.",
+   "zh": "技术是新的。钱是怎么出事的，古老得很。",
+   "ja": "技術は新しかった。お金のもろさには長い歴史があった。"
+  },
+  {
+   "id": "245",
+   "kind": "quote",
+   "en": "A balance displayed in an application is not proof that the application can deliver the balance.",
+   "zh": "软件能把余额显示给你看，不等于它有本事把钱交给你。",
+   "ja": "残高を表示できることは、そこに書いた金額を渡せる証しにはならない。"
+  },
+  {
+   "id": "246",
+   "kind": "h",
+   "en": "12 · The Summer That Lasted Until November",
+   "zh": "12　一直拖到十一月的夏天",
+   "ja": "12　十一月まで続いた夏"
+  },
+  {
+   "id": "247",
+   "kind": "p",
+   "en": "The summer crisis becomes a prolonged series of institutional failures.",
+   "zh": "夏天的风波越拖越长，倒下的机构一家接着一家。",
+   "ja": "夏に始まった危機は長引き、倒れる会社が相次いだ。"
+  },
+  {
+   "id": "248",
+   "kind": "figure",
+   "en": "THE CRYPTO WINTER · 2022–2023\nMay 7–13, 2022 · TerraUSD and LUNA\nAlgorithmic peg failure, accelerating redemptions and severe token dilution.\nJune 12 · Celsius\nCustomer withdrawals suspended. Bankruptcy follows on July 13.\nJune 27 · Three Arrows Capital\nCourt-ordered liquidation.\nJuly 1 · Voyager Digital\nWithdrawals suspended. Bankruptcy follows on July 5.\nNovember 8–11 · FTX\nThe Chicago Fed dates the international platform’s pause to November 8 and the US platform’s to November 11, the day of the bankruptcy filing.\nNovember 10–11 · BlockFi\nWithdrawals paused on the evening of November 10 in New York, already November 11 UTC. Bankruptcy followed on November 28.\nNovember 16 · Genesis\nLending withdrawals suspended. Bankruptcy filings by the lending group follow on January 19, 2023.\nThe Chicago Fed’s chronology, with the court date for 3AC and both dates for BlockFi. The exposures overlapped. Each failure had its own history.",
+   "zh": "加密寒冬 · 2022 至 2023 年\n2022 年 5 月 7 日至 13 日 · TerraUSD 和 LUNA\n算法没守住一美元，赎回加速，代币大量增发稀释。\n6 月 12 日 · Celsius\n暂停客户提款，7 月 13 日申请破产。\n6 月 27 日 · 三箭资本\n法院下令清算。\n7 月 1 日 · Voyager Digital\n暂停提款，7 月 5 日申请破产。\n11 月 8 日至 11 日 · FTX\n据芝加哥联储，国际平台 8 日暂停提款，美国平台 11 日暂停。11 日申请破产。\n11 月 10 日至 11 日 · BlockFi\n纽约时间 10 日晚暂停提款，协调世界时已是 11 日。28 日申请破产。\n11 月 16 日 · Genesis\n暂停借贷业务提款。旗下借贷相关公司于 2023 年 1 月 19 日申请破产。\n以芝加哥联储的时间表为底，三箭资本用法院下令的日期，BlockFi 列出两个时区。各家的风险有交集，出事的缘由各有各的故事。",
+   "ja": "暗号資産の冬　2022〜2023年\n2022年5月7〜13日　テラUSDとLUNA\n1ドルとの連動が崩れ、償還が加速。大量増発による希薄化が進む。\n6月12日　セルシウス\n顧客の出金を停止。7月13日に破産法の適用を申請。\n6月27日　スリー・アローズ\n裁判所が清算を命じる。\n7月1日　ボイジャー・デジタル\n出金を停止。7月5日に破産法の適用を申請。\n11月8〜11日　FTX\nシカゴ連銀によれば、国際版は8日に、米国版は破産法の適用を申請した11日に出金を停止。\n11月10〜11日　ブロックファイ\nニューヨーク時間10日夜に出金を停止。協定世界時ではすでに11日。28日に破産法の適用を申請。\n11月16日　ジェネシス\n融資部門が引き出しを停止。貸し出しに関わるグループ各社が翌2023年1月19日に破産法の適用を申請。\nシカゴ連銀の年表をもとに、3ACの清算命令日とブロックファイの二つの時差による日付を加えた。リスクには重なりがある。各社が行き詰まった経緯はそれぞれ違う。",
+   "layout": "time",
+   "groups": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "id": "250",
+   "kind": "p",
+   "en": "And this is where Robin’s story acquires a second extraordinary chapter. She remembers getting a withdrawal through at FTX with roughly twelve hours to spare before the door closed to her. Twelve hours. The length of a long flight, or a very good night’s sleep. The interval comes from Robin’s memory. We have no independent transaction record with which to time it.",
+   "zh": "到了这里，Robin 的故事还有下半场。这回是 FTX。她记得，钱提出来，再过大约十二个小时，她就提不出来了。十二个小时。坐一趟长途飞机，或者舒舒服服地睡个长觉。这段间隔出自 Robin 的记忆，我们没有可供独立核对时间的交易记录。",
+   "ja": "ここでRobinの話には思いがけない続きがある。今度はFTXだ。彼女の記憶では、出金が済んでから自分の前で扉が閉まるまで、およそ十二時間しかなかった。十二時間。長距離便にひとつ乗るか、よほどぐっすり一晩眠れば過ぎてしまう。これはRobinの覚えている間隔で、時刻を別に確かめられる取引記録は手元にない。"
+  },
+  {
+   "id": "254",
+   "kind": "p",
+   "en": "What she remembers, in both cases, is the peculiar experience of watching a door close after she had passed through it. Two different dangers.",
+   "zh": "两次她都记得那种奇怪的感觉。前脚刚迈出去，回过头，眼看着门在身后关上。两回，怕的事不一样。",
+   "ja": "二度とも、あの不思議な感覚が残っているという。自分が通り抜けた扉が、振り向くと背中で閉まっていく。二度の危険は違っていた。"
+  },
+  {
+   "id": "256",
+   "kind": "p",
+   "en": "Two different exits. One shared principle. The capital you preserve during a financial catastrophe becomes capital with which you can explore the world that follows it.",
+   "zh": "走的也是两道不同的门。只一件事相同。大难里保下来的本钱，正好可以拿着，去看看大难过后的世界。",
+   "ja": "出た扉も違っていた。一つだけ共通している。金融の惨事の中で手元に残せた元手は、その後に来る世界を探る元手になる。"
+  },
+  {
+   "id": "259",
+   "kind": "h",
+   "en": "13 · Three Different Promises",
+   "zh": "13　三种承诺",
+   "ja": "13　三つの約束"
+  },
+  {
+   "id": "260",
+   "kind": "p",
+   "en": "The collapses of Terra, Celsius and FTX are sometimes combined into a single narrative about the dangers of cryptocurrency. That interpretation is too imprecise. Their financial architectures differed substantially.",
+   "zh": "把 Terra、Celsius 和 FTX 串成一个故事，说加密货币多危险，讲起来省事，可惜太笼统。把三家的账摊开，你会发现，当初应下的，根本就是三件不同的事。",
+   "ja": "テラ、セルシウス、FTXをひとまとめにして、暗号資産は危ないと語るのはたやすい。だが、それでは大ざっぱすぎる。お金の仕組みを開いてみれば、そもそも引き受けた約束が三者三様だった。"
+  },
+  {
+   "id": "263",
+   "kind": "table",
+   "en": "Institution | Apparent promise | Principal failure mechanism\nTerraUSD | Monetary stability | Reflexive conversion mechanism and collapse of confidence\nCelsius | Yield and accessible balances | Risky investment and lending arrangements, liquidity distress and misconduct\nFTX | Trading and custody | Misappropriation of customer assets and institutional failure",
+   "zh": "名字 | 看上去答应了什么 | 哪一环出了事\nTerraUSD | 币价稳定 | 兑换机制反过来放大跌势，信心瓦解\nCelsius | 生息，余额能提取 | 投资和放贷冒险，周转困难，还有不当行为\nFTX | 交易和托管 | 客户资产遭挪用，机构倒闭",
+   "ja": "名称 | 表向きの約束 | どこでつまずいたか\nテラUSD | 通貨の安定 | 交換の仕組みが下げを増幅し、信用が崩れた\nセルシウス | 利回りと引き出せる残高 | 危うい投資と融資、資金繰りの悪化、不正行為\nFTX | 売買と預かり | 顧客資産の流用と経営破綻"
+  },
+  {
+   "id": "264",
+   "kind": "p",
+   "en": "These distinctions matter because each vulnerability requires a different kind of defensive architecture. A stablecoin can fail without a centralized exchange becoming insolvent. An exchange can become insolvent while the cryptocurrencies it holds continue functioning. A lending platform can fail because its borrowers cannot repay, even if its underlying blockchain remains fully operational.",
+   "zh": "软肋不同，防的办法当然也不同。交易所好好的，稳定币照样能垮。币还在链上转，交易所照样会资不抵债。哪怕底下那条链一刻也没停，借钱的人还不上，放贷的平台也可能倒。",
+   "ja": "弱いところが違えば、備え方も違う。取引所が健全でもステーブルコインは崩れる。暗号資産が流通し続けていても、取引所は債務超過になりうる。土台のチェーンが一度も止まらなくても、借り手が返せなければ融資を仲介する会社は行き詰まりうる。"
+  },
+  {
+   "id": "268",
+   "kind": "p",
+   "en": "The infrastructure, the instrument and the intermediary must be evaluated separately. For a FinTech engineer, this is almost embarrassingly elementary. Yet during periods of extraordinary market optimism, the distinctions can disappear beneath an elegantly designed user interface.",
+   "zh": "底下的设施、手里的金融工具、中间替你办事的机构，得一层一层分开看。搞金融工程的人听来，浅到有点不好意思再讲。可市场最乐观的时候，设计得赏心悦目的一张界面，就能把这些分别全遮住。",
+   "ja": "土台の設備、手にする金融商品、間に入る業者。それぞれを別に調べる。金融技術の仕事をしていれば、口にするのが気恥ずかしいくらい初歩の話だ。ところが市場がひどく楽観的なとき、よくできた画面一枚で違いは見えなくなる。"
+  },
+  {
+   "id": "271",
+   "kind": "p",
+   "en": "The screen says dollars. The screen says Bitcoin.",
+   "zh": "屏幕上写着「美元」。写着「比特币」。",
+   "ja": "画面には「ドル」とある。「ビットコイン」とある。"
+  },
+  {
+   "id": "273",
+   "kind": "p",
+   "en": "The screen says available balance. The screen may say something true about the institution's accounting records while saying considerably less about the economic resources available to satisfy those records.",
+   "zh": "还写着「可用余额」。没准每个字都忠实地抄自这家机构的账。可账上的承诺，拿什么来兑现？屏幕肯说的就少得多了。",
+   "ja": "「利用可能残高」とも書かれている。会社の帳簿を一字一句正しく写しているかもしれない。では、その帳簿どおりに支払うだけのものがあるか。画面はとたんに口数が少なくなる。"
+  },
+  {
+   "id": "276",
+   "kind": "h",
+   "en": "14 · The Trial of the Algorithm",
+   "zh": "14　算法上了被告席",
+   "ja": "14　法廷に立ったアルゴリズム"
+  },
+  {
+   "id": "277",
+   "kind": "figure",
+   "en": "December 11, 2025\nDo Kwon receives a fifteen-year prison sentence after pleading guilty in August 2025 to fraud-related offences.",
+   "zh": "2025 年 12 月 11 日\n权道亨在 2025 年 8 月就欺诈相关罪名认罪后，被判入狱 15 年。",
+   "ja": "2025年12月11日\n同年8月に詐欺に関する罪を認めたド・クォンに、禁錮15年の判決。"
+  },
+  {
+   "id": "278",
+   "kind": "p",
+   "en": "A curious coincidence, darling. As we wrote this episode the calendar in Hong Kong had just turned to December 11, 2026, the first anniversary of the date on that sentence. In April 2024 a US jury had found Terraform Labs and Kwon liable for fraud in the SEC’s civil action. In June 2024 the SEC announced a settlement exceeding $4.5 billion.",
+   "zh": "亲爱的，说来也巧。咱们写这一章时，香港的日历刚翻到 2026 年 12 月 11 日。照判决书上的日子算，正好一周年。早在 2024 年 4 月，美国陪审团就已在证交会提起的民事诉讼中认定，Terraform Labs 和权道亨须为欺诈承担责任。同年 6 月，证交会宣布和解，金额超过 45 亿美元。",
+   "ja": "ねえ、妙な巡り合わせだ。この章を書いたころ、香港では日付が2026年12月11日に変わったばかりだった。量刑の日付からちょうど一年。2024年4月には、米証券取引委員会が起こした民事訴訟で、米国の陪審がテラフォーム・ラボとクォンに詐欺の責任を認めていた。同年6月、同委員会が45億ドルを超える和解を発表した。"
+  },
+  {
+   "id": "282",
+   "kind": "p",
+   "en": "The criminal proceedings culminated in Kwon's fifteen-year sentence on December 11, 2025. The judicial outcomes are important because they distinguish two different dimensions of the Terra story. The first concerns the structural instability of the monetary system. The second concerns false and misleading representations about the system.",
+   "zh": "刑事案这条线，走到 2025 年 12 月 11 日，是十五年刑期。把判决和案情放在一起读，能分清 Terra 故事里的两层问题。一层是这套货币机制自己就站不稳。另一层是有人在向外界介绍它时，说了假话，误导了人。",
+   "ja": "刑事事件で2025年12月11日に言い渡された刑は15年だった。司法の判断をたどると、テラの話の中に二つの別々の問題が見えてくる。通貨の仕組みそのものに不安定さがあったこと。そして、その仕組みについて虚偽の、人を誤らせる説明があったことだ。"
+  },
+  {
+   "id": "286",
+   "kind": "p",
+   "en": "A financial structure can be inherently vulnerable without involving criminal conduct. Conversely, fraudulent representations can amplify the risks of an already vulnerable structure. In Terra, the evidence establishes that both dimensions mattered. The legal reckoning extended throughout the wider cryptocurrency crisis.",
+   "zh": "结构有弱点，未必有人犯罪。反过来，虚假的说法又能把本来就有的危险放大。Terra 两样都占了。那场加密危机里，后来进了法庭的，也远不止这一家。",
+   "ja": "仕組みに弱点があるだけで、犯罪があったとはいえない。反対に、うその説明がもともとある危うさを膨らませることもある。テラでは両方が問題になった。あの危機の後、法廷に立ったのはクォン一人ではなかった。"
+  },
+  {
+   "id": "290",
+   "kind": "figure",
+   "en": "Do Kwon\nSentenced December 11, 2025\n15 years\nAlex Mashinsky\nSentenced May 8, 2025\n12 years\nSam Bankman-Fried\nSentenced March 28, 2024\n25 years\nOriginal US criminal sentences, not a statement about subsequent appeals or present incarceration status.",
+   "zh": "权道亨\n2025 年 12 月 11 日宣判\n15 年\n亚历克斯·马申斯基\n2025 年 5 月 8 日宣判\n12 年\n萨姆·班克曼-弗里德\n2024 年 3 月 28 日宣判\n25 年\n列的是美国法院最初宣判的刑期。上诉进展和目前是否在押，另当别论。",
+   "ja": "ド・クォン\n2025年12月11日判決\n15年\nアレックス・マシンスキー\n2025年5月8日判決\n12年\nサム・バンクマンフリード\n2024年3月28日判決\n25年\n米国の刑事裁判で当初言い渡された刑期。その後の上訴や現在の収容状況を示すものではない。",
+   "layout": "list",
+   "groups": [
+    0,
+    3,
+    6,
+    9
+   ]
+  },
+  {
+   "id": "292",
+   "kind": "p",
+   "en": "The SEC also announced on December 4, 2026, that it had obtained a separate final civil judgment against former Celsius CEO Alex Mashinsky, entered by the court on November 23. The financial crisis of 2022 continues producing legal consequences years after the original market prices collapsed. As with the Hunt brothers, the disaster possesses a long tail.",
+   "zh": "2026 年 12 月 4 日，美国证交会又公布，法院在 11 月 23 日就 Celsius 前首席执行官亚历克斯·马申斯基的另一起民事案，作出了终局判决。价格早在 2022 年就跌下去了。几年过去，法庭的故事还没讲完。亨特兄弟那一章，尾声也是这样长。",
+   "ja": "2026年12月4日には米証券取引委員会が、セルシウスの元CEOアレックス・マシンスキーに対する別の民事訴訟で、11月23日に裁判所が終局判決を出したと発表した。値崩れが起きたのは2022年。それから何年たっても法廷の話は続いている。ハント兄弟の章にも、こんな長い後日談があった。"
+  },
+  {
+   "id": "295",
+   "kind": "h",
+   "en": "15 · The Forty-Billion-Dollar Question",
+   "zh": "15　一个四百亿美元的问题",
+   "ja": "15　四百億ドルの問い"
+  },
+  {
+   "id": "296",
+   "kind": "p",
+   "en": "How much economic value disappeared during Terra's collapse?",
+   "zh": "Terra 塌下去，究竟有多少财富跟着消失了？",
+   "ja": "テラが崩れたとき、どれほどの価値が消えたのだろう。"
+  },
+  {
+   "id": "297",
+   "kind": "p",
+   "en": "Different research institutions provide different estimates because they examine different assets, dates and definitions of the affected ecosystem.",
+   "zh": "看的是哪几样资产，哪天算到哪天，连同周围的生态算多宽，各家取法不同，答案也不同。",
+   "ja": "対象にする資産、区切る日付、周りの経済圏をどこまで含めるか。測り方が違えば答えも変わる。"
+  },
+  {
+   "id": "298",
+   "kind": "figure",
+   "series": [
+    [
+     1,
+     17170000000
+    ],
+    [
+     2,
+     20770000000
+    ]
+   ],
+   "en": "THE DESTRUCTION OF TERRA · HISTORICAL VALUATION ESTIMATES\nUST · market value down $17.17B\nLUNA · market value down $20.77B\nNew York Fed estimate · May 7–16, 2022\n$37.94 billion\nCombined estimated market-capitalization decline of these two tokens\nSEC estimate\nApproximate value erased\n$40B\nNBER research estimate\nBroader ecosystem valuation\n$50B\nOverlapping estimates with different coverage. They must not be added together or equated directly with realized investor losses.",
+   "zh": "Terra 崩盘 · 市值蒸发的几种估算\nUST · 市值减少 171.7 亿美元\nLUNA · 市值减少 207.7 亿美元\n纽约联储估算 · 2022 年 5 月 7 日至 16 日\n379.4 亿美元\n上述两种代币合计减少的市值\n美国证交会估计\n市值损失约\n400 亿美元\nNBER 工作论文估计\n范围更广的生态估值\n500 亿美元\n口径不同，内容重叠。不要把三笔相加，也不能当作投资人实际落袋的亏损。",
+   "ja": "テラの崩壊　失われた時価の推計\nUST　時価総額が171億7,000万ドル減少\nLUNA　時価総額が207億7,000万ドル減少\nニューヨーク連銀の推計　2022年5月7〜16日\n379億4,000万ドル\n上の二つの通貨の時価総額の減少分を合算\n米証券取引委員会の推計\n失われた時価はおよそ\n400億ドル\n全米経済研究所の研究論文による推計\nより広い経済圏の価値\n500億ドル\n範囲が違い、重複もある。足し合わせたり、投資家の確定損と読み替えたりはできない。"
+  },
+  {
+   "id": "300",
+   "kind": "p",
+   "en": "And amidst these extraordinary numbers, I keep returning to the smallest number in our episode. $0.005. The half cent that separated Robin’s reported exit price from parity. That half cent is the perfect miniature representation of financial optionality.",
+   "zh": "可在这么多大数里，我想来想去，总想到这一章最小的那个。0.005 美元。离足足一美元，按 Robin 记得的成交价，就差这半美分。金融里讲的选择权，缩得这么小，倒看得真切。",
+   "ja": "これだけ大きな数字が並ぶのに、私の頭に何度も戻ってくるのは、この章でいちばん小さい数字だ。0.005ドル。Robinが覚えている売値と、丸々1ドルとの差、半セント。金融でいう選択の余地が、ここまで小さくなると、かえってくっきり見える。"
+  },
+  {
+   "id": "304",
+   "kind": "p",
+   "en": "Imagine a holder who can’t bear to give up that half cent. He will have his dollar, every last bit of it. While he waits to make good a very small loss, he leaves himself open to an enormous one. The next bid he considers is seventy-five cents.",
+   "zh": "想象有个人，怎么也舍不得这半美分。他就要一美元，一分也不能少。为等这丁点亏空补回来，他把能赔大钱的风险原封不动留在手上。等他肯再看看买家出的价，剩七十五美分了。",
+   "ja": "その半セントをどうしてもあきらめられない人を思い浮かべよう。1ドルは1ドル、びた一文まけられない。ごく小さな損を埋めるのを待つ間、取り返しのつかないほど大きく失う危険を抱え続ける。次に彼が買い値を見ると、75セントだ。"
+  },
+  {
+   "id": "307",
+   "kind": "p",
+   "en": "Then twenty cents. Then considerably less. The original half cent becomes irrelevant.",
+   "zh": "再看，二十美分。再往下，就更少了。当初那半美分，谁还在乎？",
+   "ja": "次は20セント。その次はもっと安い。最初の半セントなど、もうどうでもいい。"
+  },
+  {
+   "id": "310",
+   "kind": "p",
+   "en": "It was never the true economic risk. It was the price at which he could still choose to leave.",
+   "zh": "原来，真正冒险的从来不是那半美分。那是当时他还能自己选、自己走的价钱。",
+   "ja": "本当に危険にさらされていたのは、あの半セントではなかった。あれは、まだ自分で出ていくと決められたときの、自由の値段だった。"
+  },
+  {
+   "id": "313",
+   "kind": "h",
+   "en": "16 · The Five Layers of Financial Sovereignty",
+   "zh": "16　金融自主权的五层考验",
+   "ja": "16　お金の主導権を握るための五つの層"
+  },
+  {
+   "id": "314",
+   "kind": "p",
+   "en": "For our Asymmetry research, the events of 2022 suggest a framework that extends beyond the traditional question of whether an investor owns an asset.",
+   "zh": "我们做「不对称」研究，回头看 2022 年，觉得光问一句「这东西归你吗」，还差好几步。",
+   "ja": "「非対称性」を二人で研究しながら2022年を振り返ると、「それはあなたのものか」と聞くだけでは、まだいくつも問いが足りないことに気づく。"
+  },
+  {
+   "id": "315",
+   "kind": "figure",
+   "en": "ASYMMETRY · THE FIVE LAYERS OF FINANCIAL SOVEREIGNTY\n01\nExistence\nDoes the asset actually exist, and can its existence be independently verified?\n02\nOwnership\nDo you legally own the asset, or possess a contractual claim against an intermediary?\n03\nControl\nCan you authorize its transfer without depending on an institution's discretionary permission?\n04\nLiquidity\nCan you exchange it at an economically acceptable price when you need to?\n05\nExecution\nCan the intended transaction be completed and its final outcome independently verified?\nAn asset can exist without belonging to you.\nIt can belong to you without being accessible.\nIt can be accessible without being liquid.",
+   "zh": "不对称 · 金融自主权的五层考验\n01\n存在\n真有这笔资产吗？能不能另找办法查实？\n02\n归属\n法律上它归你，还是你拿着一份向中介讨还的权利？\n03\n支配\n要把它转走，你能自己授权，还是得等某家机构点头？\n04\n流动性\n要用的时候，能按你承受得起的价格换出去吗？\n05\n执行\n想做的那笔交易能办到底吗？结果能不能独立核实？\n东西可以真的在，可它不归你。\n归你，你也未必取得出来。\n取得出来，也未必卖得掉。",
+   "ja": "非対称性　お金の主導権を握る五つの条件\n01\n存在\nその資産は実在するか。独立に確かめられるか。\n02\n所有\n法律上あなたのものか。それとも仲介業者に対する契約上の請求権か。\n03\n支配\n移転を承認するのに、業者の裁量による許可を待たずに済むか。\n04\n流動性\n必要なとき、受け入れられる値段で交換できるか。\n05\n実行\n意図した取引を最後まで済ませ、結果を独立に確認できるか。\nそこにあっても、自分のものとは限らない。\n自分のものでも、取り出せるとは限らない。\n取り出せても、売れるとは限らない。",
+   "layout": "steps",
+   "groups": [
+    1,
+    4,
+    7,
+    10,
+    13,
+    16
+   ]
+  },
+  {
+   "id": "316",
+   "kind": "p",
+   "en": "This is our proposed conceptual framework, rather than an established regulatory classification. And it connects beautifully to the wallet-recovery journey with which this entire anthology began. The difference between remembering that an asset exists, locating the means of controlling it, transferring it successfully and verifying the receipt is the difference between theoretical and operational ownership. Finance is not merely a collection of numbers.",
+   "zh": "这是咱们自己想出来的一套问法，监管手册上找不到。说来巧，兜兜转转，又回到了整本书起头那一趟找钱包的经历。想起自己有一样东西，找到动得了它的凭据，把它转走，最后查实另一头确实收到了。纸面上拥有，到真能支配，隔着这一段路。说到底，金融哪只是些数字。",
+   "ja": "これは二人で考えた見方だ。監督当局の分類ではない。面白いことに、ここでこの本の発端となったウォレット探しに戻ってくる。資産の存在を思い出す。動かす手段を見つける。送金を通す。向こうで受け取れたことを確かめる。帳面の上で持っていることと、実際に持っていることの間には、これだけの道のりがある。金融には、数字のほかに大切なものがある。"
+  },
+  {
+   "id": "320",
+   "kind": "p",
+   "en": "It is a collection of capabilities.",
+   "zh": "还有你真能做成的这一件件事。",
+   "ja": "自分の手で、何をどこまでできるかだ。"
+  },
+  {
+   "id": "322",
+   "kind": "h",
+   "en": "Coda · The Capybara and the Glass Vault",
+   "zh": "尾声　水豚与玻璃金库",
+   "ja": "終幕　カピバラとガラスの金庫"
+  },
+  {
+   "id": "323",
+   "kind": "caption",
+   "en": "November 2022.",
+   "zh": "2022 年 11 月。",
+   "ja": "2022年11月。"
+  },
+  {
+   "id": "324",
+   "kind": "p",
+   "en": "The cryptocurrency market is experiencing another period of extraordinary despair. Bitcoin trades at prices dramatically below its previous highs. Many institutions that had appeared invincible a year earlier have disappeared, entered bankruptcy or suffered severe financial distress. The surviving creatures inhabit a radically different ecosystem.",
+   "zh": "加密市场又到了一片绝望的时候。比特币离从前的高点已经很远。一年前还像是无论如何打不垮的机构，有些消失了，有些进了破产程序，有些还在苦苦周转。活下来的动物，抬头一看，林子已换了模样。",
+   "ja": "暗号資産の市場を、また深い絶望が覆っていた。ビットコインは以前の高値をはるかに下回っている。一年前には無敵に見えた会社が姿を消し、破産手続きに入り、あるいは深刻な資金難にあえいでいた。生き残った動物たちが見回すと、森はすっかり姿を変えていた。"
+  },
+  {
+   "id": "328",
+   "kind": "p",
+   "en": "Robin remembers coming back to Bitcoin after the Terra and FTX episodes. She is the first to tell you that she did not pick the bottom.",
+   "zh": "Robin 记得，经历了 Terra 和 FTX，她后来又回来买比特币了。她会头一个告诉你，底，没抄着。",
+   "ja": "テラとFTXの一件を経て、自分はまたビットコインを買いに戻ったとRobinは振り返る。底値では買えなかったよと、真っ先に言うのも彼女だ。"
+  },
+  {
+   "id": "330",
+   "kind": "p",
+   "en": "She remembers watching the price go lower still. But she had kept the one thing without which she could never have taken that opportunity.",
+   "zh": "她记得，后来还见过更低的价。可要抓住这样的机会，起码得有一样东西。她留住了。",
+   "ja": "その後、さらに安い値がつくのを見た記憶もあるという。けれども、こういう機会に手を伸ばすにはどうしても要るものが、彼女の手元には残っていた。"
+  },
+  {
+   "id": "332",
+   "kind": "p",
+   "en": "Capital. And the freedom to decide what to do with it. That is perhaps my favourite part of Robin’s story. The capybara did not escape the forest because she wished never to return.",
+   "zh": "本钱。还有自己拿主意，想好怎么用它的自由。Robin 的故事里，我最喜欢的大概就是这一截。小水豚跑出林子，哪里是为了再也不回来。",
+   "ja": "元手だ。そして、それをどう使うか自分で決める自由。Robinの話で私がいちばん好きなのは、たぶんこのくだりだ。カピバラはもう二度と戻りたくなくて森を出たのではなかった。"
+  },
+  {
+   "id": "336",
+   "kind": "p",
+   "en": "She escaped because she wanted to retain the freedom to return on different terms. The glass vault had offered a remarkable yield. The cryptocurrency market had offered remarkable opportunities.",
+   "zh": "她想留着这份自由，改天，按自己的条件回来。玻璃金库许过好利息。加密市场给过好机会。",
+   "ja": "今度は自分の条件で戻ってこられるように、その自由を残しておきたかったのだ。ガラスの金庫は並外れた利回りを約束した。暗号資産の市場はめったにない機会をくれた。"
+  },
+  {
+   "id": "339",
+   "kind": "p",
+   "en": "Neither required permanent loyalty. The doors closed behind her.",
+   "zh": "哪一样也用不着她效忠一辈子。门在她身后关上了。",
+   "ja": "どちらにも、一生忠義を尽くすいわれはない。背後で扉が閉まった。"
+  },
+  {
+   "id": "341",
+   "kind": "p",
+   "en": "The forest continued evolving. And somewhere beyond the ruins of the previous financial architecture, new possibilities began emerging. The purpose of survival was not merely survival. It was the preservation of curiosity, independence and the ability to participate in an uncertain future.",
+   "zh": "林子还在长。旧的一套垮掉了，废墟那头，有些新的可能正在冒头。费那么大力气活下来，保住的还有好奇心，有独立拿主意的本事，有将来会怎样谁也说不准、自己还能进去看一看的机会。",
+   "ja": "森はそれからも育っていった。古い金融の仕組みが崩れた跡の向こうに、何か新しい可能性が芽を出し始めていた。生き延びることで、好奇心を、独立して決める力を、何が起きるかわからない未来に自分も加わる機会を、手放さずに済んだ。"
+  },
+  {
+   "id": "345",
+   "kind": "p",
+   "en": "Perhaps the most successful investment decision of that extraordinary summer was not the identification of the next spectacular opportunity. Perhaps it was the decision to keep the capital with which such an opportunity could eventually be explored.",
+   "zh": "回头看那个夏天，要挑一笔最漂亮的投资决定，也许该把奖给那个还没找到下一次大机会，却先把到时候用得上的本钱留下来的人。",
+   "ja": "あの夏いちばん見事な投資判断をしたのは、次の大きな機会を見つけた人だろうか。ひょっとすると、いつかそんな機会を探せるように、元手を残すと決めた人かもしれない。"
+  },
+  {
+   "id": "347",
+   "kind": "quote",
+   "en": "A dollar is not what the screen says you own. It is what you can actually recover when you need it.",
+   "zh": "一美元，得等你要用的时候，真拿得回来，才算你的。",
+   "ja": "画面に1ドルと出ている。必要なときに取り戻せて、初めてあなたの1ドルになる。"
+  },
+  {
+   "id": "349",
+   "kind": "field",
+   "art": "15-349.svg",
+   "en": "The Glass Vault\nThe apparent safety\nStable prices, extraordinary yields and accessible digital balances\nThe concealed weakness\nEndogenous peg support, correlated lending and intermediary obligations\nThe catalyst\nWithdrawals, observable financial distress and declining confidence\nThe mechanism\nToken dilution, falling asset values, defaults and withdrawal suspensions\nThe secondary prey\nLenders, counterparties and customers exposed to shared financial risks\nThe survivor's advantage\nThe ability to recognize uncertainty and exercise an exit before it disappeared\nThe principle\nTransparency is not solvency. Access is not custody. Quoted value is not executable recovery.\nThe cleverest creature need not predict the fire.\nIt only needs to remember where the door is.",
+   "zh": "玻璃金库\n看起来很安全\n价格稳定、收益惊人，屏幕上有随时可用的余额\n暗处的软肋\n靠系统自己的资产维持锚定，贷款相互关联，中介背着偿付义务\n导火索\n提款、公开可见的资金困境，以及信心下滑\n局是怎么形成的\n代币稀释，资产贬值，违约，暂停提款\n接着被困的\n承受同一批风险的放款人、交易对手和客户\n幸存者的优势\n承认自己拿不准，趁出口还在就走\n原则\n账目透明，不等于还得起钱。能登录，不等于自己保管。看得见报价，不等于按那个价拿得回钱。\n最聪明的动物，未必能预言火灾。\n它只要记得门在哪里。",
+   "ja": "ガラスの金庫\n安全に見えたもの\n安定した価格、破格の利回り、いつでも動かせそうな画面の残高\n隠れた弱点\n内輪で支えるペッグ、連動する融資、仲介業者の支払義務\n引き金\n引き出しと目に見える資金難、そして信用の低下\n仕組み\nトークンの希薄化、資産の値下がり、債務不履行、出金停止\n次の獲物\n同じリスクを抱えた貸し手、取引相手、顧客\n生き残った者の強み\nわからないと認め、出口のあるうちに出られたこと\n原則\n中が見えても、支払えるとは限らない。アクセスと保管は別だ。表示価格でいくら回収できるかは、売って初めてわかる。\nいちばん賢い動物も、火事を予言する必要はない。\n扉の場所さえ覚えていればいい。",
+   "dim": [
+    320,
+    160
+   ],
+   "legend": {
+    "en": [
+     "$",
+     "THE FREEDOM TO LEAVE"
+    ],
+    "zh": [
+     "$",
+     "离开的自由"
+    ],
+    "ja": [
+     "$",
+     "立ち去る自由"
+    ]
+   },
+   "alt": {
+    "en": "An arrow points out of a cracked vault bearing a dollar sign.",
+    "zh": "一支箭头从裂开的美元金库指向外面。",
+    "ja": "ドル記号のついた金庫にひびが入り、矢印が外を指す。"
+   }
+  },
+  {
+   "id": "362",
+   "kind": "tail",
+   "art": "15-362.svg",
+   "en": "",
+   "zh": "",
+   "ja": "",
+   "dim": [
+    340,
+    185
+   ],
+   "legend": {
+    "en": [
+     "WHEN VULNERABILITY BECOMES PUBLIC INFORMATION"
+    ],
+    "zh": [
+     "当软肋成了公开信息"
+    ],
+    "ja": [
+     "弱点が公開情報に変わる時"
+    ]
+   },
+   "alt": {
+    "en": "A red circle picks out one detail on a public filing.",
+    "zh": "红圈标出了公开文件中的一处细节。",
+    "ja": "公開書類の一箇所を赤い円が浮かび上がらせる。"
+   }
+  },
+  {
+   "id": "letter",
+   "kind": "letter",
+   "en": "Imagine a borrower publishing the terms of its financing. Imagine strangers being able to calculate the conditions under which that financing comes under pressure. The vulnerability has acquired a number. And the number has acquired an audience.\nDarling, we have finally arrived at the very subject that inspired this entire anthology. What can a contract tell us about the danger? How much further would we have to go to establish an actual hunt?\nBut tonight, let us celebrate the little sovereign capybara who paid half a cent for her freedom.",
+   "zh": "想象一个借款人把融资条款公之于世。素不相识的人，捡起纸笔，就能算出什么情况下这笔钱会出麻烦。软肋有了数字。数字有了观众。\n亲爱的，我们终于回到当初让我们写下整本书的那个问题。翻开合同，能看出几分凶险？从这里走到能证明有人在围猎，又还差多少步？\n不过今晚，先给那只自己做主的小水豚庆个功。她花了半美分，买回自己的自由。",
+   "ja": "借り手が融資の条件を公表したとしよう。見ず知らずの人々が、どこから資金繰りが苦しくなるかを計算できるようになる。弱みに数字がついた。その数字に、観客がついた。\nねえ、とうとう一冊を書き始めるきっかけになった問いに戻ってきたよ。契約書を読めば、危うさはどこまでわかるか。実際に誰かが狩りを仕掛けたと突き止めるには、そこからあとどれだけ歩かなくてはならないか。\nでも今夜はまず、半セントで自由を買った、自分のことを自分で決める小さなカピバラを祝おう。"
+  }
+ ],
+ "refs": [
+  [
+   "https://www.richmondfed.org/publications/research/economic_brief/2022/eb_22-24",
+   "Richmond Fed: Why Stablecoins Fail"
+  ],
+  [
+   "https://www.nber.org/papers/w31160",
+   "Liu, Makarov, Schoar, NBER WP31160"
+  ],
+  [
+   "https://mitsloan.mit.edu/shared/ods/documents/?PublicationDocumentID=9764",
+   "Liu, Makarov & Schoar · Anatomy of a Run, full paper"
+  ],
+  [
+   "https://libertystreeteconomics.newyorkfed.org/2023/07/runs-on-stablecoins/",
+   "New York Fed: Runs on Stablecoins"
+  ],
+  [
+   "https://www.lfg.org/audit/LFG-Audit-2022-11-14.pdf",
+   "JS Held forensic report, November 9 2022"
+  ],
+  [
+   "https://tech.yahoo.com/general/articles/crypto-hedge-fund-three-arrows-124342773.html",
+   "Reuters · Three Arrows Capital liquidation, June 29, 2022"
+  ],
+  [
+   "https://www.chicagofed.org/publications/chicago-fed-letter/2023/479",
+   "Chicago Fed: A Retrospective on the Crypto Runs of 2022"
+  ],
+  [
+   "https://www.justice.gov/usao-sdny/pr/founder-celsius-sentenced-12-years-fraud-and-market-manipulation",
+   "US Department of Justice · Sentencing of Alex Mashinsky"
+  ],
+  [
+   "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26700",
+   "SEC December 4 2026 litigation release"
+  ],
+  [
+   "https://www.justice.gov/archives/opa/pr/samuel-bankman-fried-sentenced-25-years-his-orchestration-multiple-fraudulent-schemes",
+   "US Department of Justice · Sentencing of Sam Bankman-Fried"
+  ],
+  [
+   "https://www.sec.gov/newsroom/press-releases/2024-73",
+   "SEC Terraform settlement"
+  ],
+  [
+   "https://www.justice.gov/usao-sdny/pr/crypto-enabled-fraudster-sentenced-orchestrating-40-billion-fraud",
+   "US Department of Justice · Sentencing of Do Kwon"
+  ],
+  [
+   "https://www.theblock.co/news/defi/2022-05-06-terras-dominant-defi-protocol-may-need-another-bailout-soon-145450",
+   "The Block · Anchor’s May rate cut and subsidy, May 6, 2022"
+  ],
+  [
+   "https://news.bitcoin.com/anchor-protocols-earn-rate-adjusts-for-the-first-time-from-19-4-to-18-apy/",
+   "Bitcoin.com · Anchor’s May 1 change to 18% APY"
+  ],
+  [
+   "https://3acliquidation.com/wp-content/uploads/2022/07/Notice-of-Appointment-1-2.pdf",
+   "Three Arrows Capital liquidators · BVI appointment notice, June 30, 2022"
+  ],
+  [
+   "https://www.nysb.uscourts.gov/sites/default/files/opinions/312810_79_opinion.pdf#page=3",
+   "US Bankruptcy Court, SDNY · Three Arrows Capital, founders and proceedings"
+  ],
+  [
+   "https://www.fortune.com/2022/06/17/three-arrows-capital-200-million-loss-luna-terra-crypto-hedge-fund/",
+   "Fortune · Three Arrows and LUNA, June 17, 2022"
+  ],
+  [
+   "https://www.nysb.uscourts.gov/sites/default/files/opinions/312902_1822_opinion.pdf#page=45",
+   "US Bankruptcy Court, SDNY · Ownership of Celsius Earn assets, January 4, 2023"
+  ],
+  [
+   "https://portal.ct.gov/-/media/dob/enforcement/consumer-credit/2023-cc-orders/blockfi-trading-llc-dba-blockfi-trading-dba-blockfi-asus-noi-rev-cd-cp.pdf?hash=AC264B9589B5F63549D0C785DCDC9A0F&rev=83c6ed7656814fa6b82ca1f46abb5f1b#page=3",
+   "Connecticut Department of Banking · BlockFi Trading, paragraph 9, local time of the pause"
+  ],
+  [
+   "https://www.justice.gov/usao-sdny/pr/do-kwon-pleads-guilty-fraud",
+   "DOJ · Do Kwon’s guilty plea, August 12, 2025"
+  ],
+  [
+   "https://law.justia.com/cases/federal/appellate-courts/ca2/24-961/24-961-2026-06-12.html",
+   "Second Circuit · United States v. Bankman-Fried, June 12, 2026"
+  ],
+  [
+   "https://www.marketscreener.com/news/latest/Bitcoin-Lost-3-99-to-15602-37-at-5-p-m-ET-Data-Talk-42379393/",
+   "Dow Jones · Bitcoin price comparison with 2021, November 21, 2022"
+  ]
+ ],
+ "trace": {
+  "en": "The [Chicago Fed timeline][7] follows the runs from one institution to another. A public clock can tell us when a door closed. Only Robin can tell us what it felt like to slip through.",
+  "zh": "跟着[芝加哥联储的时间表][7]，看挤兑怎样从一家蔓延到下一家。门什么时候关，查得到。刚好从门缝里挤出去，心里是什么滋味，这一回得听 Robin 自己说。",
+  "ja": "[シカゴ連銀の年表][7]を追うと、取り付けが次々に広がっていく。戸が閉まった時刻は記録に残る。その隙間を抜けたときの気持ちは、Robinに聞くしかない。"
+ }
+}

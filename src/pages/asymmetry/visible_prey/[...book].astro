@@ -1,0 +1,47 @@
+---
+import { createPersonSchema } from '../../../lib/seo';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { langs, tags, route, root, host, assets, copy } from '../../../data/visible-prey/copy.mjs';
+import { render } from '../../../data/visible-prey/render.mjs';
+import labels from '../../../data/visible-prey/labels.json';
+import '../../../styles/visible-prey.css';
+
+export function getStaticPaths() {
+  return langs.flatMap(l => Array.from({ length: 19 }, (_,i) => {
+    const n = i ? i - 1 : null;
+    return {
+      params: { book: route(l,n).slice(root.length).replace(/\/$/, '') || undefined },
+      props: { l, n }
+    };
+  }));
+}
+interface Props { l: 'en' | 'zh' | 'ja'; n: number | null }
+type Chapter = { episode: number; blocks: Record<string,string>[] };
+const {l,n}=Astro.props;
+const entries = import.meta.glob<Chapter>('../../../data/visible-prey/[0-9][0-9].json', { import:'default', eager:true });
+const chapters = Object.values(entries).sort((a,b) => a.episode - b.episode);
+if (chapters.length !== 18) throw Error('Incomplete edition');
+const ch = n == null ? undefined : chapters[n];
+const language=tags[langs.indexOf(l)], c=copy[l], path=route(l,n);
+const title=ch ? ch.blocks[0][l] + ' · ' + c.title : c.title + ' · ' + c.sub;
+const description=ch?.blocks[1][l] || c.lead;
+const image=assets+'cover-'+l+'.jpg';
+const alternates = langs.map((locale,i) => ({ hreflang:tags[i], path:route(locale,n) }));
+const editions = Object.fromEntries(alternates.map(a => [a.hreflang, a.path]));
+const person = createPersonSchema(l === 'zh' ? 'zh-Hans' : l);
+const book = {
+  '@type':'Book', '@id':host+route(l)+'#book', url:host+route(l),
+  name:c.title, inLanguage:language, description:c.lead, isAccessibleForFree:true,
+  image:host+image, author:{'@id':person['@id']},
+  creditText:'Robin Xie & Teddy Turing · '+c.by,
+  workExample:{'@type':'Book',bookFormat:'https://schema.org/EBook',url:host+assets+'Visible-Prey-'+l+'.epub'}
+};
+const schema=ch ? [person,book,{'@type':'Chapter',name:ch.blocks[0][l],url:host+path,inLanguage:language,
+  isPartOf:{'@id':book['@id']},position:ch.episode+1}] : [person,book];
+---
+<BaseLayout {title} {description} {path} {image} imageAlt={c.title} imageWidth={1600} imageHeight={2560}
+  {language} {alternates} {schema} type={ch ? 'article' : 'website'}>
+  <script is:inline type="application/json" id="diary-authored-editions" set:html={JSON.stringify(editions).replaceAll('<', '\\u003c')} />
+  <Fragment set:html={render(chapters,l,n,labels)} />
+  <script>import '../../../data/visible-prey/client.mjs';</script>
+</BaseLayout>

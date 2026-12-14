@@ -1,0 +1,1260 @@
+{
+ "episode": 16,
+ "blocks": [
+  {
+   "id": "8",
+   "kind": "title",
+   "en": "The Target Written in the Contract",
+   "zh": "写进合同里的靶心",
+   "ja": "契約書に描かれた的"
+  },
+  {
+   "id": "9",
+   "kind": "deck",
+   "en": "How a publicly disclosed Bitcoin-backed loan transformed financial vulnerability into observable arithmetic.",
+   "zh": "一份比特币担保借款合同公开了。现在，谁都能拿出纸笔，算算借款人可能承受多大的压力。",
+   "ja": "ビットコインを担保にした融資契約が公になった。借り手にかかりうる圧力を、誰もが紙と鉛筆で計算できるようになった。"
+  },
+  {
+   "id": "10",
+   "kind": "figure",
+   "art": "16-10.svg",
+   "en": "NOVEMBER–DECEMBER 2026\nThe asset was public.\nThe financing was disclosed.\nThe contractual boundary was measurable.\nBut the intentions of the forest remained unknown.",
+   "zh": "2026 年 11 月至 12 月\n资产，大家知道。\n借款条件，白纸黑字。\n合同里有条线，算得出来。\n林子里的动物各打什么主意，还是不知道。",
+   "ja": "2026年11月から12月\n何を持っているかは知られていた。\n借り入れの条件も公になった。\n契約書の境界線は数字で引けた。\n森の住人たちの胸の内は、まだ見えなかった。",
+   "dim": [
+    340,
+    210
+   ],
+   "legend": {
+    "en": [
+     "87% LTV",
+     "THE GEOMETRY OF AN OBLIGATION"
+    ],
+    "zh": [
+     "87% LTV",
+     "一项义务的几何图形"
+    ],
+    "ja": [
+     "87% LTV",
+     "債務を図形にすると"
+    ]
+   },
+   "alt": {
+    "en": "Rings drawn over a loan agreement focus on the 87% loan-to-value term.",
+    "zh": "几道同心圆圈出了借款合同里 87% 的贷款价值比条款。",
+    "ja": "融資契約に重なる同心円の中心に、担保掛け目を示す87％の清算条項がある。"
+   }
+  },
+  {
+   "id": "11",
+   "kind": "h",
+   "en": "Overture · The Contract",
+   "zh": "序幕　合同",
+   "ja": "序幕　契約書"
+  },
+  {
+   "id": "12",
+   "kind": "caption",
+   "en": "Wednesday, December 2, 2026.",
+   "zh": "2026 年 12 月 2 日，星期三。",
+   "ja": "2026年12月2日、水曜日。"
+  },
+  {
+   "id": "13",
+   "kind": "p",
+   "en": "A publicly traded American company files documents with the Securities and Exchange Commission. The company is Trump Media & Technology Group, ticker DJT. Among the disclosures are agreements concerning $450 million in Bitcoin-backed borrowing. For most readers, the documents are ordinary corporate paperwork.",
+   "zh": "一家美国上市公司向证券交易委员会递交文件。公司叫特朗普媒体与科技集团，股票代码 DJT。文件中有两份协议，借款总计 4.5 亿美元，比特币作担保。大多数读者翻到这里，大概只看到一叠例行公文。",
+   "ja": "米国の上場企業が証券取引委員会に書類を出す。トランプ・メディア・アンド・テクノロジー・グループ。銘柄コードはDJTだ。書類には、ビットコインを担保にした合計4億5,000万ドルの借り入れに関する契約がある。大半の読者には、よくある企業の届出に見えるだろう。"
+  },
+  {
+   "id": "17",
+   "kind": "p",
+   "en": "For a financial engineer, they contain something considerably more interesting. A loan amount.",
+   "zh": "金融工程师翻起来，却有些地方挺有意思。借了多少钱。",
+   "ja": "金融工学をやる人間がめくると、ずっと面白いものが目に入る。いくら借りたか。"
+  },
+  {
+   "id": "19",
+   "kind": "p",
+   "en": "An opening loan-to-value ratio. A liquidation threshold.",
+   "zh": "起初借到了担保品价值的几成。到哪儿，债主就有权处置。",
+   "ja": "初めに担保の時価の何割まで借りたか。どこから貸し手に清算の権利が生じるか。"
+  },
+  {
+   "id": "21",
+   "kind": "p",
+   "en": "A contractual pricing benchmark. The arithmetic connecting these quantities is remarkably simple. And that simplicity creates an extraordinary informational situation. An outsider does not need access to the lender's proprietary risk model to understand the approximate sensitivity of the loan.",
+   "zh": "合同说好用哪个价格。把这些数连起来，只要很简单的算术。就因为简单，才有了这桩稀罕事。一个外人，连贷款机构内部的风控模型长什么样都不知道，也能粗粗算出，币价动一动，借款人要吃多大劲。",
+   "ja": "価格にはどの指標を使う取り決めか。そこに並んだ数字は、驚くほど簡単な算数でつながる。簡単だからこそ、妙なことが起きる。部外者にも、貸し手が社内で使うリスクモデルを一度も見ずに、値動きがどの程度響くか見当がついてしまう。"
+  },
+  {
+   "id": "25",
+   "kind": "p",
+   "en": "Much of the machinery is there on the page. Two days later Reuters reports, citing a person familiar with the matter, that the company has transferred $25 million to cover a margin call from Blockchain.com. The public record gives us a contract. The report gives us one glimpse of what happened next. There is no continuous public ledger in between.",
+   "zh": "要紧的机关，纸上已经写了不少。两天后，路透社引述知情人士说，Blockchain.com 要求追保，公司为此转了 2,500 万美元。公开文件给了我们一份合同。新闻让我们瞥见了后来的一幕。可中间那本逐笔更新的账，外人看不见。",
+   "ja": "肝心の仕組みの多くが紙に書いてある。二日後、ロイターが関係者の話を伝える。ブロックチェーン・ドットコムの追加担保請求を受けて、会社が2,500万ドルを移したという。公の記録から契約は読める。報道でその後の一場面が垣間見える。二つの間を埋める連続した台帳は公開されていない。"
+  },
+  {
+   "id": "27",
+   "kind": "p",
+   "en": "Five days later the Financial Times reports more than one call. Trump Media pushes back. In Moneycontrol’s account of the exchange, the company says it had allowed for calls when it negotiated the loans, had room to manoeuvre and stood on firm financial ground. The wording matters. You can expect a knock at the door and still have to get up to answer it.",
+   "zh": "又过了五天，《金融时报》说，追保通知不止来过一次。特朗普媒体不同意外界对它财力的判断。据 Moneycontrol 转述，公司说，谈贷款时早就想过会有追保，特意给自己留了回旋的余地，家底依然厚实。两件事可以同时成立。料到会有人敲门，和听见敲门声还得起身去开，是两回事。",
+   "ja": "五日後、フィナンシャル・タイムズが、追加担保の請求は一度きりではなかったと報じる。会社の懐が危ういとの見方に、トランプ・メディアは異を唱えた。マネーコントロールが伝えた同社の説明によると、請求が来ることは織り込み済みで、融資の交渉でも手を打つ余地を残してある。財務は健全だという。誰かが戸をたたくと分かっていても、音がすれば立って開けに行かなければならない。"
+  },
+  {
+   "id": "28",
+   "kind": "p",
+   "en": "Here the story is still moving. Did the lender actually exercise its right to liquidate these particular assets? Did anyone drive the price of Bitcoin down on purpose to force its hand? We have not found evidence that establishes either event. But look at what a stranger can learn about the borrower.",
+   "zh": "故事还在往下走。放款人真拿这笔担保品行使了清算权吗？有没有人存心压低比特币的价格，好逼它动手？我们找到的材料，两件事都证明不了。可你看看，一个素不相识的人，已经能把借款人的处境看到哪一步了。",
+   "ja": "ここで物語はまだ動いている。貸し手はこの担保について本当に清算権を行使したのか。そうさせるために誰かがわざとビットコインを売り崩したのか。調べた資料ではどちらも確かめられなかった。それでも、赤の他人に借り手の事情がどこまで読めるのか、見てほしい。"
+  },
+  {
+   "id": "32",
+   "kind": "quote",
+   "en": "A financial contract can disclose the conditions under which its owner may lose the freedom to choose.",
+   "zh": "一纸合同，能把签字的人到哪一步就身不由己，写给全世界看。",
+   "ja": "一枚の契約書が、署名した人から選ぶ自由が失われる条件を、世間に教えることがある。"
+  },
+  {
+   "id": "33",
+   "kind": "h",
+   "en": "01 · The Billion-Dollar Time Machine",
+   "zh": "01　价值十亿美元的时间机器",
+   "ja": "01　十億ドルのタイムマシン"
+  },
+  {
+   "id": "34",
+   "kind": "p",
+   "en": "The story begins well before November 2026. In May 2025 Trump Media raised money to build a Bitcoin treasury. Part of the financing came from a billion dollars in convertible notes. By July it reported about $2 billion in Bitcoin and Bitcoin-related securities. A convertible note is a debt with an extra possibility. Under specified conditions the investor can exchange it for shares.",
+   "zh": "故事要往 2026 年 11 月以前翻。2025 年 5 月，特朗普媒体筹钱，要给公司建个比特币储备库。钱有一部分来自面值 10 亿美元的可转换票据。到 7 月，公司说，手里的比特币和相关证券已值约 20 亿美元。可转换票据是一笔债。债主还多一个选择，条件合适，可以拿票据换股票。",
+   "ja": "話は2026年11月よりずっと前にさかのぼる。2025年5月、トランプ・メディアはビットコインを会社の準備資産にするため資金を集めた。その一部を額面10億ドルの転換社債で調達した。7月にはビットコインとその関連証券を合わせて約20億ドル保有していると発表する。転換社債は借金だ。貸し手にはもう一つ、一定の条件で株に換えられるという楽しみもある。"
+  },
+  {
+   "id": "38",
+   "kind": "p",
+   "en": "That possibility can be valuable enough to let a company borrow at a very low coupon. This one was printed as 0.00%. Free money? The notes were issued at a 4% discount, and there was a more interesting detail tucked into the calendar. Maturity was May 29, 2028. But the holders could ask for their money back on November 30, 2026.",
+   "zh": "有了这份盼头，出钱的人也许肯少拿些利息。这批票据上的票面利率，干脆印着 0.00%。白借的钱吗？发行时就打了九六折。日历里还藏着一件更有意思的事。到期日是 2028 年 5 月 29 日。可拿票的人，早在 2026 年 11 月 30 日就有权要回现金。",
+   "ja": "株高の楽しみがあれば、貸し手は利息が少なくてもよしとするかもしれない。今回の表面利率はなんと0.00％。ただで借りられたのか。発行価格は額面を4％下回っていた。さらに面白い細工が日付にある。満期は2028年5月29日。ところが持ち主は2026年11月30日に、もう現金で買い戻してくれと言えた。"
+  },
+  {
+   "id": "42",
+   "kind": "p",
+   "en": "The company could not count on getting to wait until 2028. It had bought back about $16.5 million of face value in 2025. On November 17, 2026 it announced another $100 million repurchase below par. Approximately $883.5 million remained. Every remaining holder exercised that right. On November 30 the company deposited the money and the remaining notes were repurchased.",
+   "zh": "想等到 2028 年，公司自己说了不算。2025 年它已经买回过面值约 1,650 万美元的票据。2026 年 11 月 17 日，公司宣布，又以低于面值的价钱回购了 1 亿美元。余下的约 8.835 亿美元，持有人全都选择了要现金。11 月 30 日，公司把钱存入指定账户，剩下的票据全部买回。",
+   "ja": "2028年まで待てるかどうかは、会社の一存では決まらない。2025年のうちに額面約1,650万ドルを買い戻していた。2026年11月17日、さらに1億ドル分を額面割れで買い戻したと発表する。残りはおよそ8億8,350万ドル。保有者はそろって現金を求める権利を使った。11月30日、会社は資金を預け入れ、残る社債はすべて買い戻された。"
+  },
+  {
+   "id": "46",
+   "kind": "figure",
+   "en": "THE REFINANCING · NOVEMBER 30, 2026\n$883.5 million\nOutstanding convertible notes repurchased\nBlockchain.com financing\n$200M\nCoinbase financing\n$250M\nDifference before fees\n≈ $433.5M\nThe company reported using the loans and cash on hand. Subtracting their face amounts from the $883,505,000 deposit gives $433,505,000. Actual net loan proceeds and the cash needed can differ because of fees and other adjustments.",
+   "zh": "2026 年 11 月 30 日 · 借新还旧\n8.835 亿美元\n回购剩余可转换票据的大致金额\n向 Blockchain.com 借入\n2 亿美元\n向 Coinbase 借入\n2.5 亿美元\n未计费用的差额\n约 4.335 亿美元\n公司称，回购用的是新借款和手头现金。存入的 883,505,000 美元减去两笔借款本金，差 433,505,000 美元。实际到账金额和动用的现金还受各项费用等因素影响。",
+   "ja": "2026年11月30日　借り換え\n約8億8,350万ドル\n残る転換社債の買い戻し\nブロックチェーン・ドットコムから\n2億ドル\nコインベースから\n2億5,000万ドル\n費用を引く前の差額\n約4億3,350万ドル\n会社発表では借入金と手元の現金を使用。預け入れた8億8,350万5,000ドルから借入元本を引くと4億3,350万5,000ドル。費用などで借入手取額と実際に必要な現金は変わりうる。",
+   "layout": "ledger",
+   "groups": [
+    3,
+    5,
+    7,
+    9
+   ],
+   "parts": {
+    "start": 0,
+    "total": 883.5,
+    "segments": [
+     200,
+     250,
+     433.5
+    ]
+   }
+  },
+  {
+   "id": "47",
+   "kind": "p",
+   "en": "The old debt has been discharged. New debt has taken its place. The notes had collateral behind them too. But there was one particular day on the calendar when every remaining holder could ask for cash.",
+   "zh": "老债还清了，新债接了班。旧票据也有资产担保。只是当时，所有剩下的持有人都能开口要现金的那一天，早早就印在了日历上。",
+   "ja": "前の借金を返し、新しい借金が代わりに入った。元の社債にも担保はついていた。ただ、残った保有者全員が現金を求められるその一日は、前もって暦に書き込めた。"
+  },
+  {
+   "id": "51",
+   "kind": "p",
+   "en": "Under one of the new loans a few bad hours for Bitcoin can bring a deadline forward. One financial clock has given way to another.",
+   "zh": "如今，两笔新债里有一笔，比特币只消跌上几个钟头，交钱的时刻就可能提到眼前。计时的，换了另一只钟。",
+   "ja": "今度の二つの借り入れの一方では、ビットコインが数時間下げるだけで支払いの期限が目の前に来かねない。時を刻む時計が入れ替わった。"
+  },
+  {
+   "id": "53",
+   "kind": "quote",
+   "en": "The calendar gave a date. Collateral can give you a deadline overnight.",
+   "zh": "日历提前告诉你哪天还钱。担保品可以一夜之间，告诉你天亮前就得想办法。",
+   "ja": "暦なら前もって日付がわかる。担保の値動きは、一夜のうちに期限を連れてくる。"
+  },
+  {
+   "id": "54",
+   "kind": "h",
+   "en": "02 · Two Lenders, Two Different Loans",
+   "zh": "02　两家债主，两种借法",
+   "ja": "02　二つの貸し手、二通りの借り方"
+  },
+  {
+   "id": "55",
+   "kind": "p",
+   "en": "One of the most fascinating details in the original SEC filing is that the two Bitcoin-backed loans are constructed quite differently. The underlying collateral is the same cryptocurrency. The legal and financial architectures are not.",
+   "zh": "翻开美国证交会存档的两份协议，最有意思的地方之一，是借钱用的担保品明明都是比特币，法律上怎么安排，钱又怎么算，竟这样不同。",
+   "ja": "米証券取引委員会が公開した二通の契約書を比べると、面白いことに気づく。担保に入れるのはどちらもビットコイン。ところが法律上の扱いも、損得の仕組みもかなり違う。"
+  },
+  {
+   "id": "58",
+   "kind": "table",
+   "en": "Contractual feature | Coinbase Credit | Blockchain.com (BVI) II\nInitial principal | $250M | $200M\nInitial loan-to-value ratio (LTV) | 70% | 74%\nAnnual rate | Fed funds target upper bound + 1.5 percentage points | 8.15% fixed\nEmbedded put and call collar | Yes | No\nScheduled maturity | September 27, 2027 | No fixed date. Notice provisions apply\nCollateral structure | First-priority security interest | Outright title transfer",
+   "zh": "合同条款 | Coinbase Credit | Blockchain.com (BVI) II\n初始借款本金 | 2.5 亿美元 | 2 亿美元\n初始贷款价值比（LTV） | 70% | 74%\n年利率 | 联邦基金目标利率区间上限加 1.5 个百分点 | 固定 8.15%\n内含看跌、看涨期权组成的领式组合 | 有 | 无\n约定到期日 | 2027 年 9 月 27 日 | 未定，依约提前通知\n担保安排 | 第一顺位担保权 | 直接转移所有权",
+   "ja": "契約条件 | Coinbase Credit | Blockchain.com (BVI) II\n当初の借入元本 | 2億5,000万ドル | 2億ドル\n当初の借入額の担保時価に対する比率（LTV） | 70％ | 74％\n年率 | FF金利の誘導目標の上限に1.5ポイント加算 | 固定8.15％\nプットとコールによるカラー取引の組み込み | あり | なし\n予定満期日 | 2027年9月27日 | 固定日はなく、所定の事前通知による\n担保の扱い | 第一順位の担保権 | 所有権そのものの移転"
+  },
+  {
+   "id": "60",
+   "kind": "p",
+   "en": "The Blockchain.com facility initially provides more borrowing capacity per dollar of collateral. However, its higher initial LTV, absence of an embedded protective collar and different ownership arrangements introduce additional dimensions of risk. The Coinbase facility includes a combination of put and call derivatives.",
+   "zh": "同样一美元的担保品，向 Blockchain.com 起初能多借点钱。可一出门就借得更满，合同里少了一层领式保护，担保品的归属又不同，担的风险也就变了。Coinbase 那笔借款里，嵌着一对期权，一看跌，一看涨。",
+   "ja": "担保1ドル当たり、初めに多く借りられるのはブロックチェーン・ドットコムのほうだ。だが、出だしから借り入れの比率が高く、カラー取引の保護がなく、担保の持ち主も変わる。引き受けるリスクが違ってくる。コインベースの融資には、プットとコールが組み込まれていた。"
+  },
+  {
+   "id": "63",
+   "kind": "p",
+   "en": "In broad economic terms, a collar can provide protection against adverse price movements while surrendering some potential gains beyond a specified upper boundary. The precise protection depends upon the strikes, quantities, expiry dates and settlement arrangements. The two loans therefore represent different exchanges between financial flexibility, upside participation, borrowing cost and downside protection.",
+   "zh": "打个比方。持有人用看跌期权，给价格下跌垫个底。为了少付些保费，把另一头涨过某个价以后的好处让出去一部分。至于这道「领子」究竟护得住多少，得看行权价、数量、到期日和怎么结算。怎么借，能周转的余地、能吃到的上涨、要付的利息、下跌时受的保护，都得一道权衡。",
+   "ja": "典型的なカラー取引では、プットで値下がりに備える。その費用を軽くするために、ある値を超えて上がったときの利益をコールで一部譲る。どれだけ守られるかは権利行使価格、数量、満期、決済条件次第だ。借り方を選ぶことは、資金繰りの自由、値上がりの取り分、借入費用、下落への備えを引き換えにすることでもある。"
+  },
+  {
+   "id": "66",
+   "kind": "p",
+   "en": "Which contract is better? That depends on what the borrower is trying to do. The engineer’s first question, though, is always the same.",
+   "zh": "哪份合同划算，要看借钱的人想办什么事。可做金融工程的人，头一句总得问清楚。",
+   "ja": "どちらが良い契約かは、借り手の目的次第だ。だが設計を吟味する人が最初に聞くことは、いつも同じだ。"
+  },
+  {
+   "id": "68",
+   "kind": "quote",
+   "en": "What exactly has the borrower surrendered in exchange for receiving the money?",
+   "zh": "钱拿到手，究竟拿什么换的？",
+   "ja": "お金を手にする代わりに、何を手放したのか。"
+  },
+  {
+   "id": "69",
+   "kind": "h",
+   "en": "03 · The Bitcoin That Changed Its Owner",
+   "zh": "03　换了主人的比特币",
+   "ja": "03　持ち主が変わったビットコイン"
+  },
+  {
+   "id": "70",
+   "kind": "p",
+   "en": "This is arguably the most extraordinary part of the Blockchain.com agreement. A conventional collateralized loan can leave ownership of the collateral with the borrower while granting the lender enforceable security rights. The Blockchain.com agreement instead specifies an outright transfer of ownership.",
+   "zh": "这一段，也许是 Blockchain.com 合同里最叫人意外的。通常拿东西作担保，可以东西还归你，债主多一份按约处置它的权利。这份合同写的却是，交出去，所有权也一起过去。",
+   "ja": "ブロックチェーン・ドットコムとの契約で、いちばん驚くのはここかもしれない。担保を入れてお金を借りるとき、所有権を自分に残して、貸し手に担保権を与えるやり方がある。こちらの契約では、担保を渡すと所有権ごと相手に移る。"
+  },
+  {
+   "id": "73",
+   "kind": "p",
+   "en": "Section 5.1 makes the transferred collateral the lender’s property. What the borrower gets back, on paper, is a contractual claim to equivalent collateral. Read one clause further. Under Section 5.2 the lender can use, transfer, sell or lend the collateral without going back for permission. The promise to return equivalent collateral ranks as a general unsecured claim against the lender.",
+   "zh": "第 5.1 条，交出去的担保品归放款人。借款人手里留下的，按合同，是日后要求返还同等担保品的权利。再往下读一条。第 5.2 条，放款人可以自己用、转手、卖掉、再借给别人，不必回来问一声。而那份返还同等担保品的承诺，在放款人的债主里，排在普通无担保债权的位置。",
+   "ja": "第5.1条。引き渡した担保は貸し手の財産になる。借り手の手に残るのは、契約に基づいて同等の担保の返還を求める権利だ。もう一条、先を読んでみよう。第5.2条によれば、貸し手はあらためて許可を取らずに、その担保を利用し、移転し、売り、貸し出せる。同等の担保を返してもらう権利は、貸し手に対する一般の無担保債権という順位に置かれる。"
+  },
+  {
+   "id": "75",
+   "kind": "figure",
+   "en": "TWO LEGAL ARCHITECTURES · SIMPLIFIED COMPARISON\nSecurity-interest model\nBorrower retains ownership subject to contractual security rights.\nLender obtains specified enforcement powers.\nTitle-transfer model\nOwnership passes to the lender.\nBorrower retains contractual rights to equivalent collateral.\nActual rights depend on the governing agreement and applicable law. Neither diagram guarantees recovery in insolvency.",
+   "zh": "两种法律安排 · 简图\n设立担保权\n借款人保留所有权，受合同约定的担保权约束。\n放款人有约定的处置权。\n转移所有权\n所有权归放款人。\n借款人可依约要求返还同等担保品。\n具体权利看合同和适用的法律。真走到破产那一步，哪张图也不能保证收得回钱。",
+   "ja": "二通りの法律関係　簡略図\n担保権を設定する方式\n契約上の担保権による制約のもと、借り手に所有権が残る。\n貸し手は所定の方法で担保権を実行できる。\n所有権を移す方式\n貸し手が所有者になる。\n借り手には同等の担保の返還を求める契約上の権利が残る。\n実際の権利は個々の契約と適用法による。倒産時に回収できる保証はどちらの図にもない。",
+   "layout": "compare",
+   "groups": [
+    1,
+    4,
+    7
+   ]
+  },
+  {
+   "id": "76",
+   "kind": "p",
+   "en": "Darling, remember the Five Layers of Financial Sovereignty we developed in Episode 15?",
+   "zh": "亲爱的，还记得上一章咱们给金融自主权出的那五道考题吗？",
+   "ja": "ねえ、第15章で二人が出した、お金の主導権を握るための五つの問いを覚えている？"
+  },
+  {
+   "id": "77",
+   "kind": "p",
+   "en": "Existence. Ownership. Control. Liquidity. Execution. Here we encounter a live example of why those distinctions matter.",
+   "zh": "在不在。归谁。谁说了算。卖不卖得掉。事情办不办得成。为什么得分开来问？这就有个活例子。",
+   "ja": "存在。所有。支配。流動性。実行。なぜ分けて考えるのか、ここに生きた例がある。"
+  },
+  {
+   "id": "79",
+   "kind": "p",
+   "en": "The Bitcoin continues to exist. The borrower may remain economically exposed to its value. But its legal relationship to the transferred coins has changed profoundly. If the lender subsequently experiences financial distress, the borrower also faces a counterparty-credit question concerning the return of equivalent collateral.",
+   "zh": "比特币还在。币价涨跌，照样可能算在借款人头上。可他跟那几枚币的法律关系，已经变了。万一哪天放款人自己手头紧，借款人得反过来看对方的信用。说好还我同样多的币，你还得出来吗？",
+   "ja": "ビットコインは存在する。値動きの損得は借り手が負い続けるかもしれない。だが、渡したコインと自分との法律関係はすっかり変わった。いつか貸し手のほうが資金難に陥れば、今度は借り手が相手の信用を心配する番だ。同じだけ返すという約束を、果たしてもらえるか。"
+  },
+  {
+   "id": "83",
+   "kind": "p",
+   "en": "The risk is no longer exclusively about Bitcoin's price. It is also about the institution to which the Bitcoin has been transferred.",
+   "zh": "你得盯着币价，还得盯着接过这批币的那家机构。",
+   "ja": "コインの値段と、それを渡した先の会社。両方から目が離せない。"
+  },
+  {
+   "id": "85",
+   "kind": "quote",
+   "en": "Economic exposure to an asset does not necessarily imply ownership of that asset.",
+   "zh": "一样东西涨跌都算你的，东西本身却未必归你。",
+   "ja": "値上がりも値下がりも自分の勘定になるのに、もの自体は自分のものとは限らない。"
+  },
+  {
+   "id": "87",
+   "kind": "h",
+   "en": "04 · The Thirteen Percentage Points",
+   "zh": "04　相差十三个百分点",
+   "ja": "04　13ポイントの隔たり"
+  },
+  {
+   "id": "88",
+   "kind": "p",
+   "en": "On the Blockchain.com term sheet, three numbers sit beside a conspicuous blank.",
+   "zh": "Blockchain.com 的条款表里，三个数字旁边，有一处惹眼的空白。",
+   "ja": "ブロックチェーン・ドットコムの条件表には、三つの数字と、目を引く一つの空白がある。"
+  },
+  {
+   "id": "89",
+   "kind": "figure",
+   "en": "THE CONTRACT · DISCLOSED LTV TERMS\nInitial LTV\nLoan value relative to collateral at origination\n74%\nMargin-call threshold\nLevel at which a call may be issued\nRedacted\nMargin-cure LTV\nMaximum LTV after satisfying a call\n74%\nLiquidation LTV\nLevel at which contractual liquidation rights become available\n87%\nSource: SEC Exhibit 10.2, Schedule 4. Margin-call and liquidation thresholds are distinct.",
+   "zh": "合同里披露的贷款价值比\n初始 LTV\n刚借钱时，借款占担保品价值的比例\n74%\n追保线\n放款人可以发出追保通知的起点\n已隐去\n补足后的 LTV\n满足追保要求后，比例不得高于\n74%\n清算线\n放款人可依约行使清算权的起点\n87%\n据美国证交会存档的附件 10.2 附表 4。追保线和清算线分作两项。",
+   "ja": "契約で公開されたLTVの条件\n当初のLTV\n借りた時点で、担保の時価に対していくら借りているか\n74％\n追加担保請求の基準\n貸し手が請求できる比率\n非開示\n請求に応じた後のLTV\n是正後に超えてはならない比率\n74％\n清算の基準\n貸し手が契約に基づく清算権を行使できる比率\n87％\n米SEC提出資料の添付書類10.2、別表4による。追加担保の請求と清算の基準は別の項目だ。",
+   "layout": "list",
+   "groups": [
+    1,
+    4,
+    7,
+    10,
+    13
+   ]
+  },
+  {
+   "id": "91",
+   "kind": "p",
+   "en": "The initial difference between 74% and 87% is thirteen percentage points. But that does not mean the collateral can lose precisely thirteen percent of its value before reaching the latter ratio. LTV is a fraction whose denominator changes as collateral prices change. This is a small mathematical distinction with potentially enormous financial consequences.",
+   "zh": "74% 到 87%，差十三个百分点。担保品跌掉 13%，就踩到清算线了吗？别急。LTV 是个分数，币价动的是底下那个分母。算术上差一点，落在钱上，可能就差得远了。",
+   "ja": "74％から87％までは13ポイント。では担保の値段が13％下がれば清算の線に届くのか。ちょっと待とう。LTVは分数だ。値が動くのは下の分母のほうだ。算数では小さな違いが、金額にすると途方もない差になることがある。"
+  },
+  {
+   "id": "95",
+   "kind": "h",
+   "en": "05 · The Mathematics of Financial Captivity",
+   "zh": "05　算一算人是怎么被困住的",
+   "ja": "05　身動きが取れなくなるまでの計算"
+  },
+  {
+   "id": "96",
+   "kind": "p",
+   "en": "Let us remove the corporate names for a moment and consider a completely generic Bitcoin-backed loan. A borrower owns collateral worth $100 million.",
+   "zh": "暂且把公司名字盖上。咱们虚构一笔最简单的比特币担保借款。押上去的比特币，市价 1 亿美元。",
+   "ja": "会社名を手で隠して、ありふれた架空のビットコイン担保融資を一つ考えよう。担保に差し出すのは時価1億ドルのビットコインだ。"
+  },
+  {
+   "id": "98",
+   "kind": "p",
+   "en": "A lender advances $74 million. The starting loan-to-value ratio is therefore 74%. If the collateral subsequently loses value while the outstanding principal remains unchanged, the LTV increases.",
+   "zh": "借到 7,400 万美元，起初的贷款价值比就是 74%。假如借的钱一分不少，担保品却跌了价，LTV 就往上走。",
+   "ja": "借りたのは7,400万ドル。当初のLTVは74％だ。借入元本が変わらないまま担保の値段が下がると、LTVは上がる。"
+  },
+  {
+   "id": "101",
+   "kind": "p",
+   "en": "Write it as a fraction.",
+   "zh": "写成分数就看清了。",
+   "ja": "分数に書いてみる。"
+  },
+  {
+   "id": "102",
+   "kind": "equation",
+   "en": "LTV = outstanding debt ÷ collateral value",
+   "zh": "贷款价值比（LTV）＝ 未偿债务 ÷ 担保品价值",
+   "ja": "担保時価に対する借入比率（LTV）＝ 借入残高 ÷ 担保の時価"
+  },
+  {
+   "id": "103",
+   "kind": "p",
+   "en": "In the real Blockchain.com agreement, the numerator counts outstanding principal and any fees already due and unpaid, across the loans under that agreement. We’ll keep just one principal balance in our example. Take a dollar off the collateral. Then take another. Each takes a bigger bite out of the cushion that’s left. Watch the ratio. It climbs a little faster each time.",
+   "zh": "回到 Blockchain.com 那份真合同，分子要把这份协议下的各笔借款合在一起，本金之外，还要加上到期未付的费用。咱们的例子只留一笔本金。担保品跌一块钱，再跌一块钱。垫子越来越薄，同样一块钱，咬掉的份额却越来越大。盯住那个分数，它往上蹿的步子也越来越大。",
+   "ja": "本物のブロックチェーン・ドットコムの契約では、分子はその契約に基づく各融資の元本残高と、支払期限が来ている未払いの手数料の合計になる。例では一つの借入元本に絞ろう。担保の値を1ドル下げる。もう1ドル下げる。残りの余裕が薄くなるほど、同じ1ドルでも削り取られる割合が大きくなる。分数のほうも見てほしい。上がり方が少しずつ速くなる。"
+  },
+  {
+   "id": "105",
+   "kind": "model",
+   "en": "The Collateral Machine",
+   "zh": "担保品的算术",
+   "ja": "担保をめぐる算数"
+  },
+  {
+   "id": "106",
+   "kind": "p",
+   "en": "Start at 74%. A 10% fall in the collateral takes LTV to about 82.2%. Your original $26 million of equity in the collateral has shrunk to $16 million. You’ve lost 38.5% of your cushion on a 10% move. Now try a 13% fall. The numbers meet at $74 million divided by $87 million, or just over 85%. You still haven’t reached 87%.",
+   "zh": "从 74% 起步。担保品跌 10%，LTV 就升到约 82.2%。原来扣完欠款还剩的 2,600 万美元，缩成 1,600 万。币价跌一成，你的安全垫却薄了 38.5%。再试试跌 13%。7,400 万除以 8,700 万，才刚过 85%。还没碰到 87%。",
+   "ja": "出発点は74％。担保が10％値下がりすると、LTVは約82.2％になる。差し引き2,600万ドルあった持ち分は1,600万ドルに縮む。値下がりは1割なのに、余裕は38.5％も消えた。では13％下げてみよう。7,400万を8,700万で割ると、85％を少し超えたところだ。まだ87％に届かない。"
+  },
+  {
+   "id": "110",
+   "kind": "p",
+   "en": "With debt and the number of coins fixed, the fall that brings this ratio to 87% is 1 − 74/87, about 14.94%. A 15% fall takes it just past the line. That is the work of leverage. It turns a modest move in the asset into a much bigger move in the owner’s remaining resources. Nothing about the technology of Bitcoin has had to change.",
+   "zh": "欠款不动，币的枚数也不动，刚好把比例推到 87% 的跌幅，是 1 − 74 ÷ 87，约 14.94%。跌 15%，就刚好越线了。这便是杠杆的本事。资产价格动一动，主人还能拿来周转的钱，就跟着大动。比特币的技术，连一行代码也用不着改。",
+   "ja": "借金もコインの枚数も変わらないとき、比率が87％に達する下落率は1 − 74 ÷ 87、約14.94％。15％下がると、線をわずかに越える。これがレバレッジの働きだ。資産のさほど大きくない値動きが、持ち主に残る余力を大きく動かす。ビットコインの技術は何ひとつ変わる必要がない。"
+  },
+  {
+   "id": "113",
+   "kind": "p",
+   "en": "The blockchain continues operating. The financing becomes increasingly uncomfortable.",
+   "zh": "区块链照常运转。借钱的人越来越坐不住了。",
+   "ja": "ブロックチェーンはいつもどおり動く。借り手はだんだん座っていられなくなる。"
+  },
+  {
+   "id": "115",
+   "kind": "h",
+   "en": "06 · The Twelve-Hour Clock",
+   "zh": "06　十二小时倒计时",
+   "ja": "06　十二時間の時計"
+  },
+  {
+   "id": "116",
+   "kind": "p",
+   "en": "Imagine an email sent at eleven on Friday night. Under Schedule 2 of the Blockchain.com agreement, the borrower has twelve hours from the sending of an ordinary margin call to the designated email address. Eleven on Saturday morning, on the same clock. It makes no difference that the banks may be closed. But read Section 5.4(e). Once LTV reaches or exceeds the separate liquidation threshold the lender need not issue a call before exercising its liquidation rights.",
+   "zh": "假想这封邮件星期五晚上十一点发出。按 Blockchain.com 协议附表 2，一般追保，通知发到指定邮箱，打发出那一刻起算，十二个小时。同一只钟，走到星期六上午十一点，就到点了。银行开不开门，钟都走。可是，看一眼第 5.4 条第（e）款。贷款价值比一旦达到或越过另设的清算线，放款人有权直接行使清算权，不必先发追保通知。",
+   "ja": "金曜の夜11時にメールが送られたとしよう。ブロックチェーン・ドットコムとの契約の別表2では、通常の追加担保請求は指定のアドレスにメールを送信した時から12時間が期限だ。同じ時計で土曜の午前11時。銀行が閉まっていても時計は進む。だが第5.4条（e）を読んでほしい。LTVが別に定めた清算の基準以上になれば、貸し手は先に追加担保を請求せずとも清算権を行使できる。"
+  },
+  {
+   "id": "120",
+   "kind": "p",
+   "en": "Two ways into Section 5.6. A call can go unmet by its deadline. Or the ratio can reach 87% at any time. The twelve hours belong to the first clock. They don’t stop the second.",
+   "zh": "通往第 5.6 条的路有两条。一条，追保到了期限还没补足。另一条，任何时候，比例碰到了 87%。十二个小时归头一只钟管。第二只钟可不会跟着停。",
+   "ja": "第5.6条に至る道は二つある。請求された不足分を期限までに埋められない。あるいは、時刻にかかわらず比率が87％に届く。12時間というのは一つ目の時計の話だ。もう一つの時計は止まらない。"
+  },
+  {
+   "id": "122",
+   "kind": "figure",
+   "art": "16-122.svg",
+   "en": "THE CONTRACTUAL CLOCK\nThe ordinary margin-call process and threshold-based liquidation rights are legally distinct. The existence of one does not necessarily suspend the other.",
+   "zh": "合同里的两只钟\n追保的补足期限和触线后的清算权各有约定。前者还没走完，后者就可能生效。",
+   "ja": "契約の中の二つの時計\n追加担保の差し入れ期限と、基準値に達したときの清算権は別々の条項に従う。期限を待たず清算権が生じる場合がある。",
+   "dim": [
+    340,
+    155
+   ],
+   "legend": {
+    "en": [
+     "12-hour cure window",
+     "Separate enforcement rights"
+    ],
+    "zh": [
+     "12 小时补足期",
+     "另有处置权"
+    ],
+    "ja": [
+     "12時間の是正期間",
+     "別途の権利行使"
+    ]
+   },
+   "alt": {
+    "en": "A twelve-hour dial stands beside a separate right of enforcement.",
+    "zh": "十二小时的钟面，旁边是另行约定的处置权。",
+    "ja": "12時間の文字盤の横に、別に定められた権利の条文がある。"
+   }
+  },
+  {
+   "id": "123",
+   "kind": "p",
+   "en": "For the corporate treasury manager, this creates an operational requirement in addition to a financial one. An organization may possess sufficient assets to satisfy a margin call. But can it obtain the necessary approvals, access those assets, complete the transfer and confirm receipt within the contractual time available?",
+   "zh": "公司管钱的人，还得过一道实务关。家底足够补保证金，很好。可谁来签字？资产能调出来吗？转得过去吗？在合同给的那点时间里，能查实对方已经收到了吗？",
+   "ja": "企業の財務担当者には、資金以外にもう一つ試練がある。追加担保に足りる資産はある。では決裁を取り、資産を動かせるようにし、送金を済ませ、相手に届いたと確かめるまで、契約の期限内にできるか。"
+  },
+  {
+   "id": "126",
+   "kind": "p",
+   "en": "A treasury can appear wealthy on Friday afternoon while finding its operational machinery inadequate during a weekend market disruption. Bitcoin trades continuously. Corporate governance, banking systems and human availability do not always operate on the same schedule. We have returned to the Three Clocks of Episode 10.",
+   "zh": "星期五下午翻账本，家财万贯。周末行情一乱，才知道公司那套手续周转不灵。比特币一天二十四小时都在交易。公司批款、银行办事、人醒着的时候，却未必跟它对得上。第十章那三只钟，又来了。",
+   "ja": "金曜の午後には資金が有り余るように見えた会社でも、週末の急変に手続きが追いつかないことがある。ビットコインは二十四時間取引される。社内の決裁、銀行の営業、人が起きている時間は、それに合うとは限らない。第10章の三つの時計に戻ってきた。"
+  },
+  {
+   "id": "130",
+   "kind": "p",
+   "en": "The technology is digital. The problem remains ancient.",
+   "zh": "技术进了数字时代，难题还是老难题。",
+   "ja": "技術はデジタルになった。難問は大昔から変わらない。"
+  },
+  {
+   "id": "132",
+   "kind": "quote",
+   "en": "Money available tomorrow is not necessarily money available today.",
+   "zh": "明天有的钱，今天未必拿得到。",
+   "ja": "あす使えるお金が、きょう使えるとは限らない。"
+  },
+  {
+   "id": "133",
+   "kind": "h",
+   "en": "07 · Which Bitcoin Price?",
+   "zh": "07　你说的是哪一个比特币价格",
+   "ja": "07　どのビットコイン価格を使うのか"
+  },
+  {
+   "id": "134",
+   "kind": "p",
+   "en": "In traditional financial conversation, we frequently speak of the price of Bitcoin. But Bitcoin trades across numerous exchanges, in different currencies, with different order books and varying degrees of liquidity. During severe market stress, the prices on those exchanges may diverge. Which price determines whether a collateralized loan has breached its contractual requirements?",
+   "zh": "我们总说「比特币的价格」，好像天底下就这么一个价。可比特币在多少家交易所挂牌？用的货币不一样，挂在盘上的单子不一样，能接得住多大一笔买卖也不一样。行情一急，几家的报价就可能各走各的。这时候，凭哪个价，说一笔抵押贷款碰了线？",
+   "ja": "「ビットコインの値段」と私たちは言う。まるで世界に一つしかないかのように。だが取引所は数多く、通貨も板に並ぶ注文も、大口の売買をこなせる厚みも違う。相場が荒れると、あちこちの値段が離れだす。担保融資が契約の一線を越えたかどうかは、どこの値段で決まるのだろう。"
+  },
+  {
+   "id": "138",
+   "kind": "p",
+   "en": "For that you need a lawyer as well as a price feed. The Blockchain.com agreement starts with the CME CF Bitcoin Real Time Index, or BRTI. If it’s unavailable, or the lender reasonably concludes it’s missing the market, the lender can turn to another index or quotations on one or more leading venues. The contract requires commercial reasonableness in that judgment and in setting the fallback price.",
+   "zh": "装一个行情终端，还得请一位律师。Blockchain.com 的合同先认 CME CF 比特币实时指数，简称 BRTI。指数取不到，或者放款人有合理依据认为它偏离市价，可以另选指数，或者参考一家乃至几家主要市场的报价。判断指数失真也好，重新定价也好，都得经得起合同里那把尺子量，商业上是否合理。",
+   "ja": "相場端末の隣に弁護士が要る。ブロックチェーン・ドットコムとの契約でまず使うのは、CME CFビットコイン・リアルタイム指数、略してBRTIだ。指数が得られない場合や、市場の実勢を映していないと貸し手が合理的に判断した場合、別の指数や一つ以上の主要市場の気配値を参照できる。指数を退ける判断にも、代わりの価格を決める手順にも、取引通念上の合理性が求められる。"
+  },
+  {
+   "id": "141",
+   "kind": "figure",
+   "en": "THREE DIFFERENT PRICES\nExchange price\nThe price observed on a particular trading venue.\nContractual reference price\nThe valuation used under the applicable financing agreement.\nExecutable liquidation price\nThe price actually obtainable when a quantity of the asset must be sold.",
+   "zh": "同一枚币，三个价\n交易所报价\n你从某一个市场的屏幕上读到的数。\n合同参考价\n这笔融资约定拿来给担保品计价的数。\n清算时能卖到的价\n真得把这么多币卖出去，市场肯给你的数。",
+   "ja": "同じコインに三つの値段\n取引所の価格\nある市場の画面に映った値段。\n契約の参照価格\n融資契約の規定に従って評価に使う値段。\n清算時に売れる価格\nその量を実際に売り切るときに手にできる値段。",
+   "layout": "list",
+   "groups": [
+    1,
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "id": "142",
+   "kind": "p",
+   "en": "All three prices may be approximately equal under ordinary market conditions. During a crisis, their differences can become economically significant. This returns us to Keith Godfrey's research into the Volkswagen squeeze in Episode 11. The market's declining ability to agree upon a price can itself reveal deteriorating liquidity conditions.",
+   "zh": "平时三个数差不多。到了危急关头，差的那一点，足够让一张资产负债表变个样。还记得第十一章基思·戈弗雷研究大众汽车逼空案吗？市场连一件东西该卖多少钱都越来越谈不拢，这件事本身，可能就是流动性在枯竭的信号。",
+   "ja": "普段なら三つともほぼ同じだ。危機のさなかには、その差が企業の財務を左右するほどになりうる。第11章で読んだキース・ゴドフリーのフォルクスワーゲン株の踏み上げをめぐる研究を思い出そう。市場で一つの値段がつきにくくなる。そのこと自体が、流動性の衰えを告げているのかもしれない。"
+  },
+  {
+   "id": "146",
+   "kind": "p",
+   "en": "In cryptocurrency, where financial instruments operate across numerous exchanges and lending platforms, the distinction becomes particularly important. An isolated exchange quotation does not necessarily establish that a particular loan has breached its terms. And a breach of a contractual threshold does not necessarily establish that collateral has actually been sold.",
+   "zh": "在交易所、借贷平台林立的加密市场里，尤其要把这几个数分开看。单凭某一家交易所跳出来的价，未必就能判定某一笔借款触了线。即便真触了线，也未必有人卖过担保品。",
+   "ja": "取引所も融資の場も数多い暗号資産の世界では、なおさらこの区別がものを言う。一つの取引所に出た値段だけでは、ある融資が基準を割ったと決められない。基準を割っても、担保が売られたとは限らない。"
+  },
+  {
+   "id": "149",
+   "kind": "p",
+   "en": "There are several steps between observing a market price and establishing the financial outcome of a particular loan.",
+   "zh": "从看见一个市价，到知道一笔贷款究竟怎么样了，中间还隔着好几步。",
+   "ja": "画面に値段が出てから、ある貸し付けの顛末が分かるまでには、まだ何段も階段がある。"
+  },
+  {
+   "id": "151",
+   "kind": "h",
+   "en": "08 · Friday, December 4",
+   "zh": "08　12 月 4 日，星期五",
+   "ja": "08　12月4日、金曜日"
+  },
+  {
+   "id": "152",
+   "kind": "p",
+   "en": "Four days into the new loans, the price of Bitcoin is falling. The financial press has already found the contracts. On Thursday, December 3, CoinDesk had drawn attention to who owned the coins. On Friday comes a dispatch from Reuters. A person familiar with the matter says Trump Media received a margin call from Blockchain.com and transferred $25 million to cover it.",
+   "zh": "新贷款放了四天，比特币还在跌。财经记者已经翻出了那两份合同。星期四，12 月 3 日，CoinDesk 先把一个问题拿到了台面上，币究竟归谁？星期五，路透社发来一条消息。据一位知情人士说，特朗普媒体接到 Blockchain.com 追保通知，划了 2,500 万美元过去应付这次追保。",
+   "ja": "融資実行から四日。ビットコインは下がっている。経済記者たちはすでに契約書を見つけていた。12月3日木曜、コインデスクが取り上げたのは、コインは誰のものになったかという問題だった。金曜、ロイターの一報が入る。事情を知る人物によれば、トランプ・メディアはブロックチェーン・ドットコムから追加担保を求められ、これに応じて2,500万ドルを移したという。"
+  },
+  {
+   "id": "156",
+   "kind": "p",
+   "en": "One unnamed source. No ledger showing the collateral left on account, the principal still owed, or the ratio between them.",
+   "zh": "一位没有具名的消息人士。没有一张账单告诉我们，现在账上押着多少，还欠多少，两者的比值是多少。",
+   "ja": "名前の出ていない情報提供者が一人。今いくら担保があり、いくら元本が残り、その比率はいくらか。そこまで載った台帳は、記事にはない。"
+  },
+  {
+   "id": "157",
+   "kind": "figure",
+   "en": "THE FIRST REPORTED SIGN OF STRESS\n$25 million\nReported transfer to satisfy a margin call · December 4, 2026\nOriginal facility principal\n$200M\nReported transfer relative to original principal\n12.5%\nThe transfer's precise accounting treatment is not established. The 12.5% comparison does not mean that the outstanding loan principal was reduced by 12.5%.",
+   "zh": "压力见报了\n2,500 万美元\n据报道为应付追保而划转的金额 · 2026 年 12 月 4 日见报\n原借款本金\n2 亿美元\n划款金额相当于原本金的\n12.5%\n这笔钱具体记在哪个科目，尚未可知。拿来一比是 12.5%，可别就把本金也减去 12.5%。",
+   "ja": "圧力が記事になった\n2,500万ドル\n追加担保請求に応じて移したとされる額。2026年12月4日報道\n当初の借入元本\n2億ドル\n移したとされる額の当初元本に対する割合\n12.5％\nどう処理されたかは分からない。12.5％というのは金額を比べた数字だ。借入残高がそれだけ減ったとは言えない。",
+   "layout": "ledger",
+   "groups": [
+    3,
+    5,
+    7
+   ],
+   "series": [
+    [
+     6,
+     12.5
+    ]
+   ],
+   "scale": 100
+  },
+  {
+   "id": "158",
+   "kind": "p",
+   "en": "A margin call asks you to find resources. It doesn’t book a trading loss for you. Read Section 5.4 and Schedule 4 together. The borrower can post more bitcoin, USDC or dollars to be converted to USDC. It can prepay debt. It can do both. Section 5.5 even provides for the custodian to move specified excess bitcoin on the lender’s instructions in certain circumstances. Which door did the reported $25 million go through?",
+   "zh": "收到追保通知，得去找钱。损益表上却不会凭空多出一笔交易亏损。第 5.4 条和附表 4 摊在一起看。借款人可以再押比特币，交 USDC，或者交美元再换成 USDC。可以提前还债。也可以两样都做。第 5.5 条甚至约定，特定情况下，放款人一声令下，托管人就能把指定数量的富余比特币划过去。报道里的 2,500 万美元，究竟走了哪扇门？",
+   "ja": "追加担保を求められたら、資金の手当てが要る。請求を受けただけで売買損が計上されるわけではない。第5.4条と別表4を開く。借り手はビットコインやUSDC、あるいはUSDCに換える米ドルを差し入れられる。繰り上げ返済もできる。両方でもいい。第5.5条では一定の場合、貸し手の指図で保管機関が余剰のビットコインを指定の数量だけ振り替えることさえできる。記事の2,500万ドルは、どの扉をくぐったのだろう。"
+  },
+  {
+   "id": "162",
+   "kind": "p",
+   "en": "Go back to our imaginary borrower after the 10% fall. A debt of $74 million, collateral of $90 million. Put up $10 million more and you have 74 over 100. Pay off $7.4 million instead and you have 66.6 over 90. Either way, at unchanged prices, the answer is 74%.",
+   "zh": "回到刚才那位虚构的借款人。跌了一成，欠 7,400 万美元，押着 9,000 万。再押 1,000 万，算出来是 7,400 万除以 1 亿。换个办法，还掉 740 万，算出来是 6,660 万除以 9,000 万。只要这会儿价格不动，两个答案都是 74%。",
+   "ja": "先ほどの架空の借り手に戻ろう。1割下がったところで、借金7,400万ドル、担保9,000万ドル。あと1,000万ドル差し入れれば、7,400万割る1億。代わりに740万ドル返せば、6,660万割る9,000万。値段が動かなければ、答えはどちらも74％だ。"
+  },
+  {
+   "id": "164",
+   "kind": "p",
+   "en": "In one case the lender has more property. In the other the borrower has less debt. Under the actual agreement the test is made when the lender receives the funds or collateral. We don’t have the updated ledger.",
+   "zh": "一种办法，债主手里的东西多了。另一种，借款人身上的债少了。真合同里，得等放款人收到钱或担保品的那一刻，再算够不够。更新过的那页账，我们看不到。",
+   "ja": "一方では貸し手の手元にある財産が増える。もう一方では借り手の債務が減る。実際の契約で足りるかどうかを測るのは、貸し手に資金や担保が届いた時点だ。書き換わった台帳は、私たちの手元にはない。"
+  },
+  {
+   "id": "167",
+   "kind": "p",
+   "en": "The contract is visible. The current state of the contract is only partially visible.",
+   "zh": "合同摆在明处。合同走到了哪一步，我们只能看见一部分。",
+   "ja": "契約書は読める。その契約が今どうなっているかは、ところどころしか見えない。"
+  },
+  {
+   "id": "169",
+   "kind": "h",
+   "en": "09 · A Right Is Not an Event",
+   "zh": "09　有权处置，是否已经动手",
+   "ja": "09　権利があっても行使したとは限らない"
+  },
+  {
+   "id": "170",
+   "kind": "p",
+   "en": "A little word in Section 5.6 does a great deal of work. The lender “may” realize all or part of the collateral. And that can happen without an immediate sale on an exchange. The lender can credit either the net proceeds of an actual sale or the value of the quantity it selects at the spot rate when it acts, less transfer fees and reasonable costs in either case. It must promptly tell the borrower afterward. The notice goes to the borrower. You and I needn’t get a copy.",
+   "zh": "第 5.6 条里，一个小小的 may，分量很重。放款人「可以」处置部分或全部担保品。处置的时候，甚至用不着立刻在交易所卖币。可以按实际卖出的净收入抵债，也可以把选定的数量按处置当时的即期价折成钱抵债。两种算法都还要扣掉转账费用和合理成本。事后得赶快通知借款人。那封信是写给借款人的。你我未必收得到副本。",
+   "ja": "第5.6条では小さな英単語が大きな仕事をしている。may。貸し手は担保の一部または全部を換価「できる」。その場で取引所に売りを出さずに済む場合さえある。実際に売って得た純額を債務に充ててもいい。選んだ数量にその時点の直物価格を掛けた額を充ててもいい。どちらも送金手数料や相応の費用を差し引く。事後、速やかに通知する義務はある。宛名は借り手だ。私たちに写しが届くとは限らない。"
+  },
+  {
+   "id": "174",
+   "kind": "p",
+   "en": "Then Section 9.5. If the collateral comes up short, the borrower still owes the difference. Consider how many distinct things we might be talking about when we say a borrower was in trouble.",
+   "zh": "接着翻到第 9.5 条。担保品抵不完的，借款人还得接着还。我们说一句「借钱的人出事了」，里头究竟能装下多少件截然不同的事？",
+   "ja": "そして第9.5条。担保で足りない分も借り手には返す義務がある。「借り手が危ない」という一言で、いったいどれほど違う出来事を語っているのだろう。"
+  },
+  {
+   "id": "176",
+   "kind": "figure",
+   "en": "THE EVIDENCE LADDER\n01\nContractual vulnerability\nPublished terms include a liquidation line. The margin-call trigger is redacted.\nVerified\n02\nEstimated financial stress\nPublic prices and assumptions suggest pressure on collateral coverage.\nConditional\n03\nMargin call\nA demand for additional financial resources.\nReported\n04\nCollateral or cash transfer\nResources are delivered in response to the obligation.\nReported\n05\nActual collateral liquidation\nExercise of the lender’s realization right, which need not involve a market sale.\nUnconfirmed\n06\nDeliberate predatory activity\nProving this would require evidence that someone intentionally exploited the borrower’s vulnerability.\nUnestablished\nEvidence reviewed through December 14, 2026. Each step needs further evidence.",
+   "zh": "证据的阶梯\n01\n合同上看得见的软肋\n公开条款给了清算线，追保的触发点却隐去了。\n可核实\n02\n估出来的压力\n按公开行情和若干假设推算，担保可能吃紧。\n有条件\n03\n追保通知\n债主开口，要借款人补足。\n有报道\n04\n划钱或转入担保品\n借款人调了资源过去应付。\n有报道\n05\n实际处置担保品\n放款人行使处置权，未必需要在市场上卖出。\n未获证实\n06\n蓄意围猎\n得有证据表明有人存心利用借款人的弱点。\n尚无定论\n证据查至 2026 年 12 月 14 日。每往上一步，都得另找证据。",
+   "ja": "証拠の階段\n01\n契約上の弱点\n清算の線は公開されている。追加担保を請求する基準は伏せられている。\n確認できる\n02\n推計した資金の逼迫\n公表価格に仮定を置いて計算すると、担保余力が薄れている可能性がある。\n条件付き\n03\n追加担保請求\n貸し手が不足を補うよう求めた。\n報道あり\n04\n資金や担保の移転\n借り手が請求に応じて資産を移した。\n報道あり\n05\n実際の担保の換価\n貸し手が換価権を行使した。市場売却は必須ではない。\n未確認\n06\n意図的な仕掛け\n借り手の弱みを誰かが意図して利用したという証拠が要る。\n立証されていない\n2026年12月14日までに調べた資料による。一段進むごとに別の証拠が要る。",
+   "layout": "steps",
+   "groups": [
+    1,
+    5,
+    9,
+    13,
+    17,
+    21,
+    25
+   ]
+  },
+  {
+   "id": "177",
+   "kind": "p",
+   "en": "A coin moves on a public blockchain. Did somebody buy? Sell? Change custodians? Move collateral? Settle an old obligation? Read Section 5.1(b). Some transfers here can take place on the custodian’s own books. Others, between different digital currency addresses, travel on-chain.",
+   "zh": "公链上有币动了。买了？卖了？换家机构保管？补担保品？结一笔旧账？且慢，翻到第 5.1 条第（b）款。这里有些划转，在托管机构自己的账簿里记一笔就行。两边地址不同，才走链上。",
+   "ja": "公開されたブロックチェーンでコインが動いた。買ったのか。売ったのか。預け先を替えたのか。担保を入れたか。前からの債務を決済したか。第5.1条（b）を読もう。この契約には、保管機関の帳簿上で済む振り替えもあれば、アドレスが異なり、チェーン上を通る振り替えもある。"
+  },
+  {
+   "id": "179",
+   "kind": "p",
+   "en": "The transaction is observable. Its complete economic meaning may not be.",
+   "zh": "看得见交易，未必就看得懂这笔账。",
+   "ja": "取引が見えても、その経済的な意味が全部分かるとは限らない。"
+  },
+  {
+   "id": "181",
+   "kind": "p",
+   "en": "The blockchain reveals movement. It does not necessarily reveal motive.",
+   "zh": "链上留了脚印。为什么走这一趟，它未必告诉你。",
+   "ja": "チェーンには足跡が残る。なぜそこを歩いたかまでは教えてくれない。"
+  },
+  {
+   "id": "183",
+   "kind": "quote",
+   "en": "Transparency of execution is not transparency of intention.",
+   "zh": "事情办得透明，心思可未必透明。",
+   "ja": "執行の透明性と、意図の透明性は別物だ。"
+  },
+  {
+   "id": "185",
+   "kind": "h",
+   "en": "10 · The Financial Forest Becomes Transparent",
+   "zh": "10　金融森林变得透明",
+   "ja": "10　金融の森が透き通る"
+  },
+  {
+   "id": "186",
+   "kind": "p",
+   "en": "Let us return to the central intellectual question that inspired this anthology. What happens when the vulnerability of one financial participant becomes visible to other participants?",
+   "zh": "让我们回到催生这本书的那个问题。一个人露出了财务上的弱点，市场里的其他人也看见了。然后呢？",
+   "ja": "この本が生まれるきっかけになった問いに戻ろう。ある市場参加者の資金繰りの弱点が、ほかの参加者にも見えるようになる。そのとき、何が起きるのか。"
+  },
+  {
+   "id": "188",
+   "kind": "p",
+   "en": "In 1992, currency traders could observe Britain’s commitment to an exchange-rate band. In 1998, dealers could see pieces of LTCM’s enormous trades, and word of its losses was getting around. In 2008, Porsche’s Sunday announcement transformed the market’s understanding of the supply of Volkswagen shares. In 2021, ordinary investors could observe GameStop’s extraordinary short interest.",
+   "zh": "1992 年，外汇交易员都看得见英国承诺守住的汇率区间。1998 年，交易商各自瞥见了长期资本管理公司庞大头寸的一角，亏损的消息也在传开。2008 年，一个星期天，保时捷的一纸公告改变了市场对大众汽车股票供应量的看法。2021 年，连普通散户也查得到 GameStop 有多少股票被人卖空，数字大得吓人。",
+   "ja": "1992年、為替ディーラーの目の前には、英国が守ると約束した変動幅があった。1998年、取引相手にはLTCMの巨額のポジションが部分的に見え、損失の話が広がっていった。2008年、日曜に出たポルシェの発表で、フォルクスワーゲン株をどれだけ市場で調達できるか、見方が一変した。2021年、個人でもゲームストップ株の桁外れの空売り残高を知ることができた。"
+  },
+  {
+   "id": "192",
+   "kind": "p",
+   "en": "In 2022, Terra's withdrawals were visible on public blockchains. And in 2026, a publicly filed financing agreement provides detailed information about the financial obligations associated with a corporate Bitcoin treasury.",
+   "zh": "2022 年，钱从 Terra 往外流，公链上留着痕迹。到了 2026 年，一家公司把借款协议交给了监管机构。围着公司那一库比特币，到底许下了多少承诺，外人也能读到不少细节。",
+   "ja": "2022年、テラから資金が出ていく様子は公開のブロックチェーンに残った。そして2026年。ある企業が準備資産として持つビットコインをめぐってどんな約束をしているか、当局に提出された融資契約から細部までいくつも分かるようになった。"
+  },
+  {
+   "id": "194",
+   "kind": "figure",
+   "en": "THE EVOLUTION OF FINANCIAL VISIBILITY\n1992\nBlack Wednesday\nPublic exchange-rate commitment\n1998\nLTCM\nDisclosed losses and institutional knowledge\n2008\nVolkswagen\nOwnership and derivatives disclosure\n2021\nGameStop\nPublic short-interest figures\n2022\nTerra\nObservable blockchain transactions\n2026\nBitcoin-backed corporate financing\nPublic contracts and contractual risk parameters\nThe forest is becoming increasingly observable.\nIts inhabitants are not necessarily becoming increasingly free.",
+   "zh": "这些年，市场多看见了什么\n1992\n黑色星期三\n公开的汇率承诺\n1998\n长期资本管理公司\n传开的亏损消息，交易对手各自掌握的情况\n2008\n大众汽车\n持股和衍生合约的披露\n2021\nGameStop\n公开的卖空余额\n2022\nTerra\n链上看得见的转账\n2026\n公司拿比特币借款\n公开的合同，写在里面的风险界线\n森林越来越看得清了。\n住在林子里的，未必越来越自由。",
+   "ja": "市場から見えるようになったもの\n1992\n暗黒の水曜日\n公にした為替の約束\n1998\nLTCM\n知れ渡った損失と取引先がそれぞれつかんでいた情報\n2008\nフォルクスワーゲン\n持ち株とデリバティブの開示\n2021\nゲームストップ\n公表された空売り残高\n2022\nテラ\nブロックチェーンに残る資金移動\n2026\nビットコインを担保に借りる企業\n公開された契約とそこに記されたリスクの境界\n森の様子がだんだんよく見えるようになった。\n森の住人の自由が増したとは限らない。",
+   "layout": "time",
+   "groups": [
+    1,
+    4,
+    7,
+    10,
+    13,
+    16,
+    19
+   ]
+  },
+  {
+   "id": "195",
+   "kind": "p",
+   "en": "The economic mechanism underlying these episodes has received considerable academic attention. In their paper Predatory Trading, Markus Brunnermeier and Lasse Pedersen examine how market participants may respond strategically to another investor's anticipated liquidation, potentially amplifying price movements and reducing the distressed investor's recovery. Their work provides an intellectual foundation for our anthology.",
+   "zh": "学者对这套机制早有研究。马库斯·布伦纳迈尔和拉塞·佩德森在《掠夺性交易》里问，假如料到别人很快得平仓，交易者会怎么抢先一步？他们的行动可能放大价格波动，让陷入困境的人卖得更便宜。这本书有一条根，就扎在那篇论文里。",
+   "ja": "この仕組みには研究の蓄積がある。マーカス・ブルンナーマイヤーとラッセ・ペデルセンは論文『略奪的取引』で、誰かが手じまいを迫られると読んだ市場参加者が、どう先回りするかを考えた。その行動が値動きを大きくし、窮した投資家の回収額を減らすことがある。この本を支える考えの一つはそこから来ている。"
+  },
+  {
+   "id": "198",
+   "kind": "p",
+   "en": "But it is important to preserve the distinction between a theoretical mechanism and a demonstrated historical event. The presence of financial vulnerability does not establish that predation has occurred. The existence of a contractual threshold does not establish that someone intends to cause it to be breached. The market can produce extraordinary financial distress through ordinary economic shocks, correlated risk reductions and independently rational decisions.",
+   "zh": "不过，纸上推得通的事，得另找证据才能写进历史。一个人有弱点，不等于已经有人围猎他。一纸合同划了一条线，不等于有人存心把他推过去。寻常的经济冲击，许多人恰巧同时收风险，一个个单独看都很讲理的决定，加在一起也能把人逼上绝路。",
+   "ja": "ただ、理論の上で起こりうることを、実際に起きたと書くには証拠が要る。弱点があっても、誰かがそこにつけ込んだとは限らない。契約に境界線があっても、そこまで追い込もうと考えた人がいたかどうかは別だ。ありふれた経済の揺れ、重なり合うリスク削減、一人ひとりが自分で考えて下した理にかなった判断。それだけでも、誰かを窮地に陥れることはある。"
+  },
+  {
+   "id": "202",
+   "kind": "p",
+   "en": "Sometimes there is a hunter. Sometimes there is a herd.",
+   "zh": "有时，是猎手。有时，是兽群。",
+   "ja": "狩人のこともある。群れのこともある。"
+  },
+  {
+   "id": "204",
+   "kind": "p",
+   "en": "Sometimes there is merely a storm. For the vulnerable participant, the consequences can nevertheless be remarkably similar.",
+   "zh": "有时，不过是一场风暴。对那个站不稳的人，结局却可能像极了。",
+   "ja": "ただの嵐ということもある。足元の危うい者にとっては、結末が驚くほどよく似ている。"
+  },
+  {
+   "id": "206",
+   "kind": "h",
+   "en": "11 · The Illusion of Corporate Bitcoin Ownership",
+   "zh": "11　公司名下的比特币，真能动用吗",
+   "ja": "11　会社のビットコインは自由に動かせるか"
+  },
+  {
+   "id": "207",
+   "kind": "p",
+   "en": "There is another fascinating question arising from this episode. When a publicly traded company announces that it possesses an enormous Bitcoin treasury, what exactly does that statement tell its shareholders?",
+   "zh": "这一章还引出一个耐人寻味的问题。一家上市公司宣布，它攒了好大一笔比特币作储备。股东听完这句话，究竟知道了什么？",
+   "ja": "この話にはもう一つ、面白い問いが隠れている。ある上場会社が、準備資産として大量のビットコインを保有していると発表する。それを聞いた株主は、何を知ったことになるのか。"
+  },
+  {
+   "id": "209",
+   "kind": "p",
+   "en": "It tells them something about the company's exposure to Bitcoin. It does not necessarily tell them everything about the financial freedom associated with that exposure. A corporate treasury can contain several economically distinct categories of assets.",
+   "zh": "多少知道了币价变动跟公司有多大关系。至于公司能拿这些币做多少事，那就未必了。同在公司比特币储备这块招牌底下，装的可能是几样性质大不相同的东西。",
+   "ja": "ビットコインの値動きが会社の損得にどう響くかは、少し分かる。では会社にどれだけ自由があるか。ひとまとめに準備資産と呼んでも、中身は経済的にかなり違うことがある。"
+  },
+  {
+   "id": "212",
+   "kind": "figure",
+   "en": "NOT ALL TREASURY BITCOIN IS ECONOMICALLY EQUIVALENT\nUnencumbered assets\nAvailable for corporate purposes, subject to custody, governance and operational constraints.\nPledged assets\nSubject to a lender's contractual security and enforcement rights.\nTitle-transferred collateral\nReplaced legally by contractual rights against a counterparty.\nAssets associated with derivatives\nEconomic exposure modified by options, hedging arrangements or other contractual commitments.\nConceptual categories, not a reconstruction of Trump Media's current holdings. Categories may overlap depending on contract terms.",
+   "zh": "同样一枚比特币，身后牵着什么\n没有权利负担的资产\n公司可以调用，仍受托管、内部决策和操作条件限制。\n已设担保的资产\n债主有合同约定的担保权和执行权。\n所有权已经转走的担保品\n交出去后，手里换成了向交易对手主张返还的合同权利。\n牵涉衍生合约的资产\n期权、对冲或其他约定，改变了币价涨跌最终算在谁头上、算多少。\n这是几种可能的情形。合同写法不同，几类可以交叠。不能拿它当特朗普媒体眼下的持仓表。",
+   "ja": "同じ一枚のビットコインでも\n担保などの負担のない資産\n会社の目的に使える。保管や社内決裁、実務上の制約は残る。\n担保権を設定した資産\n貸し手は契約に従って担保権を実行できる。\n所有権を移した担保\n手元に残るのは相手方に対する契約上の返還請求権。\nデリバティブと結びついた資産\nオプションやヘッジ、ほかの約束によって値動きから生じる損得が変わる。\n仕組みを考えるための分類。契約によっては重なる。トランプ・メディアの現在の保有明細を示すものではない。",
+   "layout": "list",
+   "groups": [
+    1,
+    3,
+    5,
+    7,
+    9
+   ]
+  },
+  {
+   "id": "213",
+   "kind": "p",
+   "en": "Two corporations may announce identical quantities of Bitcoin exposure while possessing radically different balance sheets. One may have purchased its Bitcoin entirely with equity capital. Another may have financed its acquisition through debt, pledged substantial collateral and entered derivatives arrangements that change its economic participation in future price movements. The token quantity alone cannot distinguish these financial architectures.",
+   "zh": "两家公司，可以报出同样多的比特币敞口，翻开资产负债表却像两个世界。一家全用股东投进来的钱买。另一家借钱买，押出去一大块，还做了衍生交易，把将来上涨和下跌的那份损益也重新分过。只报个枚数，谁分得出来？",
+   "ja": "二社が同じ枚数分のビットコインに投資したと発表しても、貸借対照表はまるで違いうる。一社はすべて出資金で買った。もう一社は借金で買い、かなりの部分を担保に入れ、さらにデリバティブで将来の値動きの取り分まで変えた。枚数を聞いただけで、区別がつくだろうか。"
+  },
+  {
+   "id": "217",
+   "kind": "p",
+   "en": "For shareholders, the relevant object is the entire corporate balance sheet. For financial engineers, the relevant object is the entire network of obligations.",
+   "zh": "股东要看整张资产负债表。做金融工程的人，要把许下的诺、欠下的债一根根连起来，看整张网。",
+   "ja": "株主が読むのは貸借対照表の全体だ。金融の設計を読み解く人が見るのは、債務と約束をつないだ網の目の全体だ。"
+  },
+  {
+   "id": "219",
+   "kind": "quote",
+   "en": "A corporate Bitcoin treasury is a financing structure wearing a Bitcoin-shaped silhouette.",
+   "zh": "远看，轮廓是枚比特币。走近看，原来是一整套融资安排。",
+   "ja": "遠目にはビットコインの輪郭が見える。近寄ると、そこには一つの資金調達の仕組みがある。"
+  },
+  {
+   "id": "221",
+   "kind": "h",
+   "en": "12 · The Optionality of the Borrower",
+   "zh": "12　借款人还剩几条退路",
+   "ja": "12　借り手に残る選択肢"
+  },
+  {
+   "id": "222",
+   "kind": "p",
+   "en": "The story need not end with the borrower becoming helpless. We learned this from Hong Kong.",
+   "zh": "借款人的故事，未必非得写到束手就擒。香港教过我们一回。",
+   "ja": "借り手がなすすべを失うところで物語が終わるとは限らない。香港でそれを学んだ。"
+  },
+  {
+   "id": "224",
+   "kind": "p",
+   "en": "We learned it from Tsingshan. We learned it from LTCM's recapitalization. Financial distress does not automatically determine the final outcome. A participant may retain sufficient resources to alter its position, negotiate different terms or change the structure of its obligations. A borrower can potentially obtain additional financing, satisfy collateral requirements, reduce debt, dispose of unencumbered assets or negotiate contractual changes.",
+   "zh": "青山又教过我们一回。长期资本重组那一章也教过。今天吃紧，明天还可能有办法。只要手里还有牌，可以挪一挪仓位，把债重新安排，坐下来改条款。再借一笔，补足担保，先还一部分，卖掉没押出去的资产，或者回到谈判桌。",
+   "ja": "青山控股の件でも、LTCMに新しい資本が入ったときにも学んだ。資金繰りが苦しくなっても、まだ結末は決まらない。余力があればポジションを変え、条件を交渉し、債務を組み直せることがある。借り増す。担保を積む。借金を減らす。担保に入れていない資産を売る。もう一度、交渉の席に着く。"
+  },
+  {
+   "id": "228",
+   "kind": "p",
+   "en": "These possibilities are subject to financial capacity, contractual restrictions and the willingness of counterparties. They are not guaranteed. The December 2 SEC filing states that, following the retirement of its convertible notes, Trump Media intends to explore converting unencumbered Bitcoin into cash to support its business operations. That is a stated corporate intention, not confirmation that particular subsequent sales have occurred.",
+   "zh": "这些路走不走得通，得看财力，看合同让不让，还得看对家点不点头。12 月 2 日交给美国证交会的文件里，特朗普媒体写道，票据还清以后，公司打算找机会把没有权利负担的比特币换成现金，供日常经营之用。写了这个打算，至于后来哪一天真卖了哪一笔，那得另查。",
+   "ja": "資力があるか。契約が許すか。相手に応じる気があるか。道が開く保証はない。12月2日にSECに提出した書類で、トランプ・メディアは社債の償還後、担保などの負担のないビットコインを現金化し、事業資金に充てる機会を探ると書いた。その後いつ、どれだけ売ったかを教えてくれる一文ではない。"
+  },
+  {
+   "id": "232",
+   "kind": "p",
+   "en": "The important conceptual point is that a balance sheet can evolve after a contract is signed. A static analysis may describe the original vulnerability correctly while becoming obsolete as the borrower exercises its available options. This is what separates an intellectually useful risk analysis from the illusion of certainty.",
+   "zh": "合同签完，资产负债表还会变。你拿到一张照片，把签约那天的软肋看得分毫不差。这会儿，借款人使了几招，照片已经旧了。风险看得准，跟以为自己算准了结局，差就差在这里。",
+   "ja": "契約を結んだ後も、貸借対照表は変わる。署名した日の弱点を一枚の写真で正確に言い当てても、借り手が手を打つ間に写真は古くなる。役に立つリスク分析と、結末まで見えたという思い込みの分かれ目だ。"
+  },
+  {
+   "id": "235",
+   "kind": "p",
+   "en": "A disclosed contract is a map. The borrower is still moving through the territory.",
+   "zh": "公开的合同是张地图。借钱的人还在路上。",
+   "ja": "公表された契約書は地図だ。借り手は今もその地を歩いている。"
+  },
+  {
+   "id": "238",
+   "kind": "h",
+   "en": "13 · Visible Prey Index",
+   "zh": "13　明牌猎物指数",
+   "ja": "13　「姿をさらした獲物」指数"
+  },
+  {
+   "id": "239",
+   "kind": "p",
+   "en": "Darling, this is where I would finally introduce the conceptual equation around which our seventeen tales have been evolving. We have repeatedly encountered five characteristics of financial vulnerability.",
+   "zh": "亲爱的，十七个故事一路讲到这里，我终于想把一直在咱们笔下慢慢成形的那个式子写下来了。一个人为什么会在钱上面露出破绽？翻来覆去，咱们总会碰见五样东西。",
+   "ja": "ねえ、ここでそろそろ、十七の物語を通して少しずつ形になってきた式を書きたい。お金の上で人がもろくなるとき、何度も出会ったものが五つある。"
+  },
+  {
+   "id": "241",
+   "kind": "p",
+   "en": "Visibility. Leverage.",
+   "zh": "可见度。杠杆。",
+   "ja": "可視性。レバレッジ。"
+  },
+  {
+   "id": "243",
+   "kind": "p",
+   "en": "Rigidity. Liquidity.",
+   "zh": "刚性。流动性。",
+   "ja": "硬直性。流動性。"
+  },
+  {
+   "id": "245",
+   "kind": "p",
+   "en": "Optionality. Put them together and a shape begins to emerge.",
+   "zh": "回旋余地。五样东西往一块儿摆，轮廓就出来了。",
+   "ja": "選択の余地。五つを並べ替えると、輪郭が見えてくる。"
+  },
+  {
+   "id": "247",
+   "kind": "equation",
+   "en": "Vulnerability ∝ (visibility × leverage × rigidity) / (liquidity × optionality)",
+   "zh": "脆弱性 ∝（可见度 × 杠杆 × 刚性）÷（流动性 × 回旋余地）",
+   "ja": "脆弱性 ∝（可視性 × レバレッジ × 硬直性）÷（流動性 × 選択の余地）"
+  },
+  {
+   "id": "248",
+   "kind": "p",
+   "en": "Let us call it the Visible Prey Index, or VPI.",
+   "zh": "叫它「明牌猎物指数」吧。英文缩写 VPI。",
+   "ja": "「姿をさらした獲物」指数と呼ぼう。英語の頭文字でVPIだ。"
+  },
+  {
+   "id": "249",
+   "kind": "figure",
+   "art": "16-249.svg",
+   "en": "ASYMMETRY · THE VISIBLE PREY INDEX\nVisibility\nHow observable are the participant's positions and obligations?\nLeverage\nHow strongly do adverse price movements affect financial endurance?\nRigidity\nHow difficult is it to change the position or its contractual commitments?\nLiquidity\nWhat resources and executable market capacity remain available?\nOptionality\nWhat alternative courses of action remain possible?\nOriginal qualitative research hypothesis. Not an empirically calibrated financial index, probability model or trading signal.",
+   "zh": "非对称 · 明牌猎物指数\n可见度\n外人看得清你下了多少注，许了什么诺吗？\n杠杆\n价格朝不利的方向走一点，你还能撑多久？\n刚性\n想换个仓位，改个条款，有多难？\n流动性\n手头还有什么能用？市场上还有多少买卖真做得成？\n回旋余地\n这条路不通，还有哪条路可走？\n这是作者提出的定性假说。没有用实证数据标定，不能拿它算概率或找买卖时机。",
+   "ja": "非対称性　「姿をさらした獲物」指数\n可視性\nどんな持ち高と約束が外からどれだけ見えるか。\nレバレッジ\n相場が逆に動くと、どれだけ持ちこたえる力を失うか。\n硬直性\nポジションや契約の中身を変えるのはどれほど難しいか。\n流動性\n使える資金はどれだけあるか。市場で実際にどれだけ売買できるか。\n選択の余地\nほかにどんな手が残っているか。\n著者二人の定性的な仮説。実証データで調整した指数ではなく、確率の推計や売買の判断には使えない。",
+   "layout": "list",
+   "groups": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ],
+   "dim": [
+    340,
+    250
+   ],
+   "legend": {
+    "en": [
+     "VISIBILITY",
+     "Observable",
+     "LEVERAGE",
+     "Amplified",
+     "RIGIDITY",
+     "Compelled",
+     "FINANCIAL VULNERABILITY",
+     "LIQUIDITY",
+     "Resources",
+     "OPTIONALITY",
+     "Alternatives"
+    ],
+    "zh": [
+     "可见度",
+     "看得见",
+     "杠杆",
+     "放大",
+     "刚性",
+     "受约束",
+     "金融脆弱性",
+     "流动性",
+     "资源",
+     "回旋余地",
+     "其他选择"
+    ],
+    "ja": [
+     "可視性",
+     "見える",
+     "レバレッジ",
+     "増幅",
+     "硬直性",
+     "強制",
+     "金融の脆弱性",
+     "流動性",
+     "資源",
+     "選択の余地",
+     "別の道"
+    ]
+   },
+   "alt": {
+    "en": "Three forces sit above the line. Two sources of room to manoeuvre sit below.",
+    "zh": "横线上方是三股压力，下方是两种腾挪的本钱。",
+    "ja": "横線の上には三つの圧力、下には身動きを取るための二つの力。"
+   }
+  },
+  {
+   "id": "250",
+   "kind": "p",
+   "en": "The equation is deliberately conceptual. It is not yet a mathematical model capable of producing defensible numerical predictions. We have not established the functional relationship between these variables, their appropriate normalization or the statistical significance of their interactions. Visibility, for example, can improve credibility and attract supportive capital as well as expose vulnerabilities.",
+   "zh": "这个式子故意只写个意思。五样东西到底怎么牵动彼此，用什么单位放到一起比较，相互影响在统计上显不显著，我们还没有答案。拿它报出个预测数字来，站不住脚。就说可见度吧。它能让人看出破绽，也能换来信任，把愿意帮忙的钱引过来。",
+   "ja": "この式は考え方を描くために書いた。数字を入れて責任の持てる予測を出すところまでは来ていない。変数をどんな関数で結ぶのか。どう尺度をそろえるのか。相互の作用に統計的な意味があるか。まだ分からない。見えるということひとつ取っても、弱点が露呈する場合も、信用が増して支える資金を呼び込む場合もある。"
+  },
+  {
+   "id": "254",
+   "kind": "p",
+   "en": "Leverage can facilitate productive investment as well as amplify losses. Liquidity and optionality can be correlated. The framework is valuable because it organizes questions, not because it provides an illusion of mathematical certainty. And after sixteen episodes, those questions have become remarkably consistent.",
+   "zh": "杠杆能帮人办成大事，也会把亏损放大。流动性和回旋余地，有时候又一起增减。式子的用处，是替我们把问题理出个头绪。别叫一根分数线哄得以为答案已经有了。十六章读下来，你会发现，问来问去，总是那几个问题。",
+   "ja": "レバレッジは生産的な投資を可能にするし、損失も大きくする。流動性と選択の余地は連動することがある。式の使い道は、何を問うかを整理するところにある。分数の形に目を奪われて、答えまで出た気になってはいけない。十六章たどってくると、驚くほど同じ問いに出会ってきたことに気づく。"
+  },
+  {
+   "id": "258",
+   "kind": "table",
+   "en": "Historical creature | Dominant vulnerability\nBritain | Visible monetary commitment\nThailand | Insufficient available foreign reserves\nLTCM | Leverage and financing endurance\nAmaranth | Limited exit capacity\nQuant funds | Correlated exposures\nLondon Whale | Distorted internal perception\nArchegos | Fragmented counterparty dependencies\nHunt brothers | Dependence on market governance\nTsingshan | Incompatible financial and industrial clocks\nVolkswagen shorts | Contractually obligated demand\nAckman | Public commitment and limited short-side endurance\nGameStop participants | Distributed power and infrastructure dependency\nSituational Awareness | Technological conviction financed through fragile structures\nTerra | Endogenous monetary support and disappearing liquidity\nBitcoin-backed corporate financing | Observable contractual constraints",
+   "zh": "林中身影 | 最怕什么\n英国 | 众目睽睽下要守住的汇率\n泰国 | 外储里真能动用的部分不够\n长期资本管理公司 | 杠杆沉重，融资能续多久\nAmaranth | 进得去，出不来\n量化基金 | 许多组合在押同一件事\n伦敦鲸 | 自己量错了自己的风险\nArchegos | 各家交易对手只看得到一角，相互牵连\n亨特兄弟 | 市场定规矩的人可以改规矩\n青山 | 钱按小时催，工厂按月交\n大众汽车的空头 | 借来的股票得还\n阿克曼 | 当众押下声誉，空头却未必熬得起\nGameStop 的参与者 | 人多势众，还得靠交易和清算系统运转\nSituational Awareness | 看好技术的将来，融资却经不起眼前的风浪\nTerra | 靠自家代币撑住币值，流动性又在消失\n公司拿比特币借款 | 写在明处的合同约束",
+   "ja": "森の住人 | どこがもろかったか\n英国 | 誰の目にも見える為替の約束\nタイ | 実際に使える外貨準備の不足\nLTCM | レバレッジをかけたまま資金が続くか\nアマランス | 手じまいするには狭すぎる出口\nクオンツファンド | 重なり合った投資先とリスク\nロンドンの鯨 | 内側から見たリスクのゆがみ\nアルケゴス | 取引先ごとに分断された視野と相互依存\nハント兄弟 | 市場の規則を決める側への依存\n青山控股 | 金融の時計と工場の時計のずれ\nVW株の空売り勢 | 借りた株を返す義務\nアックマン | 公の場での約束と空売りを続ける力の限界\nゲームストップの参加者 | 大勢の力と取引・清算の仕組みへの依存\nシチュエーショナル・アウェアネス | 技術への確信を支えた資金調達のもろさ\nテラ | 自前の通貨による価値の裏付けと消える流動性\nビットコインを担保に借りる企業 | 外から見える契約上の制約"
+  },
+  {
+   "id": "259",
+   "kind": "p",
+   "en": "And Hong Kong?",
+   "zh": "香港呢？",
+   "ja": "香港は？"
+  },
+  {
+   "id": "260",
+   "kind": "p",
+   "en": "Hong Kong remains our essential counterexample. Its vulnerability was visible, but the authorities retained sufficient financial resources and institutional flexibility to change the confrontation.",
+   "zh": "香港得单独留下来。那是全书少不了的一个反例。软肋摆在明处，当局手里却还有足够的钱，制度上也有腾挪的余地。交手的方式，说换就换了。",
+   "ja": "香港だけは別に取っておきたい。この本に欠かせない反例だ。弱点は見えていた。それでも当局には十分な資金があり、制度を柔軟に使う余地があった。勝負の仕方を変えることができた。"
+  },
+  {
+   "id": "262",
+   "kind": "quote",
+   "en": "The existence of a visible weakness does not make defeat inevitable.",
+   "zh": "给人看见了破绽，未必就输。",
+   "ja": "弱点を見られても、負けが決まるわけではない。"
+  },
+  {
+   "id": "264",
+   "kind": "h",
+   "en": "Coda · The Target Was a Condition",
+   "zh": "尾声　靶心原来是一个条件",
+   "ja": "終幕　的になったのは、ある条件だった"
+  },
+  {
+   "id": "265",
+   "kind": "p",
+   "en": "Return to the contract. The lines of text remain on the SEC's website. The Bitcoin blockchain continues operating. The financial markets continue changing their assessment of cryptocurrency, corporate balance sheets and the economic future.",
+   "zh": "回到那份合同。那几行字还在美国证交会的网站上。比特币区块链还在转。市场对加密货币、对公司的资产负债表、对经济将来会怎样的看法，还在一刻不停地变。",
+   "ja": "あの契約書に戻ろう。あの数行は今もSECのウェブサイトにある。ビットコインのブロックチェーンは動き続ける。暗号資産をどう値踏みするか。企業の貸借対照表をどう読むか。経済の先をどう見るか。市場の答えは今も変わり続けている。"
+  },
+  {
+   "id": "269",
+   "kind": "p",
+   "en": "The outcome of this particular financing arrangement remains unfinished. Perhaps the borrower will navigate the crisis successfully. Perhaps its financing architecture will change. Perhaps subsequent disclosures will reveal financial consequences that are not currently observable.",
+   "zh": "这笔借款的故事还没写完。也许借钱的人会安然渡过这一关。也许融资的架构会变样。也许下一份文件翻开，我们才发现账上早就发生了一些眼下还看不见的事。",
+   "ja": "この借り入れの物語には、まだ結末がない。借り手は無事に難所を抜けるかもしれない。資金調達の仕組みが変わるかもしれない。次の開示を開いたとき、今はまだ見えないところで何が起きていたかを知るのかもしれない。"
+  },
+  {
+   "id": "273",
+   "kind": "p",
+   "en": "We cannot yet know. And perhaps that uncertainty makes this episode the most appropriate conclusion to Act IV. The financial forest is not a mechanical system in which every observable vulnerability inevitably produces a predictable catastrophe.",
+   "zh": "我们还不知道。拿这个悬念收住第四幕，也许正好。金融森林里，没有一台机器，只消把看得见的弱点从这一头塞进去，那一头就会按时吐出一场灾难。",
+   "ja": "まだ分からない。それが第四幕の幕切れにふさわしいのかもしれない。金融の森には、片方から目に見える弱点を入れると、もう片方から計算どおりの破局が出てくる機械などない。"
+  },
+  {
+   "id": "276",
+   "kind": "p",
+   "en": "Its inhabitants adapt. They negotiate.",
+   "zh": "林子里的生灵会变通。会讨价还价。",
+   "ja": "森の住人は状況に合わせて変わる。交渉もする。"
+  },
+  {
+   "id": "278",
+   "kind": "p",
+   "en": "They introduce new resources. They abandon positions.",
+   "zh": "会搬来救兵。会弃阵。",
+   "ja": "新しい資金を連れてくる。持ち高を手放す。"
+  },
+  {
+   "id": "280",
+   "kind": "p",
+   "en": "They change their minds. They occasionally surprise the very people who believe they understand them. The contract establishes a set of conditions.",
+   "zh": "会改主意。偶尔，还会叫那些自以为摸透了他们脾气的人大吃一惊。合同写下的，是一组条件。",
+   "ja": "気を変える。ときには自分たちを知り尽くしたつもりの人の度肝を抜く。契約書に書かれているのは一組の条件だ。"
+  },
+  {
+   "id": "283",
+   "kind": "p",
+   "en": "It does not establish a destiny. The target written in the contract is not necessarily the borrower. It is the point at which the borrower's financial freedom may become constrained. And the ultimate question is whether the borrower retains enough resources to prevent that constraint from becoming captivity.",
+   "zh": "命运没写进去。画在合同上的靶心，未必是借钱的那个人。它标出一个点，走到这里，这个人手里的选择就可能少了。最后要问的，是他还剩多少本钱，能不能赶在自由受限变成身陷囹圄之前，给自己留一条路。",
+   "ja": "運命までは書いていない。契約書に描かれた的の中心にいるのは、借り手本人とは限らない。そこで借り手の自由が狭まり始めるかもしれない、という一点だ。最後に問われるのは、制約が牢獄に変わる前に、そこを抜け出せるだけの力が借り手に残っているかどうかだ。"
+  },
+  {
+   "id": "287",
+   "kind": "quote",
+   "en": "The market does not need to disprove your belief in an asset. Your financing can deprive you of the freedom to own it.",
+   "zh": "市场用不着证明你看错了。借钱的方式，就能让你连继续拿着它的自由都失去。",
+   "ja": "市場は、あなたがその資産を信じたのは間違いだったと証明する必要などない。お金の借り方ひとつで、持ち続ける自由は奪われる。"
+  },
+  {
+   "id": "289",
+   "kind": "field",
+   "art": "16-289.svg",
+   "en": "The Contractual Prisoner\nThe apparent prey\nA corporate treasury financed partly through Bitcoin-backed borrowing\nThe visible weakness\nPublicly disclosed collateral and enforcement terms\nThe catalyst\nA substantial decline in Bitcoin prices\nThe structural mechanism\nIncreasing collateral requirements and contractual realization rights\nThe additional vulnerability\nCounterparty exposure arising from outright title transfer\nWhat the record shows\nFiled financing agreements and a news report of a margin call\nThe unresolved questions\nUpdated collateral balances, actual liquidation and intentional predation\nThe principle\nObservable vulnerability is not proof of an inevitable financial outcome.\nA contract can reveal the boundaries of freedom.\nCapital and optionality determine how closely those boundaries approach.",
+   "zh": "合同的囚徒\n看似猎物\n部分资金来自比特币抵押借款的公司财务部门\n明处的软肋\n公开披露的担保和处置条款\n导火索\n比特币价格大跌\n结构上会发生什么\n追加担保的压力上升，债权人依约享有变现权利\n另一重风险\n所有权直接转移带来的交易对手风险\n记录里看得见的\n备案的融资协议，媒体对追保的报道\n仍无定论的\n最新抵押品余额、有没有实际清算、是否有人蓄意围猎\n原则\n看得见弱点，推不出结局已定。\n合同画出了自由的边界。\n资本和回旋余地，决定这条线会逼你多近。",
+   "ja": "契約の囚人\n獲物に見えたもの\nビットコイン担保融資で資金の一部を調達した企業の財務部門\n見える弱点\n担保と権利行使の条件が開示された\n引き金\nビットコインの大幅下落\n契約がもたらすもの\n担保の追加負担と契約上の換価権\nもう一つの弱点\n所有権を移すことで生じる取引先の信用リスク\n記録に残るもの\n届け出た融資契約と、追加担保請求を伝える記事\n残る問い\n最新の担保残高、清算の有無、意図的に狙われたかどうか\n原則\n弱点が見えても、結末が決まったわけではない。\n契約書は自由の境界を描ける。\nその線がどこまで迫るかは、資本と選択の余地で決まる。",
+   "dim": [
+    320,
+    155
+   ],
+   "legend": {
+    "en": [
+     "WHEN AN OBLIGATION BECOMES VISIBLE"
+    ],
+    "zh": [
+     "债务显形之时"
+    ],
+    "ja": [
+     "債務が見える時"
+    ]
+   },
+   "alt": {
+    "en": "Red concentric rings close on the middle of a page of type.",
+    "zh": "几圈红线把靶心落在一纸条文中央。",
+    "ja": "赤い同心円が、活字の並ぶ一枚の紙の中央に重なる。"
+   }
+  },
+  {
+   "id": "302",
+   "kind": "figure",
+   "en": "ASYMMETRY · THREE ILLUSIONS OF THE DIGITAL AGE\n14\nSituational Awareness\nIntelligence without endurance\nUnderstanding the technological future does not guarantee the financial ability to reach it.\n15\nTerra and the crypto contagion\nTransparency without recoverability\nObservable transactions and account balances do not guarantee economic value or access.\n16\nBitcoin-backed financing\nExposure without sovereignty\nEconomic participation in an asset does not necessarily confer unrestricted ownership or control.\nThe technology evolves.\nThe financial obligations remain.",
+   "zh": "非对称 · 数字时代的三个错觉\n14\nSituational Awareness\n看得远，撑不久\n看得懂技术的未来，未必有财力走到那一天。\n15\nTerra 和加密市场的连锁危机\n看得见，拿不回\n交易和余额都摆在眼前，钱还值多少、还能不能提出来，是另外两件事。\n16\n拿比特币借钱\n担着涨跌，做不了主\n资产的涨跌算你的，所有权和支配权未必都在你手里。\n技术一代代变。\n欠下的债还在。",
+   "ja": "非対称性　デジタル時代の三つの錯覚\n14\nシチュエーショナル・アウェアネス\n見通せても、持ちこたえられない\n技術の未来が読めても、そこまで資金が続くとは限らない。\n15\nテラと暗号資産市場の連鎖危機\n見えても、取り戻せない\n取引や残高が見えても、価値が残る保証も引き出せる保証もない。\n16\nビットコイン担保融資\n値動きを引き受けても、主導権がない\n損得を負うことと、資産を所有し自由に動かせることは別だ。\n技術は変わっていく。\nお金の約束は残る。",
+   "layout": "steps",
+   "groups": [
+    1,
+    5,
+    9,
+    13
+   ]
+  },
+  {
+   "id": "306",
+   "kind": "tail",
+   "art": "16-306.svg",
+   "en": "",
+   "zh": "",
+   "ja": "",
+   "dim": [
+    340,
+    190
+   ],
+   "legend": {
+    "en": [
+     "THE PREDATOR WITHOUT A FACE"
+    ],
+    "zh": [
+     "没有面孔的捕食者"
+    ],
+    "ja": [
+     "顔のない狩人"
+    ]
+   },
+   "alt": {
+    "en": "A clock tower rises in the path of a sharp market move.",
+    "zh": "行情线陡然一折，一座钟楼立在前方。",
+    "ja": "相場の線が大きく折れる先に時計塔が立つ。"
+   }
+  },
+  {
+   "id": "313",
+   "kind": "tail",
+   "art": "16-313.svg",
+   "en": "",
+   "zh": "",
+   "ja": "",
+   "dim": [
+    300,
+    205
+   ],
+   "legend": {
+    "en": [
+     "ASYMMETRY"
+    ],
+    "zh": [
+     "非对称"
+    ],
+    "ja": [
+     "非対称性"
+    ]
+   },
+   "alt": {
+    "en": "A single point marks the centre of an uneven mountain ridge.",
+    "zh": "一道不对称的山脊，正中一点。",
+    "ja": "左右で傾きの違う尾根。その中央に一点。"
+   }
+  },
+  {
+   "id": "letter",
+   "kind": "letter",
+   "en": "There was no ambitious billionaire. No rebellious internet community. No extraordinary technological speculation. There were pension funds attempting to protect the retirement savings of ordinary people. And their protection nearly became a systemic catastrophe.\nThe final episode will be philosophically different from all the others. We began in Britain with George Soros, an identifiable hunter confronting an identifiable monetary commitment. We will end in Britain thirty years later, with a financial crisis in which the predator emerges from the protective machinery of the system itself. The circle closes.\nSeventeen stories. Five acts. One emerging theory of financial freedom. And the capybara who inspired it all.",
+   "zh": "没有野心勃勃的亿万富翁，没有造反的网络社群，也没有惊天动地的科技投机。只有一群替普通人守住养老钱的基金。为了保住那笔钱，险些酿成席卷整个系统的灾难。\n最后这一章，问的和前面都不同。我们从英国出发。乔治·索罗斯，看得见的猎手，盯上了一项看得见的货币承诺。三十年后，我们还在英国。这一回，猎手是从系统用来保护自己的那套机关里长出来的。圆终于画上了。\n十七个故事。五幕。一个关于财务自由、刚刚有了雏形的想法。还有，最早给了它们灵感的那只水豚。",
+   "ja": "野心家の大富豪も、反旗を翻したネットの仲間たちも、途方もない技術への投機もなかった。いたのは、ごく普通の人々の老後の蓄えを守ろうとする年金基金だった。その守りが、あわや金融システム全体の災厄になりかけた。\n最後の章で考えたいことは、これまでと少し違う。出発点は英国だった。ジョージ・ソロスという名のある狩人が、はっきり形のある通貨の約束に挑んだ。三十年後、物語を閉じるのも英国だ。今度の金融危機では、狩人が、システム自身を守る仕組みの中から現れる。輪が閉じる。\n十七の物語。五つの幕。ようやく形を取り始めた、お金と自由をめぐる一つの考え。そして、すべてのきっかけをくれたカピバラ。"
+  }
+ ],
+ "refs": [
+  [
+   "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038691/djt20261201_8k.htm",
+   "SEC · Trump Media & Technology Group, Form 8-K, December 2, 2026"
+  ],
+  [
+   "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038509/ex_1052565.htm",
+   "November 30 issuer release"
+  ],
+  [
+   "https://www.sec.gov/Archives/edgar/data/1849635/000143774926037406/ex_1047428.htm",
+   "November 17 issuer release"
+  ],
+  [
+   "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038691/ex_1052752.htm",
+   "Coinbase Credit · Master Loan Agreement, §4.2, security interest"
+  ],
+  [
+   "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038691/ex_1053229.htm",
+   "Blockchain.com · Master Loan Agreement, §§5, 9.5, Schedules 2 & 4"
+  ],
+  [
+   "https://ca.investing.com/news/stock-market-news/trump-media-transfers-25-million-to-cover-blockchaincom-margin-call-source-says-4996891",
+   "Reuters · Reported $25 million margin transfer, December 4, 2026"
+  ],
+  [
+   "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
+   "CoinDesk December 3 2026, title transfer and financing comparison"
+  ],
+  [
+   "https://www.nber.org/papers/w10755",
+   "Brunnermeier & Pedersen · Predatory Trading, NBER 10755"
+  ],
+  [
+   "https://www.sec.gov/Archives/edgar/data/1849635/000114036125020967/ef20049966_ex99-1.htm",
+   "Trump Media · Closing of private placement, May 2025"
+  ],
+  [
+   "https://www.sec.gov/Archives/edgar/data/1849635/000114036125026510/ef20052322_ex99-1.htm",
+   "Trump Media · Bitcoin and related securities, July 21, 2025"
+  ],
+  [
+   "https://www.sec.gov/Archives/edgar/data/1849635/000114036126007174/R19.htm",
+   "Trump Media · 2025 annual report, note 11, convertible notes"
+  ],
+  [
+   "https://www.sec.gov/Archives/edgar/data/1849635/000143774926035884/R16.htm",
+   "Trump Media · September 30, 2026 quarterly report, note 10"
+  ],
+  [
+   "https://www.optionseducation.org/strategies/all-strategies/collar-protective-collar",
+   "Options Industry Council · Protective collar"
+  ],
+  [
+   "https://www.cfbenchmarks.com/data/indices/BRTI",
+   "CF Benchmarks · CME CF Bitcoin Real Time Index"
+  ],
+  [
+   "https://www.investor.gov/introduction-investing/investing-basics/glossary/convertible-securities",
+   "Investor.gov · Convertible securities"
+  ],
+  [
+   "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58",
+   "Financial Times · Trump Media and the Bitcoin price decline, December 9, 2026 (subscription)"
+  ],
+  [
+   "https://www.moneycontrol.com/news/business/markets/trump-media-s-2-5-billion-bitcoin-bet-unravels-as-crypto-crash-erases-billions-in-market-value-14099521.html",
+   "Moneycontrol · Financial Times reporting on margin calls and the company’s response, December 9, 2026"
+  ]
+ ],
+ "trace": {
+  "en": "Put the [Coinbase agreement][4] and the [Blockchain.com agreement][5] on the table. Read the provisions on title before looking for percentages. Whose coins are they now?",
+  "zh": "把 [Coinbase 的合同][4]和 [Blockchain.com 的合同][5]摊在桌上。先别急着找百分数，读一读所有权那几条。现在，币是谁的？",
+  "ja": "[コインベースの契約書][4]と[ブロックチェーン・ドットコムの契約書][5]を机に広げる。パーセントの数字を探す前に、所有権の条項を読んでほしい。今、あのコインは誰のものだろう。"
+ }
+}

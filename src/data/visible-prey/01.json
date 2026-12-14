@@ -1,0 +1,881 @@
+{
+ "episode": 1,
+ "blocks": [
+  {
+   "id": "8",
+   "kind": "title",
+   "en": "The Man Who Broke the Bank",
+   "zh": "击穿英格兰银行的男人",
+   "ja": "イングランド銀行を破った男"
+  },
+  {
+   "id": "9",
+   "kind": "deck",
+   "en": "How a sovereign nation became the visible prey of a hedge fund.",
+   "zh": "有人盯上了英镑。摊开底牌的，是英国的中央银行。",
+   "ja": "ヘッジファンドの前で手の内をさらしたのは、国の通貨を守る中央銀行だった。"
+  },
+  {
+   "id": "11",
+   "kind": "caption",
+   "en": "LONDON, UNITED KINGDOM · SEPTEMBER 16, 1992",
+   "zh": "伦敦 · 1992 年 9 月 16 日",
+   "ja": "ロンドン · 1992年9月16日"
+  },
+  {
+   "id": "12",
+   "kind": "h",
+   "en": "Overture · The House Always Wins. Until It Doesn't.",
+   "zh": "序幕　庄家总赢。直到那一天",
+   "ja": "序幕　胴元は必ず勝つ。あの日までは"
+  },
+  {
+   "id": "13",
+   "kind": "p",
+   "en": "There is something reassuring about the architecture of a central bank. The enormous stone columns. The magnificent doors. The guards. The centuries of accumulated institutional authority. Everything about the building suggests permanence. The Bank of England was founded in 1694. It had survived wars, revolutions, financial panics, the collapse of empires and the disappearance of the gold standard.",
+   "zh": "中央银行的建筑，总让人觉得钱放在这里错不了。粗壮的石柱，气派的大门，门口的卫兵。几个世纪攒下来的威信，砌进了每一块石头里。英格兰银行创立于 1694 年。战争，革命，金融恐慌，帝国瓦解，金本位消亡。它都见过。它还在。",
+   "ja": "中央銀行の建物には、人をほっとさせる何かがある。太い石の柱。堂々たる扉。衛兵。何世紀もかけて築いた権威が、いつまでもここにあると、建物の隅々までが語りかけてくる。イングランド銀行の創立は1694年。戦争を、革命を、金融恐慌を、帝国の崩壊を、金本位制の終わりをくぐり抜けてきた。"
+  },
+  {
+   "id": "17",
+   "kind": "p",
+   "en": "It was not merely a financial institution. It was an embodiment of the British state. Across the Atlantic, in the considerably less imposing offices of a private investment fund, two men were preparing to challenge the British currency. One was George Soros, a Hungarian-born investor who had developed an unusual theory about the relationship between financial markets and reality.",
+   "zh": "站在这座银行面前，仿佛就站在英国这个国家面前。大西洋那头，一家私人投资基金的办公室远没这么气派。里面有两个人，正打算向英国的货币叫板。一个叫乔治·索罗斯，生在匈牙利。金融市场和现实之间到底是什么关系，这位投资人有一套很特别的看法。",
+   "ja": "この銀行を前にすると、英国という国そのものと向き合っている気がする。大西洋の向こう、ここほどの威容はない民間の投資ファンドのオフィスで、二人の男がその国の通貨に挑もうとしていた。一人はハンガリー生まれの投資家、ジョージ・ソロス。金融市場と現実の関係について、ひときわ変わった理論を練り上げた男だ。"
+  },
+  {
+   "id": "20",
+   "kind": "p",
+   "en": "The other was Stanley Druckenmiller, a portfolio manager with an extraordinary appetite for asymmetric opportunities. Neither possessed an army. Neither could issue currency. Neither commanded the machinery of government. Yet by the evening of September 16, 1992, the British government would abandon one of its most important economic commitments. The apparent impossibility of this outcome is precisely what makes the story worth telling.",
+   "zh": "另一个叫斯坦利·德鲁肯米勒，管基金的人。遇上那种赢面和输面极不对称的买卖，他的胃口大得惊人。这两个人手里没军队，印不了钞票，也调动不了政府。可到了 1992 年 9 月 16 日傍晚，英国政府就要放弃自己最要紧的经济承诺之一。这事听上去越不可能，越值得从头讲一遍。",
+   "ja": "もう一人は運用責任者のスタンレー・ドラッケンミラー。見込める儲けに比べて危うさが小さいと踏んだとき、驚くほど大きく張る。二人には軍隊もなければ、通貨を発行する権限もない。政府を動かせるわけでもない。なのに1992年9月16日の晩、英国政府は経済政策の柱に据えた約束の一つを手放すことになる。そんなことがあり得るだろうか。だからこそ、この話は語るに値する。"
+  },
+  {
+   "id": "24",
+   "kind": "quote",
+   "en": "How does a private investor defeat an institution that can print money?",
+   "zh": "一家私人基金，怎么赢得过能印钞票的中央银行？",
+   "ja": "お札を刷れる相手に、一介の民間ファンドがどうやって勝つのか。"
+  },
+  {
+   "id": "25",
+   "kind": "p",
+   "en": "The answer begins with a promise.",
+   "zh": "这得从一句承诺说起。",
+   "ja": "始まりは、一つの約束だった。"
+  },
+  {
+   "id": "26",
+   "kind": "h",
+   "en": "01 · The Golden Cage",
+   "zh": "01　金笼子",
+   "ja": "01　黄金の檻"
+  },
+  {
+   "id": "27",
+   "kind": "p",
+   "en": "In October 1990, Britain joined the European Exchange Rate Mechanism, or ERM. Europe was moving toward monetary integration. The currencies of participating countries would remain within agreed exchange-rate ranges, creating greater stability for businesses and investors. Britain agreed to maintain sterling around a central rate of 2.95 German marks per pound, with roughly 6% of room in either direction. It was supposed to be a mechanism of stability.",
+   "zh": "1990 年 10 月，英国加入欧洲汇率机制，简称 ERM。欧洲正走向货币一体化。各国约好，让本国货币在一定范围内浮动，好给做生意的人和投资人多一点把握。英国承诺守住一条中线，1 英镑兑 2.95 德国马克，上下各留约 6% 的余地。设计这套机关，原是为了求稳。",
+   "ja": "1990年10月、英国は欧州為替相場メカニズム、通称ERMに加わった。欧州は通貨統合に向かっていた。参加国は通貨の値動きを申し合わせた幅に収め、企業や投資家が先を見通せるようにする。英国が約束したのは、1ポンド＝2.95ドイツマルクを中心に上下およそ6%の範囲にポンドを保つことだった。安定のために作られた仕組みだった。"
+  },
+  {
+   "id": "31",
+   "kind": "p",
+   "en": "But every financial promise has a second meaning. To the person making it, a promise is a commitment. To an adversary, it is information about future behavior.",
+   "zh": "可金融市场里的承诺，总有两种听法。说的人听见的是自己从此得做什么。坐在对面的人听见的，是你下一步会怎么走。",
+   "ja": "金融の世界で約束を一つすると、二通りの意味が生まれる。約束した側には、これから果たす義務。向こう側の人間には、相手の次の手を教えてくれる情報だ。"
+  },
+  {
+   "id": "34",
+   "kind": "figure",
+   "art": "01-34.svg",
+   "en": "BRITAIN'S PUBLIC COMMITMENT · 1990–1992\nConceptual illustration of the ERM band. The dashed trajectory is illustrative, not historical market data.",
+   "zh": "英国公开许下的承诺 · 1990 至 1992 年\n欧洲汇率机制的波幅示意。虚线只为说明原理，没有用历史报价作图。",
+   "ja": "英国が公にした約束 · 1990〜1992年\nERMの変動幅を示す模式図。破線は仕組みを説明するために引いたもので、当時の相場をたどったものではない。",
+   "dim": [
+    340,
+    200
+   ],
+   "legend": {
+    "en": [
+     "3.13",
+     "2.95",
+     "2.778",
+     "UPPER BOUND (APPROX.)",
+     "Central exchange rate",
+     "THE DEFENSIVE LINE",
+     "German marks per British pound"
+    ],
+    "zh": [
+     "3.13",
+     "2.95",
+     "2.778",
+     "上限（约）",
+     "中心汇率",
+     "防线",
+     "每英镑兑德国马克"
+    ],
+    "ja": [
+     "3.13",
+     "2.95",
+     "2.778",
+     "上限の目安",
+     "中心レート",
+     "防衛線",
+     "1ポンドあたりのドイツマルク"
+    ]
+   },
+   "alt": {
+    "en": "Sterling moves within a band around 2.95 marks per pound. A dashed illustrative path reaches the 2.778 floor.",
+    "zh": "英镑在每英镑 2.95 马克的中线两侧波动，示意虚线触及 2.778 的下限。",
+    "ja": "1ポンド2.95マルクの中心レートを挟む変動幅。模式図の破線が2.778の下限に達する。"
+   }
+  },
+  {
+   "id": "35",
+   "kind": "p",
+   "en": "Once sterling approached the lower boundary, the British authorities were expected to defend it. They could purchase pounds using foreign currency reserves. They could borrow additional foreign currency. They could raise interest rates to make holding pounds more attractive. The government had effectively announced where its defensive battle would take place. At the time, this appeared reasonable.",
+   "zh": "英镑一挨近下限，大家就知道英国当局该出手了。可以动用外汇储备买英镑，可以再借些外币，也可以加息，让持有英镑的好处大一点。政府等于把将来在哪里打防守战，预先告诉了全世界。当时看来，倒也合情合理。",
+   "ja": "ポンドが下限に近づけば、英国当局が守りに出ると誰もが知っている。外貨準備を使ってポンドを買い、外貨をさらに借り入れ、あるいは金利を上げてポンドを持つ魅力を増す。どこで防衛戦をするのか、政府はあらかじめ世界に教えたことになる。そのときは、それで筋が通っていた。"
+  },
+  {
+   "id": "39",
+   "kind": "p",
+   "en": "What Britain could not know was quite how far its interests and Germany’s would diverge. Its monetary commitment would become a golden cage.",
+   "zh": "英国料不到的是，自己和德国的利害会岔得那么远。那句守住汇率的承诺，就要变成一只金笼子。",
+   "ja": "英国にも、ドイツとの利害がここまで離れるとは読めなかった。通貨をめぐる約束が、やがて黄金の檻になる。"
+  },
+  {
+   "id": "41",
+   "kind": "h",
+   "en": "02 · Two Economies, One Monetary Straitjacket",
+   "zh": "02　两种经济，一件紧身衣",
+   "ja": "02　二つの経済を一つの金融政策で縛る"
+  },
+  {
+   "id": "42",
+   "kind": "p",
+   "en": "The Berlin Wall had fallen in 1989. German reunification brought enormous public expenditure, investment and inflationary pressure. Germany's central bank, the Bundesbank, responded with restrictive monetary policy.",
+   "zh": "柏林墙倒在 1989 年。两德统一，政府大笔花钱，投资涌入，物价也有了往上冲的势头。德国的中央银行德意志联邦银行收紧了银根。",
+   "ja": "ベルリンの壁が崩れたのは1989年。東西ドイツの統一で、巨額の財政支出と投資が生まれ、物価を押し上げる圧力がかかった。ドイツの中央銀行、ブンデスバンクは金融を引き締めた。"
+  },
+  {
+   "id": "44",
+   "kind": "p",
+   "en": "Britain faced a different problem. Its economy was struggling. Businesses were under pressure. The property market was weak. It needed conditions favorable to economic recovery.",
+   "zh": "英国的病恰恰相反。经济起不来，企业日子难过，楼市也冷清。它需要的是能让景气回暖的条件。",
+   "ja": "海の向こうで英国は別の悩みを抱えていた。景気は振るわず、企業は苦しく、住宅市場は冷えている。経済が息を吹き返せる環境が欲しかった。"
+  },
+  {
+   "id": "46",
+   "kind": "p",
+   "en": "Germany needed monetary restraint. Britain needed monetary relief. Yet membership in the ERM restricted Britain's ability to pursue an independent interest-rate policy without putting pressure on sterling. The Bank of England's own contemporary account identifies this conflict as a fundamental source of the crisis.",
+   "zh": "德国要踩刹车，英国想松脚。偏偏进了 ERM，英国想自己做主调低利率，就得冒英镑受压的风险。翻开英格兰银行当年的记录，这一处拧巴，正是危机的一大根源。",
+   "ja": "ドイツには引き締めが、英国には緩和が必要だった。ところがERMにいるかぎり、英国が自国の都合で金利を下げればポンドに下押し圧力がかかる。イングランド銀行が当時残した記録にも、この板挟みが危機の大きな原因として浮かび上がっている。"
+  },
+  {
+   "id": "49",
+   "kind": "figure",
+   "en": "Germany 🇩🇪\nEconomic pressure\nReunification spending and inflation\nHigher rates\nBritain 🇬🇧\nEconomic pressure\nRecession and weak domestic demand\nLower rates needed",
+   "zh": "德国\n经济面临的压力\n统一开支庞大，通胀抬头\n需要较高的利率\n英国\n经济面临的压力\n经济衰退，内需不振\n需要较低的利率",
+   "ja": "ドイツ\n経済にかかる圧力\n統一に伴う支出とインフレ\n金利を高めに保ちたい\n英国\n経済にかかる圧力\n景気後退と弱い内需\n金利を下げたい",
+   "layout": "compare",
+   "groups": [
+    0,
+    4,
+    8
+   ]
+  },
+  {
+   "id": "50",
+   "kind": "figure",
+   "en": "The ERM linked the two monetary systems.\nDifferent domestic needs. A shared exchange-rate constraint.",
+   "zh": "ERM 把两国的货币政策牵在了一起。\n国内各有所需，对外却得守同一道汇率约束。",
+   "ja": "ERMは二つの国の金融政策を結びつけた。\n内政の事情は別々でも、守るべき為替の枠は一つだった。"
+  },
+  {
+   "id": "51",
+   "kind": "p",
+   "en": "This is where our financial thriller becomes interesting. The British government was not staffed by unintelligent people. The Bank of England understood monetary policy. Its officials understood exchange rates. The problem was that the institution had incompatible objectives. And the incompatibility was becoming visible to outsiders.",
+   "zh": "好戏从这里开始。英国政府里并不缺聪明人。怎么管货币，怎么看汇率，英格兰银行的官员再熟悉不过。偏偏他们肩上有两桩差事，办成一桩，就可能坏了另一桩。最要紧的是，外人也渐渐看出来了。",
+   "ja": "ここからが面白い。英国政府には知恵者がそろっていた。イングランド銀行の人々は金融政策も為替も知り尽くしている。困ったことに、課された二つの仕事は、一方を通すともう一方が立たない。そのことが、外からも見え始めていた。"
+  },
+  {
+   "id": "55",
+   "kind": "p",
+   "en": "For a speculative investor, this was not simply an economic disagreement. It was a potential asymmetry.",
+   "zh": "经济学家看见两难。投机客看见的，兴许是一笔两头分量悬殊的买卖。",
+   "ja": "経済をめぐる意見の食い違いに、投機家なら、得るものと失うものが大きく釣り合いを欠いた賭けの気配を嗅ぐ。"
+  },
+  {
+   "id": "57",
+   "kind": "h",
+   "en": "03 · The Two Men Across the Atlantic",
+   "zh": "03　大西洋那头的两个人",
+   "ja": "03　大西洋の向こうの二人"
+  },
+  {
+   "id": "58",
+   "kind": "figure",
+   "en": "George Soros\nThe philosopher of reflexivity. Soros believed that financial markets did not merely observe reality. Their actions could actively reshape it.",
+   "zh": "乔治·索罗斯\n思考反身性的哲人。市场上的人一边打量现实，一边也能动手改变它。",
+   "ja": "ジョージ・ソロス\n再帰性を考えた哲学者。市場の人々は現実を眺めながら、行動によってその現実を作り替えもする。"
+  },
+  {
+   "id": "59",
+   "kind": "figure",
+   "en": "Stanley Druckenmiller\nThe architect of the trade. An investor particularly interested in opportunities where potential rewards vastly outweighed the perceived risks.",
+   "zh": "斯坦利·德鲁肯米勒\n这笔交易的设计者。他偏爱的机会，一旦看对，能赚的远远大过他估计可能亏掉的那一份。",
+   "ja": "スタンレー・ドラッケンミラー\nこの取引を組み立てた運用者。自分の見積もったリスクを、期待できる利益が大幅に上回る機会を好んだ。"
+  },
+  {
+   "id": "60",
+   "kind": "p",
+   "en": "Years later, speaking at the Lost Tree Club, Druckenmiller recalled how the famous trade developed. In August 1992, Quantum Fund had approximately $7 billion in capital. Druckenmiller had already established a $1.5 billion short position against sterling. Then came indications from Bundesbank president Helmut Schlesinger that strengthened his conviction that the existing currency arrangement was unsustainable. Druckenmiller proposed increasing the short by another $5.5 billion.",
+   "zh": "多年后，德鲁肯米勒在 Lost Tree 俱乐部讲起这笔成名的交易。1992 年 8 月，量子基金约有 70 亿美元本钱。他已经做空了 15 亿美元等值的英镑。随后，德意志联邦银行行长赫尔穆特·施莱辛格的一番表态，让他更确信现有汇率安排撑不住了。他提议，空头再加 55 亿美元。",
+   "ja": "ずっとあとのことだ。ドラッケンミラーがロスト・ツリー・クラブで、あの取引がどう生まれたかを語った。1992年8月、クォンタム・ファンドの元手はおよそ70億ドル。彼はすでに15億ドル分のポンドを売り持ちにしていた。そこへブンデスバンク総裁ヘルムート・シュレジンガーの発言が伝わった。この為替制度はもたない。確信を深めた彼は、さらに55億ドル分を売ろうと持ちかけた。"
+  },
+  {
+   "id": "64",
+   "kind": "p",
+   "en": "He was effectively proposing to concentrate an amount equivalent to the fund's entire capital in a single macroeconomic thesis. Soros's objection was extraordinary. He thought the proposed position was too small.",
+   "zh": "加在一起，等于拿整只基金的本金那么大一笔头寸，去押一个宏观判断。索罗斯不同意。理由让人绝倒。",
+   "ja": "合わせると、たった一つの経済の読みでファンドの元手すべてに匹敵する持ち高を取ることになる。ソロスは異を唱えた。その理由がふるっている。張り方が小さすぎるというのだ。"
+  },
+  {
+   "id": "67",
+   "kind": "p",
+   "en": "According to Druckenmiller's recollection, Soros wanted exposure equivalent to roughly twice the fund's capital. They did not ultimately establish the entire proposed position, but the resulting trade became one of the most celebrated currency bets in financial history.",
+   "zh": "据德鲁肯米勒回忆，索罗斯嫌他下得太小，想做到基金本金的两倍左右。最后没做足那个数。做成的那一部分，已经足以让这笔货币交易在金融史上名声大噪。",
+   "ja": "ドラッケンミラーの記憶では、ソロスが望んだのは元手の倍ほどの持ち高だった。結局、そこまでは積み上げられなかった。それでも、金融史に名を残す通貨取引には十分だった。"
+  },
+  {
+   "id": "68",
+   "kind": "figure",
+   "en": "QUANTUM FUND · THE SCALE OF CONVICTION\nFund capital\n$7B\nAugust short position\n$1.5B\nDruckenmiller's proposed total\n$7B\nSoros’s proposed scale · twice capital\n≈ $14B\nDruckenmiller recalled $7 billion in capital and a proposed exposure of twice that. He also used a rounded $15 billion when describing the amount they never fully put on. The $14 billion here is the multiplication, not a trade confirmation.",
+   "zh": "量子基金 · 看得有多准，敢押多少\n基金本金\n70 亿美元\n8 月的空头仓位\n15 亿美元\n德鲁肯米勒提议的总额\n70 亿美元\n索罗斯主张的规模，约为本金两倍\n约 140 亿美元\n德鲁肯米勒回忆本金为 70 亿美元，提议做到两倍。说起最终没能做足的数，他又用了 150 亿美元这个约数。图中的 140 亿是乘出来的，实际成交额另当别论。",
+   "ja": "クォンタム・ファンド · 確信の大きさ\n元手\n70億ドル\n8月の売り持ち\n15億ドル\nドラッケンミラーの提案総額\n70億ドル\nソロスの案は元手の倍\n約140億ドル\nドラッケンミラーは元手が70億ドルで、提案はその倍と回想した。積み切れなかった額を振り返るくだりでは150億ドルとも丸めている。140億ドルは掛け算で出した額で、約定額は別の話だ。",
+   "layout": "ledger",
+   "groups": [
+    1,
+    3,
+    5,
+    7,
+    9
+   ],
+   "series": [
+    [
+     2,
+     7
+    ],
+    [
+     4,
+     1.5
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     8,
+     14
+    ]
+   ]
+  },
+  {
+   "id": "69",
+   "kind": "p",
+   "en": "Why would two experienced investors consider putting such an extraordinary amount of capital behind one idea?",
+   "zh": "两个身经百战的投资人，为何肯在一个念头上押这么大一笔钱？",
+   "ja": "経験を積んだ二人が、どうして一つの考えにこれほどの金を張ろうとしたのか。"
+  },
+  {
+   "id": "70",
+   "kind": "p",
+   "en": "Because they believed the opportunity was asymmetric. The British government was already defending sterling near the bottom of its permitted range. If that commitment survived, the pound might remain broadly supported. If the commitment failed, sterling could fall substantially.",
+   "zh": "在他们眼里，两头的分量不一样。英国政府已经守在区间下沿。承诺守得住，英镑大概还有托底的买盘。守不住，底下却可能空出好大一截。",
+   "ja": "二人の目には、上と下とで値動きの余地が違って見えた。英国政府はすでに変動幅の下限近くでポンドを買い支えている。約束が続けば、そこに買い手はいるだろう。約束が崩れれば、ポンドには大きな下げ余地が生まれる。"
+  },
+  {
+   "id": "72",
+   "kind": "p",
+   "en": "The potential payoff was attractive, although the downside was not guaranteed to be limited. Unexpected policy changes, intervention, borrowing costs and adverse exchange-rate movements could still produce considerable losses. Soros and Druckenmiller were not simply predicting that the pound would fall. They were assessing the ability of another market participant to continue defending it. And that participant happened to be a sovereign nation.",
+   "zh": "能赚的很诱人，能亏的可没有人替他们封顶。政策转向，当局干预，借钱的代价，或是英镑突然反弹，哪一样都可能让空头吃大亏。索罗斯和德鲁肯米勒除了看英镑的方向，还在掂量对手的体力。这个对手，恰好是个主权国家。",
+   "ja": "儲けは魅力的だった。損失の上限を誰かが保証してくれるわけではない。政策の急転、当局の介入、資金調達の費用、ポンドの反発。どれも大きな損につながりかねない。二人が読んでいたのはポンドの行方だけではなかった。買い支える相手の体力も測っていた。その相手が、たまたま一つの主権国家だった。"
+  },
+  {
+   "id": "76",
+   "kind": "h",
+   "en": "04 · How to Make Money from Something You Don't Own",
+   "zh": "04　手上没有英镑，怎么靠卖英镑赚钱",
+   "ja": "04　持っていないものを売って稼ぐには"
+  },
+  {
+   "id": "77",
+   "kind": "p",
+   "en": "Let us briefly interrupt the film. Imagine the narrator walks onto the screen, takes a British pound note from his pocket and explains the mechanics. A conventional investor buys something and hopes to sell it later at a higher price.",
+   "zh": "电影先停一下。让旁白走上银幕，从口袋里摸出一张英镑钞票，比画给大家看。平常做买卖，先买进，盼着日后卖个好价钱。",
+   "ja": "映画を少し止めよう。語り手が画面に出てきて、ポケットからポンド紙幣を一枚取り出す。ふつうの投資なら、まず買う。あとでもっと高く売れるようにと願って。"
+  },
+  {
+   "id": "80",
+   "kind": "p",
+   "en": "A short seller reverses the sequence. For simplicity, suppose a trader borrows £100 million and immediately exchanges it for German marks at an exchange rate of 2.80 marks per pound. The trader now holds 280 million marks but owes the lender £100 million. If sterling subsequently falls to 2.50 marks, the trader can purchase the same £100 million for only 250 million marks.",
+   "zh": "做空，把先后次序倒过来。打个比方，交易员借来 1 亿英镑，按 1 英镑兑 2.80 德国马克，立刻卖出。手里有了 2.8 亿马克，欠条上写的还是 1 亿英镑。等到英镑跌到 2.50 马克，买回同样的 1 亿英镑，只要 2.5 亿马克。",
+   "ja": "空売りは順番をひっくり返す。たとえばトレーダーが1億ポンドを借り、すぐに1ポンド＝2.80ドイツマルクで売る。手元に2億8,000万マルク。借用証書には1億ポンド。やがてポンドが2.50マルクまで下がれば、同じ1億ポンドを2億5,000万マルクで買い戻せる。"
+  },
+  {
+   "id": "84",
+   "kind": "p",
+   "en": "Return the borrowed pounds. Keep the difference.",
+   "zh": "借来的英镑还回去。差额留下。",
+   "ja": "借りたポンドを返す。差額が手元に残る。"
+  },
+  {
+   "id": "85",
+   "kind": "model",
+   "en": "The Short-Selling Machine",
+   "zh": "先卖后买，算算差价",
+   "ja": "先に売って、あとで買う"
+  },
+  {
+   "id": "86",
+   "kind": "p",
+   "en": "This is the essence of a currency short. Actual institutional trades can also be implemented through forwards, swaps and other instruments. But here is where the story becomes more interesting. Every time a speculator sells sterling near its permitted floor, the authorities may have to buy it to defend the exchange-rate regime. The two sides have entirely different objectives.",
+   "zh": "做空一种货币，骨子里就这么回事。真正的大机构，还可以用远期、掉期等工具。好玩的地方在后头。英镑在下限附近，投机客每卖一笔，英国当局为了守住汇率，可能就得伸手去接。生意做在一起，打的主意却相去甚远。",
+   "ja": "通貨を売り持ちにする仕組みは、これが基本だ。実際の金融機関は為替予約やスワップなども使う。面白いのはここからだ。下限すれすれで投機家がポンドを売るたびに、為替制度を守る当局はそのポンドを買い取る羽目になるかもしれない。取引の両側にいる二者の目的は、まるで違う。"
+  },
+  {
+   "id": "90",
+   "kind": "p",
+   "en": "One is attempting to make money. The other is attempting to preserve a commitment.",
+   "zh": "一边想赚钱，一边要守约。",
+   "ja": "一方は利益を得たい。もう一方は約束を守りたい。"
+  },
+  {
+   "id": "92",
+   "kind": "p",
+   "en": "One can change its mind. The other must publicly explain why it has changed its mind. The asymmetry is not merely financial.",
+   "zh": "一边改了主意就改了。另一边改了主意，得站出来向全国解释。两边不对称的，已经远远超出了金钱。",
+   "ja": "片方は気が変わればそれで済む。もう片方は、なぜ考えを変えたかを国民の前で説明しなくてはならない。金額だけでは測れない非対称性がある。"
+  },
+  {
+   "id": "95",
+   "kind": "p",
+   "en": "It is institutional.",
+   "zh": "是身份赋予他们的规矩，本来就不一样。",
+   "ja": "それぞれの立場を縛る制度が違うのだ。"
+  },
+  {
+   "id": "96",
+   "kind": "h",
+   "en": "05 · The Day the Fortress Fell",
+   "zh": "05　堡垒失守那天",
+   "ja": "05　要塞が落ちた日"
+  },
+  {
+   "id": "98",
+   "kind": "caption",
+   "en": "Wednesday, September 16, 1992.",
+   "zh": "1992 年 9 月 16 日，星期三。",
+   "ja": "1992年9月16日、水曜日。"
+  },
+  {
+   "id": "99",
+   "kind": "p",
+   "en": "Sterling comes under extraordinary selling pressure. The British authorities intervene, buying pounds with foreign currency. The Bundesbank and the Banque de France help.",
+   "zh": "英镑遭遇铺天盖地的抛盘。英国当局进场，拿外汇买英镑。德意志联邦银行、法兰西银行也来帮忙。",
+   "ja": "ポンドに猛烈な売りが浴びせられる。英国当局は市場に入り、外貨を投じてポンドを買う。ドイツとフランスの中央銀行も加勢する。"
+  },
+  {
+   "id": "101",
+   "kind": "p",
+   "en": "The selling continues. The government turns to interest rates.",
+   "zh": "抛盘没停。政府去动利率。",
+   "ja": "売りが止まらない。政府は金利に手をかける。"
+  },
+  {
+   "id": "103",
+   "kind": "figure",
+   "en": "BLACK WEDNESDAY · THE POLICY TIMELINE\n10% | The opening position\nBritain's existing interest rate. Sterling faces intense pressure near the bottom of its permitted exchange-rate range.\n12% | The first emergency response\nThe authorities increase rates by two percentage points. The currency remains under pressure.\n15% | The final announced defense\nAt 2.15 p.m., a further increase is announced for the following day. The pound stays on the floor.\nEvening | Britain abandons the ERM\nShortly after 7.30 p.m., Chancellor Norman Lamont announces the suspension of Britain’s participation. The planned 15% rate is cancelled before taking effect.\nSeptember 17 | Back to 10%\nThe emergency rate increase is reversed.\nSee the Bank of England’s account for the sequence and the parliamentary debate for the 15% announcement.",
+   "zh": "黑色星期三 · 一天之内\n10%｜开局\n原有利率。英镑紧贴汇率区间下沿，卖压沉重。\n12%｜第一次救急\n当局加息两个百分点。英镑仍在承压。\n15%｜宣布最后一次加息\n下午 2 点 15 分，宣布次日再加息。英镑仍趴在下限上。\n入夜｜英国退出防守\n晚上 7 点半刚过，财政大臣诺曼·拉蒙特宣布英国暂停参加 ERM。15% 的利率没等生效就撤回了。\n9 月 17 日｜回到 10%\n紧急加息也撤了。\n时间顺序见英格兰银行当期记录。有关宣布加息至 15% 的经过，另见议会辩论。",
+   "ja": "ブラック・ウェンズデーの一日\n10%｜朝の金利\n従来の水準。ポンドは変動幅の下限付近で激しい売りにさらされている。\n12%｜最初の緊急措置\n当局は金利を2ポイント引き上げる。ポンドへの圧力は弱まらない。\n15%｜最後の利上げ発表\n午後2時15分、翌日からの追加利上げを発表。ポンドは下限に張り付いたまま。\n夜｜英国が防衛を解く\n午後7時半すぎ、ノーマン・ラモント蔵相がERMへの参加停止を発表。15%への引き上げは実施前に撤回された。\n9月17日｜10%に戻る\n緊急利上げは取り消された。\n経緯はイングランド銀行の記録、15%への利上げ発表については議会の審議録も参照。",
+   "layout": "time",
+   "groups": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ]
+  },
+  {
+   "id": "105",
+   "kind": "p",
+   "en": "To appreciate the extraordinary nature of that day, imagine having a £200,000 mortgage whose interest rate moves immediately with the policy rate. At 10%, your interest-only payment is approximately £1,667 a month.",
+   "zh": "想知道这一天有多离谱？假设你有 20 万英镑的房贷，只付息，暂不还本。政策利率一动，房贷利率立刻跟足。按 10% 算，每月要付约 1,667 英镑。",
+   "ja": "どれほど異様な一日だったか。20万ポンドの住宅ローンがあるとしよう。当面は利息だけを払い、金利は政策金利に即座にそっくり連動する。年10%なら月々約1,667ポンド。"
+  },
+  {
+   "id": "107",
+   "kind": "p",
+   "en": "At 15%, it becomes £2,500. An increase of 50%.",
+   "zh": "换成 15%，每个月得付 2,500 英镑。多了整整一半。",
+   "ja": "15%なら月々2,500ポンド。負担が一気に五割増す。"
+  },
+  {
+   "id": "109",
+   "kind": "figure",
+   "series": [
+    [
+     1,
+     1667
+    ],
+    [
+     2,
+     2000
+    ],
+    [
+     3,
+     2500
+    ]
+   ],
+   "en": "A £200,000 interest-only mortgage\n10%: Monthly interest £1,667\n12%: Monthly interest £2,000\n15%: Monthly interest £2,500",
+   "zh": "一笔只付利息的 20 万英镑房贷\n10% · 月息 1,667 英镑\n12% · 月息 2,000 英镑\n15% · 月息 2,500 英镑",
+   "ja": "20万ポンドの住宅ローンで利息だけを払う場合\n10% · 月1,667ポンド\n12% · 月2,000ポンド\n15% · 月2,500ポンド"
+  },
+  {
+   "id": "110",
+   "kind": "caption",
+   "en": "Illustrative interest-only mortgage with full, immediate rate pass-through. Actual mortgage terms vary. The announced 15% policy rate never took effect.",
+   "zh": "算例假定只付息，利率即时、足额跟随政策利率。实际按揭条款各异。宣布的 15% 从未生效。",
+   "ja": "利息だけを払い、政策金利の変化がすぐに全幅反映されると仮定した。実際の契約はさまざまだ。発表された15%の金利が実施されることはなかった。"
+  },
+  {
+   "id": "111",
+   "kind": "p",
+   "en": "This is the hidden cost of defending a currency. A hedge fund evaluates the profitability of its position. A government must also consider millions of households, employers, borrowers and voters. The higher the interest rate needed to defend sterling, the greater the potential damage to the domestic economy. The defense was becoming economically self-defeating.",
+   "zh": "这就是汇率保卫战里藏得最深的一笔账。对冲基金算的是这笔仓位赚不赚钱。政府还得替几百万户人家、雇主、借款人和选民想一想。捍卫英镑所需的利率越高，国内经济可能受的伤就越重。防守本身，已经开始伤及它要保护的东西。",
+   "ja": "通貨防衛には、こんな見えにくい勘定がついて回る。ヘッジファンドは持ち高が利益を生むかを考える。政府は何百万もの世帯、雇い主、借り手、有権者のことも考えなくてはならない。ポンドを守るのに高い金利が要るほど、国内経済の傷は深くなりかねない。守ろうとする行為が、守りたいものを傷つけ始めていた。"
+  },
+  {
+   "id": "115",
+   "kind": "p",
+   "en": "Consider how those emergency increases might have sounded to a trader. How long could a government afford to keep rates there?",
+   "zh": "换你坐在交易席上，这几道加息令听起来像什么？这么高的利率，政府撑得了几天？",
+   "ja": "自分がディーラーの席にいたら、立て続けの利上げはどう聞こえただろう。こんな金利を、政府はいつまで続けられるのか。"
+  },
+  {
+   "id": "116",
+   "kind": "p",
+   "en": "The weapon intended to frighten the hunters may have revealed the desperation of the prey.",
+   "zh": "本想吓退猎手的那件武器，也许让猎手看见了猎物有多焦急。",
+   "ja": "狩人をひるませるはずの武器が、獲物の必死さを伝えてしまったのかもしれない。"
+  },
+  {
+   "id": "117",
+   "kind": "h",
+   "en": "06 · The Anatomy of the Collapse",
+   "zh": "06　英镑是怎样跌穿防线的",
+   "ja": "06　崩壊を解きほぐす"
+  },
+  {
+   "id": "118",
+   "kind": "p",
+   "en": "The pound did not disappear. The Bank of England did not become insolvent. Britain did not go bankrupt. What collapsed was a financial commitment. And once that commitment was removed, the price could move outside the old defensive boundary.",
+   "zh": "英镑没有消失。英格兰银行照样有偿付能力。英国也没有破产。崩塌的是一项金融承诺。承诺一撤，价格便可以走到旧防线外面去。",
+   "ja": "ポンドは消えなかった。イングランド銀行は支払い能力を失わず、英国も破産しなかった。崩れたのは、為替をめぐる一つの約束だ。約束を外せば、相場はかつての防衛線を越えて動くことができる。"
+  },
+  {
+   "id": "121",
+   "kind": "figure",
+   "art": "01-121.svg",
+   "en": "Sterling breaks free of the ERM\nSelected historical observations · German marks per pound\nBank of England, Quarterly Bulletin, November 1992, Table A. Five London closes. The dashed lines connect observations. No intervening prices are implied.\nJuly 1 exchange rate\nDM 2.8970\nSeptember 30\nDM 2.5095\nJuly–September decline\n−13.38%\nBelow former ERM floor\n−9.67%",
+   "zh": "英镑走出 ERM 的围栏\n选取若干交易日，每英镑兑德国马克\n据英格兰银行 1992 年 11 月《季度公报》表 A。五个伦敦收盘价，虚线只连接已知的点，空档里的行情未作推算。\n7 月 1 日\n2.8970 马克\n9 月 30 日\n2.5095 马克\n7 月至 9 月的跌幅\n−13.38%\n低于原来 ERM 下限的幅度\n−9.67%",
+   "ja": "ERMの枠を出たポンド\n主な日の1ポンドあたりドイツマルク\nイングランド銀行の1992年11月『季報』表Aにあるロンドン終値のうち5日分。破線で点を結んだ。その間の価格は推定していない。\n7月1日\n2.8970マルク\n9月30日\n2.5095マルク\n7月から9月の騰落率\n−13.38%\nかつてのERM下限との比較\n−9.67%",
+   "layout": "ledger",
+   "groups": [
+    3,
+    5,
+    7,
+    9,
+    11
+   ],
+   "dim": [
+    340,
+    245
+   ],
+   "legend": {
+    "en": [
+     "2.4",
+     "2.5",
+     "2.6",
+     "2.7",
+     "2.8",
+     "2.9",
+     "3.0",
+     "ERM FLOOR · DM 2.778",
+     "Jul 1",
+     "Sep 14",
+     "Sep 16",
+     "Sep 18",
+     "Sep 30",
+     "2.897",
+     "2.7784",
+     "2.5095",
+     "1992 · Selected dates, not proportional time spacing"
+    ],
+    "zh": [
+     "2.4",
+     "2.5",
+     "2.6",
+     "2.7",
+     "2.8",
+     "2.9",
+     "3.0",
+     "ERM 下限 · 2.778 马克",
+     "7月1日",
+     "9月14日",
+     "9月16日",
+     "9月18日",
+     "9月30日",
+     "2.897",
+     "2.7784",
+     "2.5095",
+     "1992 年部分日期，横轴间距不代表时长"
+    ],
+    "ja": [
+     "2.4",
+     "2.5",
+     "2.6",
+     "2.7",
+     "2.8",
+     "2.9",
+     "3.0",
+     "ERM下限 · 2.778マルク",
+     "7/1",
+     "9/14",
+     "9/16",
+     "9/18",
+     "9/30",
+     "2.897",
+     "2.7784",
+     "2.5095",
+     "1992年の抜粋。横軸の間隔は実際の日数と異なる"
+    ]
+   },
+   "alt": {
+    "en": "London, marks per pound. July 1, 2.8970. September 14, 2.8131. September 16, 2.7784. September 18, 2.6100. September 30, 2.5095.",
+    "zh": "伦敦收盘，每英镑兑德国马克。7 月 1 日 2.8970，9 月 14 日 2.8131，16 日 2.7784，18 日 2.6100，30 日 2.5095。",
+    "ja": "ロンドン終値、1ポンドあたりマルク。7月1日2.8970、9月14日2.8131、16日2.7784、18日2.6100、30日2.5095。"
+   }
+  },
+  {
+   "id": "123",
+   "kind": "p",
+   "en": "Years later, a Treasury document dated August 6, 1997, and released publicly in 2005, estimated the financial cost of Black Wednesday at approximately £3.3 billion under its preferred assumptions.",
+   "zh": "后来，英国财政部又算了一遍黑色星期三的代价。一份落款 1997 年 8 月 6 日、2005 年才公开的文件，按财政部认为最合理的一组假设估算，损失约为 33 亿英镑。",
+   "ja": "のちに英財務省はブラック・ウェンズデーの損失を計算し直した。1997年8月6日付、2005年に公表された文書で、財務省が最も妥当と考えた前提を置くと、損失は約33億ポンドにのぼった。"
+  },
+  {
+   "id": "124",
+   "kind": "figure",
+   "en": "Estimated UK Treasury loss\n£3.3B\nRetrospective official estimate\nQuantum Fund’s capital in August 1992\n$7B\nDruckenmiller's recollection",
+   "zh": "英国财政部估计的损失\n33 亿英镑\n事后官方估算\n量子基金 1992 年 8 月的本金\n70 亿美元\n据德鲁肯米勒回忆",
+   "ja": "英財務省が見積もった損失\n33億ポンド\n後年の政府試算\n1992年8月のクォンタム・ファンドの元手\n70億ドル\nドラッケンミラーの回想による",
+   "layout": "compare",
+   "groups": [
+    0,
+    3,
+    6
+   ]
+  },
+  {
+   "id": "125",
+   "kind": "p",
+   "en": "These figures measure different things. The Treasury's loss is not equivalent to Quantum Fund's profit, and the foreign currency reserves deployed during intervention are not identical to the government's eventual net financial loss. This distinction matters. Financial history becomes mythology remarkably quickly. Our objective is to preserve the drama without sacrificing the accounting.",
+   "zh": "这几笔账，得分开算。财政部亏的钱，不能径直算成量子基金赚的钱。为干预汇市动用多少储备，和政府最后净亏多少，又是两码事。金融史一眨眼就能讲成神话。戏要好看，账也得算明白。",
+   "ja": "ここで勘定を一緒にしてはいけない。財務省の損失をそのままクォンタム・ファンドの儲けとはできない。為替介入に動かした外貨準備の額と、政府の最終的な純損失も別だ。金融史は瞬く間に神話になる。ドラマの面白さを残しながら、勘定はきちんと合わせたい。"
+  },
+  {
+   "id": "128",
+   "kind": "h",
+   "en": "07 · Soros's Most Interesting Idea",
+   "zh": "07　索罗斯最有意思的念头",
+   "ja": "07　ソロスのいちばん面白い発想"
+  },
+  {
+   "id": "129",
+   "kind": "p",
+   "en": "Most people remember George Soros because of the enormous profits associated with Black Wednesday. I find his intellectual contribution considerably more interesting. Soros developed a theory known as reflexivity. Traditional economic thinking often treats prices as reflections of underlying economic conditions.",
+   "zh": "说起索罗斯，大多数人记得的是黑色星期三那笔横财。我却更喜欢他留下的一个念头，叫反身性。按常见的经济学解释，价格像一面镜子，照见底下的经济状况。",
+   "ja": "ジョージ・ソロスと聞けば、たいていの人はブラック・ウェンズデーの巨利を思い出す。私には、彼の残した考えのほうがずっと面白い。「再帰性」という考えだ。経済学ではしばしば、価格を経済の実情を映す鏡として扱う。"
+  },
+  {
+   "id": "133",
+   "kind": "p",
+   "en": "Reflexivity proposes that prices can also influence those conditions. The observer can change the observed system. Black Wednesday offers an especially elegant illustration.",
+   "zh": "索罗斯说，镜子里的东西，还能反过来改变镜子外的世界。看的人动了手，被看的事就变了。黑色星期三把这层关系演得再漂亮不过。",
+   "ja": "再帰性の考えでは、その価格が逆に経済の実情を動かす。見ている人が、見られている世界を変える。ブラック・ウェンズデーは、その働きを見事に映し出した。"
+  },
+  {
+   "id": "136",
+   "kind": "figure",
+   "art": "01-136.svg",
+   "en": "Reflexivity · How belief reshapes the conditions of a trade",
+   "zh": "反身性 · 一笔交易的条件，如何被人的想法改变",
+   "ja": "再帰性 · 人々の考えが取引の前提を変える",
+   "dim": [
+    340,
+    310
+   ],
+   "legend": {
+    "en": [
+     "Investors doubt the currency regime",
+     "Expectations change",
+     "Investors sell sterling",
+     "Market behavior changes",
+     "Authorities defend the currency",
+     "Reserves and policy flexibility diminish",
+     "The defense becomes harder to sustain",
+     "Underlying conditions change",
+     "REFLEXIVE FEEDBACK",
+     "Belief becomes a force that reshapes reality."
+    ],
+    "zh": [
+     "投资者怀疑汇率制度能否撑住",
+     "预期变了",
+     "投资者卖出英镑",
+     "交易行为随之改变",
+     "当局保卫英镑",
+     "储备减少，政策余地收窄",
+     "这道防线越来越难守",
+     "现实条件也变了",
+     "反身性反馈",
+     "信念成了改变现实的力量。"
+    ],
+    "ja": [
+     "為替制度に疑いが生じる",
+     "予想が変わる",
+     "投資家がポンドを売る",
+     "市場の行動が変わる",
+     "当局が通貨を守る",
+     "外貨準備と政策の余地が減る",
+     "防衛がいっそう難しくなる",
+     "前提そのものが変わる",
+     "再帰的な作用",
+     "予想が現実を変える力になる。"
+    ]
+   },
+   "alt": {
+    "en": "Doubt prompts selling, defense consumes reserves and leaves less room to act, deepening doubt.",
+    "zh": "怀疑引来抛售，守汇率消耗外储，回旋余地收窄，疑虑更深。",
+    "ja": "疑いが売りを呼び、通貨防衛で外貨準備と選択の余地が減り、疑いが深まる。"
+   }
+  },
+  {
+   "id": "137",
+   "kind": "p",
+   "en": "The more market participants questioned Britain's ability to defend sterling, the greater the selling pressure became. The greater the selling pressure, the more expensive the defense became. The more expensive the defense, the more credible the original doubts became. This is why financial crises frequently accelerate in nonlinear ways.",
+   "zh": "怀疑英国守不住的人越多，抛压越重。抛压越重，守住汇率的代价越高。代价越高，最初的怀疑听上去就越有道理。金融危机常常是这么越跑越快，快到后来，已不能拿前一程的速度来推算。",
+   "ja": "英国はポンドを守り切れるのか。疑う人が増えるほど、売りの圧力が強くなる。売りが強まるほど、防衛の費用がかさむ。費用がかさむほど、初めの疑いにもっともらしい根拠が備わってくる。金融危機があるところから急に加速するのは、このためだ。"
+  },
+  {
+   "id": "141",
+   "kind": "p",
+   "en": "A relatively small initial disturbance can trigger an enormous outcome when the system contains a reinforcing feedback mechanism. Thirty years later, cryptocurrency traders would encounter much the same phenomenon in collateralized lending markets, where falling prices can trigger liquidations and liquidations can generate further selling pressure.",
+   "zh": "只消有这样一个能把自己越推越大的回路，开头一点小动静，末了就可能闹得惊天动地。三十年后，加密货币交易员在抵押借款市场碰到了老相识。价格下跌，可能触发清算。清算，又可能带来新一轮抛售。",
+   "ja": "ひとたび動きが自分自身を強める輪ができると、ほんの小さな揺れが、途方もない出来事の始まりになりうる。三十年後、暗号資産のトレーダーたちは担保付きの貸し借りで同じ現象に出会う。価格が下がって清算が起き、その清算が次の売りを招くことがある。"
+  },
+  {
+   "id": "143",
+   "kind": "p",
+   "en": "Different technology. Different assets. An unmistakably familiar architecture.",
+   "zh": "技术换了，资产换了。机关一看就眼熟。",
+   "ja": "技術が変わった。資産も変わった。仕掛けには、はっきりと見覚えがある。"
+  },
+  {
+   "id": "146",
+   "kind": "h",
+   "en": "08 · What the Hunter Actually Understood",
+   "zh": "08　猎手究竟看懂了什么",
+   "ja": "08　狩人には何が見えていたのか"
+  },
+  {
+   "id": "147",
+   "kind": "p",
+   "en": "It is tempting to conclude that Soros defeated Britain because he possessed an enormous amount of capital. But many investors possess enormous amounts of capital without defeating sovereign monetary regimes. The more useful interpretation is that the speculators recognized a conflict between Britain's economic needs and its public institutional commitments. Britain had monetary power, but its politically and economically acceptable uses were limited.",
+   "zh": "说索罗斯钱多，所以赢了英国，倒是省事。可世上手握巨资的人不少，能把一国货币制度掀翻的有几个？更值得琢磨的是，投机者看出了英国经济需要的东西，和它公开答应要做的事，彼此打架。英国手里有货币大权。真要用起来，还得过政治和经济这两关。",
+   "ja": "ソロスは大金を持っていたから英国に勝てた。そう片づけるのは簡単だ。だが、巨額の資金を動かせる投資家がみな、一国の通貨制度を倒せるだろうか。投機筋が見抜いたのは、英国の経済が求めるものと、公に交わした約束の食い違いだった。英国には通貨を動かす力があった。使い方には、政治と経済の両面から限りがあった。"
+  },
+  {
+   "id": "151",
+   "kind": "p",
+   "en": "Quantum Fund possessed less institutional power but greater freedom to select its exposure. The hunt emerged from this imbalance.",
+   "zh": "论手里的权力，量子基金差得远。可要押多少，押到几时，它更能自己做主。狩猎的机会就从这道落差里冒了出来。",
+   "ja": "制度の力ではクォンタム・ファンドは遠く及ばない。だが、どれだけ持ち高を取るかは、ずっと自由に決められた。その差から、狩りの機会が生まれた。"
+  },
+  {
+   "id": "153",
+   "kind": "table",
+   "en": "The asymmetry of the two sides | Quantum Fund | British authorities\nObjective | Trading profit | Exchange-rate stability\nCommitment | Discretionary | Public policy\nExit | Can reduce exposure | Must abandon or alter policy\nCost of persistence | Financing and market losses | Reserves, rates and economic damage\nAccountability | Investors and counterparties | The national economy and public institutions",
+   "zh": "两边差在哪 | 量子基金 | 英国当局\n目的 | 交易获利 | 汇率稳定\n承诺 | 自行决定 | 公开政策\n退路 | 可以减仓 | 得撤回或修改政策\n坚持下去的代价 | 融资成本和市场亏损 | 消耗外储、利率高企、经济受损\n要向谁交代 | 出资人和交易对手 | 国民经济与公共机构",
+   "ja": "二者の違い | クォンタム・ファンド | 英国当局\n目的 | 取引の利益 | 為替の安定\n約束 | 自分で決める | 公にした政策\n出口 | 持ち高を減らせる | 政策を撤回または変更する必要\n続ける代償 | 資金調達費用と相場の損失 | 外貨準備の消耗、高金利、経済の痛手\n責任を負う相手 | 出資者と取引相手 | 国民経済と公的機関"
+  },
+  {
+   "id": "154",
+   "kind": "p",
+   "en": "This does not mean the speculator was invulnerable. Quantum Fund's proposed concentration was itself a substantial financial risk. Had the currency regime survived, or had the authorities found a credible way to change the market's expectations, the hunters might have suffered serious losses. Six years later, Hong Kong would demonstrate precisely that possibility.",
+   "zh": "当然，投机者也会受伤。量子基金打算把筹码这样集中，本身就是一场大冒险。汇率制度一旦挺住，或者当局拿出可信的办法让市场改了看法，猎手可能要赔个大的。六年后，香港会把这种可能演给我们看。",
+   "ja": "投機家だって無傷で済むとは限らない。クォンタム・ファンドが考えた集中ぶりは、それだけで大きな賭けだった。為替制度が持ちこたえるか、当局が市場の予想を変えるだけの説得力を持つ手を打てば、狩人は大損しかねなかった。六年後、香港でまさにその可能性が示される。"
+  },
+  {
+   "id": "157",
+   "kind": "p",
+   "en": "But in September 1992, the constraints on the two sides were sufficiently different to produce one of the most remarkable reversals of financial power in modern history.",
+   "zh": "只是在 1992 年 9 月，两边受的拘束差得够远，才有了现代金融史上这场叫人瞠目的强弱易位。",
+   "ja": "1992年9月には、双方を縛るものにそれほどの差があった。そこから、近代金融史でも指折りの力関係の逆転が生まれた。"
+  },
+  {
+   "id": "158",
+   "kind": "h",
+   "en": "Coda · The Bank That Was Never Broken",
+   "zh": "尾声　那家银行还在",
+   "ja": "終幕　銀行は今もそこにある"
+  },
+  {
+   "id": "159",
+   "kind": "p",
+   "en": "The final scene returns to Threadneedle Street. The building remains standing.",
+   "zh": "镜头最后回到针线街。那幢楼好端端地立着。",
+   "ja": "最後にカメラはスレッドニードル街へ戻る。建物はちゃんと、そこに立っている。"
+  },
+  {
+   "id": "161",
+   "kind": "p",
+   "en": "The central bank continues operating. In the following months, Britain reduces interest rates and adopts a different monetary policy framework. The economy subsequently recovers. There is an extraordinary irony in the ending. Abandoning the defense of sterling, an event initially regarded as a national humiliation, also restored Britain's ability to pursue monetary policy more appropriate to its own domestic conditions.",
+   "zh": "央行照常办事。随后几个月，英国陆续降息，换了一套货币政策框架，经济后来也逐渐复苏。结尾最有讽刺意味的地方就在这里。放弃保卫英镑，当初被视作举国之耻。恰恰是这一步，让英国重新有余地按本国的冷暖调节货币政策。",
+   "ja": "中央銀行はいつも通り仕事を続ける。続く数か月、英国は金利を下げ、金融政策の枠組みを変えた。経済もやがて持ち直した。結末には皮肉が待っていた。当初、国の恥とまで受け止められたポンド防衛の断念が、英国に国内事情に合った金融政策を選ぶ自由を取り戻してくれたのだ。"
+  },
+  {
+   "id": "165",
+   "kind": "p",
+   "en": "The fortress survived by surrendering the position. Perhaps the most important lesson of Black Wednesday is not how to hunt a central bank. It is how dangerous it becomes to confuse defending a particular position with defending the institution itself.",
+   "zh": "守军撤出阵地，堡垒活了下来。黑色星期三最值得记住的，或许是把守住某一个头寸和保住机构本身当成同一件事，会有多危险。至于怎样围猎中央银行，倒在其次。",
+   "ja": "陣地を明け渡して、要塞は生き残った。ブラック・ウェンズデーからまず学びたいのは、一つの持ち高を守ることと、組織そのものを守ることを取り違える危うさだ。中央銀行の狩り方は、そのずっとあとでいい。"
+  },
+  {
+   "id": "168",
+   "kind": "p",
+   "en": "A position can be abandoned. A currency regime can be replaced.",
+   "zh": "仓位可以放掉。汇率制度可以换。",
+   "ja": "持ち高は手放せる。為替制度は取り替えられる。"
+  },
+  {
+   "id": "170",
+   "kind": "p",
+   "en": "An investment thesis can be revised. Survival preserves the opportunity to make another decision.",
+   "zh": "投资判断也可以改。只要还在场，就还有下一次做决定的机会。",
+   "ja": "投資の見立ても書き直せる。生き残れば、もう一度決める機会が残る。"
+  },
+  {
+   "id": "172",
+   "kind": "p",
+   "en": "And sometimes retreat is not defeat. It is the recovery of sovereignty.",
+   "zh": "有时候，退这一步，恰恰夺回了自己做主的权利。",
+   "ja": "ときに、退く一歩で、自分のことを自分で決める権利が戻ってくる。"
+  },
+  {
+   "id": "175",
+   "kind": "field",
+   "en": "The Prisoner of Policy\nThe hunter\nCurrency speculators\nThe prey\nBritain's exchange-rate commitment\nThe visible weakness\nPublicly defended currency band\nThe hidden weakness\nConflicting domestic and external policy objectives\nThe mechanism\nSpeculative pressure and reflexivity\nThe escape\nAbandon the commitment, preserve the institution\nPower is not merely the possession of resources.\nIt is the freedom to decide how and when to use them.",
+   "zh": "政策的囚徒\n猎手\n外汇投机者\n猎物\n英国守汇率的承诺\n明处的软肋\n公开捍卫的汇率区间\n暗处的软肋\n保国内经济和守对外汇率，要求恰好相反\n局是怎么形成的\n投机压力和反身性相互强化\n退路\n放弃承诺，保住机构\n有资源，只是有了力量的一半。\n另一半，是由你自己决定何时用、怎么用。",
+   "ja": "政策の囚人\n狩人\n通貨を売り仕掛ける投機筋\n獲物\n為替を守るという英国の約束\n見える弱点\n防衛する為替の幅を公表していた\n隠れた弱点\n国内景気と為替の安定が、逆の政策を求めた\n仕組み\n投機圧力と再帰性の相互作用\n逃げ道\n約束を手放し、制度を守る\n資源を持つだけでは、力の半分にすぎない。\n残りの半分は、いつどう使うかを自分で決められる自由だ。"
+  },
+  {
+   "id": "letter",
+   "kind": "letter",
+   "en": "Darling, I think this is the right depth for the series. Each episode becomes a standalone financial education disguised as a thriller.\nAnd I deliberately do not want seventeen identical articles. Black Wednesday is a geopolitical thriller. Archegos should feel like a bank-heist film told in reverse. Herbalife is a psychological duel. GameStop is a dark comedy starring an internet tribe. The 2022 crypto collapse is a disaster movie. Each mechanism deserves its own cinematic language.\nBangkok, 1997. The economic miracle, the beautiful illusion of currency stability, and the financial catastrophe that travels from Thailand to the rest of Asia. The forest is getting darker.",
+   "zh": "亲爱的，这样的深浅，我想正合适。随手翻开哪一篇，都能上一堂金融课。只不过读的人以为自己在看惊险片。\n我可不想把同一部电影拍上十七遍。黑色星期三，是一场地缘政治惊魂。拍 Archegos，得把银行劫案的胶片倒过来放。康宝莱是两个人斗心眼，GameStop 是网上一群人合演的黑色喜剧。2022 年的加密货币崩盘呢？灾难片。每套机关，都配有它自己的镜头。\n下一站，1997 年的曼谷。经济奇迹，汇率稳如磐石的漂亮幻觉，还有一场从泰国一路烧到亚洲各地的金融灾难。林子里，天色渐暗。",
+   "ja": "ねえ、これくらい深く潜るのがちょうどいいと思う。どの話から読んでも、金融の授業をひとつ受けられる。読んでいる本人は、スリラーに夢中のつもりで。\n同じ映画を十七本も撮りたくはない。ブラック・ウェンズデーなら地政学のサスペンス。Archegosは銀行強盗の映画を最後から巻き戻して見せたい。ハーバライフは心理戦。GameStopはネットの一族が総出演するブラックコメディ。2022年の暗号資産の崩壊はパニック映画だ。仕掛けが違えば、似合う撮り方も違う。\n次は1997年のバンコク。経済の奇跡、為替は安定しているという美しい幻、そしてタイからアジア各地に広がる金融危機。森の闇が深くなる。"
+  },
+  {
+   "id": "draft57",
+   "kind": "figure",
+   "en": "The first cover sketch · December 2026\nThe market does not need to defeat your thesis. It only needs to defeat your financing.",
+   "zh": "最早的封面草图 · 2026 年 12 月\n市场用不着驳倒你的判断。让你的钱接不上就够了。",
+   "ja": "最初の表紙案 · 2026年12月\n市場はあなたの見立てを打ち負かす必要などない。資金のほうを絶てばいい。",
+   "art": "sketch-57.svg",
+   "dim": [
+    320,
+    130
+   ],
+   "legend": {
+    "en": [],
+    "zh": [],
+    "ja": []
+   },
+   "alt": {
+    "en": "A small, exposed centre in the first design for Visible Prey.",
+    "zh": "《明牌猎物》最初的构图里，中心有个小小的靶心。",
+    "ja": "『姿をさらした獲物』の最初の構想。小さな中心が人目にさらされている。"
+   }
+  }
+ ],
+ "refs": [
+  [
+   "https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/1992/operation-of-monetary-policy-qb-1992-q4.pdf#page=9",
+   "Bank of England · Operation of monetary policy, November 1992, Table A"
+  ],
+  [
+   "https://www.margaretthatcher.org/document/137077",
+   "HM Treasury · The cost of Black Wednesday reconsidered, 1997"
+  ],
+  [
+   "https://www.danielscrivner.com/stanley-druckenmiller-rare-lost-tree-club-lecture/",
+   "Stanley Druckenmiller · Lost Tree Club lecture, transcript"
+  ],
+  [
+   "https://www.nber.org/papers/w10755",
+   "Brunnermeier & Pedersen · Predatory Trading, NBER 10755"
+  ],
+  [
+   "https://www.bankofengland.co.uk/about/history",
+   "Bank of England · History and foundation"
+  ],
+  [
+   "https://api.parliament.uk/historic-hansard/commons/1990/oct/15/exchange-rate-mechanism",
+   "House of Commons · Entry into the exchange rate mechanism, 15 October 1990"
+  ],
+  [
+   "https://api.parliament.uk/historic-hansard/lords/1992/nov/04/economic-recovery",
+   "House of Lords · Economic recovery, 4 November 1992"
+  ],
+  [
+   "https://www.bankofengland.co.uk/news/2012/october/twenty-years-of-inflation-targeting-speech-by-mervyn-king",
+   "Mervyn King · Twenty years of inflation targeting"
+  ],
+  [
+   "https://www.ons.gov.uk/economy/grossdomesticproductgdp/methodologies/communicatingtheukeconomiccycle",
+   "ONS · UK recessions and recovery of real GDP"
+  ],
+  [
+   "https://www.opensocietyfoundations.org/george-soros",
+   "Open Society Foundations · George Soros"
+  ],
+  [
+   "https://www.georgesoros.com/2010/04/09/anatomy_of_a_crisis_-_the_living_history_of_the_last_30_years_economic_theo/",
+   "George Soros · Reflexivity, INET address, 2010"
+  ],
+  [
+   "https://www.bis.org/publications/working-paper-1062-systemic-fragility-decentralised-markets",
+   "BIS · Systemic fragility in decentralised markets"
+  ]
+ ],
+ "trace": {
+  "en": "Find Table A on page 390 of the [Bank of England’s own account][1]. In the last column, the pound is still clinging to the floor on the 16th. Move down one line.",
+  "zh": "找来[英格兰银行自己写的那份报告][1]，翻到第 390 页的表 A。看最右一栏。16 日，英镑还贴着下限。往下再读一行。",
+  "ja": "[イングランド銀行の記録][1]を390ページ、表Aまでめくる。いちばん右の列を見てほしい。16日、ポンドはまだ下限にしがみついている。そこから、もう一行下へ。"
+ }
+}

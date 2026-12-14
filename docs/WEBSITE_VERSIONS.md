@@ -409,3 +409,15 @@ leave it off when adding a shortcut to play from Safari's existing save.
 
 Baseline `601549ef56c9b99d0230b2159da315a242592520`. The two pages only
 change in their HTML heads. Release through protected main and Workers Builds.
+
+## 2026-12-14 — Visible Prey
+
+Eight dollars separate the two prices that open [Visible Prey](https://iamrobin.ai/asymmetry/visible_prey/).
+Robin Xie and her AI collaborator Teddy Turing follow the question those prices
+raised through seventeen stories. Open Asymmetry → Seed for the English,
+Simplified Chinese and Japanese editions, the illustrated index, interactive
+experiments and three downloadable EPUBs.
+
+Robin requested publication. The release branch is `codex/visible-prey` from
+`1c567965070e9cd3c7946c4717d799b36a9619b0`. The [release review #511](https://github.com/Robin84Bran/robin-web/pull/511)
+tracks the protected check and the production readback after Workers Builds.
