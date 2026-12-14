@@ -43,7 +43,7 @@
     "test:your-queue-or-mine": "node --test public/your-queue-or-mine/tests.mjs && node public/your-queue-or-mine/batch.mjs --verify && node scripts/test-your-queue-or-mine-render.mjs",
     "test:one-strong-clue-or-many": "node --test public/one-strong-clue-or-many/tests.mjs && node public/one-strong-clue-or-many/batch.mjs --verify && node scripts/test-one-strong-clue-or-many-render.mjs",
     "test:work-or-mend": "node --test public/work-or-mend/tests.mjs && node public/work-or-mend/batch.mjs --verify && node scripts/test-work-or-mend-render.mjs",
-    "test:show-or-finish": "node --test public/show-or-finish/tests.mjs && node public/show-or-finish/batch.mjs --verify && node scripts/test-show-or-finish-render.mjs"
+    "test:show-or-finish": "node --test public/show-or-finish/tests.mjs && node public/show-or-finish/batch.mjs --verify && node public/show-or-finish/stress.mjs --verify && node scripts/test-show-or-finish-render.mjs"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.9",

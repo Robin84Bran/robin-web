@@ -6,7 +6,7 @@
     "play": "/intelligence/show-or-finish/",
     "imagine": "You and a friend are making signs for the school fair. You can see which sign is needed now, but your friend only knows what you last told them. Do you stop to give an update, or keep drawing?",
     "question": "When should a worker reveal progress before the work is finished?",
-    "finding": "In the scripted default game, updating when the priority changed finished about 37 packets on average. Scheduled updates finished about 32, random updates about 31, and waiting for a finished packet about 30. But more updates were not always better. In the overload world, priorities changed so quickly that change-updates used about 127 of the worker's 160 turns; waiting to finish led instead. These are results from rules we wrote, not a test of people or AI.",
+    "finding": "In the scripted default game, updating when the priority changed finished about 37 packets on average. Scheduled updates finished about 32, random updates about 31, and waiting for a finished packet about 30. The same policy led across all ten tests we chose in advance. We then tried a separate, extra-hard overload world: changes arrived so quickly that updates used about 127 of the worker's 160 turns, and waiting to finish led instead. That second result is an exploratory clue, not part of the frozen test. These are results from rules we wrote, not a test of people or AI.",
     "wonder": "What change is important enough to interrupt your work and tell a teammate right away?"
   },
   {

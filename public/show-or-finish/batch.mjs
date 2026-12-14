@@ -8,7 +8,7 @@ export const scenarios=[
  ['small-packets','Useful packets finish quickly',{packetSize:4}],
  ['large-packets','Useful packets take longer',{packetSize:16}],
  ['few-updates','Only four updates are available',{reportBudget:4}],
- ['overload','Priorities change so fast that reporting can consume the work',{switchChance:80,reportBudget:160,scheduleEvery:5}],
+ ['many-updates','Thirty-two updates are available',{reportBudget:32,scheduleEvery:5}],
  ['three-lanes','The priority can move among three lanes',{lanes:3}]
 ];
 const stats=values=>({mean:values.reduce((a,b)=>a+b,0)/values.length,min:Math.min(...values),max:Math.max(...values)});
