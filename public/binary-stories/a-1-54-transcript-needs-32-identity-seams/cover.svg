@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">A $1.54 transcript needs 32 identity seams</title>
+  <desc id="desc">An eight-hour recording becomes thirty-two fifteen-minute diarization segments. An identity ledger connects local speaker labels to evidence, then supports a readable derivative.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071125"/><stop offset="1" stop-color="#17223b"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1d58d"/><stop offset="1" stop-color="#b98b37"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#61d4d7" stroke-width="1.7"/></marker>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="1440" cy="90" r="350" fill="#61d4d7" opacity="0.055"/>
+  <circle cx="1280" cy="930" r="420" fill="#d8b86b" opacity="0.05"/>
+  <text x="88" y="68" fill="#61d4d7" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="5">BINARY / BUILD</text>
+  <text x="88" y="145" fill="#f4f1e9" font-family="Georgia, serif" font-size="58" font-weight="700">A $1.54 transcript needs</text>
+  <text x="88" y="214" fill="#f4f1e9" font-family="Georgia, serif" font-size="58" font-weight="700">32 identity seams.</text>
+  <text x="92" y="260" fill="#aebbd1" font-family="Arial, sans-serif" font-size="23">Eight hours of searchable words move the bottleneck to speaker provenance.</text>
+
+  <g transform="translate(88 310)">
+    <text x="0" y="0" fill="#d8b86b" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3">480 MINUTES / 15 MINUTES = 32 SEGMENTS</text>
+    <rect x="0" y="26" width="1424" height="76" rx="18" fill="#101e35" stroke="#3b4b68" stroke-width="2"/>
+    <g fill="#123b4a" stroke="#61d4d7" stroke-width="1">
+      <rect x="18" y="44" width="35" height="40" rx="5"/><rect x="61" y="44" width="35" height="40" rx="5"/><rect x="104" y="44" width="35" height="40" rx="5"/><rect x="147" y="44" width="35" height="40" rx="5"/><rect x="190" y="44" width="35" height="40" rx="5"/><rect x="233" y="44" width="35" height="40" rx="5"/><rect x="276" y="44" width="35" height="40" rx="5"/><rect x="319" y="44" width="35" height="40" rx="5"/>
+      <rect x="362" y="44" width="35" height="40" rx="5"/><rect x="405" y="44" width="35" height="40" rx="5"/><rect x="448" y="44" width="35" height="40" rx="5"/><rect x="491" y="44" width="35" height="40" rx="5"/><rect x="534" y="44" width="35" height="40" rx="5"/><rect x="577" y="44" width="35" height="40" rx="5"/><rect x="620" y="44" width="35" height="40" rx="5"/><rect x="663" y="44" width="35" height="40" rx="5"/>
+      <rect x="706" y="44" width="35" height="40" rx="5"/><rect x="749" y="44" width="35" height="40" rx="5"/><rect x="792" y="44" width="35" height="40" rx="5"/><rect x="835" y="44" width="35" height="40" rx="5"/><rect x="878" y="44" width="35" height="40" rx="5"/><rect x="921" y="44" width="35" height="40" rx="5"/><rect x="964" y="44" width="35" height="40" rx="5"/><rect x="1007" y="44" width="35" height="40" rx="5"/>
+      <rect x="1050" y="44" width="35" height="40" rx="5"/><rect x="1093" y="44" width="35" height="40" rx="5"/><rect x="1136" y="44" width="35" height="40" rx="5"/><rect x="1179" y="44" width="35" height="40" rx="5"/><rect x="1222" y="44" width="35" height="40" rx="5"/><rect x="1265" y="44" width="35" height="40" rx="5"/><rect x="1308" y="44" width="35" height="40" rx="5"/><rect x="1351" y="44" width="35" height="40" rx="5"/>
+    </g>
+    <text x="18" y="126" fill="#8292ae" font-family="Arial, sans-serif" font-size="16">00:00</text>
+    <text x="1386" y="126" fill="#8292ae" font-family="Arial, sans-serif" font-size="16" text-anchor="end">08:00</text>
+  </g>
+
+  <path d="M800 444 V478" fill="none" stroke="#61d4d7" stroke-width="4" marker-end="url(#arrow)"/>
+  <g transform="translate(88 500)">
+    <rect width="390" height="220" rx="22" fill="#111d33" stroke="#3b4b68" stroke-width="2"/>
+    <text x="28" y="40" fill="#61d4d7" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3">1 / EVIDENCE RAIL</text>
+    <text x="28" y="82" fill="#f4f1e9" font-family="Georgia, serif" font-size="29" font-weight="700">Preserve the address</text>
+    <text x="28" y="122" fill="#aebbd1" font-family="Arial, sans-serif" font-size="19">Audio hash + global offset</text>
+    <text x="28" y="154" fill="#aebbd1" font-family="Arial, sans-serif" font-size="19">Verbatim words + timestamps</text>
+    <text x="28" y="190" fill="#d8b86b" font-family="Arial, sans-serif" font-size="17" font-weight="700">Every passage returns to sound.</text>
+  </g>
+  <path d="M496 610 H568" fill="none" stroke="#61d4d7" stroke-width="4" marker-end="url(#arrow)"/>
+  <g transform="translate(586 500)">
+    <rect width="428" height="220" rx="22" fill="#0d3041" stroke="#61d4d7" stroke-width="2"/>
+    <text x="28" y="40" fill="#61d4d7" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3">2 / IDENTITY LEDGER</text>
+    <text x="28" y="82" fill="#f4f1e9" font-family="Georgia, serif" font-size="29" font-weight="700">Resolve each seam</text>
+    <text x="28" y="122" fill="#c6eeee" font-family="Arial, sans-serif" font-size="19">Local label → governed person ID</text>
+    <text x="28" y="154" fill="#c6eeee" font-family="Arial, sans-serif" font-size="19">Evidence + reviewer + corrections</text>
+    <text x="28" y="190" fill="#f1d58d" font-family="Arial, sans-serif" font-size="17" font-weight="700">Ambiguity stays visible.</text>
+  </g>
+  <path d="M1032 610 H1104" fill="none" stroke="#61d4d7" stroke-width="4" marker-end="url(#arrow)"/>
+  <g transform="translate(1122 500)">
+    <rect width="390" height="220" rx="22" fill="#111d33" stroke="#3b4b68" stroke-width="2"/>
+    <text x="28" y="40" fill="#61d4d7" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3">3 / INTERPRETATION RAIL</text>
+    <text x="28" y="82" fill="#f4f1e9" font-family="Georgia, serif" font-size="29" font-weight="700">Make it readable</text>
+    <text x="28" y="122" fill="#aebbd1" font-family="Arial, sans-serif" font-size="19">Clean transcript + research note</text>
+    <text x="28" y="154" fill="#aebbd1" font-family="Arial, sans-serif" font-size="19">Links back to exact evidence</text>
+    <text x="28" y="190" fill="#d8b86b" font-family="Arial, sans-serif" font-size="17" font-weight="700">Corrections remain reversible.</text>
+  </g>
+
+  <line x1="88" y1="774" x2="1512" y2="774" stroke="#31425f"/>
+  <text x="88" y="826" fill="#d8b86b" font-family="Georgia, serif" font-size="29" font-weight="700">Search begins with words. Trust begins with provenance.</text>
+  <text x="1512" y="826" fill="#f4f1e9" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="end">IAmRobin.ai</text>
+  <text x="88" y="864" fill="#8292ae" font-family="Arial, sans-serif" font-size="15">Conceptual archive design · Product limits and pricing checked 14 Dec 2026 · Accuracy remains unmeasured</text>
+</svg>
