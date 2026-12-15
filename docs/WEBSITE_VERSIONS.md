@@ -421,3 +421,20 @@ experiments and three downloadable EPUBs.
 Robin requested publication. The release branch is `codex/visible-prey` from
 `1c567965070e9cd3c7946c4717d799b36a9619b0`. The [release review #511](https://github.com/Robin84Bran/robin-web/pull/511)
 tracks the protected check and the production readback after Workers Builds.
+
+## 2026-12-15 — Visible Prey, the illustrated edition
+
+A scientist, a capitalist and a crocodile watch the same price fall. They
+live in the same head. Robin Xie opens [Visible Prey](https://iamrobin.ai/asymmetry/visible_prey/00/)
+with the bloody moon. Teddy Turing follows the trail to two coats with
+identical tickets in [DJT BTC Collateral Watch](https://iamrobin.ai/asymmetry/visible_prey/18/).
+The case stays open.
+
+The three languages share 40 new scenes, 61 people, 108 drawings and
+charts, 28 interactive models and three reflowable EPUBs. Look beneath the
+portraits for illustration labels and at each episode’s end for credits.
+
+Robin requested this edition. The protected release branch is
+`codex/visible-prey-illustrated`, based on
+`654d098810bd2befebda390c14e9886b74941d1e`. The [release review #516](https://github.com/Robin84Bran/robin-web/pull/516)
+tracks verification and production readback after Workers Builds.

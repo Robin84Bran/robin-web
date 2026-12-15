@@ -7,7 +7,7 @@ import labels from '../../../data/visible-prey/labels.json';
 import '../../../styles/visible-prey.css';
 
 export function getStaticPaths() {
-  return langs.flatMap(l => Array.from({ length: 19 }, (_,i) => {
+  return langs.flatMap(l => Array.from({ length: 20 }, (_,i) => {
     const n = i ? i - 1 : null;
     return {
       params: { book: route(l,n).slice(root.length).replace(/\/$/, '') || undefined },
@@ -20,7 +20,7 @@ type Chapter = { episode: number; blocks: Record<string,string>[] };
 const {l,n}=Astro.props;
 const entries = import.meta.glob<Chapter>('../../../data/visible-prey/[0-9][0-9].json', { import:'default', eager:true });
 const chapters = Object.values(entries).sort((a,b) => a.episode - b.episode);
-if (chapters.length !== 18) throw Error('Incomplete edition');
+if (chapters.length !== 19) throw Error('Incomplete edition');
 const ch = n == null ? undefined : chapters[n];
 const language=tags[langs.indexOf(l)], c=copy[l], path=route(l,n);
 const title=ch ? ch.blocks[0][l] + ' · ' + c.title : c.title + ' · ' + c.sub;
