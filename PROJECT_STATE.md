@@ -635,6 +635,10 @@ its business consequence. Keep audit records with the underlying research.
 
 Robin approved this game for Bran Lab. Meaning and the Curiosity Arcade link to the [playable adventure](/public/meaning/Bran_lab/basecamp-steal-an-egg-adventure/index.html). The kid-friendly address [iamrobin.ai/egg](https://iamrobin.ai/egg) redirects to the original game and opens the same camp. The site hosts the reviewed Orbital Division game and its fonts and artwork from the same origin. Progress and math/science history stay in the player's browser. A new site save starts independently of an earlier offline file. The protected PR records the release, Workers Build and public play checks.
 
+## Bran Lab · Tycoon Titans v0.4 · 15 December 2026
+
+In [Tycoon Titans](https://iamrobin.ai/tycoon), Stocks → My portfolio → Dividends adds Collect cash, Auto reinvest and Dividend Derby. On a portfolio check, reported splits update fractional shares and eligible dividends settle at the ex-date close. The five-year practice race compares cash with compounding using 60 historical DIA distributions and State Street fund values. The existing four stock trips remain separate. V4 reads all prior saves. Only Tycoon’s document and its revalidation allow the [TigZig actions endpoint](https://www.tigzig.com/apis/yahoo-finance). Coins, positions and orders stay local.
+
 ## Bran Lab · Tycoon Titans v0.3 · 14 December 2026
 
 In [Tycoon Titans](https://iamrobin.ai/tycoon), open Stocks and then My portfolio. Virtual holdings use delayed regular-session US stock and ETF prices from [Market History](https://getmarkethistory.com/docs/bars/). Only this game’s HTML and its revalidation add that origin to the existing connection policy. Price checks go from the browser to the fixed free endpoint on player request. No provider key, server-side market feed, real transactions or storage service. The v3 local save reads earlier cities and replays. Verify the release with a stock, an ETF, Refresh and a reload.

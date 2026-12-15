@@ -1913,3 +1913,45 @@ nav [data-act='trips'] {
   height: 9px;
   accent-color: var(--gold);
 }
+
+/* Dividend collection and the offline five-year race */
+.harvest {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  border: 1px solid #816531;
+  border-radius: 12px;
+  color: var(--gold);
+  background: linear-gradient(104deg,#413324,#1a2e36);
+  padding: 11px 13px;
+  gap: 11px;
+  min-height: 62px;
+  font-size: 16px;
+}
+.harvest:hover { border-color: currentColor; }
+.harvest span { display: grid; gap: 3px; }
+.harvest > :first-child { width: 29px; height: 29px; flex: none; }
+.harvest > .ico:last-child { flex:none; margin-left:auto; }
+.harvest small, .lane small { color:#c8dbe4; font-size: 13px; line-height: 1.3; }
+.derby-link { color: var(--lime); background: linear-gradient(111deg,#284a39,#133037); border-color:#4b8257; }
+.lane {
+  color:var(--gold);
+  border:1px solid #765c35;
+  border-radius:14px;
+  background: radial-gradient(ellipse at 50% 36%,#54452f,#172732 76%);
+  text-align:center;
+  display:grid;
+  gap:4px;
+  padding:12px 4px;
+  font-variant-numeric:tabular-nums;
+}
+.lane > svg { display:block; width: min(100%,146px); margin:auto; }
+.lane.plant { color:var(--lime); border-color:#4d7c49; background:radial-gradient(ellipse at 50% 36%,#305e41,#172732 76%); }
+.lane-worth { font:700 clamp(25px,8vw,36px)/1 var(--display); }
+.race-progress { display:grid; gap:8px; }
+.race-progress progress { width:100%; accent-color:var(--cyan); }
+#raceTip { min-height:74px; }
+@media(max-width:370px) {
+  .harvest {padding:9px; gap:7px; font-size:14px;}
+  .harvest small,.lane small {font-size:12px;}
+}
