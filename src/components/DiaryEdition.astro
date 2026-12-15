@@ -53,10 +53,33 @@ const capybaraWords: Record<string,[string,string,string]> = {
   'zh-Hans': ['香江生辰随笔。', '三个语言版本均由 Robin 提供。', '返回日记 →'],
   ja: ['香港より、誕生日の随筆。', '三つの言語版はすべてRobinによる原稿です。', '日記に戻る →'],
 };
-const words = isCapybara ? capybaraWords[entry.data.inLanguage] : isPAIC ? paicWords[entry.data.inLanguage] : entry.data.sourceId === '2026-11-23-the-evolution-of-failure'
+const isAgentsDiary = entry.data.sourceId === '2026-12-15-the-evolution-of-agents-md';
+const agentsWords: Record<string,[string,string,string]> = {
+  "en": [
+    "How my one-person company acquired a constitution, a bureaucracy and a Chief Occam Officer.",
+    "An original AI-assisted illustration of a constitutional amendment in progress.",
+    "Return to Diary →"
+  ],
+  "zh-Hans": [
+    "我的一人公司，怎么就有了宪法、官僚体系和一位首席奥卡姆官？",
+    "修宪进行时 · AI 辅助原创插画",
+    "返回日记 →"
+  ],
+  "zh-Hant": [
+    "我的一人公司，怎麼就有了憲法、官僚體系和一位首席奧卡姆官？",
+    "修憲進行時 · AI 輔助原創插畫",
+    "返回日記 →"
+  ],
+  "ja": [
+    "私の一人会社に、憲法と官僚機構と最高オッカム責任者がそろうまで。",
+    "憲法改正、ただいま進行中。AIと制作したオリジナルイラスト。",
+    "日記に戻る →"
+  ]
+};
+const words = isAgentsDiary ? agentsWords[entry.data.inLanguage] : isCapybara ? capybaraWords[entry.data.inLanguage] : isPAIC ? paicWords[entry.data.inLanguage] : entry.data.sourceId === '2026-11-23-the-evolution-of-failure'
   ? evolutionWords[entry.data.inLanguage]
   : entry.data.source === 'owner-document' ? localized[entry.data.inLanguage] : ['A moment, kept in its own words.', 'Original text preserved. Use 🌐 for automatic translation.', 'Return to Diary →'];
-const authoredEditionPaths = isCapybara || isPAIC || entry.data.sourceId === '2026-11-23-the-evolution-of-failure'
+const authoredEditionPaths = isAgentsDiary || isCapybara || isPAIC || entry.data.sourceId === '2026-11-23-the-evolution-of-failure'
   ? Object.fromEntries(languages.map((item) => [item.hreflang, item.path])) : null;
 const labWords:Record<string,[string,string]>={en:['Explore eight small worlds →','From conversation to a playable Swarm Lab: change the rules, compare controls, inspect the results. Educational toy models—not biological experiments.'], 'zh-Hans':['亲手探索八个小世界 →','把这场聊天变成可以玩的 Swarm Lab：改变规则，对比结果，检查证据。这些是教学模型，不是生物实验。'], 'zh-Hant':['親手探索八個小世界 →','把這場聊天變成可以玩的 Swarm Lab：改變規則，對比結果，檢查證據。這些是教學模型，不是生物實驗。'],ja:['八つの小さな世界を探索する →','この対話から生まれた Swarm Lab。ルールを変え、比較し、結果を確かめられます。生物実験ではなく、学習用の簡略化したモデルです。']};
 const schemas = createDiarySchemas({title: entry.data.title, description: entry.data.excerpt, path, image: entry.data.ogImage,
