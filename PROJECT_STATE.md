@@ -908,3 +908,11 @@ The full offline `release:check` passed (exit 0). The number check passed for 34
 The source-hash-keyed Binary candidate `A $1.54 transcript needs 32 identity seams.` turns the 15-minute diarization boundary into an inspectable archive design: evidence, identity and interpretation stay on separate reversible rails. Four language editions, a seven-page reviewed carousel and original static artwork are complete. The source Special remains pinned by SHA-256 `d054797f705ce2bccb5e90aabc9e7d1d5ea51afb2f2bf1f57db24b35cb2b696f`.
 
 The candidate preserves the limits of the evidence: the architecture is proposed, the arithmetic is reproducible, and accuracy, review effort and cross-segment identity quality remain unmeasured. Release still requires protected PR verification, protected merge, the existing Cloudflare Workers Build and live four-route plus asset readback. No direct deployment path is authorized.
+
+## Ouroboros daily edition — 15 December 2026
+
+The dated release adds the eight-signal Daily Briefing, its four-language Action Flow and Teddy's Action Item *Same Electricity, Five Times the Peak*, each in English, Simplified Chinese, Traditional Chinese and Japanese. The source reference was retrieved through the supported pinned-thread app route and used as candidate leads; every selected claim was checked against public sources before publication.
+
+The Action Item preserves Teddy's genuine supported-app Chat prose after deterministic link and terminal-period normalization. Its separate audit confirms the 20 kWh comparison and 20 kW versus 4 kW illustrative peaks, while preserving the boundary between that example and actual tariffs or data-centre economics. Private conversation identifiers, editorial packets and review evidence remain outside the public repository.
+
+Release closure requires the exact-head protected `verify` check, protected merge, managed Cloudflare Workers Build, live four-language page and asset readback, and the existing Telegram delivery receipts. Direct deployment remains outside this workflow.
