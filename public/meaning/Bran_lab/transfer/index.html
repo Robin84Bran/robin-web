@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#edf6e9">
+  <meta name="robots" content="noindex, follow">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; form-action 'none'; base-uri 'none'; connect-src 'none'">
+  <link rel="canonical" href="https://iamrobin.ai/meaning/Bran_lab/transfer/">
+  <link rel="describedby" href="https://iamrobin.ai/llms.txt" type="text/plain">
+  <meta name="description" content="Make a local copy of your selected BRAN LAB game progress and settings from this browser. The original saves stay in place.">
+  <meta property="og:url" content="https://iamrobin.ai/meaning/Bran_lab/transfer/">
+  <meta property="og:type" content="website">
+  <meta property="og:image:alt" content="BRAN LAB game icon">
+  <meta name="twitter:card" content="summary">
+  <meta property="og:title" content="Pack a copy of your games · BRAN LAB">
+  <meta name="twitter:title" content="Pack a copy of your games · BRAN LAB">
+  <meta property="og:description" content="Make a local copy of your selected BRAN LAB game progress and settings from this browser. The original saves stay in place.">
+  <meta name="twitter:description" content="Make a local copy of your selected BRAN LAB game progress and settings from this browser. The original saves stay in place.">
+  <meta property="og:image" content="https://iamrobin.ai/meaning/Bran_lab/app-icons/icon-512.png">
+  <meta name="twitter:image" content="https://iamrobin.ai/meaning/Bran_lab/app-icons/icon-512.png">
+  <title>Pack a copy of your games · BRAN LAB</title>
+  <link rel="icon" href="../app-icons/favicon-32.png">
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:#eff6e9;color:#1b3d39;font:600 16px/1.48 'Avenir Next',system-ui,sans-serif}
+    main{max-width:590px;margin:0 auto;padding:68px 20px 65px}header{display:flex;align-items:center;gap:12px;font-weight:900;font-size:18px}header img{width:53px;border-radius:16px}
+    h1{font-size:clamp(32px,7vw,44px);line-height:1.1;letter-spacing:-.035em;margin:30px 0 12px}section{border-radius:26px;padding:22px;background:#fffef8;border:2px solid #195249;box-shadow:0 4px #195249;margin:25px 0}p{margin:10px 0 18px}label{display:flex;align-items:center;gap:12px;min-height:52px;border-top:1px solid #d9e5dc;cursor:pointer}
+    input{width:22px;height:22px;accent-color:#137261}button{display:block;border-radius:16px;border:2px solid #214b40;background:#ffe474;font-family:inherit;font-weight:800;font-size:18px;padding:15px 19px;cursor:pointer;width:100%;margin-top:15px;color:inherit;box-shadow:0 3px #224d43}button:disabled{opacity:.55;cursor:default}button[hidden]{display:none}a{color:#00604d;font-weight:800}#hint{font-size:15px}#hint:empty{display:none}small{display:block;color:#54695e;line-height:1.5;margin-bottom:22px}
+  </style>
+  <script src="pack.js" defer></script>
+</head>
+<body>
+<main translate="no">
+  <header><img src="../app-icons/apple-touch-icon.png" alt=""> BRAN LAB</header>
+  <h1>Pack a copy of your games.</h1>
+  <p>Open this page in the browser you used to play on iamrobin.ai. Your original games and saves stay here.</p>
+  <section>
+    <p id="intro" role="status">Looking for game saves on this device…</p>
+    <div id="games"></div>
+    <button type="button" id="pack" hidden>Download my backpack</button>
+    <p id="hint" role="status"></p>
+    <noscript>Turn on JavaScript to find local saves.</noscript>
+  </section>
+  <p><b>Next,</b> open BRAN LAB on the device you want to play on. Choose <b>Backpack</b>, then <b>Open a save file</b>. Choose the file you just downloaded.</p>
+  <small>Only selected game data goes into this file. It stays on your device until you move it. Save it somewhere private. Some arcade games kept a stamp or a best time instead of a full level.</small>
+  <a href="../">← Back to the original games</a>
+</main>
+</body>
+</html>

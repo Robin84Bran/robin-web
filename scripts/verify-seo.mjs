@@ -55,6 +55,7 @@ const indexableRoutes = new Set([
 ]);
 const basecampRoute = "/meaning/Bran_lab/basecamp-steal-an-egg-adventure/";
 const tycoonRoute = "/meaning/Bran_lab/tycoon-titans/";
+const arcadeUtilityRoutes = ["/meaning/Bran_lab/transfer/"];
 const arcadeRoutes = ["/meaning/Bran_lab/", "/meaning/Bran_lab/SuperRun/", "/meaning/Bran_lab/GeoDash/", "/meaning/Bran_lab/PacMan/", "/meaning/Bran_lab/BlockLab/", "/meaning/Bran_lab/WonderTrail/", "/meaning/Bran_lab/KartLab/", "/meaning/Bran_lab/CloudMunch/", "/meaning/Bran_lab/BounceTrials/", "/meaning/Bran_lab/StarboundMath/", basecampRoute, tycoonRoute];
 const agentSwarmRoutes = ['/intelligence/agent-swarm/', ...['roach-emergence', 'shared-reality', 'learn-forget-evolve', 'asteroid-button', 'ocean-swarm', 'minimum-intelligence'].map(slug => `/intelligence/agent-swarm/${slug}/`)];
 for (const route of agentSwarmRoutes) indexableRoutes.add(route);
@@ -155,12 +156,12 @@ if (existsSync(dist)) {
   const supplyChainArchives = ['/intelligence/supply-chain-map/historical/20260817/', '/intelligence/supply-chain-map/historical/20261201/'];
   for (const route of supplyChainArchives) check(routes.has(route), `missing supply-chain archive: ${route}`);
   const stonkRoutes = 1 + JSON.parse(readFileSync(join(root, 'src/data/stonk-portfolio.json'), 'utf8')).projects.length;
-  check(routes.size === 94 + visiblePreyRoutes.length + stonkRoutes + supplyChainArchives.length + publicationRoutes.length + diaryRoutes.length + arcadeRoutes.length + agentSwarmRoutes.length, `expected ${94 + visiblePreyRoutes.length + stonkRoutes + supplyChainArchives.length + publicationRoutes.length + diaryRoutes.length + arcadeRoutes.length + agentSwarmRoutes.length} HTML routes, found ${routes.size}.`);
+  check(routes.size === 94 + visiblePreyRoutes.length + stonkRoutes + supplyChainArchives.length + publicationRoutes.length + diaryRoutes.length + arcadeRoutes.length + arcadeUtilityRoutes.length + agentSwarmRoutes.length, `expected ${94 + visiblePreyRoutes.length + stonkRoutes + supplyChainArchives.length + publicationRoutes.length + diaryRoutes.length + arcadeRoutes.length + arcadeUtilityRoutes.length + agentSwarmRoutes.length} HTML routes, found ${routes.size}.`);
   check(new Set(visiblePreyRoutes).size === 60, 'Expected three Visible Prey editions with an index, a prologue and 18 chapters.');
   for (const route of visiblePreyRoutes) check(routes.has(route), 'Missing Visible Prey route '+route);
   for (const route of agentSwarmRoutes) check(routes.has(route), `missing Agent Swarm route: ${route}`);
 
-  for (const route of arcadeRoutes) check(routes.has(route), `missing arcade route: ${route}`);
+  for (const route of [...arcadeRoutes, ...arcadeUtilityRoutes]) check(routes.has(route), `missing arcade route: ${route}`);
 
   for (const [route, file] of routes) {
     const html = readFileSync(file, 'utf8');
