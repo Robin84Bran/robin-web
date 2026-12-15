@@ -62,16 +62,16 @@ test('the short tycoon address keeps the query and leaves neighbouring paths alo
   }
 });
 
-test('only Tycoon Titans HTML and its revalidation allow both market data origins', async () => {
+test('only Tycoon Titans HTML and its revalidation allow the three market data origins', async () => {
   const policy = async (path, assets = env) => {
     const response = await worker.fetch(new Request('https://iamrobin.ai' + path), assets);
     return response.headers.get('Content-Security-Policy');
   };
   const game = '/meaning/Bran_lab/tycoon-titans/';
   const arcade = await policy('/meaning/Bran_lab/');
-  const marketOrigins = /ecb\.europa\.eu|getmarkethistory\.com/;
+  const marketOrigins = /ecb\.europa\.eu|getmarkethistory\.com|tigzig\.com/;
   assert.doesNotMatch(arcade, marketOrigins);
-  const expected = arcade.replace("connect-src 'self'", "connect-src 'self' https://data-api.ecb.europa.eu https://getmarkethistory.com");
+  const expected = arcade.replace("connect-src 'self'", "connect-src 'self' https://data-api.ecb.europa.eu https://getmarkethistory.com https://yfin-h.tigzig.com");
   for (const path of [game, game + 'index.html', game + '?city=1']) {
     assert.equal(await policy(path), expected);
   }
@@ -82,6 +82,7 @@ test('only Tycoon Titans HTML and its revalidation allow both market data origin
     const cached = { ASSETS: { fetch: async () => new Response(null, {status: 304, headers}) } };
     assert.equal(await policy(game, cached), expected);
     assert.equal(await policy(game + 'index.html', cached), expected);
+    assert.equal(await policy(game + '?city=1', cached), expected);
     assert.doesNotMatch(await policy('/meaning/Bran_lab/', cached), marketOrigins);
     assert.doesNotMatch(await policy(game + 'app.js', cached), marketOrigins);
   }

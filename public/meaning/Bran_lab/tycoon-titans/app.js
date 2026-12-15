@@ -602,7 +602,7 @@
       if (screen === 'Save game')
         modal(
           'Can’t load file',
-          '<p>Pick a valid Tycoon Titans v0.1, v0.2 or v0.3 JSON export. Your cities are safe.</p>' +
+          '<p>Pick a valid Tycoon Titans v0.1, v0.2, v0.3 or v0.4 JSON export. Your cities are safe.</p>' +
             button('save', 'Back', 'main'),
           'save',
         );

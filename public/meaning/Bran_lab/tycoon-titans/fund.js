@@ -10,7 +10,9 @@ globalThis.TitanFund = (() => {
   };
   const buySizes = [5000, 10000, 25000, 50000, 100000];
   // Negative entries encode the reciprocal ratio. Only split orders can use fractions.
-  const splits = Object.freeze([1.5, 2, 3, 4, 5, 7, 8, 10, 15, 20, 25, 50, 100, -1.5, -2, -3, -4, -5, -10, -20]);
+  const splits = Object.freeze([
+    1.5, 2, 3, 4, 5, 7, 8, 10, 15, 20, 25, 50, 100, -1.5, -2, -3, -4, -5, -10, -20,
+  ]);
   const nyHour = new Intl.DateTimeFormat('en-US', {
     timeZone: 'America/New_York',
     hour: '2-digit',
@@ -28,7 +30,11 @@ globalThis.TitanFund = (() => {
     [1, 2, 3, 4, 5].includes(new Date(d).getUTCDay()) &&
     closeTime(d) <= Date.now();
   const priceOK = (p) => Number.isSafeInteger(p) && p >= 1 && p <= 100000000;
-  const fresh = () => ({ orders: [], marks: {} });
+  const fresh = () => ({ orders: [], marks: {}, reinvest: false });
+  function choose(fund, reinvest) {
+    ensure(typeof reinvest === 'boolean');
+    return { ...fund, reinvest };
+  }
   const age = (from, to) => Math.floor((Date.parse(to) - Date.parse(from)) / day);
   const value = (h) => Math.round(h.shares * h.price + 1e-7);
   const allowance = (opened, date) =>
@@ -41,6 +47,11 @@ globalThis.TitanFund = (() => {
         typeof fund.marks === 'object' &&
         !Array.isArray(fund.marks),
     );
+    ensure(fund.reinvest === undefined || typeof fund.reinvest === 'boolean');
+    const events = [];
+    let dividends = 0,
+      reinvested = 0,
+      bonusIncome = 0;
     const holdings = {},
       traded = {};
     let opened = null,
@@ -59,13 +70,21 @@ globalThis.TitanFund = (() => {
       ensure(Array.isArray(row) && row.length === 5);
       const [kind, ticker, d, p, n] = row;
       ensure(
-        valid.has(ticker) && dateOK(d) && priceOK(p) && (kind === 'split' ? splits.includes(n) : Number.isSafeInteger(n)) &&
+        valid.has(ticker) &&
+          dateOK(d) &&
+          priceOK(p) &&
+          (kind === 'income'
+            ? Array.isArray(n)
+            : kind === 'split'
+              ? splits.includes(n)
+              : Number.isSafeInteger(n)) &&
           (!date || d >= date),
       );
       ensure(traded[ticker]?.[0] !== d || traded[ticker][1] === p, 'conflict');
       traded[ticker] = [d, p];
       clock(d);
       let h = holdings[ticker];
+      const previous = h?.through;
       if (h) {
         ensure(d > h.date || h.price === p);
         h.date = d;
@@ -77,7 +96,8 @@ globalThis.TitanFund = (() => {
           ensure(plan?.ticker === ticker && age(plan.last, d) >= 7 && n === 10000);
           plan.last = d;
         }
-        if (!h) h = holdings[ticker] = { shares: 0, basis: 0, since: d, date: d, price: p };
+        if (!h)
+          h = holdings[ticker] = { shares: 0, bonus: 0, basis: 0, since: d, date: d, price: p };
         h.shares += n / p;
         h.basis += n;
         cash -= n;
@@ -88,6 +108,7 @@ globalThis.TitanFund = (() => {
         if (kind === 'half') {
           ensure(before >= 2 && h.basis >= 2);
           h.shares /= 2;
+          h.bonus /= 2;
           h.basis -= cost;
         } else {
           delete holdings[ticker];
@@ -97,11 +118,43 @@ globalThis.TitanFund = (() => {
         ensure(n === proceeds && proceeds > 0);
         realized += n - cost;
         cash += n;
+      } else if (kind === 'income') {
+        // Replay only the facts used at settlement. Never trust a saved balance or payout.
+        ensure(h && n.length && n.length <= 1000);
+        let through = previous;
+        for (const entry of n) {
+          ensure(Array.isArray(entry) && entry.length === 4);
+          const [ex, split, rate, close] = entry;
+          ensure(dateOK(ex) && ex > through && ex <= d && validEvent(split, rate));
+          ensure(close === 0 || (rate > 0 && priceOK(close) && (ex !== d || close === p)));
+          through = ex;
+          h.through = ex;
+          h.shares *= split;
+          h.bonus *= split;
+          if (split !== 1) h.adjusted = d;
+          const shares = h.shares;
+          const paid = Math.round(shares * rate * 100 + 1e-7);
+          const bonus = Math.round(h.bonus * rate * 100 + 1e-7);
+          ensure(
+            Number.isSafeInteger(paid) && Number.isFinite(shares) && shares > 0 && shares <= 1e13,
+          );
+          const added = close ? paid / close : 0;
+          if (close) {
+            h.shares += added;
+            h.bonus += added;
+            h.basis += paid;
+            reinvested += paid;
+          } else cash += paid;
+          dividends += paid;
+          bonusIncome += bonus;
+          events.push({ ticker, date: ex, split, rate, shares, paid, bonus, added, close });
+        }
       } else if (kind === 'split') {
         ensure(h && d > h.since);
         ensure(!h.adjusted || d > h.adjusted);
         h.adjusted = d;
         h.shares *= n > 0 ? n : 1 / -n;
+        h.bonus *= n > 0 ? n : 1 / -n;
       } else if (kind === 'plan' || kind === 'stop') {
         ensure(h && n === 0);
         if (kind === 'plan') {
@@ -112,6 +165,9 @@ globalThis.TitanFund = (() => {
           plan = null;
         }
       } else ensure(false);
+      // Price-only marks and preference changes leave room for late reports.
+      // A transaction fixes the number of shares through that session.
+      if (h && ['buy', 'auto', 'half', 'split'].includes(kind)) h.through = d;
       ensure(Number.isSafeInteger(cash) && cash >= 0 && cash <= 1e13);
     }
     for (const [ticker, pair] of Object.entries(fund.marks)) {
@@ -125,7 +181,10 @@ globalThis.TitanFund = (() => {
     }
     if (fund.idleThrough !== undefined) {
       ensure(
-        opened && !Object.keys(holdings).length && dateOK(fund.idleThrough) && fund.idleThrough > date,
+        opened &&
+          !Object.keys(holdings).length &&
+          dateOK(fund.idleThrough) &&
+          fund.idleThrough > date,
       );
       clock(fund.idleThrough);
     }
@@ -138,7 +197,10 @@ globalThis.TitanFund = (() => {
     }
     const deposits = 500000 + allowance(opened, date),
       worth = cash + invested;
-    ensure(worth - deposits === realized + invested - basis);
+    ensure(
+      Number.isSafeInteger(dividends) &&
+        worth - deposits === realized + invested - basis + dividends,
+    );
     return {
       cash,
       opened,
@@ -148,6 +210,11 @@ globalThis.TitanFund = (() => {
       worth,
       invested,
       deposits,
+      dividends,
+      reinvested,
+      bonusIncome,
+      events,
+      reinvest: fund.reinvest ?? false,
       realized,
       gain: worth - deposits,
     };
@@ -157,12 +224,58 @@ globalThis.TitanFund = (() => {
     return {
       orders: data.orders,
       marks: data.marks,
+      reinvest: data.reinvest ?? false,
       ...(data.idleThrough ? { idleThrough: data.idleThrough } : {}),
     };
   }
-  // Never execute a stale, incomplete, conflicting or older session. A large discontinuity
-  // needs a human decision. A split is never inferred from a price jump.
-  function inspect(fund, ticker, rows) {
+  // Some feeds also encode a spin-off as a nonstandard multiplier.
+  // Automate clear whole-number and simple fractional ratios only.
+  function ordinary(split) {
+    const r = split < 1 ? 1 / split : split;
+    return [1, 2, 3, 4, 5, 8, 10].some((n) => Math.abs(r * n - Math.round(r * n)) < 0.00001);
+  }
+  const validEvent = (split, rate) =>
+    Number.isFinite(split) &&
+    split >= 0.0001 &&
+    split <= 10000 &&
+    ordinary(split) &&
+    Number.isFinite(rate) &&
+    rate >= 0 &&
+    rate <= 100000 &&
+    (rate > 0 || split !== 1);
+
+  // Yahoo expresses distributions on the latest share basis. Restore the rate on
+  // the ex-date, including any later splits in this same batch, exactly once.
+  function settlements(events, since, d, rows, reinvest) {
+    ensure(Array.isArray(events) && events.length <= 5000);
+    const pending = [];
+    let factor = 1,
+      next = '';
+    for (let i = events.length - 1; i >= 0; i--) {
+      const { date, split, dividend } = events[i];
+      ensure(typeof date === 'string' && (!next || next > date), 'invalid');
+      next = date;
+      if (date <= since) continue;
+      if (date > d) {
+        // The actions feed may be one session ahead of our price source.
+        if (split !== 1 && dateOK(date)) {
+          ensure(validEvent(split, dividend), 'complex');
+          factor *= split;
+        }
+        continue;
+      }
+      ensure(ordinary(split), 'complex');
+      ensure(dateOK(date) && validEvent(split, dividend), 'invalid');
+      const rate = Number((dividend * factor).toPrecision(12));
+      const execution = reinvest && rate ? rows.find((r) => r.date === date) : null;
+      // Older than the price window? Never make up a reinvestment price.
+      const close = execution ? Math.round(execution.price * 100) : 0;
+      pending.push([date, split, rate, close]);
+      factor *= split;
+    }
+    return pending.reverse();
+  }
+  function inspect(fund, ticker, rows, events = []) {
     const a = account(fund),
       h = a.holdings[ticker],
       last = rows.at(-1);
@@ -176,28 +289,44 @@ globalThis.TitanFund = (() => {
       ensure(latestTrade?.[2] !== d || latestTrade[3] === p, 'conflict');
       return { d, p };
     }
+    const pending = settlements(events, h.through || h.date, d, rows, a.reinvest);
+    // Confirm both sides of every split, including delayed reports that predate
+    // an already saved mark. Never double shares against unchanged prices.
+    const uncertain = pending.some(([ex, ratio]) => {
+      if (ratio === 1) return false;
+      const i = rows.findIndex((row) => row.date === ex);
+      if (i < 1) return true;
+      const change = (rows[i].price * ratio) / rows[i - 1].price;
+      return change < 0.8 || change > 1.2 || (ex <= h.date && rows[i].price === rows[i - 1].price);
+    });
     if (h.date === d) {
       ensure(h.price === p, 'conflict');
-      return { d, p };
+      return { d, p, pending, check: uncertain };
     }
     const bridge = rows.findIndex((row) => row.date === h.date);
-    let check = bridge < 0 || Math.round(rows[bridge]?.price * 100) !== h.price;
+    let check = uncertain || bridge < 0 || Math.round(rows[bridge]?.price * 100) !== h.price;
     const moves = rows.filter((r) => r.date > h.date);
     let previous = h.price / 100;
+    const ratios = new Map(pending.map(([date, split]) => [date, split]));
     for (const row of moves) {
+      previous /= ratios.get(row.date) || 1;
       if (row.price / previous < 0.68 || row.price / previous > 1.48) check = true;
       previous = row.price;
     }
-    return { d, p, check };
+    return { d, p, check, pending };
   }
-  function update(fund, ticker, rows, action = 'mark', amount = 0) {
+  function update(fund, ticker, rows, action = 'mark', amount = 0, events = []) {
     const a = account(fund),
       old = a.holdings[ticker];
-    const { d, p, check } = inspect(fund, ticker, rows);
+    const { d, p, check, pending } = inspect(fund, ticker, rows, events);
     ensure(!check || action === 'accept' || action === 'split', 'review');
-    const result = { orders: [...fund.orders], marks: { ...fund.marks } };
+    const result = { orders: [...fund.orders], marks: { ...fund.marks }, reinvest: a.reinvest };
     const append = (kind, n) => result.orders.push([kind, ticker, d, p, n]);
     if (old) result.marks[ticker] = [d, p];
+    if (pending?.length) {
+      ensure(action !== 'split', 'review');
+      append('income', pending);
+    }
     if (action === 'calendar') {
       ensure(ticker === 'SPY' && a.opened && !Object.keys(a.holdings).length);
       if (d === a.date) return fund;
@@ -213,7 +342,7 @@ globalThis.TitanFund = (() => {
       append('buy', amount);
     } else if (action === 'sell' || action === 'half') {
       ensure(old);
-      const h = { ...old, price: p };
+      const h = { ...account(result).holdings[ticker], price: p };
       append(action, value(h) - (action === 'half' ? value({ ...h, shares: h.shares / 2 }) : 0));
       if (action === 'sell') delete result.marks[ticker];
     } else if (action === 'plan' || action === 'stop') {
@@ -225,5 +354,5 @@ globalThis.TitanFund = (() => {
     account(result);
     return result;
   }
-  return { fresh, parse, account, update, inspect, value, tickers, age, splits };
+  return { fresh, choose, parse, account, update, inspect, value, tickers, age, splits };
 })();

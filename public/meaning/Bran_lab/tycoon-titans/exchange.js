@@ -47,7 +47,7 @@ globalThis.TitanExchange = ({ game, modal, ic, fmt, sign, coin, line, link, butt
       'Stocks & ETFs',
       `<button data-act="fund" class="era gateway">
         <span class="orbit">${ic('chest')}</span><span><span class="label">Real prices · Delayed</span><h4>My portfolio</h4>
-        <span class="explain">Keep your picks as the real market moves. No season limit.</span></span>${ic('right')}</button>
+        <span class="explain">Hold your picks, earn dividends and race in Dividend Derby.</span></span>${ic('right')}</button>
       <div class="intro"><strong>Time Machine</strong><p>Replay history. Jump three months each turn.</p></div>
       ${tiles}
       <p class="smalltext">Each trip saves its own city. Short trips start with power and 800 coins. Prices follow past quarters. You can’t spend real money here.</p>${link('source', 'How the replays work')}`,

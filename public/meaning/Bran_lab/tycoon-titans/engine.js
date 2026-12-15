@@ -370,7 +370,7 @@ globalThis.Titans = (() => {
     }
   }
   const fresh = () => ({
-    version: 3,
+    version: 4,
     fund: TitanFund.fresh(),
     active: 0,
     slots: worlds.map(() => []),
@@ -385,7 +385,7 @@ globalThis.Titans = (() => {
   function parse(text) {
     need(typeof text === 'string' && text.length <= 2000000);
     const save = JSON.parse(text);
-    need([1, 2, 3].includes(save?.version));
+    need([1, 2, 3, 4].includes(save?.version));
     const count = save.version === 1 ? 5 : worlds.length;
     need(Number.isInteger(save.active) && save.active >= 0 && save.active < count);
     for (const field of [save.slots, save.records]) need(Array.isArray(field) && field.length === count);
@@ -403,7 +403,7 @@ globalThis.Titans = (() => {
             r[1] < 1e12),
       );
     const migrated = fresh();
-    if (save.version === 3) migrated.fund = TitanFund.parse(save.fund);
+    if (save.version >= 3) migrated.fund = TitanFund.parse(save.fund);
     migrated.active = save.active;
     save.slots.forEach((log, i) => {
       migrated.slots[i] = log;
