@@ -1,3 +1,13 @@
+## BRAN LAB save transfer — 15 December 2026
+
+The unlisted /meaning/Bran_lab/transfer/ page lets players download a copy
+of selected game saves in the browser where they played. Existing games and
+save keys stay in place. The transfer page accepts no uploads and requests
+no account. The focused tests cover key selection, blocked storage and an
+empty device. The local release check passed. After deployment, check the
+download in a clean session with synthetic saves and compare the original
+game files with the previous release.
+
 ## Ouroboros daily release checkpoint — 14 December 2026
 
 The Daily Briefing, Daily Action Flow and Daily Action Item are `DONE /
