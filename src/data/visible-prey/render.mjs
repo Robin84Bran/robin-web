@@ -45,7 +45,52 @@ function specimen(key,heading,l,dict,ep,art){
   const options=r.options?'<select id="'+id+'">'+r.options.map((v,j)=>'<option value="'+j+'"'+(j===r.start?' selected="selected"':'')+'>'+esc(tr(v))+'</option>').join('')+'</select>':''
   return '<div class="vp-input"><label for="'+id+'">'+label+'</label>'+(options||exact+'<small>'+hint+'</small>'+range)+'</div>'
  }).join('')+picks+strip+'<dl aria-live="polite">'+initial.map((v,j)=>'<div>'+cell(tr(m.results[j]),'dt')+cell(fmt(v),'dd')+'</div>').join('')+'</dl>'+reading+'<button type="reset">'+c.reset+'</button></form>'
- return '<section class="vp-model" id="m-'+key+'"><small>'+c.model+'</small><h3>'+esc(heading)+'</h3>'+cell(tr(m.note),'p')+(ep?figNote:'')+art+(ep?strip+reading+panels+a(host+route(l,n)+'#m-'+key,c.interactive+' ↗'):form+'<details><summary>'+c.work+'</summary><div class="vp-scroll">'+panels+'</div></details>')+'</section>'
+ return '<section class="vp-model" id="m-'+key+'"><small>'+c.model+'</small><h3>'+esc(heading)+'</h3>'+cell(tr(m.note),'p')+(ep?figNote:'')+art+(ep?strip+reading+panels+a(host+route(l,n)+'#m-'+key,c.interactive+' ↗'):form+'<details><summary>'+c.work+'</summary><div class="vp-scroll" tabindex="0">'+panels+'</div></details>')+'</section>'
+}
+// The cinematics share a single set of JPEGs across languages.
+// Keep the descriptions with the prose. The scene itself is the page turn.
+const artworkLabels={
+ en:['Portrait credits','Editorial drawing · AI','Pictures','Photographs are shown in monochrome and cropped for this edition. Each remains under the terms linked below. The story scenes and marked portraits are AI illustrations.','Photograph','Check the ticket','Hand the coat back?','Yes','One moment …'],
+ zh:['肖像来源','AI 绘制肖像','插画','本版将照片裁切为黑白肖像。各图沿用所列许可。故事场景与注明的肖像由 AI 绘制。','照片','核对衣帽牌','这件大衣，能还给他吗？','还给他','等一下……'],
+ ja:['肖像の出典','AIによる挿絵','挿絵','写真は本書のためにトリミングしてモノクロで掲載した。個々の利用条件を以下に示す。物語の情景と明記した肖像はAIによる挿絵。','写真','預かり札を確かめる','このコート、返していい？','返す','ちょっと待って']
+}
+const framePath=(name,ep,small=false)=>ep?'img/'+name+'.jpg':assets+(small?'thumbs/':'frames/')+name+'.jpg'
+function scene(b,l,ep){
+ const ref=framePath(b.frame,ep),label=b.alt[l]
+ const img='<img src="'+ref+'" alt="'+esc(label)+'"'+(ep?'':' width="1280" height="640" decoding="async" loading="lazy"')+' />'
+ return '<figure class="vp-scene" id="frame-'+b.frame+'">'+(ep?img:'<a href="'+ref+'" data-plate="" aria-label="'+esc(copy[l].open+' · '+label)+'">'+img+'<span aria-hidden="true">⤢</span></a>')+'</figure>'
+}
+const drawnLabel=(p,l)=>p.shadow?{en:'Silhouette · AI',zh:'AI 绘制剪影',ja:'AIによるシルエット'}[l]:artworkLabels[l][1]
+function portraits(b,l,ep){
+ const t=artworkLabels[l]
+ return '<div class="vp-cast">'+b.people.map(p=>{
+  const ref=framePath(p.key,ep),name=esc(p.name),label=p.drawing?drawnLabel(p,l):t[4]
+  const img='<img alt="'+esc(p.name+' · '+label)+'" src="'+ref+'"'+(ep?'':' loading="lazy" decoding="async" width="360" height="432"')+' />'
+  return '<figure class="vp-face">'+(ep?img:'<a data-plate="" href="'+ref+'" aria-label="'+esc(copy[l].open+' · '+p.name+' · '+label)+'">'+img+'</a>')+'<figcaption><b>'+name+'</b>'+cell(p.role[l],'span')+(p.drawing?cell(label,'small'):'')+'</figcaption></figure>'
+ }).join('')+'</div>'
+}
+function acknowledgments(ch,l,ep){
+ const [title,draw,pics,guide]=artworkLabels[l],people=ch.blocks.flatMap(b=>b.people||[])
+ const credits=people.length?'<ul>'+people.map(p=>{
+  if(p.drawing)return '<li>'+esc(p.name)+' · '+drawnLabel(p,l)+'</li>'
+  const src=p.photo
+  const rights=src.url?a(src.url,src.terms):esc(src.terms)
+  return '<li>'+a(src.page,p.name)+' · '+esc(src.by)+' · '+rights+'</li>'
+ }).join('')+'</ul>':''
+ const details=cell(guide,'p')+credits
+ return ep?'<section class="vp-attribution">'+cell(title,'h2')+details+'</section>':'<details class="vp-attribution"><summary>'+title+'</summary>'+details+'</details>'
+}
+function ticket(b,l,ep){
+ const t=artworkLabels[l],answer=table(b[l].split('\n').map(s=>s.split('|').map(z=>z.trim())))
+ const clue='<div class="vp-scroll"'+(ep?'':' tabindex="0"')+'>'+answer+'</div>'
+ if(ep)return cell(t[6],'h3')+clue
+ const replies={
+  en:['A perfect fit. Now look at the number on the ticket.','Quite right to hesitate. Trace the second parcel back one step.'],
+  zh:['大小正好。再看看牌上的号码。','先别忙。看看第二个包裹是从哪儿拆出来的。'],
+  ja:['寸法はぴったりだ。では札の番号は？','用心深いね。二つ目の包みの出どころを見てほしい。']
+ }[l]
+ const buttons=replies.map((s,i)=>'<button type="button" aria-pressed="false" aria-controls="coat-receipts" data-answer="'+esc(s)+'">'+esc(t[i+7])+'</button>').join('')
+ return '<section class="vp-choice vp-ticket" data-coat=""><small>'+t[6]+'</small><div hidden data-question="">'+buttons+'</div><details id="coat-receipts"><summary>'+t[5]+'</summary><p id="coat-reply" aria-live="polite"></p>'+clue+'</details></section>'
 }
 const atlasCopy={
  en:['A way back in','Illustrations','Experiments','Field notes','Illustrations, experiments and field notes','Choose a drawing to find it in the story.'],
@@ -61,6 +106,10 @@ export function atlas(chs,l,ep=false){
   const n=ch.episode,num=pad(n),path=ep?'c'+num+'.xhtml':route(l,n)
   let i=0
   for(const b of ch.blocks){
+   if(b.frame){
+    const thumbnail=ep?'':'<img alt="" loading="lazy" decoding="async" src="'+framePath(b.frame,false,true)+'" width="320" height="160" />'
+    groups[0].push('<a href="'+path+'#frame-'+b.frame+'">'+thumbnail+'<small>'+num+' · '+pad(++i)+'</small> '+cell(b.alt[l],'span')+'</a>')
+   }
    if(b.art){
     const thumbnail=ep?'':'<img alt="" loading="lazy" decoding="async" src="'+assets+l+'/'+b.art+'" width="'+b.dim[0]+'" height="'+b.dim[1]+'" />'
     const badge='<small>'+num+' · '+pad(++i)+'</small> '
@@ -129,6 +178,7 @@ function graphic(b,l,ep,n,seq){
    return (b.seriesKey?'':cell(s,'p'))+'<p class="vp-key">'+key.map((t,j)=>'<span class="vp-key'+j+'">'+esc(t)+'</span>').join(' ')+'</p>'
   }
   if(i===b.seriesKey)return ''
+  if(b.redaction&&i===1)return '<p class="vp-blackout">'+esc(s)+'</p>'
   const numeric=/^(?:[−≈+<>£$€฿¥0-9⅔]|HK\$)/.test(original[i])&&original[i].length<26
   const foot=i===lines.length-1&&(original[i].length>75||/^Source|^Based on|^Conceptual |^Illustrative /.test(original[i]))
   return '<p'+(numeric?' class="vp-num"':foot?' class="vp-foot"':'')+'>'+esc(s)+'</p>'
@@ -177,7 +227,7 @@ function graphic(b,l,ep,n,seq){
  }
  return '<figure class="vp-figure" id="f-'+n+'-'+seq+'"><figcaption>'+copy[l].plate+' '+n+'.'+seq+'</figcaption>'+text+'</figure>'
 }
-const tails=[0,2,2,1,3,2,2,2,2,3,3,2,3,3,2,2,2,3]
+const tails=[0,2,2,1,3,2,2,2,2,3,3,2,3,3,2,2,2,3,2]
 function notes(b,n,l,ep){
  const lines=b[l].split('\n'),closing=lines.splice(-tails[n]),title=lines.shift()
  return '<section class="vp-field" id="field"><small>'+copy[l].notes+' / '+pad(n)+'</small><h2>'+esc(title)+'</h2>'+picture(b,l,ep)+'<dl>'+lines.map((s,i)=>cell(s,i%2?'dd':'dt')).join('')+'</dl><blockquote>'+closing.map(esc).join('<br />')+'</blockquote></section>'
@@ -200,6 +250,8 @@ export function body(ch,l,dict,ep=false){
  for(const b of ch.blocks.slice(2)){
   const t=b[l],x=esc(t),key=n+'-'+b.id
   switch(b.kind){
+   case 'scene':mid+=scene(b,l,ep);break
+   case 'cast':mid+=portraits(b,l,ep);break
    case 'letter':{
     const by={en:'Teddy to Robin',zh:'Teddy 写给 Robin',ja:'TeddyからRobinへ'}[l]
     mid+='<section class="vp-letter" id="letter">'+cell(by,'small')+t.split('\n').map(s=>cell(s,'p')).join('')+'</section>'
@@ -228,24 +280,28 @@ export function body(ch,l,dict,ep=false){
     mid+=reveal?'<details class="vp-outcome"><summary>'+esc(reveal)+'</summary>'+g+'</details>':g
     reveal='';break
    }
-   case 'table':mid+='<div class="vp-scroll"'+(ep?'':' tabindex="0"')+'>'+table(t.split('\n').map(s=>s.split('|').map(z=>z.trim())))+'</div>';break
+   case 'table':if(b.ticket){mid+=ticket(b,l,ep);break}
+    mid+='<div class="vp-scroll"'+(ep?'':' tabindex="0"')+'>'+table(t.split('\n').map(s=>s.split('|').map(z=>z.trim())))+'</div>';break
    case 'model':mid+=specimen(key,t,l,dict,ep,picture(b,l,ep));break
    case 'field':mid+=notes(b,n,l,ep);break
    case 'tail':mid+='<div class="vp-tail">'+picture(b,l,ep)+'</div>';break
    default:throw new Error(key)
   }
  }
+ mid+=acknowledgments(ch,l,ep)
  if(ch.refs?.length){
   const refs=trail(ch,l)+'<ol>'+ch.refs.map(([url,s])=>'<li>'+a(url,s,'lang="en"')+'</li>').join('')+'</ol>'
   mid+=ep?'<section class="vp-refs">'+cell(c.sources,'h2')+refs+'</section>':'<details class="vp-refs" id="sources"><summary>'+c.sources+' · '+ch.refs.length+'</summary>'+refs+'</details>'
  }
  return mid
 }
-export function contents(chs,l,ep=false){
+export function contents(chs,l,ep=false,illustrated=false){
  const c=copy[l]
  return c.acts.map((s,i)=>'<section>'+cell(s,'h2')+'<ol>'+chs.filter(ch=>act(ch.episode)===i).map(ch=>{
   const n=ch.episode
-  return '<li><a href="'+(ep?'c'+pad(n)+'.xhtml':route(l,n))+'"><small>'+pad(n)+'</small><span>'+esc(ch.blocks[0][l])+'</span></a></li>'
+  const frame=illustrated&&ch.blocks.find(b=>b.frame)
+  const still=frame?'<img class="vp-still" alt="" src="'+framePath(frame.frame,false,true)+'" width="320" height="160" loading="lazy" decoding="async" />':''
+  return '<li><a href="'+(ep?'c'+pad(n)+'.xhtml':route(l,n))+'"><small>'+pad(n)+'</small><span>'+esc(ch.blocks[0][l])+'</span>'+still+'</a></li>'
  }).join('')+'</ol></section>').join('')
 }
 export function render(chs,l,n,dict){
@@ -262,6 +318,6 @@ export function render(chs,l,n,dict){
  const toc=parts.length?'<details class="vp-sections"><summary>'+c.toc2+'</summary>'+parts.map(b=>a('#s'+b.id,b[l])).join('')+'<div class="vp-jump">'+more+'</div></details>':''
  const home='<div class="vp-home"><div><small>'+c.provenance+'</small>'+cell(title,'h1')+'<p class="vp-sub">'+c.sub+'</p><p class="vp-hook">'+c.lead+'</p><p>'+esc(author)+'<br /><small>'+c.by+'</small></p><div class="vp-actions"><a class="vp-start" href="'+route(l,0)+'">'+c.start+' →</a>'+dl+'</div><a hidden data-resume="" href="'+route(l,0)+'">'+c.resume+' → </a></div><img src="'+assets+'cover-'+l+'.jpg" width="1600" height="2560" alt="'+c.title+'" /></div>'
  const about='<section class="vp-about"><h2>'+c.book+'</h2>'+cell(c.credit,'p')+cell(c.guide,'p')+'</section>'
- const page=ch?'<div class="vp-progress" aria-hidden="true"></div>'+settings+'<article data-chapter="'+n+'">'+header+toc+'<div class="vp-text">'+body(ch,l,dict)+'</div></article><nav class="vp-next">'+step(n-1,'← '+c.back)+step(n+1,c.next+' →')+'</nav><aside>'+esc(author)+' · '+c.by+' '+dl+'</aside><dialog aria-label="'+c.plate+'"><button autofocus="">'+c.close+' ×</button><div></div></dialog>':home+'<nav class="vp-contents" aria-label="'+c.toc+'"><h2>'+c.toc+'</h2>'+contents(chs,l)+'</nav>'+atlas(chs,l)+about
+ const page=ch?'<div class="vp-progress" aria-hidden="true"></div>'+settings+'<article data-chapter="'+n+'">'+header+toc+'<div class="vp-text">'+body(ch,l,dict)+'</div></article><nav class="vp-next">'+step(n-1,'← '+c.back)+step(n+1,c.next+' →')+'</nav><aside>'+esc(author)+' · '+c.by+' '+dl+'</aside><dialog aria-label="'+c.plate+'"><button autofocus="">'+c.close+' ×</button><div></div></dialog>':home+'<nav class="vp-contents" aria-label="'+c.toc+'"><h2>'+c.toc+'</h2>'+contents(chs,l,false,true)+'</nav>'+atlas(chs,l)+about
  return '<div class="vp" data-lang="'+l+'" data-root="'+route(l)+'">'+bar+page+'</div>'
 }

@@ -1,4 +1,4 @@
-// Reuse the precise scales and artwork of the five plotted examples.
+// Reuse the precise scales and artwork of the plotted examples.
 // Keep image elements inert. No markup from the image enters the page.
 export async function liveChart(form,refresh) {
  const img=form.closest('.vp-model').querySelector('img')
@@ -36,6 +36,22 @@ export async function liveChart(form,refresh) {
    const cx=39+285*x/250
    attr(svg.querySelector('line[stroke-dasharray]'),{x1:cx,x2:cx})
    circles.forEach((node,i)=>attr(node,{cx,cy:90-.8*out[i]}))
+  }else if(mode==='18-34'){
+   // $48,000…$56,000 occupies 280 units in the original drawing.
+   const px=20+280*(out[2]-48000)/8000
+   attr(svg.querySelectorAll('rect[x]')[1],{width:px-20})
+   attr(svg.querySelector('line'),{x1:px,x2:px})
+   attr(svg.querySelector('text'),{x:px})
+  }else if(mode==='18-75'){
+   // Rescale the original reference bands if a stress case exceeds the right edge.
+   const cap=Math.max(110,10*Math.ceil(out[0]/10)),p=value=>10+320*value/cap
+   const bands=svg.querySelectorAll('rect[x]'),labels=svg.querySelectorAll('text')
+   for(const [i,limit] of [74,87,cap].entries()){
+    const start=p([0,74,87][i]);attr(bands[i],{x:start,width:p(limit)-start})
+    if(i<2)attr(labels[i],{x:p(limit)})
+   }
+   labels[3].textContent=cap+'%'
+   attr(svg.querySelector('path'),{d:'M'+p(out[0])+' 14 V44'})
   }else if(mode==='17-49'){
    const points=Array.from({length:81},(_,j)=>[42+278*j/80,121-100/(1+j/1000)**y].join(',')).join(' ')
    attr(svg.querySelector('polyline'),{points})

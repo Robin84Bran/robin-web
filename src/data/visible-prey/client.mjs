@@ -69,6 +69,18 @@ for(const form of root.querySelectorAll('[data-vp-model]')){
  form.addEventListener('reset',()=>requestAnimationFrame(update))
  update()
 }
+const cloakroom=root.querySelector('[data-coat]')
+if(cloakroom){
+ const tickets=cloakroom.querySelector('details')
+ const verdict=document.getElementById('coat-reply')
+ const choices=cloakroom.querySelectorAll('button')
+ for(const button of choices)button.addEventListener('click',()=>{
+  for(const other of choices)other.setAttribute('aria-pressed',String(other===button))
+  verdict.textContent=button.dataset.answer
+  tickets.open=true
+ })
+ cloakroom.querySelector('[data-question]').hidden=false
+}
 const decoder=root.querySelector('[data-bytes]')
 if(decoder){
  const bytes=decoder.dataset.bytes.match(/../g)
@@ -156,7 +168,7 @@ if(article){
  }
 }else{
  const resume=root.querySelector('[data-resume]'),v=store.get('page')
- if(v&&/^(?:[0-9]|1[0-7])\|(?:s[0-9]+|field)?$/.test(v)){
+ if(v&&/^(?:[0-9]|1[0-8])\|(?:s[0-9]+|field)?$/.test(v)){
   const [n,id]=v.split('|'),p=root.querySelectorAll('.vp-contents li a')[+n]
   if(p){resume.hidden=false;resume.href=p.href+(id?'#'+id:'');resume.textContent+=p.querySelector('span').textContent}
  }

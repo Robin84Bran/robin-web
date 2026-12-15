@@ -4,16 +4,16 @@
   {
    "id": "1",
    "kind": "title",
-   "en": "Everybody for Himself",
-   "zh": "各自逃命",
-   "ja": "あとは各自で逃げろ"
+   "en": "Archegos Capital (2021)",
+   "zh": "Archegos 家族办公室（2021）",
+   "ja": "アルケゴス・キャピタル（2021年）"
   },
   {
    "id": "2",
    "kind": "deck",
-   "en": "How a secretive family office turned the world's most powerful investment banks against one another.",
-   "zh": "一家深居简出的家族办公室，把几家顶尖投行请上了同一条船。救生艇上还有几个空位？",
-   "ja": "一族の資産をひっそりと運用する会社が、世界の大手投資銀行を同じ船に乗せた。救命ボートには、あと何席あるか。"
+   "en": "The prime brokers' race for the exit",
+   "zh": "一家深居简出的家族办公室，几家同船的顶尖投行。现在，主经纪商得抢救生艇了。",
+   "ja": "一族の資産をひっそり運用する会社が、大手投資銀行を同じ船に乗せた。さて、救命ボートにはあと何席ある？"
   },
   {
    "id": "3",
@@ -47,7 +47,7 @@
    "id": "4",
    "kind": "h",
    "en": "Overture · The Telephone Conference",
-   "zh": "序幕　电话会议",
+   "zh": "序幕　挂电话以后，谁先动手",
    "ja": "序幕　電話会議"
   },
   {
@@ -61,42 +61,55 @@
    "id": "6",
    "kind": "p",
    "en": "An emergency conference call brings a client and its prime brokers onto the line. We know Credit Suisse was there. Look beyond the call to the web of firms caught up in the same trades. Goldman Sachs. Morgan Stanley. Credit Suisse. Nomura. UBS. Deutsche Bank. Wells Fargo. Their common client is an investment organization that most people have never heard of.",
-   "zh": "一通紧急电话把客户和替它做大宗经纪业务的银行接到了一起。瑞士信贷在电话那头，这一点有据可查。再把镜头拉远，看看同一张交易网兜住了谁。高盛。摩根士丹利。瑞士信贷。野村。瑞银。德意志银行。富国银行。它们共同的客户，是一家绝大多数人连名字都没听过的投资机构。",
+   "zh": "纽约入夜，苏黎世夜色已深，东京眼看就要迎来星期五。一通紧急电话，把一家客户和几家替它做大宗经纪业务的银行接到了一处。后来瑞士信贷留下了参会的记录。至于这场风波牵住了多少家银行，倒有一份长长的名单。高盛、摩根士丹利、瑞士信贷、野村、瑞银、德意志银行、富国银行。这几家的共同客户，绝大多数人连名字都没听过。",
    "ja": "緊急の電話会議に、ある顧客と、その資金繰りや取引を支えるプライムブローカーが集まった。クレディ・スイスが電話に出ていたことは記録にある。少し引いて、同じ取引の網にかかった顔ぶれを見よう。ゴールドマン・サックス。モルガン・スタンレー。クレディ・スイス。野村。ＵＢＳ。ドイツ銀行。ウェルズ・ファーゴ。共通の顧客は、世間ではほとんど名も知られていない運用会社だ。"
+  },
+  {
+   "id": "scene-call",
+   "kind": "scene",
+   "frame": "08-call",
+   "alt": {
+    "en": "Bankers in silhouette around a conference phone. A red light comes on.",
+    "zh": "银行家们围坐在会议电话旁，红灯亮了。",
+    "ja": "銀行員たちが会議電話を囲む。赤いランプがつく。"
+   },
+   "en": "",
+   "zh": "",
+   "ja": ""
   },
   {
    "id": "9",
    "kind": "p",
    "en": "Archegos Capital Management. Its founder, Bill Hwang, has accumulated extraordinary exposure to a relatively small collection of publicly traded companies. Those companies are now falling in value. Archegos cannot meet its margin calls.",
-   "zh": "Archegos Capital Management。创办人比尔·黄把大得惊人的赌注压在了少数几家上市公司身上。眼下，这几家公司的股价跌了。催补保证金的单子一张张递进来，Archegos 交不出钱。",
+   "zh": "Archegos Capital Management。创办人比尔·黄把大得惊人的赌注压在少数几家上市公司身上。眼下，几家公司股价往下掉，追缴保证金的通知一张追着一张来。Archegos 掏不出钱了。",
    "ja": "アルケゴス・キャピタル・マネジメント。創業者のビル・フアンは、わずかな数の上場企業に途方もない額を賭けていた。その株が下がり始めた。追加の証拠金を求められても、アルケゴスにはもう払えない。"
   },
   {
    "id": "13",
    "kind": "p",
    "en": "The lenders face an extraordinary collective problem. They hold enormous quantities of the same securities. If they all sell immediately, they may destroy the very value that stands between them and billions of dollars in losses. An orderly liquidation would appear to be in everyone's interest.",
-   "zh": "借钱给它的银行碰上了一道集体难题。各家手里压着大批相同的股票。要是一齐砸向市场，眨眼就能砸掉几十亿美元。它们指望靠这些股票收回来的，恰恰是这几十亿。看来慢慢排着队卖，对大家都有好处。",
+   "zh": "银行碰上了一道得合起来答的题。各家手里一大批股票，翻来覆去都是那几个名字。一齐涌进市场去卖，眨眼间能砸掉几十亿美元。它们指望拿这些股票收回来的，恰恰就是这几十亿。坐下来商量个次序，慢慢卖，对谁都好。",
    "ja": "金を出した側がそろって難題を抱え込んだ。どの手元にも同じ銘柄の株が山ほどある。一斉に売れば、何十億ドルもの損を食い止めてくれるはずの株の値打ちを、自分たちの手で消しかねない。順序立てて処分するのが、みんなの得になるように思える。"
   },
   {
    "id": "16",
    "kind": "p",
    "en": "Except for one detail. Any institution that sells before the others may escape with substantially smaller losses. The participants are not merely creditors anymore. They are competitors in an emergency exit.",
-   "zh": "只差一件小事。谁先卖，谁也许就能少亏一大笔。片刻之间，债主们成了挤在同一扇逃生门前的对手。",
+   "zh": "就差一件小事。万一别人真的肯等，我现在就去卖，兴许能少赔一大笔。刚才还同坐一条船的债主，忽然开始拿眼睛数救生艇上的空位了。",
    "ja": "一つだけ、引っかかることがある。ほかより先に売りさえすれば、損をずっと少なくできるかもしれない。債権者どうしが、いまや非常口の前で先を争う相手になった。"
   },
   {
    "id": "20",
    "kind": "p",
    "en": "By the close on Friday, enormous blocks of stock will have changed hands. Several banks will escape relatively intact. Others will count their losses in billions. Credit Suisse’s investigation records the call and the unsuccessful attempt to arrange an orderly disposal. We have reconstructed the scene without putting words in anyone’s mouth.",
-   "zh": "等到星期五收盘，华尔街将目睹一场罕见的大宗股票换手。有的银行几乎全身而退，有的要拿十亿美元作单位算亏损。那通电话，以及怎样没能谈成有序撤退，瑞士信贷事后的调查都有记录。我们依此还原现场，没人替电话里的人编台词。",
+   "zh": "等到星期五收市，华尔街会看见一场罕有的大宗股票换手。有的银行几乎全身而退，有的算起损失得拿十亿美元作单位。傍晚那通电话和谈不拢的撤退方案，瑞士信贷事后的调查都记了下来。沿着那份记录走，光看各家面前那道选择题就够惊心动魄，用不着替谁编一句台词。",
    "ja": "金曜の引けまでに、ウォール街では桁外れの株数が大口取引で人手に渡る。ほぼ無傷で抜ける銀行がある。損を十億ドル単位で数える銀行もある。電話会議と、秩序ある処分をめぐる交渉が実らなかった経緯は、クレディ・スイスの調査に残っている。ここではその場をたどった。出席者のせりふは作っていない。"
   },
   {
    "id": "22",
    "kind": "p",
    "en": "The most fascinating question in this story is not why Bill Hwang lost his fortune. It is what happened when his creditors discovered that the danger was no longer confined to their borrower.",
-   "zh": "比尔·黄怎样赔光身家，固然值得讲。更叫我着迷的，是债主忽然发觉，危险已经从借钱的人身上转移到了别处。",
+   "zh": "比尔·黄怎样赔掉身家，固然值得讲。我更想把镜头留下来，等银行家挂断电话。因为到了这一刻，最叫债主放心不下的那个人，已经换了。",
    "ja": "ビル・フアンが財産を失ったいきさつも気になる。だが、もっと私の心を引くのは、危険のありかが借り手の懐だけではなくなったと、貸し手たちが気づく瞬間だ。"
   },
   {
@@ -110,7 +123,7 @@
    "id": "25",
    "kind": "h",
    "en": "01 · The Man Behind the Curtain",
-   "zh": "01　幕后的男人",
+   "zh": "01　股东名单上少了一个人",
    "ja": "01　カーテンの向こうの男"
   },
   {
@@ -124,63 +137,92 @@
    "id": "27",
    "kind": "p",
    "en": "Bill Hwang had previously managed Tiger Asia Management. He was part of a generation of investors associated with the legendary hedge fund manager Julian Robertson and the investment culture that had developed around Tiger Management. Following earlier regulatory troubles, Hwang established Archegos as a family office.",
-   "zh": "比尔·黄从前管过老虎亚洲。他出自朱利安·罗伯逊那一门。这位传奇对冲基金经理一手带起的老虎基金，养出了一整代有相近投资脾性的人。后来比尔·黄惹上监管官司。等他再起炉灶，Archegos 挂的是家族办公室的招牌。",
+   "zh": "比尔·黄早先管过老虎亚洲，师出名门。老虎基金创办人朱利安·罗伯逊麾下，走出过一整代投资脾性相近的基金经理。后来比尔·黄惹上监管官司，等到再起炉灶，Archegos 门口挂的是另一块招牌，家族办公室。",
    "ja": "フアンはかつてタイガー・アジア・マネジメントを率いていた。名うてのヘッジファンド運用者、ジュリアン・ロバートソンがタイガー・マネジメントで育てた投資の流儀を受け継ぐ一人だ。規制当局との一件を経て、再出発したときに選んだのはファミリーオフィスという形だった。それがアルケゴスである。"
+  },
+  {
+   "id": "cast-27",
+   "kind": "cast",
+   "people": [
+    {
+     "key": "bill-hwang",
+     "name": "Bill Hwang",
+     "role": {
+      "en": "Archegos · founder",
+      "zh": "Archegos 创始人",
+      "ja": "アルケゴス創設者"
+     },
+     "drawing": true
+    },
+    {
+     "key": "julian-robertson",
+     "name": "Julian Robertson",
+     "role": {
+      "en": "Tiger Management · founder",
+      "zh": "老虎基金创始人",
+      "ja": "タイガー・マネジメント創設者"
+     },
+     "drawing": true
+    }
+   ],
+   "en": "",
+   "zh": "",
+   "ja": ""
   },
   {
    "id": "29",
    "kind": "p",
    "en": "A family office looks after a family’s private wealth. In the United States an office meeting the relevant conditions can fall outside the federal definition of an investment adviser. Securities laws against fraud and manipulation still apply. Now add a second question. What does the public record of share ownership actually let you see?",
-   "zh": "家族办公室专替一家人打理私产。在美国，条件合适，可以不列入联邦法律界定的投资顾问之列。证券市场上禁止欺诈和操纵的规矩，照样要守。再换个角度问一句，光翻公开的股东名册和持股披露，你到底看得见多少？",
+   "zh": "这地方专替一家人打理私产。按美国联邦法律，条件合适，可以不算作投资顾问。禁止欺诈、操纵证券市场的规矩，可一条也没少。倒是翻公开的股东名册和持股披露这件事，有点像隔着毛玻璃看人。你能看清多少？",
    "ja": "ファミリーオフィスは一族の財産を管理する。米国では一定の条件を満たすと、連邦法の投資顧問の定義から外れる。証券取引の詐欺や相場操縦を禁じる法律はなお及ぶ。そこでもう一つ、別の問いがある。株の保有について公表された資料をめくれば、何がどこまで見えるのか。"
   },
   {
    "id": "33",
    "kind": "p",
    "en": "Imagine a billionaire who owns enormous quantities of stock. Ordinarily, certain levels of share ownership may trigger public disclosure requirements. Other investors can discover that he has accumulated a significant interest in a particular company. But what if the billionaire does not directly own those shares?",
-   "zh": "假设有个富豪，手里囤了大批股票。持股到了一定地步，往往就有披露义务。旁人也就知道，他在这家公司有多大一份。可要是股票压根儿没直接买在他名下呢？",
+   "zh": "假定一位富豪大举买进一家公司的股票。买到一定分量，往往就有披露义务，大家也就知道，他在这家公司占了多大一份。倘若他压根儿没把股票直接买在自己名下呢？",
    "ja": "ある富豪が株を大量に買い集めたとしよう。保有の仕方と割合によっては届け出が必要になり、世間にもその会社への入れ込みようが伝わる。では、本人が直接その株を持っていなかったらどうだろう。"
   },
   {
    "id": "36",
    "kind": "p",
    "en": "What if a collection of investment banks owns the shares while privately transferring much of their economic performance to him?",
-   "zh": "要是股票分头买在几家投行名下，涨跌的好处和坏处，却由一纸纸私下签的合约转到了他身上呢？",
+   "zh": "假若股票分头记在几家投行名下，私底下签几张纸，把股价涨跌的好处和坏处都交给他呢？",
    "ja": "何社もの投資銀行が株を持ち、個別に交わした契約で、値動きから生じる損得の大方をその男に渡していたとしたら。"
   },
   {
    "id": "37",
    "kind": "p",
    "en": "Ownership can be spread across several institutions. The economics can lead back to one person. Some swaps can also carry disclosure obligations, depending on their terms and use. Even so, tracing the full economic position from public share records alone can be remarkably hard.",
-   "zh": "股东栏里，名字散在各处。赚赔算到最后，却能归到同一个人身上。互换怎么约定、怎么用，有时也会带来披露义务。即便如此，只凭公开的持股记录，想拼出这个人一共押了多少，依然很难。",
+   "zh": "多翻几页，股东栏里看见好几个名字。可等到月底算账，赚的赔的，都能归到同一个人头上。互换合约怎么订、怎么用，有时也会带来披露义务。即便如此，单凭公开的持股记录，要拼出这个人前后左右一共下了多大的注，依然很难。",
    "ja": "保有者の名は何行にも分かれる。勘定の行き着く先は一人だ。スワップにも条件や使い方によっては開示義務が生じる。それでも、公開された株の保有記録だけで、一人が負う損得の全体を突き止めるのは難しい。"
   },
   {
    "id": "41",
    "kind": "h",
    "en": "02 · Owning Something Without Owning It",
-   "zh": "02　不持有，也能享有",
+   "zh": "02　股票归你，涨跌归我",
    "ja": "02　持たずに手に入れる"
   },
   {
    "id": "42",
    "kind": "p",
    "en": "Enter one of the most powerful instruments in modern investment banking. The Total Return Swap, or TRS. Imagine that you believe a particular company's stock will increase in value. Instead of purchasing $100 million of shares outright, you enter into an agreement with an investment bank.",
-   "zh": "这就轮到投行的一件看家工具上场了，叫总收益互换，简称 TRS。你看好一家公司的股票，打算做 1 亿美元。钱先不掏出来买股票，你找投行签张合同。",
+   "zh": "该把刚才签的那几张纸拿出来看看了。投行的看家本领之一，总收益互换，简称 TRS。比方说，你看好一只股票，想买 1 亿美元。先别忙着掏这一亿，去银行签一纸合约。",
    "ja": "ここで投資銀行の得意技が登場する。トータル・リターン・スワップ、ＴＲＳだ。ある会社の株が上がると踏んだあなたは、1億ドル分の株を買う代わりに、投資銀行と一つの契約を結ぶ。"
   },
   {
    "id": "46",
    "kind": "p",
    "en": "The bank agrees to transfer the economic returns of the shares to you, including price changes and specified distributions. In exchange, you pay financing charges and compensate the bank if the shares decline in value. The bank may purchase the actual shares to hedge its exposure under the agreement. You obtain the economic experience of owning the stock.",
-   "zh": "股票涨了，涨的那笔钱归你，约定的分红也归你。你付给银行融资费。股票跌了，跌掉的部分由你补给银行。银行为了对冲这份合同给自己带来的风险，可以真的去把那批股票买回来。股票涨跌分红这笔账，全落在你身上。",
+   "zh": "股票涨了，涨的那笔钱归你，说好的分红也归你。你付银行一笔融资费。股票跌了，劳驾，跌掉的数目补给银行。银行跟你签完，怕自己担着风险，倒可以转身到市场上真把那批股票买回来，给合约做个对冲。股价的涨跌，外带分红，已经在你账上了。",
    "ja": "株の値上がり分と、契約で決めた配当などを銀行があなたに渡す。あなたは資金調達の費用を払い、値下がりしたらその分を銀行に支払う。銀行は契約から生じるリスクを抑えるために、実際に株を買ってくることができる。株を持つ損得はあなたのものだ。"
   },
   {
    "id": "50",
    "kind": "p",
    "en": "In that case it is the bank that holds the shares.",
-   "zh": "这样一来，股票倒在银行手里。",
+   "zh": "股票呢？在银行账上。",
    "ja": "そのとき、株券の持ち主は銀行のほうだ。"
   },
   {
@@ -228,21 +270,21 @@
    "id": "52",
    "kind": "p",
    "en": "The arrangement can serve perfectly legitimate purposes. It can simplify financing, provide access to particular markets and facilitate sophisticated portfolio management. But it also creates two characteristics that become extraordinarily dangerous in the wrong circumstances.",
-   "zh": "这样的安排有许多正当用途。融资省事了，一些原来难进的市场进得去了，组合管理也有了更多做法。可是它有两个脾性，凑在不合适的时候，足以闯下大祸。",
+   "zh": "拿它来融资省事，有些难进的市场进得去了，打理一套投资组合也多了许多办法。正当用途不少。可它有两个脾气，赶上不巧的时候，凑在一起能闯下大祸。",
    "ja": "まっとうな使い道はいくつもある。資金調達を簡便にする。手の届きにくかった市場に手が届く。運用の幅も広がる。ただし、条件が重なるとひどく危うい性質を二つ備えている。"
   },
   {
    "id": "55",
    "kind": "quote",
    "en": "Leverage and opacity.",
-   "zh": "杠杆。还有，外人看不清。",
+   "zh": "其一，能借力。其二，外人看不清你究竟借了多少力。",
    "ja": "レバレッジと、見通しの悪さだ。"
   },
   {
    "id": "56",
    "kind": "p",
    "en": "The client may acquire $100 million of economic exposure while providing only a fraction of that amount as initial collateral. The bank, meanwhile, may not possess a complete picture of the client's economically equivalent positions with other institutions. The investment is no longer confined to a conventional brokerage account. It exists as a collection of contracts distributed across the financial system.",
-   "zh": "客户只消先押一小笔钱，就能接下 1 亿美元股票的涨跌。替他做买卖的这家银行，却未必知道，他在别家照方抓药又做了几笔。想查这笔投资，再也不能只翻一个证券账户。它散在金融体系里，是一份又一份合同。",
+   "zh": "客户先押一小笔钱，就能接下 1 亿美元股票的涨跌。今天发给他合约的这家银行，未必知道他昨天在隔壁又签了几份。想查这笔投资，光翻一个证券账户，翻到天亮也翻不全。它分成一张张合同，散在整条街上。",
    "ja": "顧客は1億ドル分の値動きを引き受けるのに、初めはその何分の一かを担保に入れるだけですむ。銀行のほうからは、その顧客がよそで実質的に同じ取引をどれだけ重ねたかが見えにくい。証券口座一つを開けば持ち高がわかる時代は終わった。投資は金融界に散らばった契約の束になっている。"
   },
   {
@@ -256,21 +298,21 @@
    "id": "61",
    "kind": "p",
    "en": "Let us give our audience a simple numerical example. A family office enters into a $100 million equity swap. The bank requires $10 million of initial collateral.",
-   "zh": "给观众算一笔小账。一家家族办公室签下 1 亿美元的股票互换，银行要它先交 1,000 万美元保证金。",
+   "zh": "咱们试开一扇。家族办公室跟银行签下 1 亿美元的股票互换，先交 1,000 万美元保证金。",
    "ja": "観客にも一つ計算を手伝っていただこう。ファミリーオフィスが1億ドルの株式スワップを結ぶ。銀行が初めに求める証拠金は1千万ドルだ。"
   },
   {
    "id": "64",
    "kind": "p",
    "en": "The stock rises by 20%. The position generates a gross economic gain of $20 million. Relative to the original collateral, that is a 200% return.",
-   "zh": "股票涨两成，毛赚 2,000 万美元。拿最初押进去的钱一比，回报率是 200%。",
+   "zh": "股票涨两成，毛赚 2,000 万美元。跟当初押进去的那一千万一比，回报率 200%。",
    "ja": "株が2割上がると、費用を引く前のもうけは2千万ドル。初めに差し入れた証拠金に対して200％の収益だ。"
   },
   {
    "id": "67",
    "kind": "p",
    "en": "The stock falls by 20%. The position generates a loss of $20 million, twice the original collateral. The difference must ultimately be absorbed by additional resources from the client or, following a default, potentially by the bank.",
-   "zh": "股票跌两成，亏 2,000 万美元，是本金那一押的两倍。差的 1,000 万，客户得另找钱来补。要是客户违约，窟窿就可能留给银行。",
+   "zh": "要是跌两成呢？赔 2,000 万美元，押进去的钱填上去，还差 1,000 万。客户得再找钱。客户要是违了约，填窟窿的差事很可能落到银行身上。",
    "ja": "逆に2割下がると、損は2千万ドル。初めの証拠金の倍だ。足りない1千万ドルは顧客がほかから工面する。履行できなければ、銀行がかぶるおそれがある。"
   },
   {
@@ -284,14 +326,14 @@
    "id": "71",
    "kind": "p",
    "en": "The mechanism is familiar from LTCM. But Archegos adds another dimension. The client can potentially enter into similar transactions with several different banks. Each bank provides a key to another hundred-million-dollar door.",
-   "zh": "这根杠杆，读过 LTCM 的故事就不陌生。Archegos 还多走了一步。客户完全可以到好几家银行去做相似的互换。多敲开一家银行的门，就多领到一把能打开 1 亿美元大门的钥匙。",
+   "zh": "LTCM 用过的那根杠杆，各位已经认识了。Archegos 又往前走了一步。客户可以到几家银行，谈几笔相似的互换。照刚才的例子，多敲开一家银行的门，多领一把能开 1 亿美元大门的钥匙。",
    "ja": "このてこにはＬＴＣＭで見覚えがある。アルケゴスの話には、もう一段仕掛けがある。顧客は同じような契約をいくつもの銀行と結べる。銀行を一つ回るたびに、1億ドルの扉を開く鍵をもう一本もらえる。"
   },
   {
    "id": "75",
    "kind": "p",
    "en": "The client walks through all of them. And unless the banks adequately understand the client's consolidated exposure, none necessarily knows how enormous the building has become.",
-   "zh": "客户一扇一扇走了进去。银行各发各的钥匙，谁也没把账拼全的话，谁知道这栋楼到底盖到了多大？",
+   "zh": "客户一扇一扇地走了进去。发钥匙的人要是没把各家的账合到一起算，站在自家门口，看得出整栋楼盖到了多大吗？",
    "ja": "顧客は扉という扉をくぐる。銀行のほうは、よその分まで勘定を寄せ集めてみない限り、建物がどれほど大きくなったか見当もつかない。"
   },
   {
@@ -305,7 +347,7 @@
    "id": "78",
    "kind": "p",
    "en": "Now we can begin to take the measure of Archegos. In its April 2022 announcement of a civil complaint, the SEC put the firm’s value at roughly $1.5 billion in March 2020, with $10 billion in market exposure. By the peak in March 2021, it said, the value exceeded $36 billion and the exposure stood at approximately $160 billion.",
-   "zh": "这栋楼究竟有多大？美国证交会 2022 年 4 月公布民事起诉的消息时，给了两组数。2020 年 3 月，Archegos 身价约 15 亿美元，市场敞口 100 亿。到 2021 年 3 月的高峰，身价超过 360 亿美元，押在市场上的总额约 1,600 亿。",
+   "zh": "给这栋楼量个尺寸。美国证交会在 2022 年 4 月公布民事起诉的消息，给了两组数。2020 年 3 月，Archegos 身价约 15 亿美元，市场敞口 100 亿。到 2021 年 3 月的顶峰，身价超过 360 亿美元，押在市场上的总额约 1,600 亿。",
    "ja": "では、その建物を測ってみよう。米証券取引委員会が2022年4月、民事提訴を公表した際の数字がある。2020年3月にアルケゴスの価値は約15億ドル、市場にさらしていた額は100億ドル。2021年3月の頂点では、価値は360億ドルを超え、市場へのエクスポージャーは約1,600億ドルに達したという。"
   },
   {
@@ -340,7 +382,7 @@
    "id": "81",
    "kind": "p",
    "en": "Sixteen times the market exposure in about a year. Now consider the stocks on which that fortune was riding. A rise in those very shares could swell the apparent wealth of the family and help it obtain still greater exposure.",
-   "zh": "用了一年左右，市场敞口就滚到了原来的十六倍。再看托住这份家财的那几只股票。偏偏是它们，价钱一涨，家里的纸面财富就跟着涨。凭着新添的身家，又能多做几笔。",
+   "zh": "一年左右，市场敞口长到原来的十六倍。往下看一眼地基吧。撑住这份身家的，偏偏是它押得最重的那几只股票。股票一涨，纸上的身家就涨。拿着新添的身家，又能回银行多做几笔。",
    "ja": "ほぼ一年で市場に賭けた額が16倍。ここで、財産を支えていた一握りの銘柄に目を戻そう。その株が上がれば、一族の帳簿の上で富が膨らむ。膨らんだ富を背景に、さらに株を買い持ちできるようになる。"
   },
   {
@@ -394,35 +436,35 @@
    "id": "87",
    "kind": "p",
    "en": "We met a version of that feedback at Amaranth. Here the story also involves deception. In 2024 a jury convicted Hwang of fraud and market manipulation. The distinction matters. A large trade can move the price without being unlawful. A portfolio can be dangerously fragile without anyone telling a lie.",
-   "zh": "在 Amaranth 那里，我们见过类似的回路。这一回，故事里还多了欺骗。2024 年，陪审团裁定比尔·黄犯有欺诈和操纵市场等罪。这个分别要紧。大单挪动了市价，未必就犯法。一座投资组合要塌，也用不着先有人撒谎。",
+   "zh": "不凋花那一场，咱们见过相似的回路。这一回，还多了一件事，欺骗。2024 年，陪审团裁定比尔·黄犯有欺诈和操纵市场等罪。两件事得分开看。大单推得动行情，未必就犯法。一套投资组合撑不住，也用不着先有人撒谎。",
    "ja": "アマランスでも似た循環を見た。ここには、だますという行為が加わった。2024年、陪審はフアンに詐欺や相場操縦などで有罪の評決を下す。この区別は大事だ。大口の売買で値が動いても違法とは限らない。誰もうそをつかなくても、運用が危ういほどもろくなることはある。"
   },
   {
    "id": "91",
    "kind": "p",
    "en": "One can exist without the other. Together, they can produce an exceptionally dangerous illusion of wealth.",
-   "zh": "两件事，单来哪件都行。一旦凑齐，眼前这份叫人艳羡的身家，也许就是最危险的幻觉。",
+   "zh": "可一旦两样碰齐，越叫人羡慕的那份身家，越可能是一场要命的幻觉。",
    "ja": "片方だけでも起きる。重なったとき、目の前にある富は、きわめて危うい幻になりうる。"
   },
   {
    "id": "93",
    "kind": "h",
    "en": "05 · The Banks That Saw Only Their Own Windows",
-   "zh": "05　每家银行都只看得见自家的窗口",
+   "zh": "05　七座塔，七扇窗",
    "ja": "05　自分の窓からしか見なかった銀行"
   },
   {
    "id": "94",
    "kind": "p",
    "en": "Imagine seven towers surrounding a building. From each tower, an observer can see one side of the building.",
-   "zh": "想象有七座塔，围着中间一栋楼。每座塔上一个人，从窗口刚好看清楼的一面。",
+   "zh": "想象一下，七座高塔，围着中间一栋楼。每座塔上一个人，推开窗，刚好看清对面的一堵墙。",
    "ja": "一つの建物を七つの塔が囲んでいる。塔ごとに見張りがいて、それぞれの窓からは建物の一面がくっきり見える。"
   },
   {
    "id": "96",
    "kind": "p",
    "en": "Nobody can see its entire structure. That is a useful metaphor for the fragmented counterparty relationships of Archegos.",
-   "zh": "谁也看不全。Archegos 跟各家银行分头做买卖，颇像这番光景。",
+   "zh": "七个人，谁也画不出全貌。Archegos 分头找银行做买卖，像极了这幅图。",
    "ja": "どの窓からも全体は見えない。アルケゴスがそれぞれの取引相手と個別に結んだ関係は、この光景に似ている。"
   },
   {
@@ -484,56 +526,56 @@
    "id": "99",
    "kind": "p",
    "en": "Each bank had its own contracts. Each had its own collateral. Each had its own commercial relationship with the client. Yet all were exposed to some of the same underlying securities and the same source of repayment.",
-   "zh": "各家签各家的合同，收各家的抵押品，做各家的客户生意。可顺着账本往下翻，碰上的是那几只眼熟的股票。到了还钱那天，等的也是同一个人。",
+   "zh": "各家签各家的合约，收各家的抵押品，挣各家的客户钱。顺着账本往下翻，碰上的都是那几只眼熟的股票。到了还钱那天，等的也是同一个人。",
    "ja": "契約書は別々だ。受け取る担保も、顧客との付き合いも一社ずつ違う。ところが、たどっていくと同じ銘柄が顔を出す。支払いの当てにしている懐も同じだ。"
   },
   {
    "id": "103",
    "kind": "p",
    "en": "The SEC subsequently alleged that Archegos supplied misleading information about its concentration, available liquidity and total exposure to obtain additional trading capacity. The later criminal proceedings established fraudulent conduct against multiple counterparties. However, the banks were not entirely without information.",
-   "zh": "美国证交会后来指控，Archegos 想从银行多拿交易额度，在持仓有多集中、手里有多少活钱、总共押了多大这几件事上误导了银行。后来的刑事审判认定，欺诈牵涉多家交易对手。话说回来，银行也并非两眼一抹黑。",
+   "zh": "美国证交会后来指控，Archegos 为了从银行多拿交易额度，在仓位有多集中、手里有多少活钱、总共押了多大这几件事上误导了银行。后来的刑事审判认定，欺诈牵涉多家交易对手。可要说银行在自己的窗前什么都没看见，也冤枉了那些盯着看的人。",
    "ja": "米証券取引委員会はのちに、アルケゴスが取引枠を広げてもらうため、銘柄の集中度、すぐに使える資金、取引の総額について相手を誤らせる情報を渡したと訴えた。刑事裁判でも複数の取引相手に対する詐欺が認定された。もっとも、銀行の側にも見えていたものはあった。"
   },
   {
    "id": "106",
    "kind": "p",
    "en": "Credit Suisse’s investigation found that the bank had seen grave warnings about concentration and leverage for months. Here is the first great lesson of Archegos for a lender.",
-   "zh": "瑞士信贷自己查了才发现，仓位太集中、杠杆太高，行里几个月前就有了相当严重的警讯。Archegos 给放贷人上的第一堂课，就从这里开始。",
+   "zh": "瑞士信贷回头一查，早在几个月前，行里就有人对仓位过分集中、杠杆过高发出过相当严重的警讯。Archegos 给放贷人上的头一课就在这扇窗前。",
    "ja": "クレディ・スイスが調べると、銘柄の集中と借り入れの大きさについて、行内には何カ月も前から深刻な警告が届いていた。アルケゴスから貸し手が学ぶ最初の教訓はここにある。"
   },
   {
    "id": "108",
    "kind": "p",
    "en": "Incomplete visibility is not the same thing as complete ignorance. A lender may lack the entire picture while already possessing more than enough evidence to recognize extraordinary danger.",
-   "zh": "看不全，跟什么都看不见，差得远。就手里这一角，也许已经够你看出要出大事了。",
+   "zh": "哪怕看不全整栋楼，眼前这堵墙上，裂缝兴许已经够宽了。",
    "ja": "全体を見渡せないことと、何一つ見えないこととは、ずいぶん違う。窓から見える一角だけで、ただならぬ危険を知るには十分なことがある。"
   },
   {
    "id": "110",
    "kind": "quote",
    "en": "The absence of complete information is not a justification for ignoring the information that exists.",
-   "zh": "不能拿还没到手的证据，打发掉已经摆在桌上的证据。",
+   "zh": "还有证据没到手，怎么就成了把桌上这份证据推到一边的理由？",
    "ja": "まだ届かない資料を理由に、机の上にある資料を脇へよけてはいけない。"
   },
   {
    "id": "112",
    "kind": "h",
    "en": "06 · The Television Company That Became a Financial Monolith",
-   "zh": "06　撑住一座金融帝国的电视公司",
+   "zh": "06　楼底下有家电视公司",
    "ja": "06　金融帝国の大黒柱になったテレビ会社"
   },
   {
    "id": "113",
    "kind": "p",
    "en": "Our camera now leaves the banks and enters an apparently unrelated industry. Television. ViacomCBS owned a collection of media businesses, including television networks, film production and streaming operations. During early 2021, its share price began an extraordinary ascent.",
-   "zh": "镜头暂且离开银行，去一个看上去八竿子打不着的行当，电视。维亚康姆哥伦比亚广播公司，英文名 ViacomCBS，旗下有电视网，拍电影，也做流媒体。2021 年初，它的股票忽然拾级而上，越爬越快。",
+   "zh": "先离开银行，到电视台去。维亚康姆哥伦比亚广播公司，英文名 ViacomCBS，旗下有电视网，拍电影，也做流媒体。2021 年开年，它的股价一级一级往上爬，越爬越快。",
    "ja": "カメラを銀行から、縁もゆかりもなさそうなテレビの世界に移そう。バイアコムＣＢＳは放送網を持ち、映画を製作し、動画配信も手がけていた。2021年の年明けから、この会社の株がものすごい勢いで上がり始めた。"
   },
   {
    "id": "117",
    "kind": "p",
    "en": "According to historical observations reproduced in the SEC complaint, the stock rose from approximately $40 in early January to around $100 by March 22.",
-   "zh": "证交会起诉书列出的行情是，1 月初一股约 40 美元，到 3 月 22 日，已经站到 100 美元上下。",
+   "zh": "照证交会起诉书列的行情，一月初，一股约 40 美元。到 3 月 22 日，已经站到 100 美元上下。",
    "ja": "米証券取引委員会の訴状に載る株価を追うと、1月初めにおよそ40ドルだった一株が、3月22日には100ドルほどになった。"
   },
   {
@@ -573,42 +615,42 @@
    "id": "120",
    "kind": "p",
    "en": "For shareholders watching the ascent, the rising price might have suggested growing enthusiasm about the company's prospects. For the banks providing swap exposure, it could appear to strengthen their client's financial position. For Archegos, it increased the marked value of an exceptionally concentrated investment. But the extraordinary ascent created a new form of dependency.",
-   "zh": "股东看见这条上坡路，也许觉得市场越来越看好公司的前程。做互换的银行看了，觉得客户的家底又厚了。到了 Archegos 账上，一笔原本就重得吓人的仓位，如今又值钱了许多。可沿着这条上坡路，它也把自己的命运交了出去。",
+   "zh": "同一条上坡线，三种好消息。股东看了，兴许觉得市场越来越看好公司的前程。签互换的银行看了，客户家底又厚了。翻开 Archegos 的账，原本就重得吓人的一笔仓位，如今又值钱了许多。可沿着这条上坡路，它也把自己的命运渐渐交到了别人手里。",
    "ja": "株主の目には、会社の将来に寄せる期待が高まったように映ったかもしれない。スワップを引き受けた銀行には、顧客の懐が豊かになったように見える。アルケゴスでは、もともと偏っていた持ち高の評価額が一段と膨らんだ。その坂を上るあいだに、いつしか身動きの自由を失い始めていた。"
   },
   {
    "id": "124",
    "kind": "p",
    "en": "The continuing financial health of the family office became increasingly sensitive to the continuing market prices of a handful of companies. ViacomCBS was not merely an investment anymore. It had become part of the load-bearing structure of an invisible financial empire. And then the company did something perfectly ordinary.",
-   "zh": "一家家族办公室能不能撑下去，越来越要看那几家公司的股票明天还值不值这个价。ViacomCBS 从一笔投资，变成了隐形帝国的一根承重柱。接下来，这家公司做了件再平常不过的事。",
+   "zh": "这家家族办公室能不能撑下去，越来越得看那几只股票明天还值不值这个价。ViacomCBS 从一笔投资，长成了隐形帝国的一根承重柱。接着，电视公司做了一件再寻常不过的事。",
    "ja": "ファミリーオフィスの台所が持つかどうかは、数社の株が明日もその値を保つかにますますかかってきた。バイアコムＣＢＳは、一投資先から、見えない帝国を支える柱になっていた。そこへ、この放送会社がごく当たり前の決定を下した。"
   },
   {
    "id": "128",
    "kind": "p",
    "en": "It decided to raise capital.",
-   "zh": "它要融资。",
+   "zh": "趁着价钱好，它打算筹一笔钱。",
    "ja": "増資をする。"
   },
   {
    "id": "129",
    "kind": "h",
    "en": "07 · Monday, March 22. The First Crack.",
-   "zh": "07　3 月 22 日，星期一，第一道裂缝",
+   "zh": "07　三月二十二日，星期一，裂缝",
    "ja": "07　3月22日、月曜日。最初の亀裂"
   },
   {
    "id": "130",
    "kind": "p",
    "en": "ViacomCBS proposes to raise $3 billion, $2 billion in common stock and $1 billion in mandatory convertible preferred stock. It is an ordinary way to finance expansion. For Archegos the consequences could be devastating. Investors now have a new supply of securities to reckon with. ViacomCBS shares fall approximately 10% the next trading day.",
-   "zh": "ViacomCBS 打算发 20 亿美元普通股，再发 10 亿美元强制可转优先股，合计 30 亿。想扩张，上市筹钱，很平常。可对 Archegos，这一下也许是致命的。市场忽然要消化一大批新证券。下一个交易日，ViacomCBS 股价跌了约一成。",
+   "zh": "ViacomCBS 宣布筹划发行 20 亿美元普通股，再加 10 亿美元强制可转优先股，合计 30 亿。公司想扩张，在市场上筹钱，合情合理。可市场得张嘴吞下这么大一批新证券。下一个交易日，ViacomCBS 股价跌了约一成。Archegos 脚下那根柱子，晃了一晃。",
    "ja": "バイアコムＣＢＳが発表した計画は、普通株20億ドル、強制転換型優先株10億ドル、合わせて30億ドルの調達だ。事業を広げる会社にはごく普通の資金調達が、アルケゴスには致命傷になりかねない。投資家は新たな供給を計算に入れる。翌取引日、株はおよそ1割下がった。"
   },
   {
    "id": "134",
    "kind": "p",
    "en": "According to the SEC complaint, Archegos's ending capital declines from $36.2 billion to $32.7 billion on March 23, while it faces $2.5 billion in margin calls due the next day.",
-   "zh": "据证交会起诉书，3 月 23 日收盘一算，Archegos 的资本已从 362 亿美元掉到 327 亿。第二天还有 25 亿美元的保证金等着补。",
+   "zh": "据证交会起诉书，3 月 23 日收市一算，Archegos 的资本从 362 亿美元掉到 327 亿。到了第二天，还有 25 亿美元保证金等着补。",
    "ja": "訴状によると、3月23日が終わってみると、アルケゴスの資本は362億ドルから327億ドルに減っていた。翌日にはさらに25億ドルの証拠金を差し入れるよう求められていた。"
   },
   {
@@ -640,21 +682,21 @@
    "id": "136",
    "kind": "p",
    "en": "There is a particularly fascinating asymmetry here. The media company can decide to issue shares because doing so may serve its own business interests. The family office has no authority to prevent that decision. Yet its financial survival has become extraordinarily sensitive to the consequences.",
-   "zh": "这里有个很有意思的不对称。电视公司觉得发行股票对自己的生意有利，便可以发行。家族办公室拦不住它。偏偏前者做完决定，后者能不能活下来，就得看这个决定激起多大的浪。",
+   "zh": "这里的不对称，耐人寻味。电视公司认为发股票对自己的生意有好处，它就能发。家族办公室拦不住。电视公司作完决定，掀起的浪头有多高，却可能决定那家办公室的生死。",
    "ja": "面白いほど釣り合いが取れていない。テレビ会社は自社の仕事に役立つと思えば株を発行できる。ファミリーオフィスに差し止める権限はない。ところが、その決定の波紋ひとつで、こちらは存続さえ危うくなる。"
   },
   {
    "id": "140",
    "kind": "p",
    "en": "Archegos has acquired enormous economic exposure without acquiring corresponding control over the events that determine its value. And when those events begin moving against it, the mechanisms that previously supported its expanding fortune begin operating in reverse.",
-   "zh": "Archegos 把股价的涨跌揽了一大把在身上，决定股价的事，却没多出多少发言权。眼下风向一变，先前帮它把家财滚得越来越大的那套机关，就开始倒着转了。",
+   "zh": "Archegos 把股价涨跌揽了一大把在身上。轮到那些能决定股价的事，手里却没多出几票。现在，先前帮它把家财滚得越来越大的那台机器，忽然换了挡。",
    "ja": "アルケゴスは莫大な額の値動きを引き受けた。値を左右する出来事については、それに見合う発言権を得られなかった。風向きが変わると、財産を大きくしてくれた仕組みが逆に働き始めた。"
   },
   {
    "id": "142",
    "kind": "p",
    "en": "Falling prices reduce marked wealth. Declining wealth undermines financial flexibility. Margin obligations consume available cash. The institution becomes less capable of maintaining the positions upon which its remaining wealth depends.",
-   "zh": "股价落，身家缩水，腾挪的余地跟着小了。补保证金又抽走了手头的现金。剩下的身家全靠那几笔仓位撑着，它却越来越没本事保住那些仓位了。",
+   "zh": "股价一跌，身家瘦了一圈，腾挪的余地也小了一圈。追保通知接着抽走现钱。余下的家底全指着那几笔仓位撑住，偏偏它越来越没力气护住这些仓位了。",
    "ja": "値下がりで資産の評価額が減り、資金を工面する余地が狭まる。追い証が手元の現金を吸い取る。残る財産を支える頼みの持ち高を、維持する力そのものが失われていく。"
   },
   {
@@ -668,35 +710,35 @@
    "id": "147",
    "kind": "h",
    "en": "08 · The Difference Between Wealth and Money",
-   "zh": "08　身价和手头的钱",
+   "zh": "08　身价百亿，账单付不起",
    "ja": "08　財産と手元の金"
   },
   {
    "id": "148",
    "kind": "p",
    "en": "This is the scene in which I would interrupt our film and ask the audience an apparently ridiculous question. Can someone worth ten billion dollars be unable to pay a bill?",
-   "zh": "电影演到这里，我想按一下暂停，问观众一句听起来很傻的话。一个身价 100 亿美元的人，会不会连一张账单都付不起？",
+   "zh": "放到这里，我想按一下暂停，问观众一句听着很傻的话。一个身价 100 亿美元的人，会不会连张到期的账单都付不起？",
    "ja": "ここで上映をいったん止めて、客席にばかみたいな質問を一つしたい。100億ドルの財産を持つ人が、一枚の請求書を払えないことなどあるだろうか。"
   },
   {
    "id": "150",
    "kind": "p",
    "en": "Absolutely. A person may own valuable buildings, investments, businesses and financial claims. But a creditor demanding cash does not necessarily accept a valuation statement in its place. Wealth and immediately available liquidity are different economic objects.",
-   "zh": "太会了。名下有大楼，有投资，有公司，有一沓沓将来能收钱的凭据。可人家今天来收的是现金，你递过去一份估值报告，他肯拿着走吗？家底多厚和今天掏得出多少钱，得分开问。",
+   "zh": "太会了。名下有楼，有公司，有一沓沓将来能收钱的凭据。可是人家今天登门来收现钱，你递过去一本刚印好的估值报告，猜猜他肯不肯捧回家？问家底有多厚，和问今天掏得出多少，是两道题。",
    "ja": "いくらでもある。ビルも、投資した株も、会社も、いずれ金を受け取る権利も持っている。だが、今日現金を受け取りに来た人が、代わりに資産の鑑定書を持って帰ってくれるだろうか。財産の大きさと今すぐ使える金の額は、別々に聞く必要がある。"
   },
   {
    "id": "154",
    "kind": "p",
    "en": "During the Archegos crisis, this distinction became particularly dramatic. On March 25, Archegos told Credit Suisse that an earlier cash reserve of approximately $6–7 billion had already been consumed by margin obligations to other prime brokers. That evening, it reported remaining equity of approximately $9–10 billion against gross market exposure of $120 billion.",
-   "zh": "3 月 25 日，Archegos 跟瑞士信贷说，原本备下了约 60 亿到 70 亿美元活钱，都拿去给别的主经纪商补保证金了。当晚开会，它又报了两个数。净资产还剩约 90 亿到 100 亿美元，市场总敞口 1,200 亿美元。",
+   "zh": "3 月 25 日，Archegos 告诉瑞士信贷，原本备下的约 60 亿到 70 亿美元活钱，都拿去给别的主经纪商补保证金了。当晚开会，它又报了两个数。还剩约 90 亿到 100 亿美元净资产，市场总敞口 1,200 亿美元。",
    "ja": "3月25日、アルケゴスはクレディ・スイスに、自由に使えた60億から70億ドルほどの現金は、よそのプライムブローカーへの追い証に使い切ったと伝えた。その夜、電話で報告した自己資本の残りはおよそ90億から100億ドル。売り買いを合わせた総エクスポージャーは1,200億ドルだった。"
   },
   {
    "id": "157",
    "kind": "p",
    "en": "Those were representations made by the distressed firm during the emergency discussions, not independently audited valuations.",
-   "zh": "这些数是火烧眉毛时当事人自己报的，没经过独立审计。",
+   "zh": "火烧眉毛时，客户自己报的数。没有独立审计师在旁边替它签字。",
    "ja": "追い詰められた当人が緊急協議で告げた数字だ。第三者の監査を経た評価額ではない。"
   },
   {
@@ -738,14 +780,14 @@
    "id": "159",
    "kind": "p",
    "en": "The family office could still claim billions of dollars in equity while simultaneously being unable to satisfy immediate contractual obligations. Its financial empire had enormous theoretical value. Its treasury had become incapable of supporting it. This is one of the fundamental distinctions between solvency and liquidity.",
-   "zh": "嘴上还能报出几十亿美元净资产，眼下合同里到期的款却付不出来。帝国在纸上还值老大一笔钱，金库已经养它不起。说一家公司有没有偿付能力，和问它流动性好不好，分别就在这儿。",
+   "zh": "还能报出几十亿美元的净资产，眼下那张单子却已付不起了。帝国在纸上依旧值钱，金库已经养不起它。这正是偿付能力和流动性的分别。",
    "ja": "何十億ドルも純資産が残っていると言いながら、今日が期日の金を契約どおりに出せない。帳簿の上では大変な値打ちを持つ帝国を、金庫が支えきれなくなった。支払いの裏づけになる財産と、流動性との違いがここにある。"
   },
   {
    "id": "163",
    "kind": "p",
    "en": "Balance-sheet solvency asks whether assets cover liabilities. Liquidity asks whether the money will be there when the bill falls due. A shortage of cash can force sales at prices that turn a seemingly solvent balance sheet upside down.",
-   "zh": "论账面偿付能力，问的是资产够不够抵债。论流动性，还得加三个字，到期时。钱要是晚来一步，逼出来的贱卖，就能叫一家原本看着抵得上债的公司真的资不抵债。",
+   "zh": "账面上有没有偿付能力，要看资产够不够抵债。问到流动性，得在后头添三个字，到期时。钱来得晚一步，逼出一场贱卖，原本账面还抵得上债的公司，这下真资不抵债了。",
    "ja": "貸借対照表を見て、資産で負債をまかなえるかを問うことはできる。流動性には「期日に間に合うか」という問いが加わる。手元の金が切れて安売りを強いられると、資産超過に見えた会社が債務超過に転じることがある。"
   },
   {
@@ -759,28 +801,28 @@
    "id": "168",
    "kind": "h",
    "en": "09 · The Bank That Returned $2.4 Billion",
-   "zh": "09　那家退回 24 亿美元的银行",
+   "zh": "09　那家把二十四亿退回去的银行",
    "ja": "09　24億ドルを返した銀行"
   },
   {
    "id": "169",
    "kind": "p",
    "en": "Before we return to the emergency conference, we must examine a decision made by one of the lenders during the preceding weeks. Because the fate of Credit Suisse was not determined entirely on March 25.",
-   "zh": "先别急着回到那通电话。得看看其中一家债主在此前几周里做的一个决定。瑞士信贷的命运，哪是 3 月 25 日一天定下来的。",
+   "zh": "回那通电话之前，先看看其中一位债主在前几周签过的付款单。瑞士信贷的命运，哪是三月二十五日一个晚上定下来的。",
    "ja": "電話会議に戻る前に、貸し手の一行がその数週間前に下した判断を見ておこう。クレディ・スイスの運命には、3月25日よりずっと前から伏線がある。"
   },
   {
    "id": "171",
    "kind": "p",
    "en": "It had been developing for years. In 2019, Credit Suisse agreed to reduce the standard initial margin on Archegos's prime-financing swaps from an average of approximately 20% to 7.5%. During the subsequent expansion of the portfolio, the bank considered introducing more responsive margin requirements that would better reflect concentration, volatility and liquidity. The proposed changes were never successfully implemented before the collapse.",
-   "zh": "伏笔埋了好几年。2019 年，瑞士信贷同意把给 Archegos 做融资的互换合约的标准初始保证金降到 7.5%，原先平均要 20% 左右。后来仓位越做越大，行里琢磨着，得让保证金跟着变才行。持股有多集中，价格跳得多凶，东西好不好卖，都该算进去。可直到出事，新办法也没真正用起来。",
+   "zh": "伏笔得往前找好几年。2019 年，瑞士信贷同意把给 Archegos 做融资的互换合约的标准初始保证金降到 7.5%，先前平均要 20% 左右。后来买卖越做越大，行里想，得给保证金装个升降机。持股有多集中，股价跳得多凶，东西好不好脱手，都该算进去，跟着行情升降。出事那天，新办法还没真正用上。",
    "ja": "2019年、クレディ・スイスはアルケゴス向けのプライム・ファイナンスのスワップで、平均約20％だった当初証拠金率を標準7.5％に引き下げることに応じた。その後、取引が膨らむにつれて、銘柄の偏りや値動きの大きさ、売りやすさに応じて証拠金を変える案が行内で検討された。破綻の日まで、案は実行に移らなかった。"
   },
   {
    "id": "175",
    "kind": "p",
    "en": "Then, between March 11 and March 19, 2021, Credit Suisse transferred approximately $2.4 billion in variation margin to Archegos as its positions appreciated. The payments reflected contractual obligations, but subsequent investigations found that the bank had failed to make adequate use of available mechanisms for strengthening its collateral protection.",
-   "zh": "2021 年 3 月 11 日至 19 日，仓位升值，瑞士信贷应客户要求，把约 24 亿美元的变动保证金付给了 Archegos。按合同，客户有权来取。后来查下来，银行手里原有些办法可以多留一道保障，却没用足。",
+   "zh": "2021 年 3 月 11 日至 19 日，仓位升了值，应客户要求，瑞士信贷把约 24 亿美元变动保证金付给了 Archegos。按合同，这钱客户有权来取。事后一查，银行本来有些办法能替自己多留一道保险，可惜没用足。",
    "ja": "2021年3月11日から19日、持ち高の値上がりを受け、クレディ・スイスは請求に応じて変動証拠金約24億ドルをアルケゴスに支払った。顧客には契約上、請求する権利があった。一方で銀行は、担保を厚くするために使えた手を十分に打っていなかったと後の調査でわかった。"
   },
   {
@@ -813,28 +855,28 @@
    "id": "178",
    "kind": "p",
    "en": "There is something almost unbearable about the chronology. The bank transfers billions to its client during the final days of the boom. Days later, it discovers that the client cannot provide the billions it now requires. The contractual machinery continues operating.",
-   "zh": "把这几个日子排在一起看，简直叫人受不了。行情最好的末尾几天，银行给客户汇去几十亿。几天一过，银行要收几十亿，客户却交不出来了。合同那部机器还在一丝不苟地转。",
+   "zh": "把两张日历叠起来看，叫人心里直发紧。行情最好的末尾几天，银行往客户手里汇了几十亿。隔了几天，银行伸手去收几十亿，客户两手一摊。那部叫合同的机器，还在一丝不苟地转。",
    "ja": "日付を並べてみると、やりきれない。好相場の最後の数日に、銀行は何十億ドルも顧客に送った。数日後、今度は銀行が何十億ドルも必要になり、顧客には出せないとわかる。契約の歯車は律儀に回っていた。"
   },
   {
    "id": "182",
    "kind": "p",
    "en": "But the financial assumptions underlying it have changed. Credit Suisse's experience reveals an additional danger within counterparty lending.",
-   "zh": "靠着它运转的那些假设，早就换了样。这笔生意里还藏着放贷人得提防的另一种风险。",
+   "zh": "当初指望它能转得顺当的种种条件，却早就换了样。这里还藏着放贷人最该提防的一桩怪事。",
    "ja": "ただ歯車を支える前提が変わっていた。貸し手が用心したい、もう一つの危険がここにのぞく。"
   },
   {
    "id": "184",
    "kind": "h",
    "en": "Wrong-way risk",
-   "zh": "错向风险 · 越需要保护，保护越薄",
+   "zh": "错向风险　越要它保护，保护越薄",
    "ja": "誤方向リスク　頼みの綱が同時に切れる"
   },
   {
    "id": "185",
    "kind": "p",
    "en": "Suppose you lend money to someone whose ability to repay depends heavily upon the value of the very assets protecting your loan. When those assets fall in value, two things happen simultaneously. Your collateral becomes less valuable. Your borrower's ability to compensate you deteriorates.",
-   "zh": "假设有人向你借钱，指着一批资产挣钱还你。这批资产又恰好押在你这儿。东西一跌价，两处同时漏水。抵押品不值钱了，借钱的人也更没本事补上差额。",
+   "zh": "有人跟你借钱，指着一批资产替他挣钱还债。这批资产，恰好又押在你手里。价钱一跌，两处同时漏水。抵押品不值钱了，借钱的人也更没本事来填那个窟窿。",
    "ja": "ある人に金を貸した。その人が返す当てにしている資産を、あなたは担保にもらっている。その値が下がると二つのことが一度に起きる。担保の値打ちが落ち、借り手が穴を埋める力も落ちる。"
   },
   {
@@ -884,14 +926,14 @@
    "id": "190",
    "kind": "p",
    "en": "A conventional hedge may offset the market risk of a swap while the client remains able to perform. Once the client defaults, the hedge itself can become an enormous concentrated stock portfolio that the bank must dispose of.",
-   "zh": "在互换里，只要客户履约，银行手上的对冲仓往往能抵掉行情风险。等客户一违约，那层保护就可能露出另一副面孔。原来是一大堆押在少数几只股票上的实仓，等着银行自己拿去卖。",
+   "zh": "做互换，只要客户照约付钱，银行手里那批拿来对冲的股票，往往能把行情的冲击抵掉。等客户一违约，把「对冲」这张标签揭开，底下赫然是一大堆真股票，偏又集中在那么几个名字上。谁去卖？",
    "ja": "スワップで顧客が約束を守るうちは、銀行は現物株を持てば相場のリスクを相殺できる。ひとたび顧客が払えなくなると、ヘッジは姿を変える。少数の銘柄に偏った大量の現物株が手元に残り、自分で処分しなければならない。"
   },
   {
    "id": "192",
    "kind": "p",
    "en": "The protection has changed character. And so has the bank. It is no longer merely a provider of financial services. It has become an involuntary investor in the same distressed securities.",
-   "zh": "保护变了样。银行也变了样。刚才还在替人做金融服务，转眼自己成了这批烫手股票的投资人，想不当都不行。",
+   "zh": "只好银行自己去。刚才还是个替人办事、收点费用的金融服务商，转眼成了这批烫手股票的投资人，推都推不掉。",
    "ja": "備えの正体が変わり、銀行の立場も変わった。さっきまで金融サービスを提供していた銀行が、いまや頼みもしないのに、困りものの株の投資家になっている。"
   },
   {
@@ -905,28 +947,28 @@
    "id": "197",
    "kind": "p",
    "en": "And now we return to our opening scene. Thursday evening. A collection of investment banks is confronting a common disaster. Archegos proposes a standstill agreement that would allow its positions to be unwound more gradually.",
-   "zh": "现在回到开场那一幕。星期四傍晚，几家投行面对同一场灾难。Archegos 提议，大家先别宣布它违约，约定暂缓行动，容它一点点把仓位退出来。",
+   "zh": "现在，让开场那通电话接着往下打。星期四傍晚，几家投行面前摊着同一场灾难。Archegos 提议，眼下谁都先别宣布它违约。约个大家都不动手的期限，容它一点一点把仓位退出来。",
    "ja": "冒頭の場面に戻ろう。木曜の夕方、いくつもの投資銀行が同じ災難に直面していた。アルケゴスが猶予を求める。持ち高を少しずつ解消する間、各社が債務不履行の認定を見合わせる協定を結んでくれないか。"
   },
   {
    "id": "201",
    "kind": "p",
    "en": "The proposal contains an attractive economic argument. If the banks sell their shares slowly, they may preserve more of their value. But it also contains a fundamental weakness. Every bank must trust the others not to sell first.",
-   "zh": "算账倒说得通。慢慢卖，价钱也许能保住不少。只难在一个地方。每家银行都得信得过别家，信它们不会偷偷先卖。",
+   "zh": "经济账算得通。慢慢卖，价钱兴许还能保住不少。难就难在，每家银行都得相信电话线另一头的同行，挂了电话不会转身先去卖。",
    "ja": "理屈は通っている。ゆっくり売れば値を保てるかもしれない。難点が一つ。どの銀行も、ほかの銀行が先に売ったりしないと信じなければならない。"
   },
   {
    "id": "205",
    "kind": "p",
    "en": "Imagine two institutions, each holding an identical portfolio of shares following the default of a common client. If both cooperate, the market may be able to absorb their holdings gradually. If one sells while the other waits, the early seller may achieve better prices. If both sell immediately, their combined transactions may depress the market dramatically.",
-   "zh": "设想两家银行，客户是同一家，客户一倒闭，两家手里就各剩下一份一模一样的股票。两家肯等，市场也许能慢慢接住。一家等，一家抢先卖，抢跑的那家也许能卖个好价钱。要是两家抢着出手，合起来的卖盘能把价钱打下好大一截。",
+   "zh": "假定只有两家银行。一个客户倒了，留给两家的，是两份一模一样的股票。两家肯等，市场有工夫慢慢接。一家等，一家先走，先走的没准卖个好价。两家抢着跑，涌出来的股票又能把价钱压下好大一截。",
    "ja": "同じ顧客が行き詰まり、二行の手元にまったく同じ株の組み合わせが残ったとしよう。どちらも待てば、市場は少しずつ吸収できるかもしれない。片方が待つ間にもう一行が売れば、売ったほうはいい値が取れる。両方が先を争って売れば、売り物が重なって相場を大きく崩しかねない。"
   },
   {
    "id": "209",
    "kind": "p",
    "en": "This is a financial version of the Prisoner's Dilemma, one of the most celebrated problems in game theory.",
-   "zh": "博弈论里大名鼎鼎的囚徒困境，如今坐到了银行的会议桌前。",
+   "zh": "博弈论里大名鼎鼎的两名囚徒，今晚坐进了投行的会议室。",
    "ja": "ゲーム理論でおなじみの囚人のジレンマが、銀行の会議の席に現れた。"
   },
   {
@@ -940,49 +982,62 @@
    "id": "211",
    "kind": "p",
    "en": "Study the numbers for a moment. Mutual cooperation produces combined losses of $40. Mutual immediate selling produces combined losses of $80. Yet each individual bank has a financial incentive to sell, regardless of what the other bank chooses.",
-   "zh": "先把表里的数看仔细。两家都等，合起来亏 40 美元。两家都抢着卖，合起来亏 80 美元。可你若只管一家银行，无论对手怎么选，你都有理由先卖。",
+   "zh": "表里这两家都等，加起来亏 40 美元。两家都抢，合起来亏 80。可要是只把其中一家银行交给你管，劳驾，用手遮住另一家的损失，再挨格看过去。无论对手挑哪条路，你都有理由先卖。",
    "ja": "数字をよく見てほしい。二行とも待つと損は合計40ドル。両方がすぐに売ると合計80ドルになる。それでも、自分の銀行一行の勘定を預かる身なら、相手がどちらを選んでも売るほうが得だ。"
   },
   {
    "id": "215",
    "kind": "p",
    "en": "The individually rational outcome is collectively inferior. In game theory, this is an example of a Nash equilibrium that is not socially optimal. Archegos was not literally a two-player game with fixed payoffs. Its lenders had heterogeneous exposures, different contractual rights and legal constraints on sharing information. Nevertheless, the model captures the central tension of the emergency.",
-   "zh": "各自盘算得很对，凑在一起反倒吃亏。这就是博弈论里一种对大家并不最有利的纳什均衡。现实里的债主远不止两家，钱也不会按一张定好的表来分。各家押的东西不一样，合同给的权利不同，哪些消息能相互通气还得看法律。可那天晚上的难，就难在表里这一格。",
+   "zh": "这样走到的一格，谁单独改主意谁吃亏，合起来却远远没拿到对大家最好的结果。博弈论里一种叫人窝火的纳什均衡。真实的债主多得多，哪家押了什么，合约准许它做什么，法律准许彼此通什么消息，也各有各的讲究。可那天晚上难就难在这一格里。",
    "ja": "一行ずつ理にかなった振る舞いをすると、二行そろって損が増す。全体として最善にならないナッシュ均衡の例だ。実際のアルケゴスをめぐる駆け引きには二行よりずっと多くの相手がいて、受取額も決まってはいなかった。持ち高も契約上の権利も違い、情報の共有には法的な制約もある。それでも、あの晩の難しさはこの表に顔を出している。"
   },
   {
    "id": "219",
    "kind": "p",
    "en": "The banks needed cooperation to preserve collective value. They needed independence to protect themselves.",
-   "zh": "要保住大家的价钱，得大伙儿一条心。要保住自家的钱，又得能自己拿主意。",
+   "zh": "要保住大家的价钱，得拧成一股绳。要保住自家的钱，手上偏又得留着解绳子的自由。",
    "ja": "みんなの財産を守るには足並みをそろえたい。自分の身を守るには自分の判断で動きたい。"
   },
   {
    "id": "221",
    "kind": "quote",
    "en": "The agreement was most valuable precisely when it was least credible.",
-   "zh": "最值钱的那一纸约定，偏在这时候最叫人信不过。",
+   "zh": "一纸约定，偏在最值钱的时候，也最叫人信不过。",
    "ja": "約束がいちばん値打ちを持つとき、約束はいちばん当てにならない。"
+  },
+  {
+   "id": "scene-race",
+   "kind": "scene",
+   "frame": "08-race",
+   "alt": {
+    "en": "At the crossroads the bankers scatter, each briefcase casting a long shadow.",
+    "zh": "十字路口，银行家们各自奔逃，公文包拖着长长的影子。",
+    "ja": "交差点で銀行員たちが四方へ走る。かばんの影が長く伸びる。"
+   },
+   "en": "",
+   "zh": "",
+   "ja": ""
   },
   {
    "id": "222",
    "kind": "h",
    "en": "11 · Friday, March 26. The Great Escape.",
-   "zh": "11　3 月 26 日，星期五，大逃亡",
+   "zh": "11　三月二十六日，星期五，大逃亡",
    "ja": "11　3月26日、金曜日。大脱出"
   },
   {
    "id": "223",
    "kind": "p",
    "en": "The following morning, enormous blocks of stock begin appearing in the market. A block trade is a transaction involving a substantial quantity of securities, often negotiated with institutional buyers rather than executed entirely through ordinary exchange orders. In normal conditions, such transactions can help institutions transfer large positions efficiently. During a financial emergency, however, the price offered by the buyer may include a significant discount.",
-   "zh": "第二天一早，市场上冒出一大批整块出售的股票。这类大宗交易，常常先找机构买家谈妥价钱和数量，不必全拆成交易所里的一笔笔普通订单。平日是个换手的好办法。赶上卖家火烧眉毛，接货的人就可能要打个狠折。",
+   "zh": "第二天早上，股票开始一大块一大块地往市场上端。这种大宗交易，先找机构买家议好数量和价钱，不必拆碎了，逐笔往交易所里送。平常是大户换手的好办法。要是卖家火烧眉毛，接货的人开口那个折扣，也能叫人肉疼。",
    "ja": "翌朝、市場に大きな株の塊がいくつも現れた。ブロック取引といって、大量の株を取引所の通常の注文だけでさばかず、機関投資家などとまとめて売買の交渉をする。平時なら大口の持ち高を効率よく人手に渡せる。ところが売り手に一刻の猶予もなければ、買い手の示す値には大幅な割引が入る。"
   },
   {
    "id": "227",
    "kind": "p",
    "en": "The buyer is accepting inventory and market risk. The seller is purchasing immediate relief. Goldman Sachs and Morgan Stanley were among the institutions that moved rapidly to dispose of Archegos-related positions. Deutsche Bank also escaped with relatively limited damage. Credit Suisse began selling on March 26, but its substantial remaining exposure proved much harder to eliminate.",
-   "zh": "买家接的是一大批存货，外带明天跌价的风险。卖家花钱买的是现在就能脱身。高盛和摩根士丹利很快就动手处置了跟 Archegos 有关的仓位。德意志银行受的伤也轻。瑞士信贷 3 月 26 日就开卖了，可压在手里余下的那一大堆，脱手可难多了。",
+   "zh": "买家抱走一大批存货，外带明天跌价的风险。卖家花钱买到的，是今天就能走。高盛和摩根士丹利很快着手处置跟 Archegos 有关的仓位。德意志银行受的伤也轻。瑞士信贷三月二十六日就开卖了，可压在手里那一大堆余货，往后就难走了。",
    "ja": "買い手が引き受けるのは在庫と値動きの危険だ。売り手が代金を払ってでも欲しいのは、今すぐ肩の荷を下ろすことだ。ゴールドマンとモルガン・スタンレーは早くから処分に動いた。ドイツ銀行の傷も浅くすんだ。クレディ・スイスも3月26日には売り始めていた。だが、大量の売れ残りを抱えたあとの道のりが長かった。"
   },
   {
@@ -1041,28 +1096,28 @@
    "id": "231",
    "kind": "p",
    "en": "Here Archegos parts company with the great short squeezes we will meet later. The distressed positions at the centre of this scene are long. The banks are desperate to find buyers for shares that are becoming more abundant by the minute. In a short squeeze, the desperate order goes the other way.",
-   "zh": "后面还要讲几场大逼空。Archegos 这一场跟它们恰恰反过来。此刻叫人着急的是多头，股票越涌越多，银行满世界找买家。到了逼空，急单子的方向就反了。",
+   "zh": "后面，咱们要看好几场大逼空。先记住这个早晨，等会儿把胶片翻个面。眼下火烧眉毛的是多头，股票越涌越多，银行满世界找人买。逼空的时候，急单子的方向恰好反过来。",
    "ja": "この先で大きな踏み上げ相場をいくつか見る。アルケゴスはそこと向きが逆だ。この場面の焦点は買い持ちの株。刻々と売り物が増えるなか、銀行は必死で買い手を探す。踏み上げ相場では切羽詰まった注文が逆向きになる。"
   },
   {
    "id": "235",
    "kind": "p",
    "en": "The short squeeze and the long liquidation are mirror images. One is a shortage of sellers.",
-   "zh": "逼空和多头被迫平仓，像镜子两面。一面是想买回股票，却找不到足够的卖家。",
+   "zh": "一面，非买回来不可，卖家不够。",
    "ja": "空売りの踏み上げと、買い持ちの投げ売りは鏡に映したようだ。一方では買い戻したくても売り手が足りない。"
   },
   {
    "id": "237",
    "kind": "p",
    "en": "The other is a shortage of buyers. Both can turn the obligation to transact into a formidable source of vulnerability. And on this particular Friday, the lenders discover something uncomfortable about the meaning of a hedge. Their stock holdings had protected them against the positive returns owed to Archegos under the swaps.",
-   "zh": "另一面是想卖，却找不到足够的买家。两面都一样，一笔非做不可的交易，成了别人一眼能看见的软肋。这个星期五，债主们还得重温一遍什么叫对冲。股票涨的时候，银行手里这批股票赚的钱，刚好可以付给互换那头的 Archegos。",
+   "zh": "另一面，非卖掉不可，买家不够。哪一面，非做不可的买卖，都是别人一眼看得见的软肋。这个星期五，银行还得重修一次对冲这门课。股票涨，银行手里的股票赚了钱，刚好拿去付给互换那头的 Archegos。",
    "ja": "もう一方では売りたくても買い手が足りない。どちらも、どうしても売買しなければならないことが弱みになる。この金曜、債権者はヘッジの意味をあらためて思い知らされた。株が上がれば、アルケゴスに渡す値上がり分を、手持ちの株でまかなえた。"
   },
   {
    "id": "241",
    "kind": "p",
    "en": "Once Archegos could no longer pay for negative returns, those same holdings became a source of potential losses. The hedge had not necessarily malfunctioned.",
-   "zh": "可股票跌了，Archegos 赔不出跌掉的那部分，银行手里这批股票就能叫银行赔钱。对冲那一头，也许样样都按设计运转了。",
+   "zh": "股票跌呢？Archegos 赔不出跌掉的那一截，真金白银买回来的股票，就真能叫银行赔钱。对冲那一头，兴许每个零件都照图纸运转了。",
    "ja": "下がった分をアルケゴスが払えなくなると、同じ株が銀行に損をもたらす。ヘッジのほうは、設計どおりに動いていたのかもしれない。"
   },
   {
@@ -1076,14 +1131,14 @@
    "id": "244",
    "kind": "h",
    "en": "12 · The Billion-Dollar Difference Between Thursday and Friday",
-   "zh": "12　星期四和星期五之间，差了几十亿美元",
+   "zh": "12　从星期四到星期五，差了几十亿美元",
    "ja": "12　木曜と金曜を隔てた巨額の差"
   },
   {
    "id": "245",
    "kind": "p",
    "en": "A single borrower failed. Now look at the distances between the figures in Credit Suisse’s July 2021 investigation.",
-   "zh": "倒下去的是同一家客户。请看瑞士信贷 2021 年 7 月的调查里，各家银行的损失差了多远。",
+   "zh": "倒下的是同一家客户。翻开瑞士信贷 2021 年 7 月的调查，看看各家银行留下的伤口，深浅差了多少。",
    "ja": "倒れた借り手は一社だ。2021年7月のクレディ・スイスの調査に並んだ、各社の損の開きを見てほしい。"
   },
   {
@@ -1116,21 +1171,21 @@
    "id": "249",
    "kind": "p",
    "en": "Consider the extraordinary disparity. Credit Suisse and Goldman Sachs participated in the same broad financial ecosystem. Both were internationally sophisticated institutions. Both offered financing and derivatives services.",
-   "zh": "这差距值得多看一眼。瑞士信贷和高盛，同在一个圈子里做生意，同是见惯大场面的跨国投行，融资、衍生品，哪家不是老手？",
+   "zh": "不妨把瑞士信贷跟高盛摆在一处。一个圈子里做买卖，都是见过大场面的跨国投行，融资、衍生品，谁也用不着从头学起。",
    "ja": "この開きにもう少し目を凝らそう。クレディ・スイスもゴールドマンも同じ金融界でしのぎを削ってきた。世界を相手にした手練れ同士だ。資金を融通し、デリバティブを扱う。"
   },
   {
    "id": "253",
    "kind": "p",
    "en": "Both employed people with considerable financial intelligence. Yet their outcomes were radically different. Timing contributed to the disparity, but it was not the only explanation. Original position sizes, collateral arrangements, portfolio composition, risk-management decisions and execution capacity all mattered. Credit Suisse's losses had been accumulating as a possibility long before the first distressed sale.",
-   "zh": "两家都不缺聪明脑袋，结局却是天壤之别。早卖晚卖当然有影响。可原来的头寸有多大，押了多少东西，里头装了哪些股票，以前怎样管风险，真要卖时能不能卖得动，样样都算数。第一笔急售还没出来的时候，瑞士信贷这场大亏的条件，已经凑了很久。",
+   "zh": "两家都不缺聪明脑袋，后来交出来的账单却天差地远。早卖晚卖当然有影响。可当初揽了多少货，装了哪些股票，押下多少担保，平日怎么管风险，急着走时卖不卖得动，哪笔账都算数。第一批急售的股票端上来之前，瑞士信贷这场大亏的条件，已经凑了很久。",
    "ja": "どちらにも金融に明るい人材がいる。それがここまで違う結果になった。売る時機も響いた。だが初めの持ち高の大きさ、担保の取り方、銘柄の内訳、リスク管理の判断、いざというときの執行力もものを言った。最初の投げ売りよりずっと前から、クレディ・スイスで巨額の損が出る条件は整いつつあった。"
   },
   {
    "id": "257",
    "kind": "p",
    "en": "March 26 merely transformed that possibility into reality.",
-   "zh": "3 月 26 日，那种可能成了真事。",
+   "zh": "3 月 26 日，纸上的可能变成了真事。",
    "ja": "3月26日、ありえた話が現実になった。"
   },
   {
@@ -1144,21 +1199,21 @@
    "id": "259",
    "kind": "p",
    "en": "The traditional image of a margin call is wonderfully simple. The lender possesses power.",
-   "zh": "人们想起追缴保证金，脑子里的画面简单得很。债主说了算。",
+   "zh": "平常人一想起追加保证金，脑海里多半只有一幅画。债主伸手，债主说了算。",
    "ja": "追い証という言葉からは、じつにわかりやすい場面が浮かぶ。貸し手が命じる。"
   },
   {
    "id": "261",
    "kind": "p",
    "en": "The borrower must comply. If the borrower cannot comply, the lender liquidates the collateral and recovers its money. Archegos reveals the incompleteness of that picture. When the collateral and hedge positions are sufficiently concentrated, liquidation is not a mechanical guarantee of recovery. It is another market transaction, subject to the same constraints that threaten the original borrower.",
-   "zh": "借钱的人照办。办不到？债主把抵押品一卖，钱就收回来了。Archegos 让这张图上空着的地方显了出来。抵押品和对冲仓都扎堆的时候，按一下平仓键，等着你的还有一场市场交易。刚才困住借款人的那些难处，现在轮到你了。",
+   "zh": "借钱的人照办。办不到？把担保品卖掉，收工。Archegos 把这幅画里空着的地方填了出来。抵押品也好，对冲仓也好，扎堆押在一处，按下平仓键，等着你的还有一场得做成的市场交易。方才困住借款人的那道窄门，现在轮到债主过了。",
    "ja": "借り手は従う。従えなければ、貸し手が担保を売って金を取り戻す。アルケゴスでわかったのは、その先が絵から抜け落ちていることだ。担保もヘッジも同じ銘柄に偏っていれば、処分の先にはもう一度、市場での売買が待つ。借り手が直面していたのと同じ苦労が、今度は貸し手に回ってくる。"
   },
   {
    "id": "265",
    "kind": "p",
    "en": "The lender can acquire legal control over the position without acquiring economic control over its liquidation value. And if several lenders must sell overlapping positions simultaneously, each can impose losses upon the others.",
-   "zh": "法律可以把处置头寸的权利交给银行，交不了成交价。要是好几家银行还得在同一刻卖同几只股票，哪一家卖出去，都可能让另外几家多亏一笔。",
+   "zh": "法律能把处置的权利交给银行，交不了成交价。何况好几家银行同一刻要卖同几只股票。每有一家先挤过去，别家的价钱也许就得再低一点。",
    "ja": "処分する権利は法律で手に入る。いくらで売れるかまでは支配できない。いくつもの銀行が同じ銘柄を同時に売らなくてはならなければ、一行の売りがほかの銀行の損を増やす。"
   },
   {
@@ -1172,35 +1227,35 @@
    "id": "269",
    "kind": "h",
    "en": "13 · The Warning That Arrived Before the Disaster",
-   "zh": "13　比灾难先到一步的警告",
+   "zh": "13　提早一个月到的警告",
    "ja": "13　破綻に先立つ警告"
   },
   {
    "id": "270",
    "kind": "p",
    "en": "One detail in Credit Suisse’s investigation deserves attention. In February 2021 a credit risk analyst worried that Archegos might hold the same positions at other prime brokers. If they all raised margin, they could force a liquidation. The analyst raised the concern with colleagues and up the reporting chain. The bank still went into March without the protection it needed.",
-   "zh": "瑞士信贷的调查里有个细节，值得停下来看看。2021 年 2 月，一名信用风险分析师已经在担心，Archegos 是不是在别家主经纪商那里也押着同样的股票？要是大家一起提高保证金，会不会把它逼得非卖不可？分析师跟同事提了，也往上报了。进了 3 月，银行该有的防护还是差了一截。",
+   "zh": "瑞士信贷的调查里，有个叫人放不下的细节。2021 年 2 月，一名信用风险分析师已经在问，Archegos 会不会在别家主经纪商那里也押着同样的股票？大家要是一起提高保证金，会不会逼得它非卖不可？分析师跟同事提过，也往上报了。进了三月，银行真正替自己备下的防护，还是差了一截。",
    "ja": "クレディ・スイスの調査に、目を留めておきたいくだりがある。2021年2月、ある信用リスクの担当者は、アルケゴスがほかのプライムブローカーにも同じ持ち高を置いているのではないかと気にしていた。各社がそろって証拠金を引き上げたら、売却に追い込むのではないか。同僚に話し、上にも伝えた。それでも銀行の備えは足りないまま3月を迎えた。"
   },
   {
    "id": "274",
    "kind": "p",
    "en": "Someone had imagined it. The organization failed to convert that insight into a sufficiently effective protective response. This brings us back to the London Whale. There, numerous risk indicators had warned the institution of increasing danger.",
-   "zh": "有人想得到。机构却没能把他的先见变成足以自保的行动。又想起伦敦鲸了。那一回，好几套指标都在替银行喊危险。",
+   "zh": "有人想到了后面那一幕。整家机构却没能把这份先见变成足以自保的行动。耳边又响起伦敦鲸那几百声警报了。",
    "ja": "想像した人はいた。その想像力を身を守るだけの手立てに結びつけられなかった。ロンドンの鯨を思い出す。あのときはいくつもの計器が、危険が増していると告げていた。"
   },
   {
    "id": "278",
    "kind": "p",
    "en": "This time the warning concerned the conduct of other institutions in a crisis. Inside a question about margin was a problem in game theory. Could Archegos absorb a fall in prices? Go one step further. What if every bank tried to protect itself at the same time?",
-   "zh": "这回，警讯说的是出事时别家银行会怎么办。问的是保证金，里头却藏了一道博弈论的题。股价跌了，Archegos 扛不扛得住？再多问一步，要是这时候每家银行都伸手自保呢？",
+   "zh": "这一回，亮灯的地方在别家银行的下一步。问的是保证金，里面藏了一道博弈论的题。股票跌了，Archegos 扛不扛得住？再添半句，倘若就在这时候，每家银行都伸手自保呢？",
    "ja": "今度の警告は、いざというときにほかの金融機関がどう動くかを問うていた。証拠金の問いの中に、ゲーム理論の問題が隠れていた。株が下がってもアルケゴスは持ちこたえられるか。もう一歩進める。どの銀行も同時に自分を守ろうとしたらどうなるか。"
   },
   {
    "id": "282",
    "kind": "p",
    "en": "That is a form of second-order risk intelligence.",
-   "zh": "能往这里多想一步，就是第二层的风险判断。",
+   "zh": "多问这半句，风险就往深处多看了一层。",
    "ja": "相手も動く。そこまで読むのが二段目のリスク判断だ。"
   },
   {
@@ -1221,14 +1276,14 @@
    "id": "284",
    "kind": "p",
    "en": "A conventional credit model may estimate the probability of a borrower defaulting. A more complete model must also consider how the actions of the borrower's creditors could change that probability, and how the resulting liquidation could change the amount ultimately recovered.",
-   "zh": "通常做信用模型，会算借款人有多大概率违约。再做深一层，得算上债主自己的举动能把这个概率推到哪儿去。真到了清仓那天，大家一齐动手，最后又能收回来几成？",
+   "zh": "通常做信用模型，算借款人有多大可能违约。往下再走一步，把债主自己的动作也放进去，看它能把这个概率推到哪儿。真到清仓那天，大家一齐动手，各家能拿回几成？",
    "ja": "信用モデルで借り手の債務不履行の確率を見積もる。さらに、貸し手の行動がその確率をどう変えるかを考える。いざ処分するときに、みんなの売りが回収額をどれだけ変えるかも考える。"
   },
   {
    "id": "286",
    "kind": "p",
    "en": "Credit risk becomes market risk. Market risk becomes liquidity risk. Liquidity risk becomes further credit risk. The boundaries between these disciplines begin dissolving.",
-   "zh": "信用风险转眼成了市场风险。市场风险又成了流动性风险。流动性一枯，新的信用风险跟着冒出来。部门之间画好的界线，全洇开了。",
+   "zh": "信用风险一转眼成了市场风险，市场风险又换上流动性风险的面孔。等到没人肯买了，新的信用风险跟着冒出来。各部门之间拿尺画好的界线，一沾水，全洇开了。",
    "ja": "信用リスクが市場リスクになり、市場リスクが流動性リスクに姿を変える。金が詰まれば、新しい信用リスクが生まれる。専門ごとの境界線がにじんでいく。"
   },
   {
@@ -1242,7 +1297,7 @@
    "id": "291",
    "kind": "h",
    "en": "14 · The Trial and the Reckoning",
-   "zh": "14　审判与清算",
+   "zh": "14　法庭里，两本案卷",
    "ja": "14　裁判とその代償"
   },
   {
@@ -1256,14 +1311,34 @@
    "id": "293",
    "kind": "p",
    "en": "Three years after the collapse, the story moves from Wall Street's trading rooms into a federal courtroom. In July 2024, following a nine-week trial, Bill Hwang is convicted of criminal offences including securities fraud, market manipulation, wire fraud and racketeering conspiracy. His former chief financial officer, Patrick Halligan, is also convicted.",
-   "zh": "距离崩盘三年，故事从华尔街的交易室移进联邦法院。经过九个星期的庭审，2024 年 7 月，陪审团裁定比尔·黄证券欺诈、操纵市场、电信欺诈及共谋从事有组织犯罪等罪名成立。前首席财务官帕特里克·哈利根也被裁定有罪。",
+   "zh": "大逃亡过去三年，镜头从交易室移进曼哈顿联邦法院。九个星期庭审之后，2024 年 7 月，陪审团裁定比尔·黄证券欺诈、操纵市场、电信欺诈及共谋从事有组织犯罪等罪名成立。前首席财务官帕特里克·哈利根也被裁定有罪。",
    "ja": "破綻から3年、舞台はウォール街のディーリングルームから連邦裁判所の法廷へ移る。9週間の審理を経て2024年7月、陪審はフアンに証券詐欺、相場操縦、通信詐欺、組織犯罪の共謀などで有罪の評決を下した。前最高財務責任者のパトリック・ハリガンにも有罪の評決が出た。"
+  },
+  {
+   "id": "cast-293",
+   "kind": "cast",
+   "people": [
+    {
+     "key": "patrick-halligan",
+     "name": "Patrick Halligan",
+     "role": {
+      "en": "Archegos · chief financial officer",
+      "zh": "Archegos 首席财务官",
+      "ja": "アルケゴス最高財務責任者"
+     },
+     "drawing": true,
+     "shadow": true
+    }
+   ],
+   "en": "",
+   "zh": "",
+   "ja": ""
   },
   {
    "id": "296",
    "kind": "p",
    "en": "In December 2024 the Justice Department reported an eighteen-year prison sentence for Hwang and an order to pay more than $9 billion in restitution. In January 2025 Halligan was sentenced to eight years.",
-   "zh": "美国司法部 2024 年 12 月公布，比尔·黄被判监禁 18 年，并被责令向受害方赔偿超过 90 亿美元。2025 年 1 月，哈利根被判监禁 8 年。",
+   "zh": "美国司法部 2024 年 12 月公布，比尔·黄被判监禁 18 年，并被责令向受害方赔偿超过 90 亿美元。到了 2025 年 1 月，哈利根被判监禁 8 年。",
    "ja": "米司法省は2024年12月、フアンに禁錮18年と被害者への90億ドル超の賠償が命じられたと発表した。2025年1月、ハリガンには禁錮8年が言い渡された。"
   },
   {
@@ -1283,7 +1358,7 @@
    "id": "299",
    "kind": "p",
    "en": "Both defendants appealed. By May 2026 the appellate docket recorded an order consolidating the appeals. A sentence and the final outcome of an appeal are different chapters of a legal story. But Hwang was not the only participant whose conduct attracted regulatory scrutiny. In July 2023, regulators in Switzerland, the United States and the United Kingdom announced findings concerning Credit Suisse's management of the Archegos relationship.",
-   "zh": "两人都提起了上诉。上诉法院在 2026 年 5 月下令合并审理。一审怎么判，上诉怎样收场，得分两章写。先把时间拨回 2023 年 7 月。早在陪审团作出裁决以前，瑞士、美国、英国的监管机构已经公布了调查结果。这次受查的是瑞士信贷怎样管这笔客户生意。",
+   "zh": "两人都提起了上诉。上诉法院在 2026 年 5 月下令合并审理。一审的判决写在这里。上诉如何收场，留待后话。再把日历往回翻到 2023 年 7 月。陪审团还没作出裁决，瑞士、美国、英国的监管机构已经公布了另一桩调查的结果。坐在放大镜底下的，是瑞士信贷怎样做这笔客户生意。",
    "ja": "二人とも控訴した。控訴審の記録には2026年5月、事件を併合する命令が載った。一審が言い渡した刑と上訴の決着とは、別々の章に書く話だ。ここで2023年7月に戻る。陪審の評決より前に、スイス、米国、英国の当局は、クレディ・スイスがこの顧客との取引をどう管理したかについて調査結果を発表していた。"
   },
   {
@@ -1304,56 +1379,56 @@
    "id": "304",
    "kind": "p",
    "en": "By then UBS had acquired Credit Suisse Group. Years of losses, failures of governance and a collapse in confidence make it impossible to lay the bank’s fate at the feet of Archegos alone. Still, there is something haunting about a bank whose history reaches back to 1856 losing some $5.5 billion through its dealings with a single family office.",
-   "zh": "这时候，瑞银已经收购了瑞士信贷集团。连年亏损，治理积弊，信心崩塌，瑞信走到这一步，很难单单算在 Archegos 头上。可有一件事想起来总叫人唏嘘。一家历史可以追到 1856 年的银行，光跟一家家族办公室打交道，就丢了约 55 亿美元。",
+   "zh": "那时瑞银已经收购了瑞士信贷集团。连年亏损，治理上的老毛病，信心崩塌，这么一家银行走到这一步，哪能全算在 Archegos 头上。可单跟这一家家族办公室打交道，它就丢掉约 55 亿美元。再去查一查银行的生年，1856 年。",
    "ja": "この時点でクレディ・スイス・グループはすでにＵＢＳに買収されていた。重なった損失、経営のゆがみ、信用の崩壊を思えば、銀行の運命をアルケゴス一社に帰すことはできない。それでも、1856年にまで歴史をさかのぼれる銀行が、たった一家の財産を運用する会社との取引で約55億ドルを失ったという事実は、いつまでも心に引っかかる。"
   },
   {
    "id": "307",
    "kind": "p",
    "en": "A bank can carry more than a century and a half of experience. A single relationship can still write a formidable loss into its books.",
-   "zh": "一百六十多年的经验，一本本传下来。一本账上，还是能被一户人家划出这么深一道口子。",
+   "zh": "一百六十多年的经验，一本本传下来。一户人家，还是能在一本账上划出这么深一道口子。",
    "ja": "一世紀半を超す経験を受け継いできた。それでも、たった一つの取引先がこれだけ深い傷を帳簿に残す。"
   },
   {
    "id": "310",
    "kind": "h",
    "en": "15 · The Engineering of Counterparty Sovereignty",
-   "zh": "15　怎样把交易对手风险握回自己手里",
+   "zh": "15　你替别家银行算过吗",
    "ja": "15　取引相手に生殺与奪を握られない設計"
   },
   {
    "id": "311",
    "kind": "p",
    "en": "For someone entering FinTech, quantitative trading or financial infrastructure, Archegos is an extraordinarily valuable case study because it reveals vulnerabilities that cannot be understood through market-price prediction alone. The fundamental problem is the architecture of relationships between independent financial participants. Imagine a modern trading system operating across several centralized exchanges and decentralized lending protocols.",
-   "zh": "要是你刚走进金融科技、量化交易或金融基础设施这个行当，Archegos 值得多看几遍。有些软肋，单凭猜明天的价格，哪怕猜对了也看不见。得看彼此独立的玩家，各用什么把对方拴在了自己身上。拿今天的一套交易系统来说，它同时在好几家中心化交易所和去中心化借贷协议上跑。",
+   "zh": "刚踏进金融科技、量化交易或金融基础设施这个行当的朋友，Archegos 值得多看几遍。有些危险，你把明天的价格猜个正着都看不见。得看各自做主的人，拿什么把彼此拴到了一起。譬如今天手边有套系统，同时在几家中心化交易所、几个去中心化借贷协议上跑。",
    "ja": "フィンテックやクオンツ取引、金融インフラの仕事を始めたばかりなら、アルケゴスの一件は繰り返し読む値打ちがある。明日の株価を当てても、それだけでは見えない弱みがある。独立して動く相手どうしが、何を介して結びついているか。いまの取引システムが、いくつもの中央集権型取引所と分散型の貸借プロトコルにまたがって動くところを想像してみよう。"
   },
   {
    "id": "314",
    "kind": "p",
    "en": "Each venue reports that the account satisfies its local risk requirements. Each portfolio appears adequately collateralized when examined individually. Each financing arrangement seems manageable. But what happens if every venue is exposed to substantially the same collateral?",
-   "zh": "每个地方都回话，账户符合本地的风控要求。分开看，哪一处的抵押品都够，哪一笔融资都还应付得来。要是把东西摊到一张桌上，发现几处押的都是同一种资产呢？",
+   "zh": "你挨家问，家家都说合规。单看哪本账，抵押品都够，融资也应付得来。现在把几本账摊到同一张桌上。咦，押的怎么都是同一种资产？",
    "ja": "どこからも、口座はうちのリスク基準を満たしていると返事が来る。一つずつ見れば担保は十分、資金繰りにも無理がない。では、机に全部を広げてみたら、担保がどこも同じ種類の資産に偏っていたらどうだろう。"
   },
   {
    "id": "318",
    "kind": "p",
    "en": "What happens if every protocol begins liquidating at approximately the same time?",
-   "zh": "要是几套协议前后脚都开始强制清算呢？",
+   "zh": "要是几套协议前后脚一齐动手清算呢？",
    "ja": "プロトコルが一斉に強制清算を始めたら。"
   },
   {
    "id": "319",
    "kind": "p",
    "en": "What happens if the markets expected to absorb those liquidations are themselves experiencing severe distress?",
-   "zh": "指望它来接盘的那个市场，自己也在闹钱荒呢？",
+   "zh": "指着它来接货的那个市场，碰巧也闹起钱荒呢？",
    "ja": "売り物を引き取ってくれるはずの市場が、みずから窮地に陥っていたら。"
   },
   {
    "id": "320",
    "kind": "p",
    "en": "The instruments may be different. The architectural problem is remarkably familiar.",
-   "zh": "手里的工具换过了。这道题，熟得很。",
+   "zh": "家伙换了一茬。这道题，熟得很。",
    "ja": "道具は新しくなった。問いには嫌というほど覚えがある。"
   },
   {
@@ -1412,7 +1487,7 @@
    "id": "323",
    "kind": "p",
    "en": "From Archegos, I would derive seven defensive engineering principles.",
-   "zh": "我从 Archegos 这里给自己记下七条。",
+   "zh": "看完 Archegos，我给自己记下七条。",
    "ja": "アルケゴスから学んだことを、私なら七つ書き留める。"
   },
   {
@@ -1426,14 +1501,14 @@
    "id": "325",
    "kind": "p",
    "en": "The most interesting principle is the fourth. A financial institution does not merely need a model of its own balance sheet. It needs a model of how other balance sheets may behave when the same shock affects them. This introduces game theory into the very foundations of risk management.",
-   "zh": "我觉得最有意思的是第四条。银行要给自己的资产负债表建模，还得替别家的表想一想。同一阵风打过来，那几本账各自会做出什么反应？博弈论就这样走到了风险管理的地基里。",
+   "zh": "我最喜欢第四条。银行给自家账本建模，还得替别家银行算算。同一阵风吹过来，那几本账会各自吩咐主人干什么？博弈论就这样钻进了风险管理的地基里。",
    "ja": "いちばん面白いのは四つ目だ。銀行は自分の貸借対照表をモデルにする。そこへ、よその貸借対照表も登場させる必要がある。同じ衝撃を受けたとき、その持ち主たちはどう動くか。ゲーム理論がリスク管理の土台に入ってくる。"
   },
   {
    "id": "329",
    "kind": "quote",
    "en": "Your risk is partly determined by the decisions of people whose risk-management systems you do not control.",
-   "zh": "你的风险，有一部分是别人替你决定的。人家那套风控，你可做不了主。",
+   "zh": "你的风险，有一部分由别人替你定。别人家那套风控，你可做不了主。",
    "ja": "あなたのリスクの一部は、あなたが指図できないリスク管理の仕組みを持つ人たちの判断で決まる。"
   },
   {
@@ -1447,35 +1522,35 @@
    "id": "332",
    "kind": "p",
    "en": "Return to the emergency telephone conference. The discussion ends.",
-   "zh": "回到那个傍晚。电话会议散了。",
+   "zh": "回到开场那个傍晚。电话会议散了。",
    "ja": "あの夕方に戻ろう。電話会議が終わる。"
   },
   {
    "id": "334",
    "kind": "p",
    "en": "The bankers disconnect. Some institutions will begin selling rapidly. Others will pursue a more coordinated approach. Each will attempt to protect its own balance sheet. The companies whose shares they hold will continue employing people, producing television programmes, developing technologies and conducting their ordinary businesses.",
-   "zh": "银行家们挂断电话。有的银行会飞快地卖，有的还想大家商量着来。各家都想保住自家的资产负债表。至于那些股票背后的公司，员工照常上班，电视节目照做，技术照样研发，生意也照做。",
+   "zh": "银行家们放下听筒。有的会飞快地卖，有的还想再商量商量。人人都想保住自家的账本。远处，那几只股票背后的公司，员工照常上班，电视节目照做，技术照样研发，买卖也没停。",
    "ja": "銀行員たちが電話を切る。すぐに売りに走る銀行がある。まだ足並みをそろえようとする銀行もある。誰もが自分の貸借対照表を守りたい。その手元の株を発行した会社では、社員がいつものように出勤し、番組を作り、技術を開発し、ふだんの商売を続ける。"
   },
   {
    "id": "337",
    "kind": "p",
    "en": "Yet for a few extraordinary days, the prices of those businesses will be profoundly influenced by the financial obligations of an investment organization that most of their employees have never heard of. There is something almost absurd about this. The television company has not disappeared. The search engine has not stopped working.",
-   "zh": "偏偏在接下来的几天，这些公司值多少钱，竟要大受一家投资机构到期该付多少钱的影响。员工里绝大多数人，怕是连那家机构的名字都没听过。想来近乎荒唐。电视公司还在。搜索引擎也好好地转着。",
+   "zh": "偏偏往后几天，这些公司值多少钱，要大受一家投资机构哪天得付多少钱的影响。员工里绝大多数人，怕是连那家机构的名字都没听过。多荒唐。电视台还在播节目，搜索引擎照样搜得出东西。",
    "ja": "ところが数日間、その会社の株価を大きく左右するのは、社員のほとんどが名も聞いたことのない運用会社の支払いの都合だ。おかしな話である。テレビ会社はちゃんとある。検索エンジンも動いている。"
   },
   {
    "id": "341",
    "kind": "p",
    "en": "The underlying businesses have not suddenly ceased to exist. But the contracts connecting their share prices to a hidden financial empire have begun collapsing. And the institutions that financed that empire are now competing to escape its ruins. The original predator has become prey.",
-   "zh": "生意并没有一夜蒸发。散了架的，是把这些股价同一个隐形帝国绑在一起的合同。替帝国出钱的那些机构争先恐后往废墟外跑。先前的猎手，已经成了猎物。",
+   "zh": "生意没有一夜蒸发。散了架的，是把股价同一个隐形帝国拴在一起的那些合同。给帝国供钱的机构争先恐后往废墟外跑。先前的猎手成了猎物。",
    "ja": "本業が一晩で消えたわけではない。崩れ始めたのは、株価を見えない帝国につないでいた契約のほうだ。帝国に金を出した金融機関が、がれきの中から先を争って逃げる。最初の狩人は獲物になった。"
   },
   {
    "id": "345",
    "kind": "p",
    "en": "Its creditors have become predators. The slower creditors have become prey to the faster ones. And the market, indifferent to the identities of its participants, continues processing their transactions. The forest has no permanent hierarchy.",
-   "zh": "债主成了猎手。慢半拍的债主，又成了快半拍的债主的猎物。市场才不问来人姓甚名谁，一笔一笔照样成交。这片林子里，谁也坐不稳头把交椅。",
+   "zh": "债主成了猎手。慢半拍的债主，又成了快半拍的债主的猎物。市场也不问来人姓甚名谁，买卖一笔笔照做。这片林子里，谁也坐不稳头把交椅。",
    "ja": "債権者が狩人になる。一歩遅れた債権者は、一歩早かった債権者の獲物になる。市場は相手の身分に頓着せず、次々に注文をつけ合わせる。この森には、いつまでも変わらない序列などない。"
   },
   {
@@ -1568,7 +1643,7 @@
    "id": "letter",
    "kind": "letter",
    "en": "Darling, I want to pause briefly. These five stories have produced a rather beautiful pattern of institutional vulnerability. The five forms of captivity are our own way of seeing it.\nOne of your images has stayed with me. The ships of Cao Cao in the story of Red Cliffs, lashed together on the water. What steadies the fleet also gives the fire a way across.\nAnd now, sweetheart, we enter the act you have been particularly looking forward to. The great financial squeezes, market corners and reversals of predator and prey. Silver. Nickel. Volkswagen. Herbalife. GameStop. The hunters are about to discover that they, too, are edible.\nTwo fabulously wealthy Texas oil heirs wanted silver. Eventually, they wanted so much silver that the market itself changed the rules. The men who attempted to corner the world discovered that they had cornered themselves.",
-   "zh": "亲爱的，容我在这里停一停。五个故事拼到一起，大机构的软肋竟排出这样漂亮的纹路。这五种困局，是我们俩自己的读法。\n你说的那几个字我一直记得。火烧连环船。《三国演义》里的赤壁江面上，曹操的战船一艘艘连了起来。船稳了，火也有了路。\n好了，该到你盼了好久的那一幕了。轧空、逼仓，猎手与猎物掉个儿。白银，镍，大众汽车，康宝莱，GameStop。猎手马上要发现，自己也能被吃。\n得州两位富得流油的石油世家继承人想要白银。要到后来，连市场都改了规矩。想把全世界逼进墙角的人，发现贴着墙的正是自己。",
+   "zh": "亲爱的，容我在这里停一停。五个故事并排放好，大机构怎样作茧自缚，竟排出一幅这么漂亮的花纹。这五种困局，是咱俩自己的读法。\n你说的那几个字，我一直记得。火烧连环船。《三国演义》里的赤壁江面上，曹操的战船一艘一艘连起来。船稳了，火也有了路。\n好了，该到你等了好久的那一幕了。轧空，逼仓，猎手和猎物对调位置。白银、镍、大众汽车、康宝莱、GameStop。猎手马上就要发现，自己也能被吃。\n得州两位富得流油的石油世家继承人想要白银。要到后来，连市场都改了规矩。想把全世界逼进墙角的人，一回头，发现背贴着墙的是自己。",
    "ja": "ねえ、ちょっと立ち止まろう。この五つの話を重ねると、大きな組織の弱さが見事な模様になって浮かび上がった。五つのとらわれ方というのは、私たち二人の見立てだ。\n君が出したたとえが今も頭を離れない。『三国志演義』の赤壁。川面で曹操の船が一隻ずつつなぎ合わされていく。船団を安定させたものが、火の通り道にもなる。\nいよいよ君がお待ちかねの幕だよ。踏み上げ、買い占め、狩る側と狩られる側の逆転。銀、ニッケル、フォルクスワーゲン、ハーバライフ、GameStop。狩人たちはまもなく気づく。自分たちだって食べられる。\nテキサスの石油王の血を引く大金持ちが二人、銀を欲しがった。あまりに欲しがったので、ついに市場のほうがルールを変えた。世界を追い詰めようとした二人は、自分たちが追い詰められているのを知った。"
   }
  ],

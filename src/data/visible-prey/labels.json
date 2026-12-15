@@ -934,5 +934,89 @@
  "Thirty years at 5%": {
   "zh": "三十年，5%",
   "ja": "30年、5％"
+ },
+ "Assume a $200m balance, exactly 74% at opening and no changes. Use $50,847 as a stand-in for the index. Compare two ways back to 74%, before fees.": {
+  "zh": "假设借了 2 亿美元，起初恰好借到币值的 74%，此后本息与币数都没动。拿 50,847 美元代替指数报价，看看要回到 74%，补币和还钱各要多少。费用另计。",
+  "ja": "借入は2億ドル、当初の比率はちょうど74％。借入残高も枚数も据え置き、指数の代わりに50,847ドルを当てる。比率を74％に戻すには、担保を積み増すといくら、返済するといくらか。費用は除く。"
+ },
+ "Change the number of coins the lender counts. The two costs are alternatives at a fixed price, ignoring fees, notice and price changes in transit. Debt stays at $200m until a payment.": {
+  "zh": "改一改债主认账的币数。补币和还钱，选一种就行。假设还款前欠款一直是 2 亿美元，价格不动，暂不计费用和通知期限。",
+  "ja": "貸し手が担保に数える枚数を変えてみよう。追加の担保と返済は二つの別の案。残高は返済前で2億ドル。費用、通知期間、送金中の値動きは除く。"
+ },
+ "Starting price $": {
+  "zh": "起初每枚估价（美元）",
+  "ja": "当初の評価額（ドル）"
+ },
+ "Opening BTC": {
+  "zh": "起初交多少枚 BTC",
+  "ja": "当初の担保（BTC）"
+ },
+ "BTC credited": {
+  "zh": "记在账上的 BTC",
+  "ja": "担保に数えたBTC"
+ },
+ "Price per BTC $": {
+  "zh": "每枚 BTC 现价（美元）",
+  "ja": "BTC単価（ドル）"
+ },
+ "87% line $": {
+  "zh": "87% 那条线（美元）",
+  "ja": "87％になる価格（ドル）"
+ },
+ "74% mark $": {
+  "zh": "回到 74% 的价格（美元）",
+  "ja": "74％に戻る価格（ドル）"
+ },
+ "Extra BTC to 74%": {
+  "zh": "补到 74% 要加几枚 BTC",
+  "ja": "74％までに必要な追加BTC"
+ },
+ "Extra value $m": {
+  "zh": "补币折合（百万美元）",
+  "ja": "追加分の価値（百万ドル）"
+ },
+ "Or pay down $m": {
+  "zh": "或还本金（百万美元）",
+  "ja": "または返済額（百万ドル）"
+ },
+ "LTV %": {
+  "zh": "借款占币值的比例 %",
+  "ja": "担保に対する借入比率 ％"
+ },
+ "Screen price $": {
+  "zh": "屏幕上的价格（美元）",
+  "ja": "画面の価格（ドル）"
+ },
+ "Start at $59,500": {
+  "zh": "从 59,500 美元算起",
+  "ja": "59,500ドルから"
+ },
+ "Start at $60,000": {
+  "zh": "从 60,000 美元算起",
+  "ja": "60,000ドルから"
+ },
+ "Start at $60,500": {
+  "zh": "从 60,500 美元算起",
+  "ja": "60,500ドルから"
+ },
+ "Before Friday’s deliveries": {
+  "zh": "周五这批还没到",
+  "ja": "金曜の入金前"
+ },
+ "One more delivery": {
+  "zh": "再收一笔",
+  "ja": "もう一件届く"
+ },
+ "December 14": {
+  "zh": "12 月 14 日",
+  "ja": "12月14日"
+ },
+ "Remove 400 BTC": {
+  "zh": "少算 400 枚",
+  "ja": "400枚引く"
+ },
+ "At $35,000": {
+  "zh": "跌到 35,000 美元",
+  "ja": "35,000ドルまで下落"
  }
 }

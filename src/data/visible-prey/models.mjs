@@ -91,4 +91,25 @@ read('10-79',(_,v)=>v[2],'The short gets the worse of the mismatch.','The price 
 read('11-305',(_,v)=>v[1],'Estimated float exceeds shares on loan.','The two estimates meet.','More shares are on loan than the estimated float.')
 read('15-154',(_,v)=>v[3],'Waiting pays more in this scenario.','The two exits pay the same.','The earlier exit pays more in this scenario.')
 read('16-105',(_,v)=>v[2]-87,'Below the 87% comparison line. The call trigger is undisclosed.','At the 87% line. A right can arise without a sale.','Past 87% in the example. A right can arise without a sale.')
+
+// Episode 18. Illustrated BRTI scenarios. The debt is held fixed at $200m.
+// Neither a wallet balance nor a daily low is an observation of the lender's books.
+const debt=200_000_000, target=.74, limit=.87
+function coverage(units,price) {
+ const collateral=price*units
+ const toAdd=Math.max(0,debt/target-collateral)
+ return [100*debt/collateral,debt/(units*limit),debt/(units*target),toAdd/price,toAdd/1e6,Math.max(0,debt-collateral*target)/1e6]
+}
+const cost='LTV %;87% line $;74% mark $;Extra BTC to 74%;Extra value $m;Or pay down $m'
+add('18-34','Assume a $200m balance, exactly 74% at opening and no changes. Use $50,847 as a stand-in for the index. Compare two ways back to 74%, before fees.',[R('Starting price $',58000,60500,.01,60000)],'Opening BTC;'+cost,
+ mark=>{const q=debt/(mark*target);return [q,...coverage(q,50847)]},[[58000],[59000],[59500],[60000],[60500]])
+add('18-75','Change the number of coins the lender counts. The two costs are alternatives at a fixed price, ignoring fees, notice and price changes in transit. Debt stays at $200m until a payment.',[R('BTC credited',4000,10000,.1,6433.8),R('Price per BTC $',25000,60000,.01,47547.36)],cost,coverage,
+ [[4660,50736.44],[5141.3,42277.47],[5566.8,42277.47],[6033.8,40857.68],[6433.8,47547.36],[6433.8,47264],[6433.8,45683.29],[6033.8,45683.29],[6433.8,42000],[6433.8,40000],[6433.8,38000],[6433.8,36000],[6433.8,35000]])
+preset('18-34',['Start at $59,500',2],['Start at $60,000',3],['Start at $60,500',4])
+preset('18-75',['Before Friday’s deliveries',1],['One more delivery',2],['December 14',6],['Remove 400 BTC',7],['At $35,000',12])
+compare('18-34',['87% line $','Screen price $'],(_,v)=>[v[2],50847])
+compare('18-75',['87% line $','Price per BTC $'],(x,v)=>[v[1],x[1]])
+for(const [id,index] of [['18-34',1],['18-75',0]]){
+ read(id,(_,v)=>v[index]-87,'Below the 87% comparison line. The call trigger is undisclosed.','At the 87% line. A right can arise without a sale.','Past 87% in the example. A right can arise without a sale.')
+}
 export default book
