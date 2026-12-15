@@ -436,5 +436,5 @@ portraits for illustration labels and at each episode’s end for credits.
 
 Robin requested this edition. The protected release branch is
 `codex/visible-prey-illustrated`, based on
-`654d098810bd2befebda390c14e9886b74941d1e`. The release review tracks
-verification and production readback after Workers Builds.
+`654d098810bd2befebda390c14e9886b74941d1e`. The [release review #516](https://github.com/Robin84Bran/robin-web/pull/516)
+tracks verification and production readback after Workers Builds.
