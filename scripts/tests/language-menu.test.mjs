@@ -67,7 +67,7 @@ test('About uses one structure, all approved paragraphs and intact public links'
   for (const [index, html] of pages.entries()) {
     if (index) assert.ok(links(html).includes(index === 1 ? '/zh-hans/' : '/zh-hant/'));
     assert.equal((html.match(/<h1\b/g)||[]).length,1);
-    assert.equal((html.match(/<p data-about-copy="(?:roots\d|p\d_\d|core\d)"/g)||[]).length,24);
+    assert.equal((html.match(/<p data-about-copy="(?:roots\d|p\d_\d|core\d)"/g)||[]).length,26);
     for (const dest of destinations) {
       const localized = index && /#(?:engineering|payments|tidebit)-record$/.test(dest)
         ? dest.replace('/network/',index === 1 ? '/zh-hans/network/' : '/zh-hant/network/') : dest;
@@ -78,6 +78,10 @@ test('About uses one structure, all approved paragraphs and intact public links'
     assert.ok(packet['zh-CN'].roots0.startsWith('年方十三半'));
     assert.equal(packet['zh-CN'].core2,'何须预言未来？当下的我，正亲手将其缔造与雕琢。');
   }
+  const endings = ["How closely can intelligence approximate reality? Intelligence awakens in seeking and evolves in becoming.","智源觉醒，始于求真，成于不息。","智源覺醒，始於求真，成於不息。","知性はどこまで現実の姿を映し出せるのか。真を求めて知性は目覚め、絶えず変わりゆくなかで深まっていく。"];
+  [...pages, read('ja/about')].forEach((html,i) => {
+    assert.ok([...html.matchAll(/<strong\b[^>]*>(.*?)<\/strong>/gs)].some(m=>m[1]===endings[i]), endings[i]);
+  });
   assert.match(pages[1],/<p data-about-copy="roots0"[^>]*>年方十三半/);
   assert.match(pages[2],/<p data-about-copy="roots0"[^>]*>年方十三半，正值豆蔻年華/);
 });
