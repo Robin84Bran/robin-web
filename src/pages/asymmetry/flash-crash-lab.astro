@@ -1,4 +1,5 @@
 ---
+import FlashCrashBook from '../../components/FlashCrashBook.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import FlashCrashWaterfall from '../../components/FlashCrashWaterfall.astro';
 import FlashCrashTimeline from '../../components/FlashCrashTimeline.astro';
@@ -20,9 +21,9 @@ const schema={"@context":"https://schema.org","@type":"Article","headline":'Flas
       <p class="eyebrow">Human × AI · An ongoing experiment</p>
       <h1>Flash Crash Lab</h1>
       <p class="standfirst">After decades away from coding, I worked with AI agents to turn an idea into a trading lab.</p>
-      <div class="index-links"><a href="#timeline">Overall view</a><a href="#replays">Year by year</a><a href="#story">Robin &amp; Teddy’s story</a></div>
+      <div class="index-links"><a href="#timeline">Overall view</a><a href="#replays">Year by year</a><a href="#story">Six-panel story ↓</a></div>
     </header>
-    <a href="#sydney" class="dispatch"><img width="640" height="426" src="/asymmetry/flash-crash-lab/story/11-epilogue-640.webp" alt="The alligator at sunset with the cat and machines."/><span>New diary entry · The alligator emigrates ↓</span></a>
+    <a href="/asymmetry/flash-crash-lab/the-alligator/" class="dispatch"><img width="640" height="426" src="/asymmetry/flash-crash-lab/story/11-epilogue-640.webp" alt="The alligator at sunset with the cat and machines."/><span>Robin, Teddy and the alligator</span><b>Read the full illustrated story →</b></a>
     </div>
 
     <section id="timeline" class="timeline-section">
@@ -64,8 +65,12 @@ const schema={"@context":"https://schema.org","@type":"Article","headline":'Flas
 
     <section id="story" class="story-section">
       <p class="eyebrow">The people behind the line</p><h2>Robin, Teddy and the alligator</h2>
-      <div class="reading-paths"><a class="long-story-link" href="/asymmetry/flash-crash-lab/the-alligator/"><img src="/asymmetry/flash-crash-lab/story/00-prologue.webp" srcset="/asymmetry/flash-crash-lab/story/00-prologue-640.webp 640w, /asymmetry/flash-crash-lab/story/00-prologue.webp 1280w" sizes="(max-width: 40rem) calc(100vw - 4rem), 340px" width="1536" height="1024" loading="lazy" alt="An alligator, a black cat and a quietly unreasonable idea."/><span><small>The long version · Narrated by Robin, written by Teddy</small><strong>The Alligator, the Cat, and the Committee</strong><em>A tragicomedy in several acts. Read the illustrated story →</em></span></a></div><p class="small">The short version · Written by Codex · preserved below. Read either account of the same experiment.</p>
+      <FlashCrashBook />
+      <details class="original">
+        <summary>Read the original short essay by Codex, including the Sydney diary</summary>
       <div class="story prose" aria-label="The story of Flash Crash Lab"><Story /></div>
+      </details>
+      <div class="reading-paths"><a class="long-story-link" href="/asymmetry/flash-crash-lab/the-alligator/"><img src="/asymmetry/flash-crash-lab/story/00-prologue.webp" srcset="/asymmetry/flash-crash-lab/story/00-prologue-640.webp 640w, /asymmetry/flash-crash-lab/story/00-prologue.webp 1280w" sizes="(max-width: 40rem) calc(100vw - 4rem), 340px" width="1536" height="1024" loading="lazy" alt="An alligator, a black cat and a quietly unreasonable idea."/><span><small>The long version · Narrated by Robin, written by Teddy</small><strong>The Alligator, the Cat, and the Committee</strong><em>A tragicomedy in several acts. Read the illustrated story →</em></span></a></div>
     </section>
 
     <footer class="lab-notes">
@@ -78,7 +83,13 @@ const schema={"@context":"https://schema.org","@type":"Article","headline":'Flas
 </BaseLayout>
 <style>
   .opening{display:grid;grid-template-columns:1.5fr 1fr;gap:2rem;align-items:center;margin:1.25rem 0}
-  .dispatch{display:block;font-size:.86rem;line-height:1.4}
+
+  .dispatch{display:block;text-decoration:none;line-height:1.35}
+  .dispatch span{display:block;font-family:var(--serif);color:var(--ink);font-size:1.36rem}
+  .dispatch b{display:inline-block;margin-top:.55rem;font-size:.94rem;border-bottom:1px solid currentColor}
+  .dispatch:is(:hover,:focus-visible){text-decoration:none;outline:2px solid currentColor;outline-offset:6px}
+  .original{margin:1.5rem 0}
+
   .dispatch img{display:block;width:100%;height:auto;margin-bottom:.6rem;border-radius:4px}
   @media(max-width:46rem){.opening{grid-template-columns:1fr;gap:0}.dispatch img{max-height:14rem;object-fit:cover}}
 
