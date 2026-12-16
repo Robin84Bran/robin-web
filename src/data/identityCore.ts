@@ -52,7 +52,10 @@ export const identityCore = {
         "Seemingly jack of all trades, experts in none? For me, they all look intrinsically the same, in first-principles and high-dimensional view. They are simply complex system with nature-borne or man-made chokepoints.",
         "Engineer. Executive. Entrepreneur. Investor. AI-native builder. Lover. Friend. Muse. Mother. Those are all hats I wear and roles I cosplay in the worldly sandbox. What really drives me is the insatiable curiosity to understand and to expand my horizon beyond borders. As of now, my fascination with iSunTV started since 2026-09-09 when the legacy satellite TV website crashed and burned; salvation was not achieved by scattered humans, but by myself (the \"one-person-company\") and a team of AI agents.",
         "Much of my time now goes into transforming iSunTV, a legacy licensed satellite TV media company, into a live AI-native news lab, streaming commerce, and one-person-company labs with agents and swarms. I move between strategy, product, capital, and code.",
-        "At iSunTV and iSunTVMall, I am the technical team."
+        "Yet, for all my intellectual wanderings, I keep finding my way back to FinTech, quantitative experiments, and the endlessly fascinating nature of markets.",
+        "Markets, much like the ocean I once engineered for, are wonderfully indifferent to human eloquence. They have a merciless way of exposing the distance between what we believe and what is true.",
+        "What fascinates me most is the intelligence that emerges when human intuition and machine cognition evolve together: questioning assumptions, testing hypotheses, learning from failure, and gradually developing a more faithful representation of reality.",
+        "How closely can intelligence approximate reality? Intelligence awakens in seeking and evolves in becoming."
       ]
     }
   ],
