@@ -10,6 +10,11 @@ const description='An appointment in Zhuhai, a pencil mark on a chart and a curi
 const image=art('zhuhai');
 const schema={'@context':'https://schema.org','@type':'Article',headline:title,description,url:'https://iamrobin.ai'+path,datePublished:'2026-11-28',dateModified:'2026-12-16',inLanguage:'en',image:'https://iamrobin.ai'+image,author:{'@id':'https://www.tideisun.com/robin#robin-xie'},hasPart:stories.map(s=>({'@type':'Article',headline:s.title,url:'https://iamrobin.ai'+path+s.slug+'/'}))};
 const evidence=geometry.slice(geometry.indexOf('<section id="chapter-vii-evidence"'),geometry.indexOf('</section>')+10);
+// Keep the notebook intact. The former documentation host no longer completes TLS.
+const notebook = archive
+  .replace('<h1>', '<h2>').replace('</h1>', '</h2>')
+  .replace('href="https://doxygen.bitcoincore.org/validation_8cpp_source.html"',
+    'href="https://github.com/bitcoin/bitcoin/blob/d0f6d9953a15d7c7111d46dcb76ab2bb18e5dee3/src/validation.cpp#L1922-L1933"');
 ---
 <BaseLayout {title} {description} {path} {image} imageWidth={756} imageHeight={504} imageAlt={stories[0].panels[0][2]} {schema} type="article">
   <article class="folio">
@@ -52,7 +57,7 @@ const evidence=geometry.slice(geometry.indexOf('<section id="chapter-vii-evidenc
       {i===0 && <details class="archive" id="notebook">
         <summary>Open the original research · November 28, 2026</summary>
         <p class="note">The original charts, calculator and notes retain their dates and the questions I was asking then.</p>
-        <Fragment set:html={archive.replace('<h1>','<h2>').replace('</h1>','</h2>')}/>
+        <Fragment set:html={notebook}/>
       </details>}
     </section>)}
     <footer>
