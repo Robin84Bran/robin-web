@@ -56,8 +56,27 @@ Our conversations with Teddy were where much of that distinction became clear. T
 
 ## What I want this page to remember
 
-The figures below preserve results I can inspect. They also preserve reasons to be careful. Some outcomes were reconstructed later. Historical research involved trying alternatives. Costs are incomplete across the full timeline. A clean-looking line cannot settle those questions.
+The figures above preserve results I can inspect. They also preserve reasons to be careful. Some outcomes were reconstructed later. Historical research involved trying alternatives. Costs are incomplete across the full timeline. A clean-looking line cannot settle those questions.
 
 I still want to know whether this hedge deserves capital. I also want a record that lets me revisit an old decision without inventing a kinder version of events.
 
 The alligator can wait. I am learning what would make waiting sensible.
+
+
+<h2 id="sydney">16 December · The alligator emigrates</h2>
+
+I wanted to know whether I could switch off my computer.
+
+This was once a fairly simple question. Apple had even provided a menu item.
+
+By December, however, there was an alligator living in it.
+
+We found him a place in Sydney. The awkward part was that he was in the middle of a trade. I could hardly ask him to let go of it because the removal van was downstairs.
+
+So we moved the ledger, checked that the protection was still there, and made absolutely sure the old machine had stopped before the new one took over. One alligator was quite enough. Two, each sincerely convinced he was the only one, sounded like the beginning of a very expensive nature documentary.
+
+At six this morning a picture arrived on Telegram. The first daily report from Sydney. I had spent months teaching a machine to wait, and there I was, looking for proof of life in a small attachment called M0.png.
+
+As I write this, I’m still waiting for the backup and the copy of the report in our archive. And I may leave the Mac on anyway. It has other jobs.
+
+Future me, if you are wondering what we accomplished here, it was the word *may*.

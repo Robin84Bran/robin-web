@@ -50,19 +50,19 @@
     },
     {
       "year": 2026,
-      "closed": 30,
-      "gross_R": 21.5,
+      "closed": 33,
+      "gross_R": 28.0,
       "coverage": "Reconstructed 2026",
       "max_drawdown_R": 8.0,
       "longest_losing_run": 8
     }
   ],
-  "closed": 130,
-  "combined_gross_R": 89.5,
-  "year2026_closed": 30,
-  "year2026_gross_R": 21.5,
+  "closed": 133,
+  "combined_gross_R": 96.0,
+  "year2026_closed": 33,
+  "year2026_gross_R": 28.0,
   "open": 1,
-  "cutoff": "2026-11-16",
+  "cutoff": "2026-12-16",
   "points": [
     {
       "date": "2020-09-30",
@@ -215,9 +215,9 @@
       "segment": "2026 reconstruction"
     },
     {
-      "date": "2026-11-16",
-      "gross_R": 9.0,
-      "cumulative_R": 89.5,
+      "date": "2026-12-16",
+      "gross_R": 15.5,
+      "cumulative_R": 96.0,
       "segment": "2026 reconstruction"
     }
   ],
@@ -265,8 +265,12 @@
       "cumulative_R": 8.5
     },
     {
-      "date": "2026-11-16",
+      "date": "2026-11-30",
       "cumulative_R": 21.5
+    },
+    {
+      "date": "2026-12-16",
+      "cumulative_R": 28.0
     }
   ]
 }
