@@ -1,0 +1,35 @@
+---
+const pages = [
+  ['00-prologue', 'The brief', 'Robin and a black cat at a desk beside a quiet pond.', 'I wanted something that could keep its head when Bitcoin fell. I had already tried me.'],
+  ['01-engineer', 'A small favour', 'A brass robot trails a spectacular length of paperwork.', 'I asked Codex to help me build a small hedge. By the time my coffee cooled, I had an engineering department.'],
+  ['02-buttons', 'An unforeseen feature', 'A bow-tied alligator waits beside a panel of buttons.', 'The alligator could sit perfectly still for weeks. Unfortunately, the human came with buttons.'],
+  ['05-trial', 'Exhibit A', 'The robot faces cross-examination in court.', 'Our ledger said we’d won. The exchange said we’d lost. A change to the stop had failed. The ledger, ever the optimist, had booked it anyway.'],
+  ['09-arrangement', 'The committee', 'A cat, owl, robot and alligator confer around a table.', 'Teddy and I took each loss apart. Had the machine made a mistake? Or was I trying to fix the perfectly dreadful feeling of losing?'],
+  ['11-epilogue', 'Sydney, 16 December', 'The alligator floats at sunset beside the cat and machines.', 'We moved him to Sydney so I could switch off the Mac. I may leave it on anyway. Future me, if you are wondering what we accomplished here, it was the word ']
+];
+---
+<p class="credit">The short version in six panels · Adapted by Codex</p>
+<div class="book">
+  {pages.map(([image,title,alt,caption],i)=>(
+    <figure>
+      <img width="1280" height="853" loading="lazy" decoding="async" alt={alt}
+        src={`/asymmetry/flash-crash-lab/story/${image}.webp`}
+        srcset={`/asymmetry/flash-crash-lab/story/${image}-640.webp 640w, /asymmetry/flash-crash-lab/story/${image}.webp 1280w`}
+        sizes="(max-width: 44rem) 95vw, 510px"/>
+      <figcaption>
+        <strong><span>0{i+1}</span> {title}</strong>
+        {caption}{i===pages.length-1 && <Fragment><em>may</em>.</Fragment>}
+      </figcaption>
+    </figure>
+  ))}
+</div>
+<style>
+.credit{font-size:.94rem;color:var(--muted);margin:0 0 1.4rem}
+.book{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 1.25rem}
+figure{margin:0;break-inside:avoid}
+img{width:100%;display:block;height:auto;border:1px solid var(--line)}
+figcaption{padding:.9rem .25rem 0;font:1.15rem/1.5 var(--serif);text-wrap:pretty}
+strong{display:block;font:600 .8rem/1.5 system-ui;letter-spacing:.08em;text-transform:uppercase;margin-bottom:.4rem}
+span{font-variant-numeric:tabular-nums;color:var(--gold-dark);padding-right:.5rem;border-right:1px solid var(--line);margin-right:.35rem}
+@media(max-width:44rem){.book{grid-template-columns:1fr}}
+</style>
