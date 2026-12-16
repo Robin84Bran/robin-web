@@ -51,6 +51,12 @@ const connections = identityConnections(locale);
     <div class="identity-about__body">
       <div class="identity-about__story">
         {profile.aboutParagraphs.map((paragraph, index) => <>
+          {locale === 'ja' && paragraph.startsWith('iamrobin.ai') && <>
+            <p>好奇心のおもむくままに、どれほど遠くまで旅をしても、私の心はいつしか金融テクノロジーとクオンツの実験、そして尽きることのない謎を秘めた市場へと帰ってきます。</p>
+            <p>かつて私が技術者として向き合った深海も、いま目の前に広がる市場も、人の雄弁には清々しいほど無頓着です。私たちが信じていることと、現実に起きていること。その隔たりを、容赦なく浮き彫りにします。</p>
+            <p>何よりも私を惹きつけるのは、人の直観と機械の認知が響き合い、ともに変わりゆくなかで、静かに芽吹く知性です。前提を疑い、仮説を試し、過ちに学ぶ。その営みを重ねるうちに、どちらも独りでは描き得なかった世界の姿が、少しずつ、ありのままに近づいていくのです。</p>
+            <p><strong>知性はどこまで現実の姿を映し出せるのか。真を求めて知性は目覚め、絶えず変わりゆくなかで深まっていく。</strong></p>
+          </>}
           <p>{paragraph}</p>
           {connections.proofLinks[index] && <nav class="identity-proof" aria-label={connections.evidence}>
             {connections.proofLinks[index].map((link) => <a href={link.href}>{link.label}<span aria-hidden="true"> ↗</span></a>)}
