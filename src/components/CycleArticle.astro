@@ -1,0 +1,51 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { art, home, stories } from '../data/cycleStories';
+interface Props { part: 0 | 1; }
+const {part} = Astro.props;
+const story = stories[part];
+const path=home+story.slug+'/';
+const image=art(part?'bridge':'zhuhai');
+const alt=story.panels[part?1:0][2];
+const description=story.subtitle;
+const schema={'@context':'https://schema.org','@type':'Article',headline:story.title,url:'https://iamrobin.ai'+path,description,datePublished:story.date,dateModified:'2026-12-16',inLanguage:'en',image:'https://iamrobin.ai'+image,author:{'@id':'https://www.tideisun.com/robin#robin-xie'}};
+---
+<BaseLayout title={story.title+' · BTC Cycle Hypothesis'} {description} {path} {image} imageWidth={756} imageHeight={504} imageAlt={alt} {schema} type="article">
+  <article class="essay">
+    <a href={home+'#'+story.slug}>← BTC Cycle Hypothesis · Illustrated stories</a>
+    <header>
+      <p>{part?'Part II · December 16, 2026':'Part I · December 8, 2026'}</p>
+      <h1>{story.title}</h1>
+      <p class="dek">{description}</p>
+      <p class="by">{part?'Robin Xie with Teddy · Adapted and checked by Codex':'Robin Xie | Asymmetry | 2021–2026 · Written by Teddy'}</p>
+    </header>
+    <slot name="contents"/>
+    <figure class="opening"><img src={image} width="756" height="504" alt={alt}/></figure>
+    <div class="reading"><slot /></div>
+    <footer>
+      {part===0 && <a href={home+'#notebook'}>Open the original November 28 research and charts ↗</a>}
+      <a href={part ? home+'#geometry-of-fear' : home+'#symmetry-of-time'}>{part?'Return to The Geometry of Fear':'Continue to Part II · The Symmetry of Time'} →</a>
+      <a href="/asymmetry/">All of Asymmetry →</a>
+      <p>Illustrations created with AI. Market observations and research are dated.</p>
+    </footer>
+  </article>
+</BaseLayout>
+<style>
+  .essay{width:min(100% - 2.5rem,46rem);margin:auto;padding:2.5rem 0 5rem;color:var(--ink);overflow-wrap:anywhere}
+  .essay :global(a){color:var(--gold-dark);text-decoration-thickness:1px;text-underline-offset:.22em}
+  .essay>a{font-size:.86rem}
+  header{padding:3.5rem 0 1.9rem}
+  header p:first-child{color:var(--gold-dark);font-size:.77rem;letter-spacing:.12em;text-transform:uppercase}
+  header p{line-height:1.6}.by{margin:1.3rem 0 0;color:var(--muted);font-size:.88rem}
+  h1{font:400 clamp(2.6rem,5.5vw,4.25rem)/1.06 var(--serif);letter-spacing:-.045em;margin:0 0 1rem;text-wrap:balance}
+  .dek{font:italic 1.36rem/1.5 var(--serif);text-wrap:pretty;margin:0}
+  .reading{font:clamp(1.15rem,1.6vw,1.3rem)/1.75 var(--serif);text-wrap:pretty}
+  .reading :global(h2),.reading :global(h3){scroll-margin-top:3rem;font:400 1.85rem/1.25 var(--serif);letter-spacing:-.017em;color:var(--gold-dark);margin:2.5rem 0 1.15rem;text-wrap:balance}
+  .reading :global(.figgrid){display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  .essay :global(figure){margin:0 0 1.5rem}
+  .essay :global(img){width:100%;height:auto}
+  .essay :global(figcaption),.essay :global(.micro),footer p{color:var(--muted);font: .9rem/1.6 var(--sans);padding-top:.8rem}
+  .essay :global(figcaption b){display:block;color:var(--ink)}
+  footer{border-top:1px solid var(--line);margin-top:3rem;padding:1.7rem 0;display:grid;gap:1rem}
+  @media(max-width:35rem){.reading :global(.figgrid){grid-template-columns:1fr}header{padding-top:2rem}}
+</style>

@@ -1,4 +1,5 @@
 ---
+import AsymmetryGallery from './AsymmetryGallery.astro';
 import DoorHeading from './DoorHeading.astro';
 import PublicationCalendar from './PublicationCalendar.astro';
 import BookTable from './BookTable.astro';
@@ -148,6 +149,8 @@ const meaningSchemas = isMeaningDirectory
   title={`${entry.word} — I AM ROBIN`}
   description={isOuroborosDirectory
     ? 'Daily signals, action flows, research essays, Build, Invest and Joy stories, and short plays by Robin Xie.'
+    : isAsymmetryDirectory
+      ? 'Illustrated stories about time and risk, with Bitcoin and equity experiments by Robin Xie.'
     : isBinaryDirectory
       ? 'Four living books and an attention-field portfolio by Robin Xie.'
     : isMeaningDirectory
@@ -258,36 +261,7 @@ const meaningSchemas = isMeaningDirectory
           </nav>
         </section>
       ) : isAsymmetryDirectory ? (
-        <>
-          <p class="asymmetry-intro">Capital simulations and model comparisons. Research only; human judgment remains in the loop.</p>
-          <div class="asymmetry-categories">
-            <section>
-              <h2>Equities</h2>
-              <ul>
-                <li><span></span><a href="/asymmetry/stonk-lab/">Stonk Lab →</a></li>
-                <li><span></span><a href="/asymmetry/black-friday-selloff/">Black Friday Selloff →</a></li>
-                <li><span></span><a href="/asymmetry/hkipoblindbox/">The HK IPO Blind Box →</a></li>
-              </ul>
-            </section>
-            <section>
-              <h2>Crypto</h2>
-              <ul>
-                <li><span></span><a href="/asymmetry/flash-crash-lab/">Flash Crash Lab →</a></li>
-                <li><span></span><a href="/asymmetry/bitfire-bitcoin-overlay-lab/">Bitfire Bitcoin Overlay Lab →</a></li>
-                <li><span></span><a href="/asymmetry/model-olympics/">Model Olympics →</a></li>
-                <li><span></span><a href="/asymmetry/btc_probability_atlas/">BTC Probability Atlas →</a></li>
-                <li><span></span><a href="/asymmetry/btc-cycle-hypothesis/">BTC Cycle Hypothesis →</a></li>
-                <li><span></span><a href="/asymmetry/quant_lab/">Quant Screener →</a></li>
-              </ul>
-            </section>
-            <section>
-              <h2>Seed</h2>
-              <ul>
-                <li><span></span><a href="/asymmetry/visible_prey/">Visible Prey →</a></li>
-              </ul>
-            </section>
-          </div>
-        </>
+        <AsymmetryGallery />
       ) : (
         <ul>
           {entry.projects.map((project) => <li><span></span>{project}</li>)}
@@ -302,11 +276,6 @@ const meaningSchemas = isMeaningDirectory
   </section>
 </BaseLayout>
 <style is:global>
-  .asymmetry-intro { max-width: 48rem; color: var(--muted); line-height: 1.6; }
-  .asymmetry-categories section { margin-block: 2.2rem; }
-  .asymmetry-categories h2 { font: 2rem var(--serif); margin: 0 0 .65rem; }
-  .asymmetry-categories section ul { margin-block: 0; }
-
   .binary-legacy-links { flex-wrap:wrap; margin-top:1rem; }
   .binary-future {margin-top:1.5rem;font-size:.8rem;color:var(--muted);}
   .binary-future summary {cursor:pointer;padding:.8rem 0;} .binary-future nav a {display:block;padding:.7rem 0;}

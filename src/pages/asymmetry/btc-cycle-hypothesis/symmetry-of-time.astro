@@ -1,0 +1,91 @@
+---
+import CycleArticle from '../../../components/CycleArticle.astro';
+import CycleFold from '../../../components/CycleFold.astro';
+import {art, home} from '../../../data/cycleStories';
+const records = [
+  ['2011-11-22','2012-11-28','2013-12-04',210000,'000000000000048b95347e83192f69cf0366076336c639f9b7228e9ba171342e'],
+  ['2015-01-14','2016-07-09','2017-12-17',420000,'000000000000000002cce816c0ab2c5c269cb081896b7dcb34b8422d6b74ffa1'],
+  ['2018-12-15','2020-05-11','2021-11-10',630000,'000000000000000000024bead8df69990852c202db0e0097c1a12ea637d7e96d'],
+  ['2022-11-21','2024-04-20','2025-10-06',840000,'0000000000000000000320283a032748cef8227873ff4872689bf23f1cda83a5'],
+] as const;
+const days=(a:string,b:string)=>(Date.parse(b)-Date.parse(a))/86400000;
+const inside=(d:number)=>Math.abs(d-500)<=30;
+const bars=(date:string,n=1)=>'https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=86400&start='+Date.parse(date)/1000+'&limit='+n;
+---
+<CycleArticle part={1}>
+  <p>The first row of Teddy’s table made a complete mess of my theory. Naturally, it was my favourite.</p>
+  <p>I had asked Teddy to check a little theory of mine. Find a Bitcoin halving. Count backwards 500 days. Was there a bear market low somewhere near that date? Now count forward 500 days. Was there a new high?</p>
+  <p>I wanted to see how well the idea fitted the past. I even gave Bitcoin a month on either side.</p>
+  <h2>A ruler that was too long</h2>
+  <p>A halving is one of the few appointments in finance that comes with a block number. Every 210,000 blocks, the number of new bitcoins a miner can earn with a block falls by half. The blocks arrive at irregular intervals. The calendar date becomes certain once the block arrives.</p>
+  <p>In our first sketch we marked November 22, 2011, at one end of a strip of paper and December 4, 2013, at the other. The first halving fell on November 28, 2012.</p>
+  <p>From the low we had picked to the halving, <strong>372 days</strong>. From the halving to the high, <strong>371</strong>. My ruler was about four months too long in each direction.</p>
+  <p>Then Teddy folded the ruler.</p>
+  <p>The two ends were a day apart. The crease through the exact middle of those 743 days would miss the halving by half a day.</p>
+  <h2>The eight dates</h2>
+  <p>Here are the turning points we chose in conversation. We paired each low with the high of the rally we remembered. A stricter reading of “highest” changes the answer, as I discovered a little later. I kept the original test at 470 through 530 days, including both ends. A small tick marks each date inside the window.</p>
+  <div class="ledger">
+    {records.map(([low,half,high,height,hash],i)=>{
+      const a=days(low,half),b=days(half,high);
+      return <section>
+        <h3>{half.slice(0,4)} {i===3?'· open cycle':''}</h3>
+        <p>Halving {half} · <a href={'https://mempool.space/block/'+hash}>Block {height.toLocaleString('en-US')}</a></p>
+        <dl>
+          <div><dt>Low · {low}</dt><dd>{a} days before {inside(a)&&<span aria-label="inside window">✓</span>}</dd></div>
+          <div><dt>High · {high}</dt><dd>{b} days after {inside(b)&&<span aria-label="inside window">✓</span>}</dd></div>
+          <div><dt>Midpoint gap</dt><dd>{Math.abs(b-a)/2} {Math.abs(b-a)===1?'day':'days'}</dd></div>
+        </dl>
+      </section>
+    })}
+  </div>
+  <p class="micro">All dates use UTC. Each gap is half the absolute difference between the two counts. The fourth high is provisional through December 15, 2026. The first pair comes from our original sketch. Early exchanges give different dates.</p>
+  <p>Two lows and one high made it. Three out of eight is a rather poor showing for a theory I had described as “almost always.”</p>
+  <p>The last two lows did have a lovely rhythm. They came 513 and 516 days before their respective halvings. Three days apart on a clock that runs for nearly four years.</p>
+  <p>And with our chosen dates, all four halvings sat within 18 days of the middle. The average distance was 8¾ days. I could almost hear a new hypothesis volunteering for the job.</p>
+  <h2>Which high did I mean?</h2>
+  <figure><img src={art('telescope')} width="756" height="504" loading="lazy" alt="Teddy sights a second, taller peak behind the first one."/></figure>
+  <p>Ask me where the bull market after the 2020 halving ended and my mind goes straight to November 2021. Bitcoin reached <a href={bars('2021-11-10')}>$69,000 on Bitstamp</a>. A year later it was trading <a href={bars('2022-11-21')}>below $16,000</a>. That feels like a perfectly respectable ending.</p>
+  <p>There is a small administrative problem. Bitcoin had time for another bull market before its next halving.</p>
+  <p>On March 14, 2024, Bitstamp recorded <a href={bars('2024-03-14')}>$73,794</a>. The next halving was still 37 days away. A person remembering the boom and bust would choose the first mountain. A spreadsheet looking for the highest price between two halvings would choose the second.</p>
+  <CycleFold/>
+  <p>Both answers describe the same market. The first tells us about a rise that ended in a crash. The second tells us what happened between two events written into Bitcoin’s code.</p>
+  <p>The choice travels backwards, too. If I insist that the low must follow the previous interval’s highest price, the November 2022 low suddenly comes <em>before</em> that March 2024 high. I would have to give up the beautiful 516 as well.</p>
+  <h2>The temptation of 530</h2>
+  <p>Teddy found another way to rescue my ruler. Take the last three pairs in our notebook. The six distances run from 513 to 548 days. Their average is 529.83. A window of 530 days, give or take twenty, catches every one.</p>
+  <p>I rather like 530. I also know exactly how we got it. We measured the six fish and then ordered a net to fit.</p>
+  <p>There are four halvings here, the most recent cycle is still open, and all four belong to the same market. We discovered the midpoint question while looking at the answers. Its first fair test begins with choosing the meaning of a peak in advance.</p>
+  <details class="method">
+    <summary>Check the dates against a single exchange</summary>
+    <p>I checked Bitstamp BTC/USD daily highs and lows in UTC from September 1, 2011, through December 15, 2026. For each halving I took the highest daily high from the halving date up to the day before the next one, or the cutoff for the open interval. I took the lowest daily low after that previous peak and before the halving. For 2012 the search begins with the available September 2011 history.</p>
+    <p>This stricter rule gives the following distances before and after each halving. The early Bitstamp series puts the low on October 20, 2011, and the high on November 30, 2013. Even the half-day coincidence depends on the price history we choose.</p>
+    <ul>
+      <li>2012 · 405 and 367 days. Gap of 19 days.</li>
+      <li>2016 · 542 and 526 days. Gap of 8 days.</li>
+      <li>2020 · 513 and 1,403 days. Gap of 445 days.</li>
+      <li>2024 · 1 and 534 days. Gap of 266½ days. Only 36 dates remained between the March peak and the halving. April 19 was the lowest of those dates.</li>
+    </ul>
+    <p>That last one-day result tells us how little room the rule left to look for a low. It measures a different question from the one that drew us to the calendar.</p>
+    <p>Block timestamps are linked above. Recheck the daily candles in six batches from the <a href="https://www.bitstamp.net/api/#tag/Market-info/operation/GetOHLCData">Bitstamp public API</a>.</p>
+    <div class="batches">{Array.from({length:6},(_,i)=>{
+      const start=new Date(Date.parse('2011-09-01')+i*1000*86400000).toISOString().slice(0,10);
+      return <a href={bars(start,i===5?585:1000)}>{start} ↗</a>
+    })}</div>
+  </details>
+  <h2>Two clocks</h2>
+  <p>In <a href={home+'geometry-of-fear/'}>The Geometry of Fear</a>, I wrote that tops are born of imagination and bottoms are born of constraints. A dream can grow for as long as someone believes in it. A margin call comes with a deadline.</p>
+  <p><em>The asymmetry of price. The symmetry of time.</em> Perhaps prices can take such different paths up and down and still keep surprisingly similar time. That was the lovely possibility Teddy saw in a row I was ready to discard.</p>
+  <p>On my next chart, I want two clocks. One will count blocks. The other will count from the moment a market begins to dream to the moment that particular dream runs out. Where those clocks disagree, I suspect there is a story.</p>
+</CycleArticle>
+<style>
+  .ledger{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem 1.6rem;margin-block:1.6rem}
+  .ledger section{border-top:1px solid var(--line-strong);padding-top:1rem}
+  .ledger section h3{font:1.55rem var(--serif);margin:0}
+  .ledger p,.ledger dl,.method{font: .92rem/1.7 var(--sans);font-variant-numeric:tabular-nums}
+  .ledger p{color:var(--muted);font-size:.81rem}
+  .ledger dl div{display:flex;justify-content:space-between;gap:.6rem;border-bottom:1px dotted var(--line);padding-block:.4rem}
+  .ledger dd{margin:0;text-align:right}.ledger dl div:last-child{color:var(--gold-dark)}
+  .method{margin:2rem 0;padding:1.1rem 0;border-block:1px solid var(--line)}
+  summary{font:1.15rem/1.5 var(--serif);cursor:pointer;color:var(--gold-dark)}
+  .method p{margin-top:.9rem}.batches{display:flex;flex-wrap:wrap;gap:.9rem}
+  @media(max-width:46rem){.ledger{grid-template-columns:1fr}.ledger dl{margin-bottom:0}}
+</style>
