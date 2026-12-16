@@ -25,7 +25,7 @@ function normalCdf(x){const n=1/(1+.2316419*Math.abs(x)),a=.3989422804014327*Mat
 function below(d,k){if(k<=0)return 0;if(d.samples){let l=0,h=d.samples.length;while(l<h){let m=(l+h)>>1;if(d.samples[m]<=k)l=m+1;else h=m}return l/d.samples.length}if(d.parameters){const {theta,rho,eta}=d.parameters,z=Math.log(k/d.forward),phi=eta/Math.sqrt(theta*(1+theta)),u=phi*z+rho,rad=Math.sqrt(u*u+1-rho*rho),w=theta/2*(1+rho*phi*z+rad),wk=theta*phi/2*(rho+u/rad),d2=-z/Math.sqrt(w)-Math.sqrt(w)/2;return Math.max(0,Math.min(1,normalCdf(-d2)+Math.exp(-d2*d2/2)/Math.sqrt(2*Math.PI)*wk/(2*Math.sqrt(w))))}const x=d.x,y=d.cdf;let i=x.findIndex(v=>v>=k);if(i<0)return y[y.length-1];if(i===0)return y[0];return y[i-1]+(y[i]-y[i-1])*(k-x[i-1])/(x[i]-x[i-1])}
 function threshold(){if(!current?.distribution||$('threshold').value.trim()===''||!Number.isFinite(Number($('threshold').value))){$('below').textContent=$('above').textContent='n/a';return}const p=below(current.distribution,Number($('threshold').value));$('below').textContent=pct(p);$('above').textContent=pct(1-p)}
 function node(name,attrs,text){let element=document.createElementNS('http://www.w3.org/2000/svg',name);for(const[key,value]of Object.entries(attrs))element.setAttribute(key,value);if(text!==undefined)element.textContent=text;return element}
-function draw(){current=base().find(r=>r.group===$('group').value&&r.target===$('target').value);const r=current,d=r?.distribution;$('chart').replaceChildren();$('empty').classList.toggle('hidden',!!d);$('chart').classList.toggle('hidden',!d);$('status').textContent=r?(r.decision_status+' · '+reasonText(r.reason)):t('no_matching');$('reference').textContent=r?`${r.settlement_definition||'n/a'} · ${r.quote_currency||'n/a'} · ${r.target} · ${r.forward?t('forward')+' '+fmt(r.forward):t('last_close')+' '+fmt(r.spot)} · ${t('grade')} ${r.quality_grade||'n/a'}`:'';$('audit').textContent=r?JSON.stringify({...r,distribution:d?{quantiles:d.quantiles,diagnostics:d.diagnostics}:null,source_hashes:r.source_hashes},null,2):'n/a';if(!d){$('currency').textContent='';$('empty').textContent=reasonText(r?.reason)||t('data_unavailable');['median','interval80','interval95','interval50'].forEach(id=>$(id).textContent='n/a');threshold();return}const q=d.quantiles;$('median').textContent=fmt(q['0.5']);$('currency').textContent=r.quote_currency;$('interval80').textContent=fmt(q['0.1'])+' – '+fmt(q['0.9']);$('interval95').textContent=fmt(q['0.025'])+' – '+fmt(q['0.975']);$('interval50').textContent=fmt(q['0.25'])+' – '+fmt(q['0.75']);$('threshold').value=Number(r.spot||r.forward||q['0.5']).toFixed(2);$('threshold').step=q['0.5']<10?.01:100;
+function draw(){current=base().find(r=>r.group===$('group').value&&r.target===$('target').value);const r=current,d=r?.distribution;marketNote(r);$('chart').replaceChildren();$('empty').classList.toggle('hidden',!!d);$('chart').classList.toggle('hidden',!d);$('status').textContent=r?(r.decision_status+' · '+reasonText(r.reason)):t('no_matching');$('reference').textContent=r?`${r.settlement_definition||'n/a'} · ${r.quote_currency||'n/a'} · ${r.target} · ${r.forward?t('forward')+' '+fmt(r.forward):t('last_close')+' '+fmt(r.spot)} · ${t('grade')} ${r.quality_grade||'n/a'}`:'';$('audit').textContent=r?JSON.stringify({...r,distribution:d?{quantiles:d.quantiles,diagnostics:d.diagnostics}:null,source_hashes:r.source_hashes},null,2):'n/a';if(!d){$('currency').textContent='';$('empty').textContent=reasonText(r?.reason)||t('data_unavailable');['median','interval80','interval95','interval50'].forEach(id=>$(id).textContent='n/a');threshold();return}const q=d.quantiles;$('median').textContent=fmt(q['0.5']);$('currency').textContent=r.quote_currency;$('interval80').textContent=fmt(q['0.1'])+' – '+fmt(q['0.9']);$('interval95').textContent=fmt(q['0.025'])+' – '+fmt(q['0.975']);$('interval50').textContent=fmt(q['0.25'])+' – '+fmt(q['0.75']);$('threshold').value=Number(r.spot||r.forward||q['0.5']).toFixed(2);$('threshold').step=q['0.5']<10?.01:100;
  const xmin=Math.max(0,q['0.025']*.75),xmax=q['0.975']*1.2,pts=d.x.map((x,i)=>[x,d.pdf[i]]).filter(point=>point[0]>=xmin&&point[0]<=xmax),ymax=Math.max(...pts.map(point=>point[1]))*1.12;const sx=x=>65+(x-xmin)/(xmax-xmin)*960,sy=y=>290-y/ymax*250;
  for(let i=0;i<=5;i++){let x=xmin+(xmax-xmin)*i/5;$('chart').append(node('line',{x1:sx(x),x2:sx(x),y1:35,y2:290,stroke:'#e9eeeb'}),node('text',{x:sx(x),y:318,'text-anchor':'middle',fill:'#647578','font-size':12},fmt(x)))}
  const inside=pts.filter(point=>point[0]>=q['0.1']&&point[0]<=q['0.9']);if(inside.length)$('chart').append(node('path',{d:`M${sx(inside[0][0])},290 `+inside.map(point=>`L${sx(point[0])},${sy(point[1])}`).join(' ')+` L${sx(inside.at(-1)[0])},290 Z`,fill:'#d7e9e1'}));
@@ -35,15 +35,43 @@ function renderContext(){$('marketinfo').textContent=t('market_info',{events:DAT
 option($('asset'),['BTC','ETH','SOL','XRP','BNB','TRX']);$('language').onchange=event=>chooseLanguage(event.target.value);$('asset').onchange=changeAsset;$('measure').onchange=refreshGroup;$('group').onchange=refreshTarget;$('target').onchange=draw;$('threshold').oninput=threshold;applyLanguage();refreshGroup();
 table('scores',DATA.scores.filter(r=>r.split==='OOS'&&r.horizon===90).map(r=>[r.asset,r.horizon,r.model,r.n,r.crps_normalized?.toFixed(4)||'n/a',r.coverage_80==null?'n/a':pct(r.coverage_80)]));renderContext();
 
+// A later observation never changes the fitted distribution or its starting price.
+function marketNote(row) {
+  const note = $('market-note');
+  note.hidden = true;
+  if (DATA.bundle.run_id !== 'daily-20261216' || row?.asset !== 'BTC' ||
+      row.probability_measure !== 'P' || row.spot !== 44306.35 || !row.distribution) return;
+  const [heading, body, action] = {
+    en: ['Bitcoin below 44,000', 'The model starts at 44,306.35 USDT, the Binance daily close at 00:00 UTC on 16 December 2026. By 15:15 UTC the 15-minute candle closed at 43,313.49. How often did the simulation end at or below 44,000 on your chosen date?', 'Test 44,000 USDT'],
+    'zh-CN': ['比特币跌破 44,000', '2026 年 12 月 16 日，币安 BTC/USDT 在 UTC 00:00 的日线收盘价为 44,306.35。到 UTC 15:15，15 分钟线收于 43,313.49。图中的统计模拟仍以日线收盘价为起点。到了所选日期，有多少模拟结果落在 44,000 或以下？', '试算 44,000 USDT'],
+    'zh-TW': ['比特幣跌破 44,000', '2026 年 12 月 16 日，幣安 BTC/USDT 在 UTC 00:00 的日線收盤價為 44,306.35。到 UTC 15:15，15 分鐘線收於 43,313.49。圖中的統計模擬仍以日線收盤價為起點。到了所選日期，有多少模擬結果落在 44,000 或以下？', '試算 44,000 USDT'],
+    ja: ['ビットコインが44,000を下回った日', '2026年12月16日、BinanceのBTC/USDTはUTC 00:00の日足終値が44,306.35、UTC 15:15の15分足終値が43,313.49でした。グラフは先に確定した日足の終値を起点にしています。選んだ日に44,000以下で終わるシミュレーションは全体の何％でしょうか。', '44,000 USDTで試す']
+  }[language];
+  const link = document.createElement('a');
+  link.href = 'https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=15m&startTime=1797433200000&limit=1';
+  link.textContent = heading;
+  const test = document.createElement('button');
+  test.type = 'button';
+  test.textContent = action;
+  test.onclick = () => {
+    $('threshold').value = '44000';
+    threshold();
+    $('threshold').focus({preventScroll: true});
+    $('threshold').scrollIntoView({block: 'center'});
+  };
+  note.replaceChildren(link, ' · ', body, ' ', test);
+  note.hidden = false;
+}
+
 function snapshotStatus(){
  const age=(Date.now()-Date.parse(DATA.bundle.as_of))/864e5;
- $('snapshot').textContent=t(age>2?'snapshot_stale':'snapshot_fresh',{asOf:DATA.bundle.as_of});
+ $('snapshot').textContent=t(age>2?'snapshot_stale':'snapshot_fresh',{asOf:DATA.bundle.as_of.slice(0,16).replace('T',' ')+' UTC'});
 }
 snapshotStatus();setInterval(snapshotStatus,60000);
 let loadGeneration=0;
 async function changeAsset(){
  const selected=$('asset').value, generation=++loadGeneration;
- current=null;['median','interval80','interval95','interval50','below','above'].forEach(id=>$(id).textContent='—');
+ current=null;marketNote(null);['median','interval80','interval95','interval50','below','above'].forEach(id=>$(id).textContent='—');
  $('chart').replaceChildren();$('audit').textContent='';$('reference').textContent='';$('currency').textContent='';
  option($('group'),[]);option($('target'),[]);$('status').textContent=t('loading');
  try {const rows=await loadAsset(selected);if(generation!==loadGeneration)return;DATA.bundle.forecasts=rows;refreshGroup()}

@@ -1,0 +1,22 @@
+---
+import CycleArticle from '../../../components/CycleArticle.astro';
+import geometry from '../../../content/bitcoin-cycle/geometry.html?raw';
+import { home } from '../../../data/cycleStories';
+const chapters:string[]=[];
+const body=geometry.replaceAll('"assets/', '"'+home+'assets/').replace(/<h3[^>]*>(.*?)<\/h3>/g, (_,name:string)=>{
+  chapters.push(name);
+  return '<h2 id="chapter-'+chapters.length+'">'+name+'</h2>';
+});
+---
+<CycleArticle part={0}>
+  <details slot="contents">
+    <summary>Browse the chapters</summary>
+    <nav aria-label="The Geometry of Fear">{chapters.map((name,i)=><a href={'#chapter-'+(i+1)}>{name}</a>)}</nav>
+  </details>
+  <Fragment set:html={body}/>
+</CycleArticle>
+<style>
+  details{border-top:1px solid var(--line);margin-bottom:1.2rem}
+  summary{font:1.12rem var(--serif);padding:.85rem 0;cursor:pointer}
+  nav a{display:block;padding:.65rem 0;line-height:1.45}
+</style>

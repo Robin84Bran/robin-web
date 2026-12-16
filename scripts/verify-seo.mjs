@@ -13,13 +13,17 @@ const personId = "https://www.tideisun.com/robin#robin-xie";
 const identityAliases = ['Bin Xie', 'Bin “Robin” Xie', 'Bin Robin Xie', 'Xie Bin', '谢玢', '謝玢', 'nanobin'];
 const proofAnchors = ['engineering-record', 'payments-record', 'tidebit-record'];
 const portfolioDisclaimer = 'An attention field — subjects I study, not a record of affiliations or holdings.';
+const bitcoinArticles = [
+  '/asymmetry/btc-cycle-hypothesis/geometry-of-fear/',
+  '/asymmetry/btc-cycle-hypothesis/symmetry-of-time/',
+];
 const indexableRoutes = new Set([
   ...visiblePreyRoutes,
   '/asymmetry/stonk-lab/',
   ...JSON.parse(readFileSync(join(root, 'src/data/stonk-portfolio.json'), 'utf8')).projects.map(p => `/asymmetry/stonk-lab/${p.slug}/`),
   '/workflow/',
   '/binary/coevolution/',
-  '/asymmetry/btc-cycle-hypothesis/',
+  '/asymmetry/btc-cycle-hypothesis/', ...bitcoinArticles,
   '/research/constitutional-history/',
   '/research/frontier-replication/',
   '/research/checkpoint-or-restart/',
@@ -156,7 +160,8 @@ if (existsSync(dist)) {
   const supplyChainArchives = ['/intelligence/supply-chain-map/historical/20260817/', '/intelligence/supply-chain-map/historical/20261201/'];
   for (const route of supplyChainArchives) check(routes.has(route), `missing supply-chain archive: ${route}`);
   const stonkRoutes = 1 + JSON.parse(readFileSync(join(root, 'src/data/stonk-portfolio.json'), 'utf8')).projects.length;
-  check(routes.size === 94 + visiblePreyRoutes.length + stonkRoutes + supplyChainArchives.length + publicationRoutes.length + diaryRoutes.length + arcadeRoutes.length + arcadeUtilityRoutes.length + agentSwarmRoutes.length, `expected ${94 + visiblePreyRoutes.length + stonkRoutes + supplyChainArchives.length + publicationRoutes.length + diaryRoutes.length + arcadeRoutes.length + arcadeUtilityRoutes.length + agentSwarmRoutes.length} HTML routes, found ${routes.size}.`);
+  const expectedRoutes = 94 + bitcoinArticles.length + visiblePreyRoutes.length + stonkRoutes + supplyChainArchives.length + publicationRoutes.length + diaryRoutes.length + arcadeRoutes.length + arcadeUtilityRoutes.length + agentSwarmRoutes.length;
+  check(routes.size === expectedRoutes, `expected ${expectedRoutes} HTML routes, found ${routes.size}.`);
   check(new Set(visiblePreyRoutes).size === 60, 'Expected three Visible Prey editions with an index, a prologue and 18 chapters.');
   for (const route of visiblePreyRoutes) check(routes.has(route), 'Missing Visible Prey route '+route);
   for (const route of agentSwarmRoutes) check(routes.has(route), `missing Agent Swarm route: ${route}`);
