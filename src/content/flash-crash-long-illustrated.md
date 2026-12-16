@@ -371,7 +371,7 @@ Months passed.
 
 Then, in November, I reviewed its forward records.
 
-My own production, shadow, and paper records showed roughly +23R gross across 29 closed forward trades. The stricter uniform replay on this website shows +21.5R across 30 closes. They use different inclusion and exit assumptions, so they are different research summaries, not competing accounts of money earned. The actual production trades had lost money; the gains were in the non-live tracks.
+My own production, shadow, and paper records showed roughly +23R gross across 29 closed forward trades. On November 16, the stricter uniform replay on this website showed +21.5R across 30 closes. They use different inclusion and exit assumptions, so they are different research summaries, not competing accounts of money earned. The actual production trades had lost money; the gains were in the non-live tracks.
 
 The distinction mattered.
 

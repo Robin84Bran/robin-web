@@ -9,7 +9,7 @@ const points=year?[
 ]:data.points;
 const start=Date.parse(year?`${year}-01-01`:'2020-09-01');
 const end=Date.parse(year?`${year}-12-31`:'2026-12-31');
-const minimum=year?0:-5, maximum=year?25:105;
+const minimum=year?0:-5, maximum=year?30:105;
 const views=[
   {id:'wide',width:1000,height:325,left:65,span:870,top:30,bottom:270,font:12},
   {id:'narrow',width:360,height:300,left:42,span:290,top:32,bottom:245,font:12},
@@ -19,10 +19,15 @@ const ticks=year?[
   {date:`${year}-01-01`,label:'Jan 1'},
   ...points.slice(1).map((p,i)=>({date:p.date,label:`Q${i+1}`}))
 ]:[{date:'2020-09-01',label:'2020'},...['2022','2024','2026'].map(y=>({date:`${y}-01-01`,label:y}))];
-const valueTicks=year?[0,5,10,15,20,25]:[0,25,50,75,100];
+const valueTicks=year?[0,5,10,15,20,25,30]:[0,25,50,75,100];
 const fmt=(n:number)=>`${n>=0?'+':''}${n.toFixed(1)}R`;
 ---
 <div class="timeline-player" data-flash-timeline={interactive?'':undefined}>
+  {!year&&<div class="score">
+    <div><small data-period>Q4 2026 · through Dec 16</small><strong data-total>{fmt(data.combined_gross_R)}</strong></div>
+    <div><small>This quarter</small><strong data-change>{fmt(points.at(-1)!.gross_R)}</strong></div>
+    <div><small>Closed in full replay</small><strong>{data.closed}</strong></div>
+  </div>}
   {views.map(v=>{
     const x=(date:string)=>v.left+(Date.parse(date)-start)/(end-start)*v.span;
     const y=(r:number)=>v.bottom-(r-minimum)/(maximum-minimum)*(v.bottom-v.top);
@@ -38,13 +43,29 @@ const fmt=(n:number)=>`${n>=0?'+':''}${n.toFixed(1)}R`;
           const rows=points.filter(p=>p.segment===segment);
           if(!year && segment==='2026 reconstruction')rows.unshift(data.points.find(p=>p.date==='2025-12-31')!);
           const d=rows.map((p,i)=>i?`H${x(p.date)} V${y(p.cumulative_R)}`:`M${x(p.date)} ${y(p.cumulative_R)}`).join(' ');
-          return <path d={d} fill="none" class:list={['timeline-series', segment==='Historical backtest'?'backtest':'research']} />;
+          const depth=v.id==='wide'?12:5;
+          const id=`shade-${year??'all'}-${v.id}-${segment.split(' ')[0]}`;
+          return <g class={segment==='Historical backtest'?'backtest':'research'}>
+            <defs><linearGradient id={id} x1="0" x2="0" y1="0" y2="1">
+              <stop stop-color="currentColor" stop-opacity=".28"/><stop offset="1" stop-color="currentColor" stop-opacity=".02"/>
+            </linearGradient></defs>
+            <path d={d+` V${y(0)} H${x(rows[0].date)} Z`} fill={`url(#${id})`}/>
+            {rows.slice(1).map((r,i)=>{
+              const a=x(rows[i].date),b=x(r.date),h=y(rows[i].cumulative_R),k=y(r.cumulative_R);
+              return <g fill="currentColor">
+                <path d={`M${a} ${h} H${b} l${depth} ${-depth*.62} H${a+depth}Z`} opacity=".48"/>
+                <path d={`M${b} ${h} V${k} l${depth} ${-depth*.62} V${h-depth*.62}Z`} opacity=".72"/>
+              </g>
+            })}
+            <path d={d} fill="none" class="timeline-series"/>
+          </g>;
         })}
       </g>
       {segments.map(segment=>{
         const last=points.filter(p=>p.segment===segment).at(-1)!;
         return <text data-end-date={last.date} x={x(last.date)-3} y={Math.max(17,y(last.cumulative_R)-12)} text-anchor="end" class:list={['end-label', segment==='Historical backtest'?'backtest':'research']} font-size={v.font}>{segment==='Historical backtest'?'Backtest':year?fmt(last.cumulative_R):'2026'}</text>;
       })}
+      <circle data-halo cx={x(points.at(-1)!.date)} cy={y(points.at(-1)!.cumulative_R)} r={v.id==='narrow'?8:13} opacity=".2" class="timeline-cursor"/>
       <circle data-cursor cx={x(points.at(-1)!.date)} cy={y(points.at(-1)!.cumulative_R)} r={v.id==='narrow'?3.5:5} class="timeline-cursor" />
     </svg>;
   })}
@@ -58,13 +79,13 @@ const fmt=(n:number)=>`${n>=0?'+':''}${n.toFixed(1)}R`;
       <label class="scrubber">Quarter <input aria-valuetext={`Q4 2026 · ${fmt(data.combined_gross_R)} before costs`} data-scrub type="range" min="1" max={points.length} value={points.length} aria-label="Inspect the quarterly timeline" /></label>
       <output data-readout aria-live="off">Q4 2026 · {fmt(data.combined_gross_R)} before costs</output>
     </div>
-    <p class="player-note">Play the quarterly steps or inspect each quarter. Steps update at quarter ends, not at individual trade times. Early 2026 is rebuilt from saved scans and candles. Detailed trading rules stay private.</p>
+    <p class="player-note">The bright edge tracks cumulative gross R. Each step marks a quarter end, except the final reading on December 16. Drag to explore or press Play.</p>
     <script type="application/json" data-ledger set:html={JSON.stringify({points,start,end,minimum,maximum})} />
-  </>:<p class="player-note">Cumulative gross R from a zero starting point on January 1. Costs excluded; final quarter shown through November 16.</p>}
+  </>:<p class="player-note">Cumulative gross R from a zero starting point on January 1. Costs excluded; final quarter shown through December 16.</p>}
 </div>
 <script>
   document.querySelectorAll<HTMLElement>('[data-flash-timeline]').forEach(root=>{
-    const data=JSON.parse(root.querySelector('[data-ledger]')!.textContent||'{}') as {points:Array<{date:string;cumulative_R:number;segment:string}>;start:number;end:number;minimum:number;maximum:number};
+    const data=JSON.parse(root.querySelector('[data-ledger]')!.textContent||'{}') as {points:Array<{date:string;gross_R:number;cumulative_R:number;segment:string}>;start:number;end:number;minimum:number;maximum:number};
     const rows=data.points;
     const slider=root.querySelector<HTMLInputElement>('[data-scrub]')!;
     const button=root.querySelector<HTMLButtonElement>('[data-play]')!;
@@ -90,13 +111,25 @@ const fmt=(n:number)=>`${n>=0?'+':''}${n.toFixed(1)}R`;
         const px=left+(time-data.start)/(data.end-data.start)*span;
         const py=bottom-(value-data.minimum)/(data.maximum-data.minimum)*(bottom-top);
         chart.querySelector('[data-cursor]')!.setAttribute('cx',String(px));chart.querySelector('[data-cursor]')!.setAttribute('cy',String(py));
-        chart.querySelector('[data-reveal]')!.setAttribute('width',String(px+.1));
+        const halo=chart.querySelector('[data-halo]')!;
+        halo.setAttribute('cx',String(px));halo.setAttribute('cy',String(py));
+        chart.querySelector('[data-reveal]')!.setAttribute('width',String(index===rows.length-1?px+16:px+.1));
         chart.querySelectorAll<SVGTextElement>('[data-end-date]').forEach(label=>{label.style.visibility=Date.parse(label.dataset.endDate!)<=time?'visible':'hidden';});
       });
       const date=new Date(p.date+'T00:00:00Z');const label=`Q${Math.floor(date.getUTCMonth()/3)+1} ${date.getUTCFullYear()}`;
+      if(root.dataset.index!==String(index)){
+        root.dataset.index=String(index);
+        const signed=(r:number)=>(r>=0?'+':'−')+Math.abs(r).toFixed(1)+'R';
+        root.querySelector('[data-period]')!.textContent=label+(index===rows.length-1?' · through Dec 16':'');
+        root.querySelector('[data-total]')!.textContent=signed(p.cumulative_R);
+        root.querySelector('[data-change]')!.textContent=signed(p.gross_R);
+        root.dataset.negative=String(p.gross_R<0);
+        root.dataset.era=p.segment==='Historical backtest'?'past':'present';
+      }
       output.textContent=`${label} · ${p.cumulative_R>=0?'+':''}${p.cumulative_R.toFixed(1)}R before costs`;
       slider.setAttribute('aria-valuetext',output.textContent);
     };
+    draw();
     const advance=(time:number)=>{
       const delta=previousTime===undefined?0:Math.min(time-previousTime,100);
       previousTime=time;
@@ -138,6 +171,17 @@ const fmt=(n:number)=>`${n>=0?'+':''}${n.toFixed(1)}R`;
     --timeline-backtest: #88baf0;
     --timeline-research: #55d7b9;
   }
+  .score{display:flex;justify-content:space-between;align-items:end;gap:.5rem;padding:.6rem 4% 1rem;border-bottom:1px solid var(--timeline-grid);font-variant-numeric:tabular-nums}
+  .score small{display:block;color:var(--timeline-axis);font-size:clamp(.72rem,1vw,.88rem)}
+  .score strong{font:500 clamp(1.4rem,3vw,2rem)/1.25 var(--serif)}
+  .score [data-total]{color:var(--timeline-research);font-size:clamp(2rem,4vw,3.1rem)}
+  [data-era=past] [data-total]{color:var(--timeline-backtest)}
+  [data-era=past] .timeline-cursor{fill:var(--timeline-backtest)}
+  [data-negative=true] [data-change]{color:#b14b2b}
+  :global(html[data-site-tone="night"]) [data-negative=true] [data-change]{color:#ffa482}
+  .backtest,.research{color:var(--series-color)}
+  .timeline-cursor{stroke:var(--timeline-surface);stroke-width:1.25px}
+  @media(max-width:40rem){.score div:last-child{display:none}.score{padding:.4rem}.score div:nth-child(2){text-align:right}}
   svg { display: block; width: 100%; height: auto; }
   svg text { font-family: system-ui; fill: var(--timeline-axis); }
   svg.narrow { display: none; }
@@ -146,7 +190,7 @@ const fmt=(n:number)=>`${n>=0?'+':''}${n.toFixed(1)}R`;
   .timeline-grid { stroke: var(--timeline-grid); }
   .timeline-divider { stroke: var(--timeline-divider); stroke-width: 1.25; stroke-dasharray: 4 4; }
   .divider-label { fill: var(--timeline-divider); }
-  .timeline-series { stroke: var(--series-color); stroke-width: 3.2; stroke-linejoin: round; }
+  .timeline-series { stroke: var(--series-color); stroke-width: 3.5; stroke-linejoin: round; }
   svg .end-label {
     fill: var(--series-color);
     font-weight: 650;
