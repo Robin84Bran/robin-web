@@ -1,5 +1,6 @@
 ---
 import AsymmetryGallery from './AsymmetryGallery.astro';
+import DiaryFolio from './DiaryFolio.astro';
 import DoorHeading from './DoorHeading.astro';
 import PublicationCalendar from './PublicationCalendar.astro';
 import BookTable from './BookTable.astro';
@@ -52,11 +53,6 @@ const blogLanes = [
   { key: 'INVEST', name: 'Invest', cadence: 'Signals into judgment' },
   { key: 'JOY', name: 'Joy', cadence: 'Curiosity into meaning' },
 ] as const;
-const diaryEntries = isMeaningDirectory
-  ? (await getCollection('diary', ({ data }) => !data.draft && (!data.originalLanguage || data.inLanguage === data.originalLanguage))).sort(
-      (a, b) => b.data.date.getTime() - a.data.date.getTime(),
-    )
-  : [];
 
 const compactDate = (date: Date) => date.toISOString().slice(0, 10).replaceAll('-', '');
 const displayDate = (date: Date) => date.toLocaleDateString('en-US', {
@@ -198,29 +194,7 @@ const meaningSchemas = isMeaningDirectory
         </>
       ) : isMeaningDirectory ? (
         <>
-        <section class="diary-library" id="diary" aria-labelledby="diary-library-title">
-          <div class="diary-library__heading">
-            <span>01</span>
-            <h2 id="diary-library-title">Diary</h2>
-            <em>as it was written</em>
-          </div>
-          {diaryEntries.length ? (
-            <nav aria-label="Diary archive">
-              {diaryEntries.map((diary) => {
-                const date = compactDate(diary.data.date);
-                return (
-                  <a href={`/meaning/diary/${date.slice(0, 6)}/${diary.id.split('/')[0]}/`}>
-                    <time datetime={diary.data.date.toISOString().slice(0, 10)}>{displayDate(diary.data.date)}</time>
-                    <strong>{diary.data.title}</strong>
-                    <span aria-hidden="true">→</span>
-                  </a>
-                );
-              })}
-            </nav>
-          ) : (
-            <p class="diary-library__empty">A note will appear when it asks to be kept.</p>
-          )}
-        </section>
+        <DiaryFolio />
         <section class="diary-library" id="bran-lab" aria-labelledby="bran-lab-title">
           <div class="diary-library__heading">
             <span>02</span>
@@ -280,6 +254,22 @@ const meaningSchemas = isMeaningDirectory
   .binary-future {margin-top:1.5rem;font-size:.8rem;color:var(--muted);}
   .binary-future summary {cursor:pointer;padding:.8rem 0;} .binary-future nav a {display:block;padding:.7rem 0;}
   .special-empty { max-width: 44rem; margin: 0; padding: 1.2rem 0 1.8rem; color: var(--muted); font-size: .88rem; line-height: 1.7; }
+  .identity-directory #bran-lab { width:100%; padding-top:1.1rem; margin-bottom:2.2rem; }
+  #bran-lab .diary-library__heading { display:flex; align-items:baseline; gap:1.1rem; }
+  #bran-lab .diary-library__heading h2 { font:400 clamp(1.85rem,3.2vw,2.6rem)/1.12 var(--serif); letter-spacing:-.033em; }
+  #bran-lab .diary-library__heading span, #bran-lab small { font:500 .7rem/1.4 var(--sans); letter-spacing:.13em; text-transform:uppercase; color:var(--gold-dark); }
+  #bran-lab .diary-library__heading em { font-size:1rem; }
+  .identity-directory #bran-lab nav { grid-template-columns:repeat(3,minmax(0,1fr)); gap:2.5rem; }
+  .identity-directory #bran-lab a { padding:1.5rem 0; grid-template-columns:1fr auto; align-content:start; gap:.5rem; border-color:var(--line); }
+  #bran-lab strong { font-size:1.21rem; }
+  #bran-lab a:hover strong { text-decoration:underline; text-underline-offset:.25em; }
+  @media(max-width:54rem) {
+    .identity-directory #bran-lab nav { grid-template-columns:1fr; gap:0; }
+    .identity-directory #bran-lab a { padding:1rem 0; }
+    #bran-lab .diary-library__heading { gap:.65rem; }
+    #bran-lab .diary-library__heading em { font-size:.9rem; }
+    #bran-lab strong { font-size:1.1rem; }
+  }
 </style>
 
 <script is:inline>
