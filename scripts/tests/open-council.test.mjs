@@ -31,6 +31,42 @@ test(`${slug} council keeps empty seats and replies bound to its own topic`, asy
 });
 }
 
+test('Four Empty Chairs preserves all seven questions and keeps partial replies local', async () => {
+  const route = '/intelligence/council/four-empty-chairs/';
+  const { prepareReply: draft } = await import('../../public/council/four-empty-chairs.mjs');
+  const html = read('dist' + route + 'index.html');
+  const { motions, roles, perspectives } = JSON.parse(read('src/data/open-council/20261217/teddy.json'));
+  const voices = JSON.parse(read('src/data/open-council/20261217/voices.json'));
+  assert.deepEqual(voices.map(v => v.name), ['Claude', 'Gemini', 'Grok']);
+  for (const { name, quotes, positions } of voices) {
+    assert.ok(html.includes('id="' + name.toLowerCase() + '"'));
+    assert.equal(positions.length, motions.length);
+    positions.forEach((choice, i) => assert.ok(motions[i].options.includes(choice)));
+    assert.equal(quotes.length, 2);
+    for (const quote of quotes) assert.ok(html.includes(quote));
+  }
+  assert.equal((html.match(/<dd\b/g) || []).length, 21);
+  assert.doesNotMatch(html, /Robin (?:voted|chose)|have open seats|sourceThread|source_thread/);
+  assert.equal(roles.length, 10);
+  assert.equal(perspectives.length, 12);
+  assert.deepEqual(motions.map(m => m.options.length), [3, 3, 5, 4, 4, 4, 5]);
+  assert.equal((html.match(/<h1\b/g) || []).length, 1);
+  assert.equal((html.match(/type="checkbox"/g) || []).length, 10);
+  assert.equal((html.match(/type="radio"/g) || []).length, 28);
+  assert.doesNotMatch(html, /<input[^>]*\bchecked\b|<form\b|https?:\/\/(?:chatgpt\.com|claude\.ai|gemini\.google\.com|grok\.com)\b|\/Users\/|private_reviews|receipt\.json/);
+  assert.doesNotMatch(read('public/council/four-empty-chairs.mjs'), /fetch\(|XMLHttpRequest|sendBeacon|localStorage|sessionStorage|innerHTML|\.submit\(/);
+  for (const source of ['dist/intelligence/index.html', 'dist/sitemap-0.xml']) assert.ok(read(source).includes(route));
+  assert.ok(html.includes('rel="canonical" href="https://iamrobin.ai' + route + '"'));
+  assert.ok(html.includes('src="/council/four-empty-chairs.mjs"'));
+  const answers = motions.map((m,i) => ({number:i+1, title:m.question, choice:i === 1 ? m.options[2] : undefined}));
+  const reply = draft(answers, '<chair> 提问', [roles[6].name]);
+  assert.ok(reply.includes('https://iamrobin.ai' + route));
+  assert.ok(reply.includes(roles[6].name));
+  assert.ok(reply.includes('2. ' + motions[1].question + '\nUncertain'));
+  assert.ok(!reply.includes(motions[0].question));
+  assert.ok(reply.endsWith('<chair> 提问'));
+});
+
 test('approved council transcripts preserve original words, ignoring terminal whitespace only', () => {
   const expected = {
     teddy: '7a60357808d276d9c4022429e143c29a5c72460b8907059d4dc776fb2f46fdc2',
