@@ -456,3 +456,9 @@ Robin requested this revision. The local reading proof on
 `codex/visible-prey-zh17-prologue` starts from
 `1115d5687b3e798ca512e1a0e6b1f328f57535cf`. Website review and
 publication remain pending.
+
+Robin has since approved all three languages and the new Chinese artwork.
+The release includes the main branch through
+`f4e1c9d8c1563c007c46a42e678892b5df683dc7`. [Review #531](https://github.com/Robin84Bran/robin-web/pull/531)
+tracks the published revision, protected checks, Workers Build and the
+live reading and download checks.
