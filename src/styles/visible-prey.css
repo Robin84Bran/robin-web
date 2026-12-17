@@ -258,3 +258,11 @@ html[data-site-theme=night] .vp-face img{mix-blend-mode:normal}
 .vp-ticket #coat-reply:empty{display:none}
 .vp-text .vp-ticket p{font-size:.92em}
 .vp .vp-text .vp-model+.vp-caption{text-transform:none;font-size:.75em;letter-spacing:.01em;margin-top:-1.4em}
+
+.vp .vp-endpage{width:min(94%,26rem,53vh);margin:3rem auto 0;box-shadow:0 14px 42px #0003}
+.vp .vp-endpage a,.vp .vp-endpage img{display:block;width:100%;height:auto}
+/* Resizing uses the new paragraph bounds immediately. Even a microsecond
+   transition defers font metrics on WebKit with reduced motion enabled. */
+@media (prefers-reduced-motion:reduce){
+ .vp article,.vp article *{transition-duration:0s!important}
+}

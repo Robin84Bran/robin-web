@@ -438,3 +438,21 @@ Robin requested this edition. The protected release branch is
 `codex/visible-prey-illustrated`, based on
 `654d098810bd2befebda390c14e9886b74941d1e`. The [release review #516](https://github.com/Robin84Bran/robin-web/pull/516)
 tracks verification and production readback after Workers Builds.
+
+## 2026-12-17 — Visible Prey, the half cent
+
+How much would you put at risk to get back half a cent? In the revised
+[Chinese prologue](https://iamrobin.ai/asymmetry/visible_prey/zh-hans/00/),
+Robin Xie opens a piece she wrote in February 2022 and discovers who
+needed to read the last few lines. Teddy Turing saves a chair for Baron
+Rothschild, then goes looking for the source of a famous saying.
+
+All three readings trace the idea back to Robin’s 2021 chart. In the
+Chinese edition, a rabbit walks onto a stage under a red moon. Keep an
+eye on the boxes when the curtain falls. You can change the type size
+and stay with the paragraph you were reading.
+
+Robin requested this revision. The local reading proof on
+`codex/visible-prey-zh17-prologue` starts from
+`1115d5687b3e798ca512e1a0e6b1f328f57535cf`. Website review and
+publication remain pending.
