@@ -1,0 +1,568 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-17",
+  "updated": "2026-12-17",
+  "signalCount": 8,
+  "briefingPath": "/ouroboros/202612/20261217/",
+  "actionItemPath": "/ouroboros/202612/20261217/action_item/",
+  "hero": "/daily-briefing/20261217/hero.webp",
+  "ogImage": "/daily-briefing/20261217/og.webp",
+  "actionHero": "/action-item/20261217/hero.webp",
+  "actions": [
+    {
+      "signal": 1,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "2026-12-16",
+      "visualLabel": "Rollout, benchmark and completion claims are provider evidence; independent task-success, unattended-duration, recovery and total-cost measurements remain pending.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf"
+        },
+        {
+          "label": "Source 3",
+          "url": "https://aistudio.google.com/docs/live-api"
+        }
+      ]
+    },
+    {
+      "signal": 2,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-16",
+      "visualLabel": "MHS remains a research preview and the announcements do not publish fleet reliability, intervention rates, independent safety results or production economics.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard"
+        }
+      ]
+    },
+    {
+      "signal": 3,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-15",
+      "visualLabel": "Fund flows establish subscriptions and redemptions, not investor motive; December 16 rows remained incomplete at cutoff.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://farside.co.uk/bitcoin-etf-flow-all-data/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://farside.co.uk/ethereum-etf-flow-all-data/"
+        }
+      ]
+    },
+    {
+      "signal": 4,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "2026-12-16",
+      "visualLabel": "The company disclosed availability and workflow but no merchant names, payment volume, fee schedule, settlement-time distribution or chargeback economics.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422407/0/en/osl-launches-osl-business-checkout-linking-every-step-of-business-stablecoin-funds.html"
+        }
+      ]
+    },
+    {
+      "signal": 5,
+      "deepDiveAvailable": true,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "2026-12-16",
+      "visualLabel": "The story must distinguish released interaction features from independently verified unattended completion, recovery and trust.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/liveav-bench__evaluating_real-time_audio-visual_full-duplex_assistants.pdf"
+        },
+        {
+          "label": "Action Item",
+          "url": "https://iamrobin.ai/ouroboros/202612/20261217/action_item/"
+        }
+      ]
+    },
+    {
+      "signal": 6,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-14",
+      "visualLabel": "The customer is unnamed; contracted value, deployment schedule and capex plan do not establish delivered capacity, utilization, realized revenue or margin.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm"
+        }
+      ]
+    },
+    {
+      "signal": 7,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-16",
+      "visualLabel": "Revenue run-rate and growth are company-reported; public materials do not supply audited profitability, round preferences, investor rights or autonomous-agent outcome data.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-introduces-unity-ontology-open-governed-context-every"
+        }
+      ]
+    },
+    {
+      "signal": 8,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-16",
+      "visualLabel": "Production is expected to start in 2028; commitments and planned capex do not establish yield, unit pricing, delivered volume or realized margin.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://micron.gcs-web.com/node/51276/pdf"
+        }
+      ]
+    }
+  ],
+  "editions": {
+    "en": {
+      "title": "Daily Action Flow, December 17, 2026",
+      "description": "Eight bounded actions test post-call delegation, shared hardware control, complete ETF flows, merchant settlement, compute contracts, enterprise context and memory supply.",
+      "centralJudgment": "An interface becomes infrastructure when it completes, recovers, settles and delivers with evidence after the conversation ends.",
+      "fieldLine": "Eight signals. Signal 5 asks what comes back after goodbye.",
+      "deepDiveTitle": "The Agent That Keeps Working After Goodbye",
+      "reopen": "Reopen the cited source and preserve its stated evidence limit before acting.",
+      "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING.",
+      "inLanguage": "en",
+      "languageSlug": "",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "Frontier models and agents",
+          "title": "Frontier models and agents: The task can continue after the conversation ends",
+          "why": "Robin can treat voice as a delegation entrance: set the goal, show the context, then let the system continue after the call and return with evidence.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Compare an ordinary turn-based session with a Live asynchronous handoff on the same fifteen-minute task, recording completion, post-call runtime, human interventions, recovery attempts and total cost."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI: One standard begins connecting sensors, robot arms and agents",
+          "why": "Standard device discovery and permission boundaries can turn multi-vendor hardware from a series of bespoke projects into comparable, replaceable system components.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Create an MHS evidence ledger and upgrade the adoption view only when public cases disclose device type, permission model, failure recovery, intervention rate and continuous operating hours."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto capital",
+          "title": "Crypto capital: Bitcoin ETF outflows continue while Ether sees a small daily return",
+          "why": "A sequence of complete rows makes the change in risk appetite measurable and prevents an intraday data gap from becoming a reported zero.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "After every December 16 issuer row is complete, update five complete sessions of Bitcoin and Ether net flows plus the concentration of the two largest issuers before classifying the regime as sustained outflow."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 4,
+          "domain": "Stablecoins and payments",
+          "title": "Stablecoins and payments: OSL connects acceptance, conversion and local-currency settlement",
+          "why": "This lands directly in the MerchantOS field of experience. Collection begins the payment; the route into usable cash on the merchant’s books defines the product value.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Build a merchant total-cost template comparing eligible jurisdictions, supported assets, settlement currencies, time to funds, fees, refunds, reconciliation and custody responsibility."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 5,
+          "domain": "The iamrobin.ai desk",
+          "title": "The iamrobin.ai desk: The agent keeps working after goodbye",
+          "why": "This is a new human-machine collaboration story. Delegation can begin as a natural conversation, followed by quiet and inspectable execution.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Write **The Agent That Keeps Working After Goodbye**. Thesis: a voice agent becomes a delegation system when it can reliably complete and recover after the call, then return with evidence. Evidence spine: simultaneous seeing, listening and speaking; multi-step tool calls; post-call asynchronous completion; 861 tapes and 1,944 scored moments in LiveAV-Bench; plus the remaining gap in proactive visual response. The first derivative is a private LinkedIn draft under 250 words linking to the iamrobin.ai article."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING.",
+          "deepDiveTitle": "The Agent That Keeps Working After Goodbye"
+        },
+        {
+          "signal": 6,
+          "domain": "AI infrastructure",
+          "title": "AI infrastructure: Cloudflare commits $2.3 billion of capex to an $8.6 billion contract",
+          "why": "This is a rare AI-infrastructure economics sheet where contract duration, capex, deployment timing and funding capacity can sit inside one dependency model.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Create a Cloudflare contract-realization ledger and record quarterly capex deployed, capacity delivered, revenue recognized, customer concentration and disclosed profit contribution."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 7,
+          "domain": "Late-stage private markets",
+          "title": "Late-stage private markets: Databricks raises $4 billion at a $236 billion valuation",
+          "why": "RobinOS governance experience intersects with this capital story: context, permissions, provenance and audit trails are the foundation for moving agents from demos into organizations.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Upgrade Databricks from high-growth observation to an underwritable late-stage opportunity only after audited profitability, net revenue retention, financing preferences and named production outcomes for Genie are disclosed."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 8,
+          "domain": "Public equities and the chip supply chain",
+          "title": "Public equities and the chip supply chain: Apple and Micron commit $8.5 billion to US memory",
+          "why": "When memory is constrained, a long-term purchase commitment becomes both a supply guarantee and a shared constraint on customer concentration and capital recovery.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Build a 2028 realization table tracking Manassas expansion, LPDDR5X qualification, production yield, Apple purchase volume and Micron’s return on invested capital."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "每日行动流，2026年12月17日",
+      "description": "八项有边界的行动，检验通话后委派、统一硬件控制、完整 ETF 流量、商户结算、算力合同、企业上下文与内存供应。",
+      "centralJudgment": "当一套界面能在对话结束后带着证据完成、恢复、结算与交付，它才成为基础设施。",
+      "fieldLine": "八个信号。信号5追问：告别之后，什么会回来？",
+      "deepDiveTitle": "挂断后仍在工作的 Agent",
+      "reopen": "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+      "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。",
+      "inLanguage": "zh-Hans",
+      "languageSlug": "zh-hans",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型与 Agent",
+          "title": "前沿模型与 Agent：对话结束后，任务仍可以继续",
+          "why": "Robin 可以把语音从输入方式升级为委派入口：在现场给出目标、展示上下文，然后让系统在通话后继续执行并带着证据回来。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "用同一项十五分钟任务比较普通回合式对话与 Live 异步交接，记录完成率、结束通话后的执行时长、人工介入、恢复次数与总成本。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI：一个标准开始连接传感器、机械臂与 Agent",
+          "why": "标准化设备发现和权限边界，可以把多厂商硬件从一次性集成项目变成可比较、可替换的系统组件。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "建立一份 MHS 证据表，只在公开案例给出设备类型、权限模型、失败恢复、人工介入率和连续运行小时后升级采用判断。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto 资本",
+          "title": "Crypto 资本：BTC ETF 连续流出，ETH 当日小幅回流",
+          "why": "连续完整数据让风险偏好变化可以被测量，也能防止把盘中缺口误当成零流量。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "等12月16日所有发行人行完整后，更新五个完整交易日的 BTC、ETH 净流量与前两大发行人集中度，再决定是否把状态升级为持续流出。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "稳定币与支付",
+          "title": "稳定币与支付：OSL 把收款、兑换与本地货币结算接成一条链",
+          "why": "这正好落在 MerchantOS 的经验场：收款只是第一步，资金如何转成商户账上的可用现金才决定产品价值。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "建立一个商户总成本模板，只比较授权地区、支持资产、结算货币、到账时间、费率、退款、对账与资金托管责任。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 编辑台",
+          "title": "iamrobin.ai 编辑台：当我们挂断后，Agent 还在工作",
+          "why": "这是一个关于人机协作的新故事。委派可以从一段自然对话开始，系统随后承担安静而可检查的执行。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "写 The Agent That Keeps Working After Goodbye / 挂断后仍在工作的 Agent。论点：语音 Agent 只有在结束通话后仍能可靠完成、恢复并带回证据时，才从界面变成委派系统。证据骨架：全双工看听说、多步骤工具调用、挂断后异步完成、LiveAV-Bench 的861段视频与1,944个评分时刻、主动视觉回应的剩余缺口。首个衍生件为一篇不超过250词、链接回 iamrobin.ai 正文的 LinkedIn 私密草稿。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。",
+          "deepDiveTitle": "挂断后仍在工作的 Agent"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基建",
+          "title": "AI 基建：Cloudflare 用23亿美元资本开支承接86亿美元合同",
+          "why": "这是一张少见的 AI 基建经济表：合同期限、资本开支、交付节奏和资金来源可以放在同一个依赖模型里。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "建立 Cloudflare 合同兑现表，逐季记录已投入资本开支、已交付容量、确认收入、客户集中度与公司披露的利润贡献。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "后期私募",
+          "title": "后期私募：Databricks 以2,360亿美元估值融资40亿美元",
+          "why": "RobinOS 的治理经验与这条资本主线相交：上下文、权限、来源与审计轨迹是把 Agent 从演示带进组织的基础。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "只有在披露审计利润、净收入留存、融资优先权和 Genie 的具名生产结果后，才把 Databricks 从高增长观察升级为可承保的后期机会。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "美股与芯片供应链",
+          "title": "美股与芯片供应链：Apple 与 Micron 把85亿美元承诺押到美国内存",
+          "why": "内存紧张时，长期采购承诺既是供应保障，也是客户集中度与资本回收的共同约束。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "建立2028兑现表，只跟踪 Manassas 扩产、LPDDR5X 认证、量产良率、Apple 采购量与 Micron 资本回报。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "每日行動流，2026年12月17日",
+      "description": "八項有邊界的行動，檢驗通話後委派、統一硬體控制、完整 ETF 流量、商戶結算、算力合約、企業情境與記憶體供應。",
+      "centralJudgment": "當一套介面能在對話結束後帶著證據完成、恢復、結算與交付，它才成為基礎設施。",
+      "fieldLine": "八個訊號。訊號5追問：告別之後，甚麼會回來？",
+      "deepDiveTitle": "掛斷後仍在工作的 Agent",
+      "reopen": "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+      "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。",
+      "inLanguage": "zh-Hant",
+      "languageSlug": "zh-hant",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型與 Agent",
+          "title": "前沿模型與 Agent：對話結束後，任務仍可繼續",
+          "why": "Robin 可以把語音當作委派入口：設定目標、展示情境，然後讓系統在通話後繼續執行，帶著證據回來。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "用同一項十五分鐘任務比較一般輪次式對話與 Live 非同步交接，記錄完成情況、通話後運行時間、人工介入、恢復嘗試與總成本。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI：一個標準開始連接感測器、機械臂與 Agent",
+          "why": "標準化裝置發現與權限邊界，可以把多供應商硬體由一系列客製項目變成可比較、可替換的系統元件。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "建立 MHS 證據表，只在公開案例披露裝置類型、權限模型、失敗恢復、介入率與連續運行時數後，才升級採用判斷。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "加密資本",
+          "title": "加密資本：Bitcoin ETF 持續流出，Ether 單日小幅回流",
+          "why": "連續完整資料令風險偏好的改變可以量度，也防止把盤中資料缺口誤報為零。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "待12月16日所有發行人分項完整後，更新 Bitcoin 與 Ether 五個完整交易日的淨流量及兩大發行人集中度，再判定是否為持續流出。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "穩定幣與支付",
+          "title": "穩定幣與支付：OSL 接通收款、兌換與本地貨幣結算",
+          "why": "這正落在 MerchantOS 的實務領域。收款只是支付的開始；資金如何進入商戶帳簿並變成可用現金，才定義產品價值。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "建立商戶總成本模板，比較合資格司法管轄區、支援資產、結算貨幣、到帳時間、費用、退款、對帳與託管責任。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 編輯台",
+          "title": "iamrobin.ai 編輯台：掛斷後仍在工作的 Agent",
+          "why": "這是一個新的人機協作故事。委派可以由自然對話開始，接著是安靜而可檢查的執行。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "寫 The Agent That Keeps Working After Goodbye / 掛斷後仍在工作的 Agent。論點：語音 Agent 只有在通話後仍能可靠完成、恢復並帶回證據時，才成為委派系統。證據骨架：同時看、聽、說；多步驟工具呼叫；通話後非同步完成；LiveAV-Bench 的861段影片與1,944個評分時刻；以及主動視覺回應的剩餘缺口。第一個衍生件是一篇少於250詞、連回 iamrobin.ai 文章的 LinkedIn 私密草稿。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。",
+          "deepDiveTitle": "掛斷後仍在工作的 Agent"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基礎設施",
+          "title": "AI 基礎設施：Cloudflare 以23億美元資本開支承接86億美元合約",
+          "why": "這是一張少見的 AI 基建經濟表，可把合約年期、資本開支、部署時間與融資能力放進同一依賴模型。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "建立 Cloudflare 合約兌現表，逐季記錄已投入資本開支、已交付容量、確認收入、客戶集中度與披露的利潤貢獻。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "後期私募市場",
+          "title": "後期私募市場：Databricks 以2,360億美元估值融資40億美元",
+          "why": "RobinOS 的治理經驗與這個資本故事相交：情境、權限、來源與審計軌跡，是 Agent 從示範進入組織的基礎。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "只有在披露審計盈利、淨收入留存、融資優先權與 Genie 的具名生產成果後，才把 Databricks 從高增長觀察升級為可承保的後期機會。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "公開市場與晶片供應鏈",
+          "title": "公開市場與晶片供應鏈：Apple 與 Micron 承諾85億美元投入美國記憶體",
+          "why": "記憶體供應受限時，長期採購承諾既是供應保障，也是客戶集中度與資本回收的共同約束。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "建立2028兌現表，追蹤 Manassas 擴產、LPDDR5X 認證、量產良率、Apple 採購量與 Micron 投資資本回報。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        }
+      ]
+    },
+    "ja": {
+      "title": "デイリー・アクション・フロー、2026年12月17日",
+      "description": "8つの限定行動で、通話後の委任、共通ハードウェア制御、確定ETFフロー、加盟店決済、コンピュート契約、企業文脈、メモリ供給を確かめる。",
+      "centralJudgment": "会話後も証拠とともに完了・復旧・決済・納入できるとき、インターフェースはインフラになる。",
+      "fieldLine": "8つのシグナル。シグナル5は、別れた後に何が戻るかを問う。",
+      "deepDiveTitle": "別れた後も働き続ける Agent",
+      "reopen": "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+      "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。",
+      "inLanguage": "ja",
+      "languageSlug": "ja",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "フロンティアモデルと Agent",
+          "title": "フロンティアモデルと Agent：会話が終わってもタスクは続く",
+          "why": "音声を委任の入口として使える。目標を定め、状況を見せ、通話後も実行を続けさせ、証拠とともに戻らせる。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "同じ15分タスクで通常のターン制セッションと Live の非同期引き継ぎを比較し、完了、通話後の稼働時間、人の介入、復旧試行、総費用を記録する。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI：センサー、ロボットアーム、Agent をつなぐ共通規格",
+          "why": "標準化された機器発見と権限境界は、複数ベンダーのハードウェアを個別案件から、比較・交換可能なシステム部品へ変え得る。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "MHS の証拠台帳を作り、機器種別、権限モデル、障害復旧、介入率、連続稼働時間が公開された事例だけで採用判断を引き上げる。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 3,
+          "domain": "暗号資産フロー",
+          "title": "暗号資産フロー：Bitcoin ETF の流出が続き、Ether は小幅流入",
+          "why": "連続した確定行ならリスク選好の変化を測れ、日中の欠測をゼロとして報告する誤りも防げる。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "12月16日の全発行体行が確定した後、Bitcoin と Ether の5営業日純フローと上位2社への集中度を更新し、継続流出かを分類する。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 4,
+          "domain": "ステーブルコイン決済",
+          "title": "ステーブルコイン決済：OSL が受入、交換、現地通貨決済を接続",
+          "why": "MerchantOS の実務に直結する。回収は決済の始まりであり、資金が加盟店の帳簿上で使える現金になるまでの経路が価値を決める。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "対象法域、対応資産、決済通貨、入金時間、手数料、返金、照合、保管責任を比べる加盟店総費用テンプレートを作る。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai デスク",
+          "title": "iamrobin.ai デスク：別れた後も働き続ける Agent",
+          "why": "新しい人間と機械の協働物語だ。自然な会話から委任が始まり、その後は静かで検査可能な実行が続く。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "The Agent That Keeps Working After Goodbye / 掛断後仍在工作的 Agent を書く。主張：音声 Agent は、通話後も確実に完了・復旧し、証拠とともに戻れるときに委任システムになる。証拠の軸は、同時の視聴覚・発話、多段階ツール呼び出し、通話後の非同期完了、LiveAV-Bench の861本と1,944採点時点、能動的視覚応答に残る差。最初の派生物は、iamrobin.ai の記事へリンクする250語未満の非公開 LinkedIn 草稿とする。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。",
+          "deepDiveTitle": "別れた後も働き続ける Agent"
+        },
+        {
+          "signal": 6,
+          "domain": "AI インフラ",
+          "title": "AI インフラ：Cloudflare が86億ドル契約へ23億ドルの設備投資",
+          "why": "契約期間、設備投資、配備時期、資金余力を1つの依存モデルに置ける、珍しい AI インフラ経済の材料だ。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "Cloudflare 契約実現台帳を作り、四半期ごとの設備投資、納入容量、認識売上、顧客集中、開示利益貢献を記録する。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 7,
+          "domain": "レイトステージ市場",
+          "title": "レイトステージ市場：Databricks が2,360億ドル評価で40億ドル調達",
+          "why": "RobinOS のガバナンス経験と重なる。文脈、権限、来歴、監査証跡は、Agent をデモから組織へ移す基盤だ。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "監査済み利益、純収益維持率、資金調達の優先条件、Genie の実名付き本番成果が開示されるまで、高成長観測から投資判断可能な案件へは格上げしない。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 8,
+          "domain": "公開株と半導体供給網",
+          "title": "公開株と半導体供給網：Apple と Micron が米国メモリへ85億ドル",
+          "why": "メモリが制約されるとき、長期購入契約は供給保証であると同時に、顧客集中と資本回収の共通制約でもある。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "Manassas 増強、LPDDR5X 認定、量産歩留まり、Apple 購入量、Micron の投下資本利益率を追う2028年実現表を作る。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        }
+      ]
+    }
+  }
+}
