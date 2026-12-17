@@ -488,3 +488,9 @@ language editions and publication workflows stay in place.
 The closing links on [About](/about/) now lead to Identity, Asymmetry,
 Meaning and Network. GitHub remains in the site footer just below them.
 The English and both Chinese biographies share this row.
+
+## 2026-12-18 · Identity · A 22-second portrait
+
+The four illustrations on [Identity](/identity/) now change every 5.5 seconds.
+Choosing a chapter pauses the sequence. Readers who prefer reduced motion
+can start it with Play motion.
