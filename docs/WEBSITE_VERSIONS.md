@@ -471,3 +471,14 @@ Claude, Gemini and Grok reply independently and weigh seven questions.
 Readers can lend four fictional colleagues to a second lab, explore twelve
 perspectives and draft a private reply to any of seven questions. The
 Intelligence library and Knowledge Sphere share the same council entry.
+
+## 2026-12-17 · Meaning · An illustrated Diary
+
+The [Diary](/meaning/#diary) opens with four bookmarks. Each of the
+fourteen entries pairs its original artwork with a passage and a little
+ink drawing. Turn the pages by touch, keyboard or arrow. In the dated
+index, the miniature book opens the spread and the title opens the
+original entry.
+
+Future published entries join the book automatically. All article URLs,
+language editions and publication workflows stay in place.
