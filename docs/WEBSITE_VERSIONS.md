@@ -482,3 +482,9 @@ original entry.
 
 Future published entries join the book automatically. All article URLs,
 language editions and publication workflows stay in place.
+
+## 2026-12-17 · About · Four ways to keep exploring
+
+The closing links on [About](/about/) now lead to Identity, Asymmetry,
+Meaning and Network. GitHub remains in the site footer just below them.
+The English and both Chinese biographies share this row.
