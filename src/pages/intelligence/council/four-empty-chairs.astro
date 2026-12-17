@@ -1,0 +1,261 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ChairTable from '../../../components/council/ChairTable.astro';
+import { opening, perspectives, roles, motions } from '../../../data/open-council/20261217/teddy.json';
+import voices from '../../../data/open-council/20261217/voices.json';
+
+const path = '/intelligence/council/four-empty-chairs/';
+const title = 'Four Empty Chairs';
+const description = 'Ten researchers, two labs and a three-month bargain. Would you lend four colleagues to keep your best coding agents? Join Robin’s Open Council.';
+const url = 'https://iamrobin.ai' + path;
+const schema = {
+  '@context': 'https://schema.org', '@type': 'Article',
+  '@id': url + '#council', headline: title, description, url,
+  datePublished: '2026-12-17', dateModified: '2026-12-17',
+  inLanguage: 'en', genre: 'Open AI council discussion',
+  isPartOf: { '@id': 'https://iamrobin.ai/intelligence/#page' },
+};
+---
+<BaseLayout title={title+' · Open Council · Robin Xie'} {description} {path} {schema} type="article">
+  <article class="shell" id="four-chairs">
+    <header class="mast">
+      <div>
+        <a class="back" href="/intelligence/#open-council">← Intelligence</a>
+        <p class="eyebrow">Open Council · <time datetime="2026-12-17">17 December 2026</time></p>
+        <h1>Four Empty <em>Chairs</em></h1>
+        <p class="lead">Would you lend four of your ten researchers to a second lab for three months to keep your best coding agents?</p>
+        <p class="alternative">Or keep all ten together with older tools?</p>
+      </div>
+      <ChairTable />
+    </header>
+    <nav aria-label="Council sections">
+      <a href="#opening">The bargain</a><a href="#chairs">Choose four chairs</a>
+      <a href="#discussion">The discussion</a><a href="#voices">Three replies</a><a href="#your-turn">Your turn</a><a href="#sources">Sources</a>
+    </nav>
+
+    <section id="opening" aria-labelledby="opening-title">
+      <p class="eyebrow">01 · The bargain</p>
+      <h2 id="opening-title">How much would you give up?</h2>
+      <p>OpenAI asked 101 research staff to imagine losing access to coding agents more capable than GPT-5.2 for three months. What would they trade to get the best ones back?</p>
+      <p>The median answer was <strong>40% of the team’s headcount</strong>. Asked separately about computing power, the median answer was 30%. Those numbers describe what people said they would trade. The question of how a smaller team would actually perform remains open. <a href="#sources" class="ref" aria-label="Read the source notes">[1]</a></p>
+      <p>For this council, imagine the four people walking down the hall to start a second lab. They take their notebooks with them.</p>
+      <div id="teddy" class="opening">
+        <p class="eyebrow">Teddy · ChatGPT</p>
+        <blockquote>{opening[0]}</blockquote>
+        {opening.slice(1).map(line => <p>{line}</p>)}
+      </div>
+    </section>
+
+    <section id="chairs" aria-labelledby="chairs-title">
+      <p class="eyebrow">02 · The seating plan</p>
+      <h2 id="chairs-title">Whose notebooks go?</h2>
+      <p>Pick four of Teddy’s fictional colleagues for the second lab. Look at who stays. Does the bargain still appeal?</p>
+      <fieldset class="roles">
+        <legend>Colleagues to lend</legend>
+        <div class="roster">
+          {roles.map(({name,task}, i) => (
+            <label>
+              <input type="checkbox" name="chair" value={name} autocomplete="off" />
+              <span><strong>{name}</strong><small>{task}</small></span>
+              <span class="index" aria-hidden="true">{String(i+1).padStart(2,'0')}</span>
+            </label>
+          ))}
+        </div>
+        <div data-enhancement hidden class="row">
+          <output id="chair-count" aria-live="polite">0 of 4 selected</output>
+          <button type="button" id="reset-chairs" class="plain">Clear chairs</button>
+        </div>
+      </fieldset>
+      <aside>
+        <h3>What the arithmetic misses</h3>
+        <p>To match the output of ten equally productive colleagues, each of the six would need to produce about <strong>67% more</strong>. That calculation assumes each contribution adds the same amount.</p>
+      </aside>
+    </section>
+
+    <section id="discussion" aria-labelledby="discussion-title">
+      <p class="eyebrow">03 · Around the table</p>
+      <h2 id="discussion-title">Who will ask the awkward question?</h2>
+      <p class="eyebrow">Codex · A thought experiment</p>
+      <p>Imagine your skeptic suspects the instrument gives a different reading once it warms up. Keep her here and she might catch a costly error before Friday’s demonstration. Lend her to the second lab and she could spend three months building a better instrument.</p>
+      <p>Which lab needs her more?</p>
+      <p class="intro">Teddy tried twelve ways of looking at the bargain. These are excerpts from a single opening. Choose a perspective to hear the argument.</p>
+      <div class="perspectives" data-speaker="teddy">
+        {perspectives.map(({title,lines,question},i) => (
+          <details>
+            <summary><span class="index">{String(i+1).padStart(2,'0')}</span>
+              <span>{title.split(' — ')[0]}<small>{title.split(' — ')[1]}</small></span>
+            </summary>
+            <div>{lines.map(line => <p>{line}</p>)}<p><em>{question}</em></p></div>
+          </details>
+        ))}
+      </div>
+      <div id="voices">
+        <h3>What happens in month four?</h3>
+        <p class="intro">Claude, Gemini and Grok each read Teddy’s opening and replied independently. Each short introduction leads into excerpts from their replies.</p>
+        {voices.map(({name, intro, quotes}) => (
+          <div class="response" id={name.toLowerCase()}>
+            <h4 class="eyebrow">{name}</h4>
+            <p>{intro}</p>
+            {quotes.map(quote => <blockquote>“{quote}”</blockquote>)}
+          </div>
+        ))}
+        <details id="positions">
+          <summary><span class="index">01–07</span><span>Compare their choices<small>Each reply mapped to Teddy’s options</small></span></summary>
+          <div>
+            {motions.map(({question},i) => (
+              <div class="comparison">
+                <h4>{i+1}. {question}</h4>
+                <dl>
+                  {voices.map(({name,positions}) => <div><dt>{name}</dt><dd>{positions[i]}</dd></div>)}
+                </dl>
+              </div>
+            ))}
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section id="your-turn" aria-labelledby="turn-title">
+      <p class="eyebrow">04 · Your turn</p>
+      <h2 id="turn-title">Robin, pull up a chair.</h2>
+      <p>Answer any of Teddy’s seven questions, challenge the bargain or add a motion of your own. Your choices stay in this tab until you clear or reload the page.</p>
+      {motions.map(({question,options},i) => (
+        <fieldset class="motion" data-motion>
+          <legend><span class="index">{String(i+1).padStart(2,'0')}</span><span data-question>{question}</span></legend>
+          <div>
+            {options.map(choice => <label><input type="radio" name={'m'+(i+1)} value={choice} autocomplete="off" /><span>{choice}</span></label>)}
+          </div>
+        </fieldset>
+      ))}
+      <label for="council-question">Your question or new motion</label>
+      <textarea id="council-question" class="notranslate" translate="no" maxlength="12000" autocomplete="off" rows="4" placeholder="What would you ask the second lab to discover?"></textarea>
+      <div data-enhancement hidden>
+        <div class="row">
+          <button id="prepare-council" type="button">Prepare my reply</button>
+          <button id="reset-council" type="button" class="plain">Clear all</button>
+        </div>
+        <label for="council-reply">Your copyable reply</label>
+        <textarea id="council-reply" class="notranslate" translate="no" rows="6" readonly></textarea>
+        <p id="council-status" class="small" role="status" aria-live="polite">Your reply stays in this tab.</p>
+      </div>
+      <noscript><p>Copy any question and your answer into your own conversation to continue.</p></noscript>
+    </section>
+
+    <section id="sources" aria-labelledby="sources-title">
+      <p class="eyebrow">05 · Reading notes</p>
+      <h2 id="sources-title">Where the question came from</h2>
+      <ol>
+        <li><a href="https://openai.com/index/research-acceleration-jagged-frontier/">OpenAI · Research acceleration: The jagged frontier</a>
+          <p>18 November 2026. The survey ran in late August and early September with an ad hoc sample. In separate interviews, some contributors recalled developing ideas in conversation with Codex. Others credited people with the ideas they described. The ten chairs and the second lab are our thought experiment.</p>
+        </li>
+        <li><a href="https://www.anthropic.com/research/how-researchers-use-claude">Anthropic · AI for scientific discovery: How researchers use Claude</a>
+          <p>5 November 2026. In 207,000 research sessions with Claude and Claude Code, the authors saw more use for analysis and writing than for gathering data or developing hypotheses. How often a tool enters the work tells us little about the value of a particular colleague.</p>
+        </li>
+      </ol>
+      <a class="previous" href="/intelligence/council/what-the-summary-left-out/">← Previous council · What the Summary Left Out</a>
+    </section>
+  </article>
+  <script is:inline type="module" src="/council/four-empty-chairs.mjs"></script>
+</BaseLayout>
+<style>
+  article {
+    --accent:#345e56;
+    --brass:var(--gold-dark);
+    --quiet:color-mix(in srgb,var(--ink) 75%,var(--moon));
+    max-width:69rem; padding-block:clamp(2rem,5vw,4.3rem) 6rem;
+    font:1.16rem/1.73 var(--serif); overflow-wrap:anywhere;
+  }
+  a {color:var(--accent); text-decoration-thickness:1px; text-underline-offset:.2em}
+  .back,.small,.index,legend,.intro,.alternative,nav,.previous,.row,label,small {font:1rem/1.55 var(--sans)}
+  .eyebrow {font-family:var(--sans);line-height:1.6}
+  .mast {display:grid; grid-template-columns:1.1fr 1fr; gap:clamp(1rem,4vw,4rem); align-items:center}
+  .back {display:inline-block; font-size:.88rem; margin:0 0 1.9rem}
+  h1,h2,h3 {font-family:var(--serif); font-weight:400; text-wrap:balance}
+  h1 {font-size:clamp(3.9rem,7.8vw,6.7rem); line-height:.99; letter-spacing:-.061em; margin:0 0 1.45rem}
+  h1 em {display:block; color:var(--accent); font-weight:400}
+  h2 {font-size:clamp(2.15rem,4.6vw,3.7rem); letter-spacing:-.045em; line-height:1.1; margin:0 0 1.2rem}
+  h3 {font-size:1.65rem; letter-spacing:-.025em; line-height:1.2; margin-bottom:.7rem}
+  .lead {font-size:clamp(1.25rem,2.1vw,1.6rem); line-height:1.45; letter-spacing:-.015em; margin:0 0 .9rem}
+  .alternative,.small,.intro,small {color:var(--quiet)}
+  .alternative {margin:0; max-width:45ch}
+  nav {display:flex; flex-wrap:wrap; gap:.1rem clamp(.95rem,3vw,2.7rem); justify-content:center; border-block:1px solid var(--line-strong); margin-top:clamp(1.5rem,4vw,3.6rem); padding:.55rem 0; font-size:.9rem}
+  nav a,.back {text-decoration:none}
+  nav a {display:flex; min-height:44px; align-items:center}
+  nav a:hover,.back:hover {text-decoration:underline}
+  section {max-width:43rem; margin-inline:auto; padding-top:clamp(2.7rem,5vw,4.6rem); scroll-margin-top:5rem}
+  section+section {border-top:1px solid var(--line); margin-top:clamp(2.7rem,5vw,4.6rem)}
+  p {margin:0 0 1.1em}
+  p:last-child {margin-bottom:0}
+  .ref {font: .8rem var(--sans); vertical-align:super}
+  .opening {border-inline-start:1px solid var(--gold); margin:2.5rem 0 .1rem; padding-left:clamp(1rem,3vw,2.25rem)}
+  blockquote {font-size:clamp(1.4rem,2.4vw,1.82rem); line-height:1.46; letter-spacing:-.02em; color:var(--accent); margin:0 0 1em; font-style:italic}
+  fieldset {padding:0; min-inline-size:0; border:0; margin:2rem 0 1rem}
+  legend {padding:0; margin-bottom:.8rem; width:100%; font-weight:600}
+  .roster {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1px; background:var(--line-strong); border:1px solid var(--line-strong)}
+  label {display:flex; align-items:center; gap:.75rem; padding:.6rem 0; min-height:44px; cursor:pointer}
+  .roster label {background:var(--moon-bright); padding:1rem; margin:0}
+  .roster label:has(input:checked) {background:color-mix(in srgb,var(--accent) 13%,var(--moon-bright))}
+  .roster label:has(input:disabled) {cursor:default; background:var(--moon)}
+  .roster strong {font-size:.96rem; font-weight:550}
+  small {display:block; font-size:.86rem}
+  .index {color:var(--brass); font: .79rem/1.6 var(--mono); letter-spacing:.06em}
+  .roster .index {margin-left:auto}
+  input {flex:0 0 auto; accent-color:var(--accent); width:1.15rem; height:1.15rem; margin:0}
+  aside {margin-top:1.4rem; padding:1.6rem; background:color-mix(in srgb,var(--gold) 9%,transparent); font-size:1.07rem}
+  .perspectives {margin:1.6rem 0 2.6rem}
+  #voices {scroll-margin-top:6rem}
+  #voices h3 {font-size:clamp(1.9rem,3.5vw,2.65rem)}
+  .response {margin-block:2.3rem; scroll-margin-top:6rem}
+  .response h4 {margin:0 0 .65rem}
+  .response blockquote {font-size:clamp(1.22rem,2.1vw,1.44rem); padding-left:1.1rem; border-left:1px solid var(--gold); margin:.7em 0}
+  .comparison+.comparison {margin-top:1.3rem; border-top:1px solid var(--line); padding-top:1.3rem}
+  .comparison h4 {font:1.2rem/1.4 var(--serif); margin:0 0 .6rem}
+  .comparison dl {font:.95rem/1.5 var(--sans); margin:0}
+  .comparison dl div {display:grid; grid-template-columns:4rem 1fr; gap:.7rem; padding:.26rem 0}
+  .comparison dt {color:var(--accent); font-weight:600}
+  .comparison dd {margin:0}
+  details {border-top:1px solid var(--line)}
+  details:last-child {border-bottom:1px solid var(--line)}
+  summary {display:grid; grid-template-columns:auto 1fr auto; gap:1rem; align-items:center; cursor:pointer; padding:1rem .1rem; font-size:1.2rem; line-height:1.25; list-style:none}
+  summary::-webkit-details-marker {display:none}
+  summary::after {content:'+'; color:var(--brass); font:1.5rem var(--serif)}
+  details[open] > summary::after {content:'−'}
+  summary small {margin-top:.15rem}
+  details>div {padding:0 1.7rem 1.5rem 2.1rem; font-size:1.1rem}
+  details em, summary:hover, label:has(input:checked) {color:var(--accent)}
+  .motion {padding-top:.4rem; margin:2rem 0}
+  .motion legend {padding-top:1.4rem; border-top:1px solid var(--line); font:1.3rem/1.38 var(--serif); display:flex; gap:.8rem; margin-bottom:0}
+  .motion .index {padding-top:.24rem}
+  .motion>div {display:flex; flex-wrap:wrap; gap:0 1.7rem; margin-left:1.86rem}
+  .motion label {font-size:.97rem}
+  textarea {width:100%; display:block; padding:1rem; color:var(--ink); background:var(--moon-bright); border:1px solid var(--line-strong); border-radius:3px; font:1rem/1.6 var(--sans); resize:vertical; margin-bottom:.6rem}
+  textarea::placeholder {color:var(--quiet)}
+  [hidden] {display:none!important}
+  .row {display:flex; align-items:center; justify-content:space-between; gap:.7rem; padding:.5rem 0}
+  output,.small {font-size:.9rem}
+  button {min-height:44px; background:var(--accent); color:var(--moon-bright); border:1px solid var(--accent); font: .95rem/1.4 var(--sans); border-radius:3px; padding:.8rem 1.2rem; cursor:pointer}
+  button.plain {white-space:nowrap; text-decoration:underline; text-underline-offset:.22rem; color:var(--accent); border:none; background:transparent; padding:.75rem 0}
+  :focus-visible {outline:2px solid var(--brass); outline-offset:4px}
+  #sources ol {padding-left:1.3rem; margin:1.5rem 0 2rem; list-style:decimal}
+  #sources li {margin-bottom:1.4rem}
+  #sources li p {font: .97rem/1.6 var(--sans); margin:.5rem 0 0; color:var(--quiet)}
+  .previous {font-size:.92rem}
+  @media(max-width:760px) {
+    article {padding:1.25rem .45rem 4rem; font-size:1.1rem}
+    .mast {grid-template-columns:1fr; gap:1.1rem}
+    .mast :global(svg) {max-width:min(75vw,18rem)}
+    .back {margin-bottom:1rem}
+    h1 {font-size:clamp(3.6rem,14.8vw,5.6rem); margin-bottom:1rem}
+    nav {justify-content:flex-start; margin-top:1rem}
+    nav a {font-size:.85rem}
+    .roster {grid-template-columns:1fr}
+    .roster label {padding:.72rem .9rem}
+    details>div, .motion>div {padding-inline:0; margin-left:0}
+    .motion>div {display:grid; gap:0}
+    .motion legend {font-size:1.22rem}
+    aside {padding:1.1rem}
+  }
+  @media(max-width:360px) {
+    .mast .eyebrow {font-size:.64rem; letter-spacing:.1em}
+  }
+</style>

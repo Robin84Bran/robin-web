@@ -39,6 +39,7 @@ const indexableRoutes = new Set([
   '/intelligence/council/assistant-goes-first/',
   '/intelligence/council/brief-becomes-device/',
   '/intelligence/council/what-the-summary-left-out/',
+  '/intelligence/council/four-empty-chairs/',
   '/research/', '/research/honestagent/', '/research/work-or-proof/', '/research/signal-or-silence/', '/research/receipt-gap/', '/research/three-rules-one-lunch/', '/research/bridge-or-bus/', '/research/useful-core/', '/research/portable-self/', '/research/one-door-many-hands/',
   '/asymmetry/quant_lab/', '/asymmetry/flash-crash-lab/', '/asymmetry/flash-crash-lab/the-alligator/',
   '/asymmetry/bitfire-bitcoin-overlay-lab/',
@@ -160,7 +161,7 @@ if (existsSync(dist)) {
   const supplyChainArchives = ['/intelligence/supply-chain-map/historical/20260817/', '/intelligence/supply-chain-map/historical/20261201/'];
   for (const route of supplyChainArchives) check(routes.has(route), `missing supply-chain archive: ${route}`);
   const stonkRoutes = 1 + JSON.parse(readFileSync(join(root, 'src/data/stonk-portfolio.json'), 'utf8')).projects.length;
-  const expectedRoutes = 94 + bitcoinArticles.length + visiblePreyRoutes.length + stonkRoutes + supplyChainArchives.length + publicationRoutes.length + diaryRoutes.length + arcadeRoutes.length + arcadeUtilityRoutes.length + agentSwarmRoutes.length;
+  const expectedRoutes = 95 + bitcoinArticles.length + visiblePreyRoutes.length + stonkRoutes + supplyChainArchives.length + publicationRoutes.length + diaryRoutes.length + arcadeRoutes.length + arcadeUtilityRoutes.length + agentSwarmRoutes.length;
   check(routes.size === expectedRoutes, `expected ${expectedRoutes} HTML routes, found ${routes.size}.`);
   check(new Set(visiblePreyRoutes).size === 60, 'Expected three Visible Prey editions with an index, a prologue and 18 chapters.');
   for (const route of visiblePreyRoutes) check(routes.has(route), 'Missing Visible Prey route '+route);

@@ -1,0 +1,64 @@
+---
+/* A seating plan seen from above. The four brass outlines illustrate the offer. */
+const seats = Array.from({ length: 10 }, (_, i) => ({ angle: 36 * i - 18, vacant: i < 4 }));
+---
+<svg viewBox="-241 -226 482 452" fill="none" role="img" aria-labelledby="table-label" xmlns="http://www.w3.org/2000/svg">
+  <title id="table-label">A round table for ten, with six chairs in ink and four empty places traced in gold.</title>
+  <defs>
+    <radialGradient id="table-light" cx=".31" cy=".24" r=".82">
+      <stop stop-color="var(--moon-bright)"/><stop offset="1" stop-color="var(--stone)"/>
+    </radialGradient>
+    <linearGradient id="velvet" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#52716c"/><stop offset=".96" stop-color="#1f403e"/>
+    </linearGradient>
+    <g id="chair">
+      <path d="M-25 -16 Q-30 -4 -24 18 Q-23 23 -16 24 H16 Q23 23 24 18 Q30 -4 25 -16 Z"/>
+      <path d="M-21 15 Q0 19 21 15 M-19 -11 Q-21 -1 -20 12 M19 -11 Q21 -1 20 12" fill="none" stroke-width=".7" opacity=".55"/>
+      <path d="M-30 -12 Q-33 -24 -23 -28 Q0 -35 23 -28 Q33 -24 30 -12 L27 -4 Q26 -2 23 -4 L21 -16 Q0 -22 -21 -16 L-23 -4 Q-26 -2 -27 -4 Z"/>
+      <path d="M-25 -21 Q0 -29 25 -21" fill="none" stroke-width=".75"/>
+    </g>
+    <g id="spark" fill="currentColor"><path d="M0 -8 Q.5 -.5 6 0 Q.5 .5 0 8 Q-.5 .5 -6 0 Q-.5 -.5 0 -8"/></g>
+  </defs>
+  <g stroke="var(--gold)" stroke-width=".7">
+    <circle r="208" stroke-dasharray="1 5"/><circle r="198" opacity=".3"/>
+    <path d="M-228 0H228M0 -221V221" opacity=".3"/>
+    {Array.from({length:60},(_,i)=><path transform={'rotate('+i*6+')'} d={i%5===0?'M0 -211v10':'M0 -207v3'} opacity=".66"/>)}
+  </g>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    {seats.map(({angle,vacant})=><g transform={'rotate('+angle+') translate(0,-159)'}>
+      {vacant ? <use href="#chair" stroke="var(--gold-dark)" stroke-width="1.2" stroke-dasharray="3 3"/> :
+        <>
+          <use href="#chair" fill="var(--ink)" opacity=".1" transform="translate(1 3)"/>
+          <use href="#chair" fill="url(#velvet)" stroke="var(--gold)" stroke-width="1.2"/>
+        </>}
+    </g>)}
+    <ellipse cx="1" cy="5" rx="133" ry="133" fill="var(--ink)" opacity=".09"/>
+    <circle r="132" fill="url(#table-light)" stroke="var(--gold-dark)" stroke-width="1.3"/>
+    <circle r="127" stroke="var(--gold)" stroke-width=".8"/>
+    <circle r="122" stroke="var(--gold)" stroke-width=".5" stroke-dasharray="1 3"/>
+    {seats.map(({angle,vacant})=><g transform={'rotate('+angle+') translate(0,-99)'}>
+      {vacant ? <circle r="2.8" stroke="var(--gold)" /> :
+        <g transform={'rotate('+(angle%72===18?-9:7)+')'}>
+          <path d="M-14 -12h21v28h-21z" fill="var(--gold)" opacity=".22" transform="rotate(-9)"/>
+          <path d="M-14 -14h21v28h-21z" fill="var(--moon-bright)" stroke="var(--line-strong)"/>
+          <path d="M-10 -8H0 M-10 -4H4 M-10 0H2 M-10 4H4 M-10 8H-2" stroke="var(--muted)" stroke-width=".8" opacity=".65"/>
+          <path d="M12 -11V9L11 13L10 9V-11Z" fill="var(--gold-dark)"/>
+        </g>}
+    </g>)}
+    <g stroke="var(--gold)" stroke-width=".8">
+      <circle r="69" /><circle r="61" stroke-dasharray="1 4"/>
+      <path d="M0 -75V75M-75 0H75" opacity=".38"/>
+      <g transform="rotate(-23)">
+        <ellipse rx="53" ry="20"/><ellipse rx="53" ry="20" transform="rotate(60)"/>
+        <ellipse rx="53" ry="20" transform="rotate(120)"/>
+        <circle cx="53" r="3.5" fill="var(--gold-dark)"/><circle cx="-26.5" cy="45.9" r="3" fill="var(--moon)"/>
+        <circle cx="-26.5" cy="-45.9" r="3" fill="var(--gold)"/>
+      </g>
+      <circle r="6" fill="var(--gold-dark)"/>
+    </g>
+  </g>
+  <g color="var(--gold-dark)"><use href="#spark" x="0" y="-208"/><use href="#spark" x="208"/><use href="#spark" x="-208"/><use href="#spark" y="208"/></g>
+</svg>
+<style>
+  svg { display:block; width:100%; max-width:30rem; margin:auto; height:auto }
+</style>

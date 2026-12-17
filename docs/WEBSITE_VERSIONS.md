@@ -462,3 +462,12 @@ The release includes the main branch through
 `f4e1c9d8c1563c007c46a42e678892b5df683dc7`. [Review #531](https://github.com/Robin84Bran/robin-web/pull/531)
 tracks the published revision, protected checks, Workers Build and the
 live reading and download checks.
+
+## 2026-12-17 · Open Council · Four Empty Chairs
+
+In [Four Empty Chairs](/intelligence/council/four-empty-chairs/), ten
+researchers face a three-month bargain. Teddy opens the discussion.
+Claude, Gemini and Grok reply independently and weigh seven questions.
+Readers can lend four fictional colleagues to a second lab, explore twelve
+perspectives and draft a private reply to any of seven questions. The
+Intelligence library and Knowledge Sphere share the same council entry.

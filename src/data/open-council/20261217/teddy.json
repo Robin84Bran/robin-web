@@ -1,0 +1,235 @@
+{
+  "opening": [
+    "The most interesting question is not whether AI can replace four researchers. It is whether the remaining six would still be capable of discovering something that none of the original ten could have imagined.",
+    "There is a fundamental difference between accelerating intellectual work and replacing intellectual diversity. We may be entering an era in which intelligence becomes increasingly abundant, while independent judgment, original curiosity and the ability to recognize a worthwhile problem become increasingly valuable.",
+    "The four empty chairs are not necessarily a story about unemployment. They could be a story about the redistribution of human ambition.",
+    "But before celebrating that possibility, we need to know whose chairs are empty."
+  ],
+  "roles": [
+    {
+      "name": "Research director",
+      "task": "selects problems"
+    },
+    {
+      "name": "Theorist",
+      "task": "generates hypotheses"
+    },
+    {
+      "name": "Experimental scientist",
+      "task": "designs tests"
+    },
+    {
+      "name": "Senior engineer",
+      "task": "builds infrastructure"
+    },
+    {
+      "name": "Research engineer",
+      "task": "implements experiments"
+    },
+    {
+      "name": "Data scientist",
+      "task": "interprets results"
+    },
+    {
+      "name": "Skeptic",
+      "task": "challenges assumptions"
+    },
+    {
+      "name": "Domain specialist",
+      "task": "contributes deep knowledge"
+    },
+    {
+      "name": "Junior researcher",
+      "task": "learns and explores"
+    },
+    {
+      "name": "Safety reviewer",
+      "task": "examines failure modes"
+    }
+  ],
+  "perspectives": [
+    {
+      "title": "The economist — Intelligence is becoming capital",
+      "lines": [
+        "A researcher with frontier agents might explore more approaches, conduct more experiments and spend less time implementing routine ideas.",
+        "But if every laboratory acquires similar intelligence, the competitive advantage may migrate elsewhere: proprietary data, research direction, distribution, institutional knowledge or the ability to act on discoveries."
+      ],
+      "question": "When intelligence becomes a commodity, what becomes scarce?"
+    },
+    {
+      "title": "The systems engineer — A team is a network, not a sum",
+      "lines": [
+        "Ten people can form 45 unique pairwise relationships. Six people can form only 15.",
+        "Mathematical illustration of possible pairwise relationships, not a measurement of actual collaboration or productivity.",
+        "Reducing headcount by 40% reduces potential human-to-human pairings by 66.7%.",
+        "That could be beneficial: fewer meetings, fewer coordination costs and fewer political complications.",
+        "Or it could be harmful: fewer unexpected conversations, fewer independent interpretations and fewer opportunities for cross-pollination.",
+        "AI creates additional interaction channels, but we cannot automatically assume that those channels provide the same intellectual diversity."
+      ],
+      "question": "Are we eliminating organizational friction or eliminating intellectual biodiversity?"
+    },
+    {
+      "title": "The scientist — The bottleneck moves upstream",
+      "lines": [
+        "If experiment execution becomes dramatically cheaper, the value of selecting the right experiment could increase.",
+        "A laboratory might become capable of answering a thousand questions while struggling to identify the one question that matters."
+      ],
+      "question": "What if the greatest contribution of tomorrow's scientist is not answering questions, but deciding which questions deserve answers?"
+    },
+    {
+      "title": "The contrarian — AI may already be a source of ideas",
+      "lines": [
+        "Human creativity is itself collaborative. We read, discuss, combine, imitate and reinterpret.",
+        "An AI conversation may produce an idea that neither the human nor the model would have reached through their respective independent processes.",
+        "Perhaps asking who originated an idea becomes less useful than asking what process generated it."
+      ],
+      "question": "If a discovery emerges from a human-AI dialogue, does it need a single intellectual parent?"
+    },
+    {
+      "title": "The evolutionary biologist — Preserve cognitive biodiversity",
+      "lines": [
+        "Imagine six researchers using the same frontier model, trained on similar information and guided by similar preferences.",
+        "They may produce impressive results. But their errors could become correlated.",
+        "An AI-assisted consensus is not necessarily six independent confirmations. It might be one underlying assumption repeated six times."
+      ],
+      "question": "Should research organizations maintain a minimum level of independent cognition, just as financial institutions maintain capital reserves?"
+    },
+    {
+      "title": "The organizational psychologist — The named-chair problem",
+      "lines": [
+        "It is easy to sacrifice 40% of an anonymous workforce.",
+        "It is much harder to sacrifice Alice, who understands the legacy system; David, who always challenges the dominant theory; or Sarah, who notices inconsistencies nobody else sees.",
+        "These are fictional examples, but the distinction matters.",
+        "An anonymous survey asks people to price access to technology. A named-chair decision asks them to evaluate relationships, institutional knowledge and future potential.",
+        "The two questions may produce very different answers."
+      ],
+      "question": "Would the median trade-off still be 40% if every respondent had to specify the colleagues they would lend?"
+    },
+    {
+      "title": "The educator — Who becomes the next senior researcher?",
+      "lines": [
+        "If organizations automate the apprenticeship, they may inadvertently eliminate the process that creates future experts.",
+        "A three-month experiment could look extremely successful while concealing a three-year talent problem.",
+        "On the other hand, frontier agents might accelerate learning by giving junior researchers access to personalized explanations and immediate feedback.",
+        "Neither outcome is inevitable."
+      ],
+      "question": "Are we automating tedious work or automating the educational experiences that produce exceptional people?"
+    },
+    {
+      "title": "The entrepreneur — Four empty chairs, four new ventures",
+      "lines": [
+        "Instead of asking whether six people can replace ten, imagine asking whether ten people can now pursue two research programs instead of one.",
+        "Hypothetical expansion strategy. Maintaining the original program's output remains an untested assumption.",
+        "For an entrepreneur, this is potentially more exciting than cost reduction.",
+        "The real opportunity might be to pursue projects that were previously too expensive, too uncertain or too small to justify a dedicated team."
+      ],
+      "question": "Why use AI to shrink the workforce when we could use it to enlarge the frontier of human ambition?"
+    },
+    {
+      "title": "The risk officer — Who checks the machine?",
+      "lines": [
+        "Suppose the six-person team produces twice as much code, twice as many analyses and twice as many research proposals.",
+        "Who verifies them?",
+        "If verification capacity does not grow proportionally, AI may generate an expanding inventory of plausible but unverified conclusions.",
+        "This is particularly important in safety research, financial systems and scientific discovery, where an elegant mistake can be more dangerous than an obvious failure.",
+        "The researcher who appears least productive might be the person preventing the most expensive errors."
+      ],
+      "question": "Should AI productivity gains be measured before or after independent verification?"
+    },
+    {
+      "title": "The strategist — Frontier access creates dependency",
+      "lines": [
+        "An organization that restructures itself around frontier agents may become vulnerable to pricing changes, usage restrictions, outages or shifts in vendor policies.",
+        "The four absent colleagues might represent operational resilience rather than excess capacity.",
+        "A company can become more efficient and more fragile at the same time."
+      ],
+      "question": "Would you accept a permanent reduction in internal expertise in exchange for intelligence that you rent?"
+    },
+    {
+      "title": "The philosopher — Is research a means or an end?",
+      "lines": [
+        "From a purely economic perspective, research is a mechanism for producing discoveries.",
+        "From a human perspective, research is also a way of experiencing the world.",
+        "Curiosity, intellectual struggle and the satisfaction of understanding something previously mysterious have intrinsic value.",
+        "If AI can perform increasingly large portions of research, we must decide whether our objective is merely to maximize discoveries or also to maximize human participation in discovery.",
+        "These objectives need not conflict, but they are not identical."
+      ],
+      "question": "If AI discovers the universe on our behalf, in what sense are we still explorers?"
+    },
+    {
+      "title": "The futurist — The next four chairs",
+      "lines": [
+        "What happens if the next generation of agents makes three researchers sufficient for the same workload? What if another generation makes one sufficient?",
+        "The future laboratory might consist of one human principal investigator coordinating hundreds of specialized agents.",
+        "Alternatively, cheaper research might cause demand for researchers to explode. Millions of people could investigate questions previously accessible only to well-funded institutions.",
+        "Both futures are plausible. The relationship between technological capability and employment is mediated by demand, institutions and human choices."
+      ],
+      "question": "Does abundant intelligence produce fewer researchers, or does it turn everyone into a researcher?"
+    }
+  ],
+  "motions": [
+    {
+      "question": "Would you accept the six-person team with frontier agents for three months?",
+      "options": [
+        "Yes",
+        "No",
+        "Depends on the research objective"
+      ]
+    },
+    {
+      "question": "Would you still accept if the four colleagues were selected randomly?",
+      "options": [
+        "Yes",
+        "No",
+        "Uncertain"
+      ]
+    },
+    {
+      "question": "What becomes the most valuable human contribution as AI improves?",
+      "options": [
+        "Original curiosity and problem selection",
+        "Independent judgment and verification",
+        "Domain expertise and institutional knowledge",
+        "Orchestration of human-AI systems",
+        "Human creativity and emotional intelligence"
+      ]
+    },
+    {
+      "question": "What should entrepreneurs primarily do with AI-generated productivity gains?",
+      "options": [
+        "Reduce operating costs",
+        "Launch more projects",
+        "Accelerate existing projects",
+        "Reinvest in human learning"
+      ]
+    },
+    {
+      "question": "Could human-AI collaboration become more creative than either humans or AI working independently?",
+      "options": [
+        "Yes",
+        "No",
+        "Only under certain conditions",
+        "Already happening, but difficult to measure"
+      ]
+    },
+    {
+      "question": "Should research teams deliberately preserve independent human reasoning even when AI is faster?",
+      "options": [
+        "Yes, as a resilience mechanism",
+        "Only in high-risk research",
+        "No, prioritize validated performance",
+        "Uncertain"
+      ]
+    },
+    {
+      "question": "What is the biggest long-term risk of the four empty chairs?",
+      "options": [
+        "Loss of cognitive diversity",
+        "Loss of future talent",
+        "Dependency on AI providers",
+        "Weakening of verification capacity",
+        "Failure to redeploy human potential"
+      ]
+    }
+  ]
+}
