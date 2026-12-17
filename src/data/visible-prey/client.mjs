@@ -126,8 +126,20 @@ if(article){
  const scale=()=>article.style.setProperty('--vp-scale',Math.max(85,Math.min(150,size))/100)
  scale()
  root.querySelectorAll('[data-size]').forEach(b=>b.addEventListener('click',()=>{
+  // Keep the paragraph under the toolbar in view as the whole chapter reflows.
+  const line=root.querySelector('.vp-bar').getBoundingClientRect().bottom+4
+  const text=article.querySelector('.vp-text')
+  const anchor=text.getBoundingClientRect().top<line &&
+   [...text.children].find(node=>node.getBoundingClientRect().bottom>line)
+  const before=anchor&&anchor.getBoundingClientRect()
   size=Math.max(85,Math.min(150,size+Number(b.dataset.size)*10))
   scale();store.put('size',size)
+  if(before){
+   const after=anchor.getBoundingClientRect()
+   const fraction=before.top<line?(line-before.top)/before.height:0
+   const shift=after.top-before.top+(after.height-before.height)*fraction
+   window.scrollBy({top:shift,behavior:'instant'})
+  }
  }))
  const archives=root.querySelector('#sources')
  const openSources=()=>{if(archives&&location.hash==='#sources')archives.open=true}
