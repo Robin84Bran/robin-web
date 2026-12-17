@@ -1,3 +1,9 @@
+## Binary BUILD story — restart authority, 17 December 2026
+
+The source-hash-keyed Binary candidate *The planner can stop the robot. A human owns the restart.* turns a physical-AI safety boundary into a one-way authority pattern: planners may request work or a stop, local controls keep the final veto, and a signed human path restores motion. Four language editions, a seven-page reviewed carousel and original static artwork are complete. The source Special remains pinned by SHA-256 `d85aea8598b8ad9c17f6e9c5d1c6699c8a009b5ffb640342f62dfd333e8bce77`.
+
+The candidate preserves the current evidence boundary: MHS remains a research preview; the cited AWS example uses a small mix of real, mock and simulated machines; fleet reliability, review time and complete operating cost remain unmeasured. The restart receipt and failure-path suite are proposed build patterns. Local autonomy, release, privacy, SEO, production-audit and responsive browser checks pass. Release still requires protected PR verification, protected merge, the existing Cloudflare Workers Build and live four-route plus asset readback. No direct deployment path is authorized.
+
 ## BRAN LAB save transfer — 15 December 2026
 
 The unlisted /meaning/Bran_lab/transfer/ page lets players download a copy
