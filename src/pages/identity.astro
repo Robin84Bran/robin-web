@@ -87,7 +87,7 @@ if(root){
  const reduce=matchMedia('(prefers-reduced-motion: reduce)');
  let index=0,playing=!reduce.matches,visible=true,timer:ReturnType<typeof setInterval>|undefined;
  function show(next:number){index=next;art.forEach((el,i)=>el.classList.toggle('is-active',i===index));stories.forEach((el,i)=>{el.hidden=i!==index;});controls.forEach((el,i)=>el.setAttribute('aria-pressed',String(i===index)));count.textContent=String(index+1).padStart(2,'0');}
- function sync(){clearInterval(timer);if(playing&&visible&&!document.hidden)timer=setInterval(()=>show((index+1)%4),8500);toggle.textContent=playing?'Pause motion':'Play motion';}
+ function sync(){clearInterval(timer);if(playing&&visible&&!document.hidden)timer=setInterval(()=>show((index+1)%4),5500);toggle.textContent=playing?'Pause motion':'Play motion';}
  controls.forEach((el,i)=>{el.disabled=false;el.addEventListener('click',()=>{playing=false;show(i);sync();});});
  toggle.hidden=false;toggle.addEventListener('click',()=>{playing=!playing;sync();});
  // Pause while keyboard focus is inside the rotating story link.
