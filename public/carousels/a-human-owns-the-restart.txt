@@ -1,0 +1,15 @@
+The planner can stop the robot. A human owns the restart.
+
+AWS published a useful physical-AI pattern in November. A cloud planner assigns work to a small mixed robot fleet. Each machine runs its skills and safety rules locally. The planner can issue an emergency stop. A separate signed operator command returns the robot to motion.
+
+That asymmetry creates a safety ratchet. Many parts of the system can move equipment toward a safe state. A narrow authenticated path moves it back into operation.
+
+MHS expands the planner's reach through a common device interface. The durable architecture keeps timing and safety close to the machine, then records the person, policy, checks and first observation behind every restart.
+
+The present evidence covers a research preview, partner demonstrations and one small AWS example. Broad production reliability and complete operating cost remain future measurements.
+
+Shared language expands reach. Signed restart earns trust.
+
+Full story and sources: https://iamrobin.ai/binary/stories/a-human-owns-the-restart/
+
+#PhysicalAI #Robotics #AIAgents #Engineering
