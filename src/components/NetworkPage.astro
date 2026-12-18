@@ -6,6 +6,9 @@ import IdentityLanguageNav from './IdentityLanguageNav.astro';
 import { identityProfiles, networkAlternates, type IdentityLocale } from '../data/identity';
 import { createNetworkSchemas } from '../lib/seo';
 import { identityConnections } from '../data/identityConnections';
+import flightStyles from '../styles/networkFlight.css?inline';
+import NetworkFlight from './NetworkFlight.astro';
+import { flight } from '../data/networkFlight';
 
 interface Props {
   locale: IdentityLocale;
@@ -17,7 +20,10 @@ const entry = (await getCollection('network')).find((item) => item.data.locale =
 
 if (!entry) throw new Error(`Missing Network content for ${locale}.`);
 
-const { Content } = await render(entry);
+const { Content, headings } = await render(entry);
+const stops = flight[locale];
+const sections = headings.filter(({ depth }) => depth === 2);
+const editions = Object.fromEntries(networkAlternates.map(({ hreflang, path }) => [hreflang, path]));
 ---
 
 <BaseLayout
@@ -28,12 +34,24 @@ const { Content } = await render(entry);
   alternates={networkAlternates}
   schema={createNetworkSchemas(entry.data.locale, entry.data.path, entry.data.title, entry.data.description)}
 >
+  <style is:inline set:html={flightStyles}></style>
+  <script is:inline type="application/json" id="diary-authored-editions" set:html={JSON.stringify(editions).replaceAll('<', '\\u003c')} />
   <article class="network-page shell door-page" data-locale={locale}>
-    <DoorHeading slug="network" title={entry.data.heading} homePath={profile.homePath} subtitle={locale === 'en' ? 'The people, projects, and public record.' : undefined} />
-    <IdentityLanguageNav currentLocale={locale} page="network" />
-
-    <div class="network-prose">
-      <Content />
+    <DoorHeading slug="network" title={entry.data.heading} homePath={profile.homePath} subtitle={stops.intro} />
+    <div class="network-navigation">
+      <IdentityLanguageNav currentLocale={locale} page="network" />
+      <a href="#public-record">{stops.record} ↓</a>
+    </div>
+    <NetworkFlight {locale} />
+    <div id="public-record" class="network-archive">
+      <nav class="record-index" aria-label={stops.record}>
+        <strong>{stops.record}</strong>
+        {sections.map(({ slug, text }) => <a href={`#${slug}`}>{text}</a>)}
+        <a href="#flight">↑ {stops.title}</a>
+      </nav>
+      <div class="network-prose">
+        <Content />
+      </div>
     </div>
 
     <nav class="network-page__cycle" aria-label={profile.languageNavLabel}>

@@ -494,3 +494,19 @@ The English and both Chinese biographies share this row.
 The four illustrations on [Identity](/identity/) now change every 5.5 seconds.
 Choosing a chapter pauses the sequence. Readers who prefer reduced motion
 can start it with Play motion.
+
+## 2026-12-18 · Network · A robin’s flight (private preview)
+
+Six watercolours follow Robin from university to her studio. Pick an age,
+use the arrows or swipe, or unfold the whole journey. A new index links
+to the original five sections of the public record in each language.
+
+Based on `5ebd778` after Identity #536. Robin approved the six scenes on 18 December.
+
+## 2026-12-18 · Network and the homepage watch
+
+The approved [flight](/network/) joins the public record in all four languages.
+On narrow screens the watch dial sits above its caption, a little farther
+from the right edge. The desktop position stays the same.
+
+The release branch `codex/network-flight-mobile-20261218` starts at `960a28f`.

@@ -1,0 +1,160 @@
+---
+import { getImage } from 'astro:assets';
+import plate from '../assets/network/flight.png';
+import { identityProfiles, type IdentityLocale } from '../data/identity';
+import { flight } from '../data/networkFlight';
+
+interface Props { locale: IdentityLocale }
+const { locale } = Astro.props;
+const copy = flight[locale];
+const { aboutPath } = identityProfiles[locale];
+const about = (id: string) => locale === 'ja' ? aboutPath : `${aboutPath}#${id}`;
+const diary = '/meaning/diary/202612/2026-12-15-the-evolution-of-agents-md/';
+const links = [
+  about('roots-story'), '#engineering-record', about('subsea-engineering'),
+  '#payments-record', about('entrepreneurship'), locale === 'en' ? diary : `${diary}${locale.toLowerCase()}/`,
+];
+const ages = ['13', '18', '23', '33', '39', copy.now];
+const ageLabel = (i: number) => i === 5 ? copy.now :
+  locale === 'en' ? `${copy.age} ${ages[i]}` : ages[i] + copy.age;
+const painting = await getImage({ src: plate, format: 'webp', quality: 88 });
+---
+
+<section class="flight" id="flight" aria-labelledby="flight-title">
+  <div class="flight-legend">
+    <p id="flight-title">{copy.title}</p>
+    <button type="button" data-fold hidden aria-controls="flight-scenes" aria-expanded="false">
+      <svg width="19" height="16" viewBox="0 0 19 16" fill="none" stroke="currentColor" aria-hidden="true">
+        <path d="M1 2l5.7-1 5.6 2L18 2v12l-5.7 1-5.6-2L1 14ZM6.7 1v12m5.6-10v12"/>
+      </svg>
+      <span>{copy.unfold}</span><span hidden>{copy.fold}</span>
+    </button>
+  </div>
+
+  <nav class="flight-route" aria-label={copy.title}>
+    <svg class="flight-line" viewBox="0 0 1200 42" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 35 Q55 35 100 23 C175 3 236 3 300 14 S436 41 500 28 S636 0 700 15 S833 41 900 25 S1030 0 1100 15 Q1154 27 1200 20"
+        vector-effect="non-scaling-stroke" fill="none" stroke="currentColor" stroke-dasharray="2 4" stroke-linecap="round"/>
+    </svg>
+    {copy.stops.map((stop,i) => (
+      <a href={`#flight-${i+1}`} data-stop style={`--altitude:${[23,14,28,15,25,15][i]}px`} aria-label={`${ageLabel(i)} · ${stop.label}`}>
+        <i aria-hidden="true"></i>
+        <span class="station-age">{ages[i]}</span>
+        <span class="station-label">
+          {'short' in stop
+            ? <><span class="long">{stop.label}</span><span class="short">{stop.short}</span></>
+            : stop.label}
+        </span>
+      </a>
+    ))}
+    <svg class="flight-bird" viewBox="0 0 62 42" fill="none" aria-hidden="true">
+      <path fill="currentColor" d="M4 34 20 23C25 15 34 17 39 10Q47-1 55 10l6 1-6 3q-1 12-15 15-6 1-16-2L7 37l4-5Z"/>
+      <path fill="#c45b32" d="M35 19q10 1 14-6l6 1q-1 10-12 14-6 2-15-1Z"/>
+      <path fill="currentColor" d="M29 24Q18 19 8 3q5 4 12 6 10 0 19 11Z"/>
+      <path d="M19 13 33 22M11 9l14 10m17 9-3 7 5-1m-8-6-5 6 3 1" stroke="currentColor" stroke-width="1.2"/>
+      <circle cx="50" cy="9" r="1.5" fill="var(--moon)"/>
+    </svg>
+  </nav>
+
+  <div class="flight-book">
+    <ol id="flight-scenes" aria-live="polite" aria-atomic="false">
+      {copy.stops.map((stop,i) => (
+        <li id={`flight-${i+1}`} class="flight-scene">
+          <div class="flight-paint" role="img" aria-label={stop.art}
+            style={`background-image:url('${painting.src}');background-position:${i%2*100}% ${Math.floor(i/2)*50}%`}></div>
+          <div class="flight-text">
+            <p class="flight-kicker">{ageLabel(i)} <span>·</span> {stop.place}</p>
+            <p class="flight-heading">{stop.title}</p>
+            <p class="flight-body">{stop.text}</p>
+            <a href={links[i]}>{stop.link} <span aria-hidden="true">{links[i].startsWith('#') ? '↓' : '↗'}</span></a>
+          </div>
+        </li>
+      ))}
+    </ol>
+    <div class="flight-controls" hidden>
+      <button type="button" data-step="-1" aria-label={copy.previous}>←</button>
+      <span aria-hidden="true"><b>01</b> / 06</span>
+      <button type="button" data-step="1" aria-label={copy.next}>→</button>
+    </div>
+  </div>
+</section>
+
+<script>
+  function mountFlight(flight: HTMLElement) {
+    const route = flight.querySelector<HTMLElement>('.flight-route')!;
+    const stops = [...route.querySelectorAll<HTMLAnchorElement>('[data-stop]')];
+    const scenes = [...flight.querySelectorAll<HTMLElement>('.flight-scene')];
+    const fold = flight.querySelector<HTMLButtonElement>('[data-fold]')!;
+    const controls = flight.querySelector<HTMLElement>('.flight-controls')!;
+    const count = controls.querySelector('b')!;
+    const fromHash = () => scenes.findIndex(scene => '#' + scene.id === location.hash);
+    let current = Math.max(0, fromHash());
+    let all = false;
+
+    function show(index: number) {
+      current = (index + scenes.length) % scenes.length;
+      scenes.forEach((scene, i) => {
+        scene.hidden = !all && i !== current;
+        if (!all && i === current) stops[i].setAttribute('aria-current', 'step');
+        else stops[i].removeAttribute('aria-current');
+      });
+      route.style.setProperty('--station', (100 * (current + .5) / scenes.length) + '%');
+      route.style.setProperty('--height', stops[current].style.getPropertyValue('--altitude'));
+      count.textContent = String(current + 1).padStart(2, '0');
+    }
+
+    function layout() {
+      flight.toggleAttribute('data-single', !all);
+      controls.hidden = all;
+      fold.setAttribute('aria-expanded', String(all));
+      fold.querySelectorAll('span').forEach((s, i) => { s.hidden = all ? i === 0 : i === 1; });
+      show(current);
+    }
+    // Let the selected painting and text come into view together, especially on a phone.
+    function visit(index: number) {
+      show(index);
+      const frame = flight.getBoundingClientRect();
+      if (frame.bottom > innerHeight && frame.top > 44) {
+        flight.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+      }
+    }
+
+    fold.hidden = false;
+    fold.addEventListener('click', () => { all = !all; layout(); });
+    stops.forEach((stop, i) => stop.addEventListener('click', event => {
+      if (all || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      visit(i);
+    }));
+    controls.querySelectorAll<HTMLButtonElement>('[data-step]').forEach(button => {
+      button.addEventListener('click', () => show(current + Number(button.dataset.step)));
+    });
+    route.addEventListener('keydown', event => {
+      if (all || event.metaKey || event.altKey || event.ctrlKey) return;
+      const keys: Record<string,number> = { ArrowLeft:current-1, ArrowRight:current+1, Home:0, End:stops.length-1 };
+      if (!(event.key in keys)) return;
+      event.preventDefault();
+      visit(keys[event.key]);
+      stops[current].focus({preventScroll:true});
+    });
+    window.addEventListener('hashchange', () => {
+      const target = fromHash();
+      if (target !== -1) show(target);
+    });
+    let start: Touch | undefined;
+    const book = flight.querySelector<HTMLElement>('.flight-book')!;
+    book.addEventListener('touchstart', e => {
+      start = !all && e.touches.length === 1 ? e.touches[0] : undefined;
+    }, {passive:true});
+    book.addEventListener('touchend', e => {
+      if (!start) return;
+      const dx = e.changedTouches[0].clientX - start.clientX;
+      const dy = e.changedTouches[0].clientY - start.clientY;
+      start = undefined;
+      if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy)*2) show(current + (dx < 0 ? 1 : -1));
+    }, {passive:true});
+    layout();
+  }
+  const timeline = document.getElementById('flight');
+  if (timeline) mountFlight(timeline);
+</script>
