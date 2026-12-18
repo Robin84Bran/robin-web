@@ -21,12 +21,48 @@ export const photographs: Print[] = [
     },
   },
   {
+    slug: 'first-light', year: 2011, width: 780, height: 1040,
+    words: {
+      en: ["I face the camera in a red hard hat and clear safety glasses, light spilling past my cheek.","The sun clocked in","just over my shoulder."],
+      'zh-Hans': ["我戴着红色安全帽和护目镜，脸颊旁透出一束光。","红盔初戴，","朝日同工。"],
+      'zh-Hant': ["我戴著紅色安全帽和護目鏡，臉頰旁透出一束光。","紅盔初戴，","朝日同工。"],
+      ja: ["赤いヘルメットと保護眼鏡をつけた私の頬に、光が差す。","肩越しに朝日。","一緒に出勤だ。"],
+    },
+  },
+  {
+    slug: 'antlers', year: 2012, width: 1560, height: 1170,
+    words: {
+      en: ["A deer with branching antlers grazes among low red and gold plants.","A forest bends down","for a mouthful of grass."],
+      'zh-Hans': ["红黄交织的旷野里，一头鹿低首吃草，鹿角如枝。","鹿鸣秋野，","一林俯首。"],
+      'zh-Hant': ["紅黃交織的曠野裡，一頭鹿低首吃草，鹿角如枝。","鹿鳴秋野，","一林俯首。"],
+      ja: ["赤や金に染まる野で、枝のような角を持つ鹿が草をはむ。","草をひと口。","小さな森がおじぎする。"],
+    },
+  },
+  {
     slug: 'alaska', year: 2013, width: 1024, height: 768,
     words: {
       en: ["In a pink hood beside a grey dog on a wooded path in Alaska.","Two ears point north.","I take the hint."],
       'zh-Hans': ["阿拉斯加林间，我戴着粉色兜帽，蹲在灰犬身旁。","双耳向北，","吾亦从之。"],
       'zh-Hant': ["阿拉斯加林間，我戴著粉色兜帽，蹲在灰犬身旁。","雙耳向北，","吾亦從之。"],
       ja: ["アラスカの森で、ピンクのフードをかぶり、灰色の犬の隣にしゃがむ。","ふたつの耳が北を指す。","私もそちらへ。"],
+    },
+  },
+  {
+    slug: 'wand', year: 2013, width: 1560, height: 1170,
+    words: {
+      en: ["On a forest path, I raise a slender stick above my pink hood.","One flick of a twig.","The whole wood stirs."],
+      'zh-Hans': ["林间小径上，我戴着粉色兜帽，手中高举一根细枝。","拈枝为剑，","万木闻风。"],
+      'zh-Hant': ["林間小徑上，我戴著粉色兜帽，手中高舉一根細枝。","拈枝為劍，","萬木聞風。"],
+      ja: ["森の小道で、ピンクのフードをかぶり細い枝を掲げる私。","小枝をひと振り。","森じゅうがざわめく。"],
+    },
+  },
+  {
+    slug: 'tabby', year: 2014, width: 1560, height: 1170,
+    words: {
+      en: ["My ginger cat stretches across a wooden cabinet in front of framed family photographs.","The family portraits","have grown whiskers."],
+      'zh-Hans': ["橘猫横卧木柜上，身后是几幅家人留影。","满堂旧影，","新添两撇。"],
+      'zh-Hant': ["橘貓橫臥木櫃上，身後是幾幅家人留影。","滿堂舊影，","新添兩撇。"],
+      ja: ["家族写真の額の前で、茶トラの猫が木の棚に寝そべる。","家族写真に","ひげが生えた。"],
     },
   },
   {
@@ -138,6 +174,15 @@ export const photographs: Print[] = [
     },
   },
   {
+    slug: 'sprout', year: 2017, width: 720, height: 1280,
+    words: {
+      en: ["A green crocheted shoot curls over my forehead, a little head tucked against me.","Someone planted spring","right between my eyes."],
+      'zh-Hans': ["额前垂着蓝绿毛线织成的嫩芽，怀里依偎着一个小脑袋。","怀中稚子，","眉上新春。"],
+      'zh-Hant': ["額前垂著藍綠毛線織成的嫩芽，懷裡依偎著一個小腦袋。","懷中稚子，","眉上新春。"],
+      ja: ["胸もとに小さな頭。額には青と緑の毛糸で編んだ芽が垂れている。","胸に小さな寝息。","眉の上には春。"],
+    },
+  },
+  {
     slug: 'ribbon', year: 2017, width: 886, height: 886,
     words: {
       en: ["A holiday portrait with a baby, red bows and evergreen branches.","I left the ribbon on the tree","and held the gift."],
@@ -228,6 +273,15 @@ export const photographs: Print[] = [
     },
   },
   {
+    slug: 'cascade', year: 2018, width: 1560, height: 1168,
+    words: {
+      en: ["A blur of red passes the green benches below a waterfall framed by a stone arch.","I sat down.","The water ran on."],
+      'zh-Hans': ["石拱门下飞瀑层叠，一抹红影掠过绿色长椅。","长椅闲坐，","流水忘归。"],
+      'zh-Hant': ["石拱門下飛瀑層疊，一抹紅影掠過綠色長椅。","長椅閒坐，","流水忘歸。"],
+      ja: ["石のアーチを背に水が流れ落ちる。緑のベンチの前を赤い影が横切る。","私はひと休み。","水は走りつづける。"],
+    },
+  },
+  {
     slug: 'windows', year: 2018, width: 758, height: 533,
     words: {
       en: ["A long table set for a group, with a wide view through the windows.","At the far end of the table,","the sky took a seat."],
@@ -279,6 +333,51 @@ export const photographs: Print[] = [
       'zh-Hans': ["在新加坡，我将一管鲜红举到脸旁。","狮城日暮，","携霞而归。"],
       'zh-Hant': ["在新加坡，我將一管鮮紅舉到臉旁。","獅城日暮，","攜霞而歸。"],
       ja: ["シンガポールで、鮮やかな赤の入った細い管を頬の横に掲げる。","シンガポールの夕焼けを、","ひとつ、お持ち帰り。"],
+    },
+  },
+  {
+    slug: 'brim', year: 2023, width: 1560, height: 1170,
+    words: {
+      en: ["In a broad white hat and dark glasses, I look out from a hill above the bays of Hong Kong.","Under the brim of my hat,","a whole blue sea."],
+      'zh-Hans': ["我戴着白色宽檐帽和墨镜，身后是香港的山峦与海湾。","一檐白雪，","万顷晴蓝。"],
+      'zh-Hant': ["我戴著白色寬簷帽和墨鏡，身後是香港的山巒與海灣。","一簷白雪，","萬頃晴藍。"],
+      ja: ["つばの広い白い帽子とサングラスの私。眼下に香港の入り江が広がる。","白い帽子のつばに","海がすっぽり収まる。"],
+    },
+  },
+  {
+    slug: 'white-shirt', year: 2023, width: 1155, height: 1362,
+    words: {
+      en: ["A portrait in a crisp white shirt against pale stone and dark horizontal bands.","A clean white page.","I button it up."],
+      'zh-Hans': ["身穿白衬衫，身后浅色石墙上横过几道深色线条。","素笺一幅，","披之在身。"],
+      'zh-Hant': ["身穿白襯衫，身後淺色石牆上橫過幾道深色線條。","素箋一幅，","披之在身。"],
+      ja: ["白いシャツを着た私。淡い石壁を濃い色の線が横切る。","まっさらな一枚に","ボタンを留める。"],
+    },
+  },
+  {
+    slug: 'orbit', year: 2024, width: 1170, height: 1560,
+    words: {
+      en: ["I stretch my legs wide on the floor to watch Three-Body beside a low table set for tea.","Three bodies in orbit.","I’m working on one."],
+      'zh-Hans': ["矮桌上摆着茶具，我在地板上劈着腿看《三体》。","三体凌虚，","一身着地。"],
+      'zh-Hant': ["矮桌上擺著茶具，我在地板上劈著腿看《三體》。","三體凌虛，","一身著地。"],
+      ja: ["茶器の並ぶ座卓の横で、床に開脚して『三体』を見る私。","宇宙では三体。","床では一体、奮闘中。"],
+    },
+  },
+  {
+    slug: 'gondola', year: 2024, width: 1170, height: 1560,
+    words: {
+      en: ["A clear key ring in my palm holds a photograph of three passengers in a gondola.","A whole canal fits","in the palm of my hand."],
+      'zh-Hans': ["掌心托着透明钥匙扣，里面是三人同乘贡多拉的照片。","一舟三客，","尽入掌中。"],
+      'zh-Hant': ["掌心托著透明鑰匙圈，裡面是三人同乘貢多拉的照片。","一舟三客，","盡入掌中。"],
+      ja: ["手のひらの透明なキーホルダーに、三人でゴンドラに乗った写真。","運河が一本、","手のひらに収まった。"],
+    },
+  },
+  {
+    slug: 'pearl', year: 2024, width: 1024, height: 1536,
+    words: {
+      en: ["A painted portrait of me looking over my shoulder in a blue and gold headscarf and a pearl earring.","I turn to listen.","A pearl catches the light."],
+      'zh-Hans': ["画中的我裹着蓝金头巾回眸，耳畔悬着一颗珍珠。","回眸欲语，","一珠先明。"],
+      'zh-Hant': ["畫中的我裹著藍金頭巾回眸，耳畔懸著一顆珍珠。","回眸欲語，","一珠先明。"],
+      ja: ["青と金の布を頭に巻き、真珠の耳飾りをつけて振り向く私の肖像画。","ふと振り向く。","真珠が先に光った。"],
     },
   },
   {
@@ -345,12 +444,57 @@ export const photographs: Print[] = [
     },
   },
   {
+    slug: 'echo', year: 2025, width: 1170, height: 1560,
+    words: {
+      en: ["In a blue-lit cave in Guilin, I lift an arm towards the rock above a smiling boy.","Your laugh came back","with a hundred friends."],
+      'zh-Hans': ["桂林溶洞一片幽蓝，男孩在前面笑，我伸手探向洞顶。","童声一笑，","满洞相酬。"],
+      'zh-Hant': ["桂林溶洞一片幽藍，男孩在前面笑，我伸手探向洞頂。","童聲一笑，","滿洞相酬。"],
+      ja: ["青く照らされた桂林の鍾乳洞。笑う男の子の後ろで私が天井に手を伸ばす。","君の笑い声が","百人連れて帰ってきた。"],
+    },
+  },
+  {
+    slug: 'twin-towers', year: 2025, width: 1560, height: 1170,
+    words: {
+      en: ["The Sun and Moon Pagodas glow gold and silver across the water in Guilin.","One sun, one moon.","The lake keeps both."],
+      'zh-Hans': ["桂林日月双塔一金一银，灯影映入湖中。","日月双塔，","一水同辉。"],
+      'zh-Hant': ["桂林日月雙塔一金一銀，燈影映入湖中。","日月雙塔，","一水同輝。"],
+      ja: ["桂林の日月双塔が金と銀に輝き、湖面に光を落としている。","お日さまも、お月さまも、","湖は両方もらった。"],
+    },
+  },
+  {
+    slug: 'encore', year: 2025, width: 1170, height: 1560,
+    words: {
+      en: ["A boy and I strike poses on either side of a singing figure on a bench.","The singer held one note.","We took the chorus."],
+      'zh-Hans': ["我和男孩一左一右，坐在长椅上放声歌唱的塑像两旁。","一人引吭，","二客和之。"],
+      'zh-Hant': ["我和男孩一左一右，坐在長椅上放聲歌唱的塑像兩旁。","一人引吭，","二客和之。"],
+      ja: ["ベンチで歌う人形を挟み、男の子と私がポーズをとる。","歌い出しは君。","サビは私たち。"],
+    },
+  },
+  {
     slug: 'gold', year: 2025, width: 1024, height: 768,
     words: {
       en: ["In a red coat among rows of seated golden Buddhas.","Even the light","sits down here."],
       'zh-Hans': ["一袭红衣，身侧金佛列坐。","诸佛静坐，","光亦入定。"],
       'zh-Hant': ["一襲紅衣，身側金佛列坐。","諸佛靜坐，","光亦入定。"],
       ja: ["金色の仏像が並ぶ中に、赤いコートの私。","ここでは光さえも、","静かに座る。"],
+    },
+  },
+  {
+    slug: 'steps-to-sky', year: 2025, width: 1170, height: 1560,
+    words: {
+      en: ["Two children and I stand at the foot of a long flight of steps leading up to a seated Buddha.","Three of us look up.","The mountain sits still."],
+      'zh-Hans': ["我和两个孩子站在长阶下，山巅一尊大佛端坐。","三人仰止，","一山静坐。"],
+      'zh-Hant': ["我和兩個孩子站在長階下，山巔一尊大佛端坐。","三人仰止，","一山靜坐。"],
+      ja: ["二人の子どもと私が長い石段の前に立ち、山の上に大仏が座っている。","三人で見上げると、","山が座っていた。"],
+    },
+  },
+  {
+    slug: 'lanterns', year: 2025, width: 1170, height: 1560,
+    words: {
+      en: ["Rows of glowing lanterns cast coloured reflections on rain-wet paving.","The rain has hung","a second sky at my feet."],
+      'zh-Hans': ["各色灯笼悬在路上，雨湿的石板映着一路灯火。","千灯在上，","一步星河。"],
+      'zh-Hant': ["各色燈籠懸在路上，雨濕的石板映著一路燈火。","千燈在上，","一步星河。"],
+      ja: ["色とりどりの提灯の明かりが雨に濡れた石畳に映る。","雨が足もとに","もうひとつの空を灯した。"],
     },
   },
   {
@@ -363,12 +507,66 @@ export const photographs: Print[] = [
     },
   },
   {
+    slug: 'goodnight', year: 2026, width: 1024, height: 1536,
+    words: {
+      en: ["Two illustrated penguins snuggle under a quilt beside a glowing lamp and an open book.","I lost my place.","You kept it warm."],
+      'zh-Hans': ["灯下书卷摊开，画里的两只企鹅裹着被子相拥入眠。","书翻半卷，","共暖一衾。"],
+      'zh-Hant': ["燈下書卷攤開，畫裡的兩隻企鵝裹著被子相擁入眠。","書翻半卷，","共暖一衾。"],
+      ja: ["ランプと開いた本のそばで、二羽のペンギンが一枚の布団にくるまる絵。","読みかけの本。","ぬくもりがしおり。"],
+    },
+  },
+  {
+    slug: 'eight-feet', year: 2026, width: 1560, height: 1170,
+    words: {
+      en: ["Five of us pose between two four-legged robots at Pudu Robotics.","Five of us stood still.","So did eight more feet."],
+      'zh-Hans': ["五人并肩站在普渡机器人展厅，两侧各有一台四足机器人。","五人屏息，","八足齐停。"],
+      'zh-Hant': ["五人並肩站在普渡機器人展廳，兩側各有一台四足機器人。","五人屏息，","八足齊停。"],
+      ja: ["普渡ロボティクスの展示室で、四脚ロボット二台に挟まれて五人が並ぶ。","五人でぴたり。","八本の脚も、ぴたり。"],
+    },
+  },
+  {
     slug: 'flowers', year: 2026, width: 768, height: 1024,
     words: {
       en: ["Standing beneath an enormous projection of flowers and lettering in Taipei.","I stood still.","Spring climbed the wall."],
       'zh-Hans': ["台北，花朵与文字投满高墙，我站在花影下。","我驻片刻，","春已满墙。"],
       'zh-Hant': ["臺北，花朵與文字投滿高牆，我站在花影下。","我駐片刻，","春已滿牆。"],
       ja: ["台北で、大きな壁に映し出された花と文字の下に立つ。","私が立ち止まると、","春が壁をのぼった。"],
+    },
+  },
+  {
+    slug: 'butterflies', year: 2026, width: 1170, height: 1560,
+    words: {
+      en: ["I raise a hand among purple flowers beneath illuminated butterflies in a vaulted hall in Macau.","I offered a finger.","The roof took wing."],
+      'zh-Hans': ["澳门拱顶大厅里，紫花连片，我向空中发光的蝴蝶举起手。","一指轻招，","万蝶成天。"],
+      'zh-Hant': ["澳門拱頂大廳裡，紫花連片，我向空中發光的蝴蝶舉起手。","一指輕招，","萬蝶成天。"],
+      ja: ["マカオの吹き抜けで、紫の花に囲まれて頭上の光る蝶に手を伸ばす私。","指を差し出すと、","天井に羽が生えた。"],
+    },
+  },
+  {
+    slug: 'glasswing', year: 2026, width: 878, height: 1560,
+    words: {
+      en: ["A pair of luminous glass wings casts flecks of sunlight across the floor.","The butterfly stays.","Its colours go dancing."],
+      'zh-Hans': ["日光穿过玻璃蝶翼，在地上洒下斑斓光点。","蝶栖不动，","满室流光。"],
+      'zh-Hant': ["日光穿過玻璃蝶翼，在地上灑下斑斕光點。","蝶棲不動，","滿室流光。"],
+      ja: ["ガラスの蝶の羽を通った光が床に散らばる。","蝶はじっとしたまま。","色だけが踊り出す。"],
+    },
+  },
+  {
+    slug: 'here-we-go', year: 2026, width: 1560, height: 1235,
+    words: {
+      en: ["Three of us reach out over rows of colourful boxes on a table.","We laid out the rainbow","one box at a time."],
+      'zh-Hans': ["我们三人伸手展示桌上一排排色彩缤纷的盒子。","开匣列彩，","一案长虹。"],
+      'zh-Hant': ["我們三人伸手展示桌上一排排色彩繽紛的盒子。","開匣列彩，","一案長虹。"],
+      ja: ["三人でテーブルいっぱいに並べた色とりどりの箱を紹介する。","ひと箱ずつ、","机に虹をかけた。"],
+    },
+  },
+  {
+    slug: 'iris', year: 2026, width: 1254, height: 1254,
+    words: {
+      en: ["Four glowing petals surround a golden eye, linking research, products, markets and attention.","Four petals open.","An eye looks back."],
+      'zh-Hans': ["四片光瓣围着金色眼眸，串起研究、产品、市场与注意力。","四瓣初开，","一眸方醒。"],
+      'zh-Hant': ["四片光瓣圍著金色眼眸，串起研究、產品、市場與注意力。","四瓣初開，","一眸方醒。"],
+      ja: ["研究、製品、市場、注意を表す四枚の光の花びらが、金色の目を囲む。","花びらが四枚ひらく。","目がひとつ、こちらを見る。"],
     },
   },
   {

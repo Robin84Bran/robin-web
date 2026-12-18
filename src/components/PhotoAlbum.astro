@@ -92,8 +92,22 @@ const folio = (n:number) => String(n).padStart(2,'0');
               <svg viewBox="0 0 28 16" width="26" height="16" stroke="currentColor" fill="none" aria-hidden="true"><path d="M19 1L26 8 19 15 M1 8H26"/></svg>
             </button>
           </div>
-          <span class="album-count"><b>{folio(photographs.indexOf(cover)+1)}</b> / {folio(photographs.length)}</span>
+          <div class="album-end">
+            <span class="album-count"><b>{folio(photographs.indexOf(cover)+1)}</b> / {folio(photographs.length)}</span>
+            <button type="button" data-music aria-label={copy.music} title={copy.music} aria-pressed="false" hidden>
+              <svg viewBox="0 0 36 36" width="36" height="36" fill="none" stroke="currentColor" aria-hidden="true">
+                <circle cx="18" cy="18" r="16" stroke-opacity=".35"/>
+                <path d="M14 22V12L24 9.5V20 M14 14.5L24 12" stroke-width="1.4" stroke-linejoin="round"/>
+                <g fill="currentColor" stroke="none" transform="rotate(-18 18 18)">
+                  <ellipse cx="10.8" cy="20.8" rx="3.1" ry="2.25"/>
+                  <ellipse cx="21" cy="21.5" rx="3.1" ry="2.25"/>
+                </g>
+              </svg>
+            </button>
+          </div>
         </div>
+        <audio loop preload="none" data-src="/audio/moon-on-the-water.mp3"></audio>
+        <p class="album-audio-status" role="status" data-retry={copy.retry}></p>
       </section>
     </div>
     <section id="album-index" aria-labelledby="album-list-title">

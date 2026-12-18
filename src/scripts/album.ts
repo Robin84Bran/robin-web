@@ -17,7 +17,7 @@ function openAlbum(root: HTMLElement) {
   const book = one<HTMLDialogElement>('.album-book');
   const zoom = one<HTMLDialogElement>('.album-zoom');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  const duration = 5500;
+  const duration = 4200;
   const locate = (slug?:string) => cards.findIndex(card=>card.dataset.slug === slug);
   const fromHash = () => locate(location.hash.slice(1));
   const starting = fromHash();
@@ -25,6 +25,7 @@ function openAlbum(root: HTMLElement) {
   let requested = current;
   let playing = !reduced.matches && starting < 0;
   let timer: number | undefined;
+  let nextPrint: HTMLImageElement | undefined;
   let sweep: Animation | undefined;
   let turn = years.findIndex(link => link.hasAttribute('aria-current'));
   const visible = new IntersectionObserver(([entry]) => {
@@ -33,18 +34,25 @@ function openAlbum(root: HTMLElement) {
   }, {threshold: .15});
   let onScreen = false;
 
+  const canAdvance = () => playing && !document.hidden && onScreen && !book.open && !zoom.open;
   function schedule() {
     clearTimeout(timer);
     sweep?.cancel();
-    const active = playing && !document.hidden && onScreen && !book.open && !zoom.open;
     rotate.dataset.running = String(playing);
     rotate.title = playing ? rotate.dataset.pause! : rotate.dataset.play!;
     rotate.setAttribute('aria-label',rotate.title);
     figure.setAttribute('aria-live',playing ? 'off' : 'polite');
-    if (!active) return;
+    if (!canAdvance()) return;
+    // Let the next print load while this one is on view.
+    const next = cards[(current+1) % cards.length];
+    if (nextPrint?.src !== next.href) {
+      nextPrint = new Image();
+      nextPrint.fetchPriority = 'low';
+      nextPrint.src = next.href;
+    }
     if (!reduced.matches) sweep = rotate.querySelector('.album-sweep')?.animate(
       [{strokeDashoffset: 1},{strokeDashoffset: 0}],{duration,fill:'forwards'});
-    timer = window.setTimeout(() => show(current+1, false),duration);
+    timer = window.setTimeout(() => show(current+1,'timer'),duration);
   }
   function pause() {
     playing = false;
@@ -58,20 +66,25 @@ function openAlbum(root: HTMLElement) {
     large.removeAttribute('tabindex');
     zoom.querySelector('div')!.replaceChildren(large);
   }
-  async function show(index:number, manual=true) {
+  async function show(index:number, via:'manual'|'timer'|'restore'='manual') {
+    const manual = via==='manual';
     if (manual) pause();
     const i = requested = (index+cards.length)%cards.length;
     const card = cards[i];
-    const print = new Image(+card.dataset.w!,+card.dataset.h!);
+    const print = nextPrint?.src === card.href ? nextPrint : new Image();
+    nextPrint = undefined;
+    print.width = +card.dataset.w!;
+    print.height = +card.dataset.h!;
     print.alt = card.querySelector('img')!.alt;
     print.className = 'album-print';
-    print.src = card.href;
+    if (!print.src) print.src = card.href;
     try { await print.decode(); } catch {
       // Keep the last good photograph and try the smaller print on a slow link.
       print.src = card.querySelector('img')!.src;
       try { await print.decode(); } catch { if(i===requested) pause(); return; }
     }
     if(i!==requested) return;
+    if(via==='timer' && !canAdvance()) { requested=current; return; }
     const changed = i!==current;
     cards[current].removeAttribute('aria-current');
     current = i;
@@ -152,6 +165,29 @@ function openAlbum(root: HTMLElement) {
   root.querySelectorAll<HTMLButtonElement>('[data-step]').forEach(button =>
     button.addEventListener('click',()=>step(Number(button.dataset.step))));
   rotate.addEventListener('click',()=>{ playing=!playing; schedule(); });
+  // Sound is independent of the slide show. Load it only on the reader’s first tap.
+  const music = one<HTMLButtonElement>('[data-music]');
+  const track = one<HTMLAudioElement>('audio');
+  const message = one('.album-audio-status');
+  const syncSound = () => music.setAttribute('aria-pressed',String(!track.paused && !track.error));
+  const silence = () => { track.pause(); syncSound(); };
+  music.hidden = !track.canPlayType('audio/mpeg');
+  track.addEventListener('play',syncSound);
+  track.addEventListener('pause',syncSound);
+  track.addEventListener('error',()=>{
+    silence();
+    message.textContent=message.dataset.retry!;
+  });
+  music.addEventListener('click',async()=>{
+    if (!track.paused) return silence();
+    message.textContent='';
+    if (!track.src || track.error) track.src=track.dataset.src!;
+    try { await track.play(); } catch (error) {
+      if ((error as DOMException).name !== 'AbortError') message.textContent=message.dataset.retry!;
+      syncSound();
+    }
+  });
+  window.addEventListener('pagehide',silence);
   document.addEventListener('keydown',event=>{
     if (book.open || event.altKey || event.metaKey || event.ctrlKey ||
         document.querySelector('#site-language[open]') || !onScreen) return;
@@ -193,9 +229,12 @@ function openAlbum(root: HTMLElement) {
   } catch { /* Optional. */ }
   if (resumed>=0) playing=false;
   cards[current].setAttribute('aria-current','true');
-  if(starting>=0 || resumed>=0) void show(starting>=0?starting:resumed,false);
+  if(starting>=0 || resumed>=0) void show(starting>=0?starting:resumed,'restore');
   window.addEventListener('hashchange',()=>{const n=fromHash(); if(n>=0) void show(n);});
-  document.addEventListener('visibilitychange',schedule);
+  document.addEventListener('visibilitychange',()=>{
+    if (document.hidden) silence();
+    schedule();
+  });
   reduced.addEventListener('change',()=>{ if(reduced.matches) pause(); });
   visible.observe(mount);
   schedule();
