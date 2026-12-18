@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import IdentityBridge from '../components/IdentityBridge.astro';
 import KnowledgeSphere from './KnowledgeSphere.astro';
 import { knowledgeCopy } from '../data/knowledgeCopy';
+import AlbumEntry from './AlbumEntry.astro';
 import { identityHomeAlternates, identityProfiles } from '../data/identity';
 import { homeJapanese } from '../data/homeJapanese';
 import { createIdentityPageSchemas, createHomeSchemas } from '../lib/seo';
@@ -30,7 +31,9 @@ const { t, a } = homepageCopy(locale);
       <a class="zen-about quiet-link" href={identity.aboutPath}><span {...a('aboutLink','Read About Robin')}>{t('aboutLink',identity.aboutLinkLabel)}</span><span aria-hidden="true"> ↗</span></a>
     </div>
     <figure class="home-portrait">
-      <img src="/photos/hero-watch.jpg" alt="Robin pictured inside a watch face" width="829" height="1122" fetchpriority="high" />
+      <AlbumEntry {locale}>
+        <img src="/photos/hero-watch.jpg" alt="Robin pictured inside a watch face" width="829" height="1122" fetchpriority="high" />
+      </AlbumEntry>
       <figcaption>Time is a loop.</figcaption>
     </figure>
     </header>
@@ -52,6 +55,9 @@ const { t, a } = homepageCopy(locale);
   .home-name h1 :global(span) { font-size:.4em; font-style:italic; color:var(--sakura); margin-right:.35em; }
   .home-name h1 :global(small) { display:block; color:var(--muted); font:.65rem var(--sans); letter-spacing:.2em; margin-top:.85rem; }
   .home-portrait { position:relative; margin:0; width:clamp(8rem,14vw,11rem); aspect-ratio:1; flex-shrink:0; }
+  .home-portrait :global(.watch-link) { display:block; position:absolute; inset:0; border-radius:50%; }
+  .home-portrait img, .home-portrait figcaption { pointer-events:none; }
+  .home-portrait :global(.watch-link:is(:hover,:focus-visible)) img { filter:saturate(.85) brightness(1); }
   .home-portrait img { position:absolute; top:50%; left:0; transform:translateY(-50%); width:100%; height:auto; filter:saturate(.65) brightness(.84); mask-image:radial-gradient(ellipse 48% 36% at 60% 50%,#000 48%,#0009 72%,transparent 100%); }
   .home-portrait figcaption { position:absolute; inset:auto 0 -.5rem; text-align:center; color:var(--muted); opacity:.55; font:italic .65rem var(--serif); }
   .home-stage :global(.knowledge-atlas) { padding-top:0; }

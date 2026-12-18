@@ -1,5 +1,7 @@
 ---
-interface Props { page: 'identity' | 'about'; locale?: string; }
+import AlbumEntry from './AlbumEntry.astro';
+import type { IdentityLocale } from '../data/identity';
+interface Props { page: 'identity' | 'about'; locale?: IdentityLocale; }
 const { page, locale = 'en' } = Astro.props;
 const copy = ({
   en: { label: 'About · The full biography', text: 'The complete story, in Robin’s own words.', link: 'See the visual introduction →', intro: 'Four illustrated chapters introduce Robin Xie. Each chapter leads into the full story.', full: 'Read the full biography →' },
@@ -11,5 +13,13 @@ const copy = ({
 <aside class="profile-route-guide" aria-label={page === 'identity' ? 'Visual introduction and full biography' : copy.label}>
   {page === 'identity'
     ? <><p>{copy.intro}</p><a href="/about/">{copy.full}</a></>
-    : <><p class="profile-route-guide__label">{copy.label}</p><p>{copy.text}</p><a href="/identity/">{copy.link}</a></>}
+    : <><p class="profile-route-guide__label">{copy.label}</p><p>{copy.text}</p>
+        <style is:inline>
+          .profile-route-guide .about-paths { display:flex; flex-wrap:wrap; column-gap:1.5rem; }
+          .profile-route-guide .about-paths a { display:inline-flex; align-items:center; min-height:2.75rem; }
+        </style>
+        <div class="about-paths">
+          <a href="/identity/">{copy.link}</a>
+          <AlbumEntry {locale} />
+        </div></>}
 </aside>

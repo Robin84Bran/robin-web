@@ -50,6 +50,7 @@ export default defineConfig({
           '/zh-hans/', '/zh-hans/about/', '/zh-hans/network/',
           '/zh-hant/', '/zh-hant/about/', '/zh-hant/network/',
           '/ja/', '/ja/about/', '/ja/network/',
+          '/photo/', '/zh-hans/photo/', '/zh-hant/photo/', '/ja/photo/',
           '/intelligence/attention_all_you_need/', '/intelligence/aidc101/', '/intelligence/aidc101/101-1/', '/portfolio/', '/books/', '/meaning/', '/ouroboros/', '/ouroboros/execution-ledger/', '/binary/', '/binary/coevolution/', '/asymmetry/hkipoblindbox/', '/asymmetry/black-friday-selloff/',
         ].includes(path)
           || /^\/asymmetry\/stonk-lab\/(?:ignition-shadow\/|covered-call-support\/|ipo-research\/|equity-watchlist\/|equity-research\/|research-continuity\/)?$/.test(path)
