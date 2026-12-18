@@ -63,7 +63,9 @@ const { t, a } = homepageCopy(locale);
     .home-name .eyebrow { max-width:16rem; font-size:.48rem; line-height:1.8; margin-bottom:.65rem; }
     .home-name h1 { font-size:clamp(2.3rem,8.8vw,3.3rem); }
     .home-name h1 :global(small) { margin-top:.7rem; font-size:.55rem; }
-    .home-portrait { width:7.5rem; margin-right:-.4rem; }
+    .home-portrait { width:7.5rem; }
+    /* The dial sits at 60% of the photograph. Centre it over its caption. */
+    .home-portrait img { left:-10%; }
     .home-portrait figcaption { bottom:.1rem; font-size:.55rem; }
     .home-stage :global(.atlas-frame) { min-height:0; }
     .home-stage :global(.atlas-tools) { margin-top:0; }
