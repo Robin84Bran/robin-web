@@ -1,0 +1,560 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-18",
+  "updated": "2026-12-18",
+  "signalCount": 8,
+  "briefingPath": "/ouroboros/202612/20261218/",
+  "actionItemPath": "/ouroboros/202612/20261218/action_item/",
+  "hero": "/daily-briefing/20261218/hero.webp",
+  "ogImage": "/daily-briefing/20261218/og.webp",
+  "actionHero": "/action-item/20261218/hero.webp",
+  "actions": [
+    {
+      "signal": 1,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "2026-12-14",
+      "visualLabel": "Speed and benchmark claims are provider evidence; independent completion, intervention, recovery, latency and cost measurements remain pending.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://openai.com/index/meet-skydive/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://deploymentsafety.openai.com/gpt-6-1-terra/introducing-skydive"
+        }
+      ]
+    },
+    {
+      "signal": 2,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-16",
+      "visualLabel": "The benchmark, annotations and demonstrations are provider evidence; the seven-minute horizon is a fitted 50 percent progress threshold, not universal task completion.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.pi.website/blog/pi1"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.pi.website/download/pi1.pdf"
+        }
+      ]
+    },
+    {
+      "signal": 3,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-16",
+      "visualLabel": "Fund flows establish subscriptions and redemptions, not investor motive; December 17 rows remained incomplete at cutoff.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://farside.co.uk/bitcoin-etf-flow-all-data/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://farside.co.uk/ethereum-etf-flow-all-data/"
+        }
+      ]
+    },
+    {
+      "signal": 4,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "2026-12-16",
+      "visualLabel": "The company supplies backing, volume and availability claims; independent reserve reconciliation, spreads, premiums, redemption performance and jurisdictional access remain unverified.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.coinbase.com/blog/the-next-phase-of-growth-for-coinbase-tokenized-stocks-on-base"
+        }
+      ]
+    },
+    {
+      "signal": 5,
+      "deepDiveAvailable": true,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "2026-12-16",
+      "visualLabel": "The story must distinguish a fitted provider benchmark from full completion, commercial availability, independent replication and production reliability.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.pi.website/blog/pi1"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.pi.website/download/pi1.pdf"
+        },
+        {
+          "label": "Action Item",
+          "url": "https://iamrobin.ai/ouroboros/202612/20261218/action_item/"
+        }
+      ]
+    },
+    {
+      "signal": 6,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-16",
+      "visualLabel": "The disclosures omit exact contract value, purchase minimums, unit volume, shipment schedule, yield, realized revenue and margin.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://investors.st.com/static-files/888d0d42-b7f8-4f76-8462-b3235ffdb09c"
+        }
+      ]
+    },
+    {
+      "signal": 7,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-16",
+      "visualLabel": "Revenue, cash flow, product usage and agent-efficiency figures are company-reported; audited economics, round preferences and retention are not public.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://ramp.com/blog/ramp-at-78-billion"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html"
+        }
+      ]
+    },
+    {
+      "signal": 8,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-17",
+      "visualLabel": "The filing establishes deployment and product routes but not utilization, realized pricing, revenue, margin, power efficiency or service reliability.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://nsearchives.nseindia.in/corporate/E2E_17122026153059_Press_Release_B200.pdf"
+        }
+      ]
+    }
+  ],
+  "editions": {
+    "en": {
+      "title": "Daily Action Flow, December 18, 2026",
+      "description": "Eight bounded actions test faster computer use, physical task horizons, complete ETF flows, tokenized ETF rights, optical supply, agent economics and GPU utilization.",
+      "centralJudgment": "Autonomy becomes useful when longer periods of work produce accepted outcomes, recovery evidence and measurable time returned.",
+      "fieldLine": "Eight signals. Signal 5 asks what seven minutes of physical autonomy can carry.",
+      "deepDiveTitle": "Seven Minutes of Physical Autonomy",
+      "reopen": "Reopen the cited source and preserve its stated evidence limit before acting.",
+      "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING.",
+      "inLanguage": "en",
+      "languageSlug": "",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "Frontier models and agents",
+          "title": "Frontier models and agents: Computer use enters a continuous feedback loop",
+          "why": "Much of RobinOS runs on real desktops. Lower latency can remove waiting, but it becomes a productivity gain only when bounded tasks show higher completion without more damaging errors.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Run the same reversible ten-minute desktop task with the current computer-use system and with Skydive when eligible. Record completion, elapsed time, interventions, wrong actions, recoveries and evidence quality. Do not change production configuration."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI: The unit of autonomy moves from seconds to minutes",
+          "why": "A time horizon makes robot autonomy comparable and forces research to confront intervention, recovery, cost and continuous operation.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Create a physical-autonomy evidence ledger covering the 50% progress horizon, full success, human interventions, failure recovery, continuous runtime, hardware and energy cost. Keep the conclusion at research status until independent reproduction exists."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto capital",
+          "title": "Crypto capital: Bitcoin ETF outflows exceed $1 billion across five complete sessions",
+          "why": "Complete-session accounting and issuer concentration turn market mood into bounded evidence and prevent an intraday data gap from becoming a trade signal.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "After every December 17 issuer row is complete, update six complete sessions of Bitcoin and Ether net flows, the combined IBIT and FBTC share, and the number of consecutive outflow days before changing the risk view. Make no trade today."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 4,
+          "domain": "Tokenized assets",
+          "title": "Tokenized assets: Coinbase brings eleven iShares ETF reference tokens to Base",
+          "why": "The same ETF exposure now appears inside different legal wrappers. Research must separate a reference asset, custody backing and ownership of a fund share.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Build a one-page structure sheet for any candidate token covering legal issuer, custody, minting and redemption, eligible regions, fees, spread, premium or discount to net asset value and off-hours price divergence."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 5,
+          "domain": "The iamrobin.ai desk",
+          "title": "The iamrobin.ai desk: When physical autonomy crosses seven minutes",
+          "why": "This is a story about how autonomous systems mature: from a single action into a period of planned, remembered work that can still fail and recover.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Write Seven Minutes of Physical Autonomy. Ask what changes when task horizons move from seconds into minutes, and what evidence would carry the result outside the lab. Use more than 10,000 episodes, 600 evaluation hours, the 50% progress definition, the move from 39 seconds to almost seven minutes, semantic similarity and reasoning ablations. Preserve the limits: provider evidence, no universal completion, no independent replication and missing cost data. The first derivative is a private LinkedIn draft under 250 words linking to the iamrobin.ai article."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING.",
+          "deepDiveTitle": "Seven Minutes of Physical Autonomy"
+        },
+        {
+          "signal": 6,
+          "domain": "AI infrastructure",
+          "title": "AI infrastructure: AWS uses a second multi-year agreement to secure optical lasers",
+          "why": "The agreement shows infrastructure value spreading into optical components and directs underwriting toward shipments, yield and customer concentration rather than a contract headline.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Build an ST–AWS realization ledger recording purchase payments, warrant vesting, InP capacity, shipments, yield, recognized revenue, margin and customer concentration each quarter. Keep missing figures unknown."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 7,
+          "domain": "Late-stage private markets",
+          "title": "Late-stage private markets: Ramp raises $3 billion at a $78 billion valuation",
+          "why": "This is an observable agent-economics case where model routing, software output, customer scale and capital price meet in one company.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Upgrade Ramp from high-growth observation to an underwritable opportunity only after audited revenue and cash flow, net revenue retention, financing preferences, Inspect quality and rework, and Router’s complete unit economics are disclosed."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 8,
+          "domain": "Public equities and GPU cloud",
+          "title": "Public equities and GPU cloud: E2E Networks brings its second B200 cluster online",
+          "why": "A listed company has put live capacity and product routes into one filing, creating a starting point for measuring the realization of India’s AI cloud buildout.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Build a quarterly capacity-realization table covering sellable GPUs, occupancy, realized GPU-hours or tokens, unit price, revenue, gross margin, energy efficiency, uptime and customer concentration."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "每日行动流，2026年12月18日",
+      "description": "八项有边界的行动，检验更快的电脑操作、物理任务跨度、完整 ETF 流量、代币化 ETF 权利、光器件供应、Agent 经济与 GPU 利用率。",
+      "centralJudgment": "当更长时间的自主工作能够交付合格结果、恢复证据并归还可测量的人类时间，自主性才真正有用。",
+      "fieldLine": "八个信号。信号5追问：物理自主的七分钟能承担什么？",
+      "deepDiveTitle": "物理自主的七分钟",
+      "reopen": "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+      "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。",
+      "inLanguage": "zh-Hans",
+      "languageSlug": "zh-hans",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型与 Agent",
+          "title": "前沿模型与 Agent：电脑操作开始进入连续反馈",
+          "why": "RobinOS 的大量工作发生在真实桌面上。更低延迟可以减少等待，但只有在可逆任务中测出完成率与误操作率，才算生产力提升。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "在当前工具与 Skydive 可用时分别运行同一项十分钟、可回滚的桌面任务，记录完成率、总时长、人工介入、误操作、恢复次数与证据完整度；不触碰生产配置。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI：自主任务的量尺从秒变成分钟",
+          "why": "时间跨度可以把机器人自主性变成可比较的运行指标，并迫使研究同时披露干预、恢复、成本和连续运行。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "建立物理自主证据表，分别记录50%进度跨度、完整成功率、人工介入、失败恢复、连续运行、硬件与能耗成本；没有独立复现前保持研究判断。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto 资本",
+          "title": "Crypto 资本：BTC ETF 五个完整交易日净流出超过十亿美元",
+          "why": "用完整交易日和发行人集中度观察，可以把市场情绪从叙事变成有边界的数据，同时避免在盘中缺口上交易。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "等12月17日所有发行人行完整后，更新六个完整交易日的 BTC 与 ETH 净流量、IBIT 与 FBTC 的占比和连续流出天数，再决定是否改变风险观察；今天不交易。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "代币化资产",
+          "title": "代币化资产：Coinbase 把十一只 iShares ETF 的参考代币带上 Base",
+          "why": "同一个 ETF 经济敞口开始出现不同权利包装。研究必须先区分“参考资产”“托管支持”和“持有基金股份”。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "为任一代币建立一页结构表，核对法律发行人、托管、铸造与赎回、合资格地区、费用、点差、相对净值的溢折价和美国市场闭市时的价格偏离。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 编辑台",
+          "title": "iamrobin.ai 编辑台：当物理自主跨过七分钟",
+          "why": "这是一个关于自主系统成熟方式的故事：从一次动作，到一段有计划、有记忆、也会失败和恢复的时间。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "写 Seven Minutes of Physical Autonomy / 物理自主的七分钟。核心问题：任务跨度从秒进入分钟后，什么发生了变化，什么证据才足以把研究进展带出实验室？证据骨架包括一万多次实验、六百小时评估、50%进度定义、39秒到接近七分钟、训练相似度和推理消融。必须保留供应方评估、非通用完成、未独立复现与未披露成本等限制。首个衍生件为一篇不超过250词、链接回正文的 LinkedIn 私密草稿。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。",
+          "deepDiveTitle": "物理自主的七分钟"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基建",
+          "title": "AI 基建：AWS 用第二份多年协议锁定光互连激光器",
+          "why": "这笔安排展示了基础设施价值如何从芯片扩散到光器件，也提醒投资判断要跟踪出货、良率和客户集中度，而不是只看合同标题。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "建立 ST–AWS 合同兑现表，逐季记录采购付款、权证归属、InP 产能、出货、良率、确认收入、利润率与客户集中度；缺失数值保持未知。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "后期私募",
+          "title": "后期私募：Ramp 以780亿美元估值融资30亿美元",
+          "why": "这是一笔可观察的 Agent 经济案例：模型路由、软件产出、客户规模和资本价格被放进同一家公司。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "只有在披露审计收入与现金流、净收入留存、融资优先权、Inspect 的质量与人工返工率以及 Router 的完整单位经济后，才把 Ramp 从高增长观察升级为可承保机会。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "上市公司与 GPU 云",
+          "title": "上市公司与 GPU 云：E2E Networks 的第二个 B200 集群上线",
+          "why": "上市公司把容量上线与产品路径放在同一份文件里，为追踪印度 AI 云的实际兑现提供了起点。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "建立季度容量兑现表，记录可售 GPU、占用率、已实现 GPU 小时或 token、单位价格、收入、毛利、电力效率、正常运行时间和客户集中度。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "每日行動流，2026年12月18日",
+      "description": "八項有邊界的行動，檢驗更快的電腦操作、物理任務跨度、完整 ETF 流量、代幣化 ETF 權利、光器件供應、Agent 經濟與 GPU 利用率。",
+      "centralJudgment": "當更長時間的自主工作能夠交付合格結果、恢復證據並歸還可測量的人類時間，自主性才真正有用。",
+      "fieldLine": "八個訊號。訊號5追問：物理自主的七分鐘能承擔甚麼？",
+      "deepDiveTitle": "物理自主的七分鐘",
+      "reopen": "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+      "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。",
+      "inLanguage": "zh-Hant",
+      "languageSlug": "zh-hant",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型與 Agent",
+          "title": "前沿模型與 Agent：電腦操作開始進入連續反饋",
+          "why": "RobinOS 的大量工作發生在真實桌面上。更低延遲可以減少等待，但只有在可逆任務中測出完成率與誤操作率，才算生產力提升。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "在當前工具與 Skydive 可用時分別運行同一項十分鐘、可回滾的桌面任務，記錄完成率、總時長、人工介入、誤操作、恢復次數與證據完整度；不觸碰生產配置。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI：自主任務的量尺從秒變成分鐘",
+          "why": "時間跨度可以把機器人自主性變成可比較的運行指標，並迫使研究同時披露干預、恢復、成本和連續運行。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "建立物理自主證據表，分別記錄50%進度跨度、完整成功率、人工介入、失敗恢復、連續運行、硬件與能耗成本；沒有獨立復現前保持研究判斷。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto 資本",
+          "title": "Crypto 資本：BTC ETF 五個完整交易日淨流出超過十億美元",
+          "why": "用完整交易日和發行人集中度觀察，可以把市場情緒從敘事變成有邊界的數據，同時避免在盤中缺口上交易。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "等12月17日所有發行人行完整後，更新六個完整交易日的 BTC 與 ETH 淨流量、IBIT 與 FBTC 的佔比和連續流出天數，再決定是否改變風險觀察；今天不交易。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "代幣化資產",
+          "title": "代幣化資產：Coinbase 把十一隻 iShares ETF 的參考代幣帶上 Base",
+          "why": "同一個 ETF 經濟敞口開始出現不同權利包裝。研究必須先區分“參考資產”“託管支持”和“持有基金股份”。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "為任一代幣建立一頁結構表，核對法律發行人、託管、鑄造與贖回、合資格地區、費用、點差、相對淨值的溢折價和美國市場閉市時的價格偏離。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 編輯臺",
+          "title": "iamrobin.ai 編輯臺：當物理自主跨過七分鐘",
+          "why": "這是一個關於自主系統成熟方式的故事：從一次動作，到一段有計劃、有記憶、也會失敗和恢復的時間。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "寫 Seven Minutes of Physical Autonomy / 物理自主的七分鐘。核心問題：任務跨度從秒進入分鐘後，什麼發生了變化，什麼證據才足以把研究進展帶出實驗室？證據骨架包括一萬多次實驗、六百小時評估、50%進度定義、39秒到接近七分鐘、訓練相似度和推理消融。必須保留供應方評估、非通用完成、未獨立復現與未披露成本等限制。首個衍生件為一篇不超過250詞、鏈接回正文的 LinkedIn 私密草稿。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。",
+          "deepDiveTitle": "物理自主的七分鐘"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基建",
+          "title": "AI 基建：AWS 用第二份多年協議鎖定光互連激光器",
+          "why": "這筆安排展示了基礎設施價值如何從芯片擴散到光器件，也提醒投資判斷要跟蹤出貨、良率和客戶集中度，而不是隻看合同標題。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "建立 ST–AWS 合同兌現表，逐季記錄採購付款、權證歸屬、InP 產能、出貨、良率、確認收入、利潤率與客戶集中度；缺失數值保持未知。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "後期私募",
+          "title": "後期私募：Ramp 以780億美元估值融資30億美元",
+          "why": "這是一筆可觀察的 Agent 經濟案例：模型路由、軟件產出、客戶規模和資本價格被放進同一家公司。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "只有在披露審計收入與現金流、淨收入留存、融資優先權、Inspect 的質量與人工返工率以及 Router 的完整單位經濟後，才把 Ramp 從高增長觀察升級為可承保機會。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "上市公司與 GPU 雲",
+          "title": "上市公司與 GPU 雲：E2E Networks 的第二個 B200 集群上線",
+          "why": "上市公司把容量上線與產品路徑放在同一份文件裡，為追蹤印度 AI 雲的實際兌現提供了起點。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "建立季度容量兌現表，記錄可售 GPU、佔用率、已實現 GPU 小時或 token、單位價格、收入、毛利、電力效率、正常運行時間和客戶集中度。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        }
+      ]
+    },
+    "ja": {
+      "title": "デイリー・アクション・フロー、2026年12月18日",
+      "description": "8つの限定行動で、高速なコンピューター操作、物理タスク時間、確定ETFフロー、トークン化ETFの権利、光部品供給、エージェント経済、GPU稼働を確かめる。",
+      "centralJudgment": "長時間の自律作業が、受け入れ可能な成果、回復証拠、測定可能な人間の時間を返すとき、自律性は有用になる。",
+      "fieldLine": "8つのシグナル。シグナル5は、7分の物理自律性が何を運べるかを問う。",
+      "deepDiveTitle": "物理自律性の7分間",
+      "reopen": "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+      "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。",
+      "inLanguage": "ja",
+      "languageSlug": "ja",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "フロンティアモデルとエージェント",
+          "title": "フロンティアモデルとエージェント：コンピューター操作が連続フィードバックへ",
+          "why": "RobinOSの多くは実際のデスクトップで動く。待ち時間の短縮が生産性になるかは、可逆な作業で完了率と誤操作を測って初めて分かる。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "現行のcomputer-useとSkydiveが利用可能になった時に、同じ10分の可逆タスクを実行し、完了、所要時間、介入、誤操作、回復、証拠品質を記録する。プロダクション設定は変更しない。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI：自律作業の単位が秒から分へ",
+          "why": "時間軸はロボットの自律性を比較可能にし、介入、回復、費用、連続稼働の開示を求める。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "50%進捗の時間、完全成功、介入、障害回復、連続稼働、ハードウェア・電力費を分けた証拠台帳を作り、独立再現までは研究判断に留める。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 3,
+          "domain": "暗号資産の資本",
+          "title": "暗号資産の資本：Bitcoin ETFは5営業日で10億ドル超の純流出",
+          "why": "完全な営業日と発行体集中度に限定すれば、市場心理を境界のある証拠として扱える。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "17日の全発行体行が揃った後、6営業日のBitcoin・Ether純フロー、IBITとFBTCの集中度、連続流出日数を更新する。今日は取引しない。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 4,
+          "domain": "トークン化資産",
+          "title": "トークン化資産：Coinbaseが11本のiShares ETF参照トークンをBaseへ",
+          "why": "同じETFエクスポージャーが異なる権利包装で現れる。参照資産、保管裏付け、ファンド持分を分ける必要がある。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "候補トークンごとに、発行体、カストディ、発行・償還、対象地域、手数料、スプレッド、NAV乖離、時間外価格差を一枚にまとめる。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai編集デスク",
+          "title": "iamrobin.ai編集デスク：物理自律性が7分を越える時",
+          "why": "単一動作から、計画と記憶を持ち、失敗と回復を含む一続きの仕事へ進む物語である。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "**Seven Minutes of Physical Autonomy** を執筆する。秒から分へ移ると何が変わり、研究室外へ進むには何の証拠が必要かを問う。1万超のエピソード、600時間、50%進捗、39秒から7分弱、訓練類似性、推論アブレーションを使い、提供者証拠、普遍的完了ではないこと、未再現、費用未開示を守る。最初の派生物は本文へリンクする250語以内の非公開LinkedIn草稿とする。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。",
+          "deepDiveTitle": "物理自律性の7分間"
+        },
+        {
+          "signal": 6,
+          "domain": "AIインフラ",
+          "title": "AIインフラ：AWSが二つ目の複数年契約で光レーザーを確保",
+          "why": "インフラ価値が光部品へ広がる一方、判断には見出しより出荷、歩留まり、顧客集中が必要だ。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "購入支払い、ワラント、InP能力、出荷、歩留まり、売上、利益率、顧客集中を四半期ごとに追う。欠けた数字は不明のままにする。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 7,
+          "domain": "レイトステージ未公開市場",
+          "title": "レイトステージ未公開市場：Rampが780億ドル評価で30億ドル調達",
+          "why": "モデルルーティング、ソフトウェア成果、顧客規模、資本価格が一社に集まる観測可能な事例である。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "監査済み売上・キャッシュフロー、NRR、優先権、Inspectの品質と手戻り、Routerの完全な単位経済が出るまで、引受可能な機会へ格上げしない。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 8,
+          "domain": "公開株式とGPUクラウド",
+          "title": "公開株式とGPUクラウド：E2E Networksの二つ目のB200クラスタが稼働",
+          "why": "上場会社が能力と商品経路を同じ資料で示し、インドAIクラウドの実現を測る出発点になった。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "販売可能GPU、稼働率、実現GPU時間またはtoken、単価、売上、粗利、電力効率、稼働時間、顧客集中を四半期表で追う。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        }
+      ]
+    }
+  }
+}
