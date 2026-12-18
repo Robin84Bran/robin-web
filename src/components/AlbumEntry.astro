@@ -1,0 +1,34 @@
+---
+import { album, albumAlternates, albumPath } from '../data/album';
+import type { IdentityLocale } from '../data/identity';
+
+interface Props { locale: IdentityLocale }
+const { locale } = Astro.props;
+const portrait = Astro.slots.has('default');
+const links = Object.fromEntries(albumAlternates.map(({ hreflang, path }) => [hreflang, [path, album[hreflang].link]]));
+---
+<a href={albumPath(locale)} data-open-album={JSON.stringify(links)} translate="no" class:list={['notranslate', { 'watch-link': portrait }]}
+   aria-label={portrait ? album[locale].link : undefined} title={portrait ? album[locale].link : undefined}>
+  <slot>{album[locale].link} →</slot>
+</a>
+<script>
+  // On Home and About the reader can switch languages without navigating.
+  const link = document.querySelector<HTMLAnchorElement>('[data-open-album]');
+  if (link) {
+    const editions: Record<string,[string,string]> = JSON.parse(link.dataset.openAlbum!);
+    const update = () => {
+      const edition = editions[document.documentElement.lang];
+      if (!edition) return;
+      const [path,label] = edition;
+      link.href = path;
+      if (link.hasAttribute('aria-label')) {
+        link.title = label;
+        link.setAttribute('aria-label',label);
+      } else {
+        link.textContent = label+' →';
+      }
+    };
+    update();
+    document.addEventListener('site-language-change',update);
+  }
+</script>

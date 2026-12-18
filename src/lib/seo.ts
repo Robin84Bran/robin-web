@@ -180,6 +180,25 @@ export function createBooksSchemas(): SchemaNode[] {
   ];
 }
 
+export function createAlbumSchemas(language: IdentityLocale, path: string, name: string, description: string): SchemaNode[] {
+  const identity = identityProfiles[language];
+  return [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'ImageGallery',
+      name, description, url: absoluteUrl(path), inLanguage: language,
+      about: { '@id': personId },
+      isPartOf: { '@id': websiteId },
+    },
+    createPersonSchema(language),
+    createWebsiteSchema(),
+    createBreadcrumbSchema([
+      { name: language === 'en' ? 'Home' : identity.name, path: identity.homePath },
+      { name, path },
+    ]),
+  ];
+}
+
 export function createNetworkSchemas(
   language: IdentityLocale,
   path: string,

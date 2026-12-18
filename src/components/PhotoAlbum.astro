@@ -1,0 +1,127 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { album, albumAlternates, albumPath } from '../data/album';
+import { photographs } from '../data/photographs';
+import { identityProfiles, type IdentityLocale } from '../data/identity';
+import { createAlbumSchemas } from '../lib/seo';
+import AlbumDial from './AlbumDial.astro';
+import styles from '../styles/photoAlbum.css?inline';
+
+interface Props { locale: IdentityLocale }
+const { locale } = Astro.props;
+const copy = album[locale];
+const path = albumPath(locale);
+const editions = Object.fromEntries(albumAlternates.map(a => [a.hreflang, a.path]));
+const years = [...new Set(photographs.map(p => p.year))];
+const cover = photographs.find(p => p.slug === 'tea') ?? photographs[0];
+const [alt, line1, line2] = cover.words[locale];
+const picture = (slug:string, small=false) => `/photos/album/${slug}${small ? '-s' : ''}.webp`;
+const folio = (n:number) => String(n).padStart(2,'0');
+---
+<BaseLayout title={`${copy.title} · Robin Xie`} description={copy.intro} {path} language={locale} alternates={albumAlternates}
+            schema={createAlbumSchemas(locale, path, copy.title, copy.intro)}>
+  <style is:inline set:html={styles}></style>
+  <script is:inline type="application/json" id="diary-authored-editions" set:html={JSON.stringify(editions).replaceAll('<','\\u003c')} />
+  <article class="album shell" aria-labelledby="album-title" data-cover={cover.slug}>
+    <div class="album-spread">
+      <header class="album-cover">
+        <div class="album-intro">
+          <p class="album-label">{copy.edition}<i aria-hidden="true"></i>{years[0]} – {years.at(-1)}</p>
+          <h1 id="album-title">{copy.heading[0]}{locale==='en' ? ' ' : ''}<em>{copy.heading[1]}</em></h1>
+          <p class="album-lead">{copy.intro}</p>
+        </div>
+        <AlbumDial {years} selected={cover.year} label={copy.year} />
+      </header>
+      <section class="album-viewer" aria-label={copy.edition}>
+        <figure class="album-folio" aria-live="off" aria-atomic="true" tabindex="-1">
+          <a class="album-mount" href={picture(cover.slug)} aria-label={copy.enlarge}>
+            <svg class="album-gilt" viewBox="0 0 500 500" aria-hidden="true" stroke="currentColor" fill="none">
+              <defs>
+                <g id="gilt-corner">
+                  <path d="M16 53V16H53M22 80V36Q35 35 36 22H80" stroke-width=".82" />
+                  <path d="M22 45C27 29 44 41 46 22 M22 29L29 22" stroke-width=".5"/>
+                  <path d="M19 19Q28 21 28 28Q21 28 19 19Z" fill="currentColor" stroke="none" />
+                </g>
+                <g id="gilt-star" fill="currentColor" stroke="none">
+                  <path d="M0 -9Q.8 -1 6 0Q.8 1 0 9Q-.8 1 -6 0Q-.8 -1 0 -9Z" />
+                  <circle r="1.3" cx="13"/><circle r="1.3" cx="-13"/>
+                </g>
+              </defs>
+              <circle cx="250" cy="250" r="210" stroke-width=".6" opacity=".6"/>
+              <circle cx="250" cy="250" r="205" stroke-width=".6" stroke-dasharray="1.4 4.6" />
+              <circle cx="250" cy="250" r="190" stroke-width=".45" opacity=".62"/>
+              {[0,90,180,270].map(degrees => <g transform={`rotate(${degrees},250,250)`}>
+                <use href="#gilt-corner" />
+                <use href="#gilt-star" x="250" y="24" />
+              </g>)}
+            </svg>
+            <img class="album-print" src={picture(cover.slug)} width={cover.width} height={cover.height} alt={alt} fetchpriority="high" />
+            <svg class="album-enlarge" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true">
+              <path d="M4 10V4H10 M14 4H20V10 M20 14V20H14 M10 20H4V14"/>
+            </svg>
+          </a>
+          <figcaption>
+            <span class="album-year"><a href="#album-dial" title={copy.year}>
+              <svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor">
+                <circle cx="8" cy="8" r="6.4" /><path d="M8 4v4l3 1.5"/>
+              </svg><span data-year>{cover.year}</span><span class="sr-only"> · {copy.year}</span>
+            </a></span>
+            <p class="album-poem"><span>{line1}</span><span>{line2}</span></p>
+          </figcaption>
+        </figure>
+        <div class="album-controls">
+          <a class="album-all" href="#album-index">
+            <svg viewBox="0 0 17 17" width="16" height="16" stroke="currentColor" fill="none" aria-hidden="true">
+              <path d="M1 1H7V7H1Z M10 1H16V7H10Z M1 10H7V16H1Z M10 10H16V16H10Z"/>
+            </svg>
+            <span>{copy.index}</span>
+          </a>
+          <div class="album-transport" hidden>
+            <button type="button" data-step="-1" aria-label={copy.previous} title={copy.previous}>
+              <svg viewBox="0 0 28 16" width="26" height="16" stroke="currentColor" fill="none" aria-hidden="true"><path d="M9 1L2 8 9 15 M2 8H27"/></svg>
+            </button>
+            <button type="button" data-rotate data-play={copy.play} data-pause={copy.pause} aria-label={copy.play}>
+              <svg viewBox="0 0 44 44" width="42" height="42" fill="none" stroke="currentColor" aria-hidden="true">
+                <circle cx="22" cy="22" r="20" opacity=".35"/>
+                <circle class="album-sweep" cx="22" cy="22" r="20" pathLength="1" transform="rotate(-90,22,22)"/>
+                <path class="pause" d="M19 16V28 M25 16V28" stroke-width="2"/>
+                <path class="play" d="M18 15.5L29 22 18 28.5Z" fill="currentColor" stroke="none"/>
+              </svg>
+            </button>
+            <button type="button" data-step="1" aria-label={copy.next} title={copy.next}>
+              <svg viewBox="0 0 28 16" width="26" height="16" stroke="currentColor" fill="none" aria-hidden="true"><path d="M19 1L26 8 19 15 M1 8H26"/></svg>
+            </button>
+          </div>
+          <span class="album-count"><b>{folio(photographs.indexOf(cover)+1)}</b> / {folio(photographs.length)}</span>
+        </div>
+      </section>
+    </div>
+    <section id="album-index" aria-labelledby="album-list-title">
+      <div class="album-top">
+        <h2 id="album-list-title">{copy.index}</h2>
+        <button type="button" data-close aria-label={copy.close} hidden>×</button>
+      </div>
+      {years.map(year => <section class="album-chapter" id={`year-${year}`}>
+        <h3>{year}</h3>
+        <div class="album-sheets">
+          {photographs.filter(p=>p.year===year).map(photo =>
+            <a class="album-card" href={picture(photo.slug)} data-slug={photo.slug} data-shown={year}
+               data-w={photo.width} data-h={photo.height}>
+              <img src={picture(photo.slug,true)} alt={photo.words[locale][0]} width={photo.width} height={photo.height} loading="lazy" />
+              <span>{photo.words[locale][1]}</span><span>{photo.words[locale][2]}</span>
+            </a>
+          )}
+        </div>
+      </section>)}
+    </section>
+    <dialog class="album-book" aria-labelledby="album-list-title"></dialog>
+    <dialog class="album-zoom" aria-label={copy.enlarge}>
+      <button type="button" data-close aria-label={copy.close}>×</button>
+      <div></div>
+    </dialog>
+    <a class="album-home" href={identityProfiles[locale].homePath}>← {copy.home}</a>
+  </article>
+</BaseLayout>
+<script>
+  import '../scripts/album';
+</script>

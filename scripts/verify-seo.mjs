@@ -66,6 +66,8 @@ const agentSwarmRoutes = ['/intelligence/agent-swarm/', ...['roach-emergence', '
 for (const route of agentSwarmRoutes) indexableRoutes.add(route);
 for (const route of arcadeRoutes) indexableRoutes.add(route);
 if (modelOlympicsPublic) indexableRoutes.add('/asymmetry/model-olympics/');
+const albumFamily = { en:'/photo/', 'zh-Hans':'/zh-hans/photo/', 'zh-Hant':'/zh-hant/photo/', ja:'/ja/photo/' };
+for (const route of Object.values(albumFamily)) indexableRoutes.add(route);
 const identityFamilies = [
   {
     en: '/',
@@ -85,6 +87,7 @@ const identityFamilies = [
     'zh-Hant': '/zh-hant/network/',
     ja: '/ja/network/',
   },
+  albumFamily,
 ];
 const identityFamilyByRoute = new Map(identityFamilies.flatMap((family) =>
   Object.entries(family).map(([locale, route]) => [route, { family, locale }]),
@@ -142,6 +145,18 @@ check(existsSync(dist), 'dist/ is missing; run the production build first.');
 if (existsSync(dist)) {
   const htmlFiles = walk(dist).filter((file) => file.endsWith('.html'));
   const routes = new Map(htmlFiles.map((file) => [routeFromHtml(file), file]));
+  // A removed photograph must also disappear from the publicly served assets.
+  const albumDir = join(dist, 'photos', 'album');
+  const prints = existsSync(albumDir) ? walk(albumDir).map(p => relative(albumDir, p)).sort() : [];
+  for (const route of Object.values(albumFamily)) {
+    const page = routes.get(route);
+    check(page, `Missing album edition: ${route}`);
+    if (!page) continue;
+    const slugs = [...readFileSync(page, 'utf8').matchAll(/data-slug="([a-z0-9-]+)"/g)].map(m => m[1]);
+    const expected = slugs.flatMap(slug => [`${slug}.webp`, `${slug}-s.webp`]).sort();
+    check(slugs.length > 0 && JSON.stringify(prints) === JSON.stringify(expected),
+      `${route}: include only the listed photographs and their thumbnails, once each.`);
+  }
   const briefingRoutes = [...routes.keys()].filter((route) => /^\/ouroboros\/\d{6}\/\d{8}\/$/.test(route));
   const briefingTranslationRoutes = [...routes.keys()].filter((route) => /^\/ouroboros\/\d{6}\/\d{8}\/(?:zh-hans|zh-hant|ja)\/$/.test(route));
   const actionRoutes = [...routes.keys()].filter((route) => /^\/ouroboros\/\d{6}\/\d{8}\/action_item\/$/.test(route));
@@ -161,7 +176,7 @@ if (existsSync(dist)) {
   const supplyChainArchives = ['/intelligence/supply-chain-map/historical/20260817/', '/intelligence/supply-chain-map/historical/20261201/'];
   for (const route of supplyChainArchives) check(routes.has(route), `missing supply-chain archive: ${route}`);
   const stonkRoutes = 1 + JSON.parse(readFileSync(join(root, 'src/data/stonk-portfolio.json'), 'utf8')).projects.length;
-  const expectedRoutes = 95 + bitcoinArticles.length + visiblePreyRoutes.length + stonkRoutes + supplyChainArchives.length + publicationRoutes.length + diaryRoutes.length + arcadeRoutes.length + arcadeUtilityRoutes.length + agentSwarmRoutes.length;
+  const expectedRoutes = 95 + Object.keys(albumFamily).length + bitcoinArticles.length + visiblePreyRoutes.length + stonkRoutes + supplyChainArchives.length + publicationRoutes.length + diaryRoutes.length + arcadeRoutes.length + arcadeUtilityRoutes.length + agentSwarmRoutes.length;
   check(routes.size === expectedRoutes, `expected ${expectedRoutes} HTML routes, found ${routes.size}.`);
   check(new Set(visiblePreyRoutes).size === 60, 'Expected three Visible Prey editions with an index, a prologue and 18 chapters.');
   for (const route of visiblePreyRoutes) check(routes.has(route), 'Missing Visible Prey route '+route);
@@ -231,11 +246,17 @@ if (existsSync(dist)) {
       const defaultHref = new URL(identityFamily.family.en, `${origin}/`).toString();
       check(html.includes(`rel="alternate" hreflang="x-default" href="${defaultHref}"`), `${route}: identity x-default must point to English.`);
       check(html.includes('"@type":"Person"'), `${route}: identity Person schema missing.`);
-      if (route.includes('/network/')) {
+      if (identityFamily.family === albumFamily) {
+        check(html.includes('"@type":"ImageGallery"'), `${route}: album ImageGallery schema missing.`);
+      } else if (route.includes('/network/')) {
         check(html.includes('"@type":"CollectionPage"'), `${route}: Network CollectionPage schema missing.`);
         for (const anchor of proofAnchors) check(html.includes(`id="${anchor}"`), `${route}: missing public-record anchor ${anchor}.`);
       } else {
         check(html.includes('"@type":"ProfilePage"'), `${route}: identity ProfilePage schema missing.`);
+      }
+      if (identityFamily.family === identityFamilies[0] || route.endsWith('/about/')) {
+        const photoPath = albumFamily[identityFamily.locale];
+        check(html.includes(`href="${photoPath}"`), `${route}: missing localized photo album link.`);
       }
       if (route.endsWith('/about/')) {
         const body = html.split(/<body\b[^>]*>/i)[1]?.split('</body>')[0] ?? '';

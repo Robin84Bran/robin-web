@@ -510,3 +510,14 @@ On narrow screens the watch dial sits above its caption, a little farther
 from the right edge. The desktop position stays the same.
 
 The release branch `codex/network-flight-mobile-20261218` starts at `960a28f`.
+
+## 2026-12-18 · Inside the Watch
+
+[PR #539](https://github.com/Robin84Bran/robin-web/pull/539) merged at
+`0632c43`. GitHub verification and Workers Builds passed. All four Network
+and homepage editions matched the reviewed build. Chrome and touch WebKit
+confirmed the flight controls and the mobile watch placement.
+
+The homepage watch and About open [Inside the Watch](https://iamrobin.ai/photo/) in the reader’s language. The dial moves through the years, from a boat at dusk in 2011 to a poster looking ahead to 2027. Each image keeps its original proportions and has a short poem in English, Simplified Chinese, Traditional Chinese and Japanese. Readers can pause, swipe, enlarge a print or browse the chronological index.
+
+The release starts from `0632c43`. The existing publication workflows are unchanged.
