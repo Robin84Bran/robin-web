@@ -70,6 +70,8 @@ html[data-site-tone="night"] .album { --darkroom:var(--moon); --lightpaper:var(-
 .dial-face span { font:500 .48rem/1.3 var(--sans); letter-spacing:.4em; padding-left:.4em; color:var(--gold-dark); }
 .year-dial a {
   position:absolute;
+  /* Keep the touch areas round as the years fill the dial. */
+  border-radius:50%;
   transform:translate(-50%,-50%);
   display:grid;
   place-items:center;
@@ -146,9 +148,14 @@ html[data-site-tone="night"] .album { --darkroom:var(--moon); --lightpaper:var(-
 }
 .album-all,.album-transport { display:flex; align-items:center; }
 .album-all { justify-self:start; font:500 .76rem/1.45 var(--sans); gap:.5rem; min-height:44px; }
-.album-count { grid-column:3; justify-self:end; color:var(--muted); font:400 .74rem/1.4 var(--sans); letter-spacing:.11em; font-variant-numeric:tabular-nums; }
+.album-end { grid-column:3; justify-self:end; display:flex; align-items:center; gap:clamp(.25rem,1.2vw,1rem); }
+.album-count { color:var(--muted); font:400 .74rem/1.4 var(--sans); letter-spacing:.11em; font-variant-numeric:tabular-nums; }
 .album-count { white-space:nowrap; }
 .album-count b { font-weight:500; color:var(--ink); }
+.album [data-music] { display:grid; place-items:center; width:44px; height:46px; }
+.album [data-music]:is(:hover,:focus-visible) { color:var(--rust); }
+.album [data-music][aria-pressed=true] svg { color:var(--moon); background:var(--rust); border-radius:50%; }
+.album-audio-status { margin:0; text-align:center; color:var(--rust); font:.8rem/1.5 var(--sans); }
 .album .album-transport button { display:grid; place-items:center; width:clamp(2.8rem,4vw,3.45rem); height:46px; }
 .album-transport button:is(:hover,:focus-visible), .album-all:is(:focus-visible,:hover) { color:var(--rust); }
 .album-sweep { stroke:var(--rust); stroke-dasharray:1; stroke-dashoffset:1; stroke-width:1.8; }
@@ -199,6 +206,10 @@ html:has(.album dialog[open]) { overflow:hidden; }
 }
 .album-zoom .album-poem { color:inherit; }
 .album-zoom .album-year { color:var(--lightink); }
+@media (prefers-reduced-motion:reduce) {
+  /* Read the album’s paper colour immediately when restoring a saved theme. */
+  html,body { transition-property:none; }
+}
 @media (prefers-reduced-motion:no-preference) {
   .year-dial .dial-needle { transition:transform .8s cubic-bezier(.21,.85,.29,1); }
   .album a,.album button,.album-enlarge { transition:color .25s, opacity .25s; }

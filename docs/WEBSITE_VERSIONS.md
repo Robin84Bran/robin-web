@@ -521,3 +521,13 @@ confirmed the flight controls and the mobile watch placement.
 The homepage watch and About open [Inside the Watch](https://iamrobin.ai/photo/) in the reader’s language. The dial moves through the years, from a boat at dusk in 2011 to a poster looking ahead to 2027. Each image keeps its original proportions and has a short poem in English, Simplified Chinese, Traditional Chinese and Japanese. Readers can pause, swipe, enlarge a print or browse the chronological index.
 
 The release starts from `0632c43`. The existing publication workflows are unchanged.
+
+## 2026-12-19 · Moon on the Water
+
+[Inside the Watch](https://iamrobin.ai/photo/) adds 22 prints and poems to the
+41 published in [PR #540](https://github.com/Robin84Bran/robin-web/pull/540).
+Each print stays in view for 4.2 seconds. Tap the musical note to hear
+*Moon on the Water*, an original instrumental written for one turn through the album.
+Tap again for quiet. The music and photographs have independent controls.
+
+This update starts from `1f8b1db` and keeps the original album links and all four editions.
