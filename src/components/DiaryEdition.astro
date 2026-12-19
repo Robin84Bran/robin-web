@@ -76,7 +76,9 @@ const agentsWords: Record<string,[string,string,string]> = {
     "日記に戻る →"
   ]
 };
-const words = entry.data.sourceId === '2026-12-17-the-economics-of-wonder'
+const words = entry.data.sourceId === '2026-12-19-the-chatgpt-moment-for-robotics-may-look-like-a-garage'
+  ? [entry.data.excerpt, 'Words and photographs by Robin Xie · AI-assisted cover illustration.', 'Return to Diary →']
+  : entry.data.sourceId === '2026-12-17-the-economics-of-wonder'
   ? ['Special entry · Macau’s casinos won nearly twice as much as the entire state of Nevada in 2025. So why give hotel guests 30% off an art exhibition?', 'Words and photographs by Robin Xie.', 'Return to Diary →']
   : isAgentsDiary ? agentsWords[entry.data.inLanguage] : isCapybara ? capybaraWords[entry.data.inLanguage] : isPAIC ? paicWords[entry.data.inLanguage] : entry.data.sourceId === '2026-11-23-the-evolution-of-failure'
   ? evolutionWords[entry.data.inLanguage]
