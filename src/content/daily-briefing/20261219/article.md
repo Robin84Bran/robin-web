@@ -16,8 +16,8 @@ keywords:
   - physical AI
   - robotics
 excerpt: "Eight signals across frontier models, capital flows, payment rails, public markets, infrastructure, private capital, Physical AI, and robotics."
-hero: ./hero.webp
-ogImage: ./og.webp
+hero: /daily-briefing/20261219/hero.webp
+ogImage: /daily-briefing/20261219/og.webp
 canonical: "https://iamrobin.ai/ouroboros/202612/20261219/"
 author: https://iamrobin.ai/#person
 inLanguage: en

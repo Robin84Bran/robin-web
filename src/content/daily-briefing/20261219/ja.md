@@ -16,8 +16,8 @@ keywords:
   - physical AI
   - robotics
 excerpt: "フロンティアモデル、資本フロー、決済レール、公開市場、インフラ、未公開市場、Physical AI、ロボティクスを追う8つのシグナル。"
-hero: ./hero.webp
-ogImage: ./og.webp
+hero: /daily-briefing/20261219/hero.webp
+ogImage: /daily-briefing/20261219/og.webp
 canonical: "https://iamrobin.ai/ouroboros/202612/20261219/ja/"
 author: https://iamrobin.ai/#person
 inLanguage: ja
