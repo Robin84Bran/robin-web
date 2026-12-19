@@ -152,6 +152,7 @@ const diary = defineCollection({
     ogImage: z.string(),
     canonical: z.url(),
     author: z.url(),
+    byline: z.string().trim().min(1).optional(),
     inLanguage: z.string(),
     source: z.enum(['telegram', 'owner-document']),
     originalLanguage: z.enum(['en', 'zh-Hans', 'zh-Hant', 'ja']).optional(),

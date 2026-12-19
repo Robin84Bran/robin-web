@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { diaryPresentation } from '../../src/lib/diaryPresentation.ts';
 import { briefingHeadlines, diaryLanguage, editionDescription } from '../../src/lib/editionMetadata.ts';
 
 test('extracts story headlines across historical heading formats', () => {
@@ -32,4 +33,18 @@ test('resolves legacy diary text without overruling explicit metadata or guessin
   assert.equal(diaryLanguage('zh-Hant', 'English text'), 'zh-Hant');
   assert.equal(diaryLanguage('und', '', 'zh-Hans'), 'zh-Hans');
   assert.throws(() => diaryLanguage('und', ''), /Cannot infer/);
+});
+
+test('a new Diary slug owns its excerpt and byline even with the Cells author and source', () => {
+  const edition = {
+    sourceId: '2027-01-01-a-new-horizon', source: 'owner-document',
+    excerpt: 'A quiet walk above the harbour.', author: 'https://www.tideisun.com/robin#robin-xie',
+  };
+  assert.deepEqual(diaryPresentation(edition, 'en'), {
+    intro: edition.excerpt, footerText: 'By Robin Xie', footerLinkLabel: 'Return to Diary →', isCells: false,
+  });
+  const byline = '文 · 阿青　摄影 · 小雨';
+  assert.equal(diaryPresentation({ ...edition, byline }, 'zh-Hans').footerText, byline);
+  assert.equal(diaryPresentation({ ...edition, author: 'https://iamrobin.ai/#person' }, 'zh-Hant').footerText, '文 · 謝玢');
+  assert.equal(diaryPresentation({ ...edition, author: 'https://example.org/guest' }, 'en').footerText, '');
 });
