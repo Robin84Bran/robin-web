@@ -229,3 +229,29 @@ test('reviewed Daily Action Items open their authored language routes', () => {
     }
   }
 });
+
+test('published Diary introductions, credits and the Cells aside belong to the displayed edition', () => {
+  const cells = '2026-09-24-from-art-to-immortal-cells';
+  const robotics = '2026-12-19-the-chatgpt-moment-for-robotics-may-look-like-a-garage';
+  const read = path => readFileSync(new URL('../../' + path, import.meta.url), 'utf8');
+  for (const [slug, locale, credit] of [
+    [cells, 'article', '文 · 谢玢 · 日记保留对话中的提问、比喻与思想实验，不作为医学建议。'],
+    [cells, 'en', 'By Robin Xie · A diary conversation, with questions, metaphors and speculative ideas preserved as conversation—not medical advice.'],
+    [cells, 'zh-hant', '文 · 謝玢 · 日記保留對話中的提問、比喻與思想實驗，不作為醫學建議。'],
+    [cells, 'ja', '文 · Robin Xie · 問い、比喩、思考実験をそのまま残した日記です。医学的な助言ではありません。'],
+    ['2026-12-02-a-seat-for-warren', 'article', 'By Robin Xie · Inherit the soul, not the memory.'],
+    ['2026-12-17-the-economics-of-wonder', 'article', 'Words and photographs by Robin Xie.'],
+    [robotics, 'article', 'Words and photographs by Robin Xie · AI-assisted illustrations.'],
+    [robotics, 'zh-hans', '文、摄影 · 谢玢　插画 · AI 辅助创作'],
+    [robotics, 'zh-hant', '文、攝影 · 謝玢　插畫 · AI 輔助創作'],
+  ]) {
+    const source = read('src/content/diary/' + slug + '/' + locale + '.md');
+    const excerpt = JSON.parse(source.match(/^excerpt: (.+)$/m)[1]);
+    const route = new URL(JSON.parse(source.match(/^canonical: (.+)$/m)[1])).pathname;
+    const html = read('dist' + route + 'index.html');
+    assert.equal(html.match(/<p class="publication-intro"[^>]*>([^<]*)<\/p>/)?.[1], excerpt, route);
+    assert.equal(html.match(/<footer class="publication-end"[^>]*>.*?<p[^>]*>([^<]*)<\/p>/s)?.[1], credit, route);
+    assert.equal(html.includes('href="/intelligence/swarm-lab/"'), slug === cells, route);
+    assert.ok(html.includes('href="/meaning/#diary"'), route);
+  }
+});
