@@ -1,0 +1,568 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-19",
+  "updated": "2026-12-19",
+  "signalCount": 8,
+  "briefingPath": "/ouroboros/202612/20261219/",
+  "actionItemPath": "/ouroboros/202612/20261219/action_item/",
+  "hero": "/daily-briefing/20261219/hero.webp",
+  "ogImage": "/daily-briefing/20261219/og.webp",
+  "actionHero": "/action-item/20261219/hero.webp",
+  "actions": [
+    {
+      "signal": 1,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "2026-12-18",
+      "visualLabel": "Benchmarks and early-customer results are provider or customer evidence; the model can miss quick movements, misread small text, and claim a skipped step was completed.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://deploymentsafety.openai.com/gpt-live-1-2"
+        }
+      ]
+    },
+    {
+      "signal": 2,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-15",
+      "visualLabel": "The companies disclose no robot count, delivery volume, completion rate, intervention rate, time saving, damage rate or unit economics; the current pilot uses paths initially mapped by a human.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery/"
+        }
+      ]
+    },
+    {
+      "signal": 3,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-17",
+      "visualLabel": "Fund flows establish subscriptions and redemptions, not investor identity or motive; December 18 rows remained incomplete at cutoff.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://farside.co.uk/bitcoin-etf-flow-all-data/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://farside.co.uk/ethereum-etf-flow-all-data/"
+        }
+      ]
+    },
+    {
+      "signal": 4,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "2026-12-18",
+      "visualLabel": "The registry is an operational dependency: if unavailable, wallets cannot build transfers. Public materials do not establish transaction volume, liquidity, spreads or production settlement reliability.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://developers.circle.com/stablecoins/canton-registry"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://crypto.news/canton-network-native-usdc-private-settlement/"
+        }
+      ]
+    },
+    {
+      "signal": 5,
+      "deepDiveAvailable": true,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "2026-12-18",
+      "visualLabel": "The article must distinguish live perception from autonomous completion and explain consent, least privilege, privacy, false completion, recovery and human-verifiable outcomes.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://deploymentsafety.openai.com/gpt-live-1-2"
+        },
+        {
+          "label": "Source 3",
+          "url": "https://developers.openai.com/api/docs/guides/realtime-model-capabilities"
+        },
+        {
+          "label": "Action Item",
+          "url": "https://iamrobin.ai/ouroboros/202612/20261219/action_item/"
+        }
+      ]
+    },
+    {
+      "signal": 6,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-18",
+      "visualLabel": "This is a prototype and trial, not proven GW-scale capacity; uptime, corrosion, marine impact, repair logistics, energy yield, compute utilization and delivered cost remain unestablished.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://apnews.com/article/890be6683b01f580bd3e483c4ff93b82"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.norwegianoffshorewind.no/news/aikido-to-realize-world-first-ai-wind-hybrid-at-met-centre"
+        },
+        {
+          "label": "Source 3",
+          "url": "https://www.aikidotechnologies.com/"
+        }
+      ]
+    },
+    {
+      "signal": 7,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-18",
+      "visualLabel": "The commitment is drawable in stages, not cash already funded; full draw, preferred terms, customer contracts, power availability, permitting and completion remain undisclosed or conditional.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.colovore.com/news/colovore-accelerates-expansion-with-preferred-equity-commitment-of-up-to-600-million-from-morgan-stanley-infrastructure-partners"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.morganstanley.com/press-releases/msip-invests-in-us-data-center-owner-and-developer-colovore"
+        }
+      ]
+    },
+    {
+      "signal": 8,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-18",
+      "visualLabel": "Quarterly figures are unaudited and guidance is forward-looking; memory-cycle durability, customer concentration, pricing normalization and execution of planned manufacturing expansion remain uncertain.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://micron.gcs-web.com/static-files/12ec606a-6d81-41f7-b27f-a13eb81699b4"
+        }
+      ]
+    }
+  ],
+  "editions": {
+    "en": {
+      "title": "Daily Action Flow, December 18, 2026",
+      "description": "Eight bounded actions examine live assistance, residential delivery, complete ETF flows, tokenized settlement, floating compute, data-centre capital and memory supply.",
+      "centralJudgment": "A system earns trust when the evidence distinguishes what it observed, what it inferred and what was independently completed.",
+      "fieldLine": "Eight signals. Signal 5 asks whether live intelligence improves the completed work.",
+      "deepDiveTitle": "The Intelligence That Notices What You Missed",
+      "reopen": "Reopen the cited source and preserve its stated evidence limit before acting.",
+      "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING.",
+      "inLanguage": "en",
+      "languageSlug": "",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "Frontier models and agents",
+          "title": "Frontier models and agents: AI begins to see, hear and speak at once",
+          "why": "The model can guide hardware troubleshooting, phone tasks, live translation or software actions during a call. It also creates a more natural interface for human–agent collaboration inside RobinOS.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Run a blinded ten-task screen-sharing test. Record completion, missed steps, false completion claims, intervention count, latency and privacy boundaries. Grant no execution permission until the acceptance test passes."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI: Spot enters real residential delivery routes",
+          "why": "The final hundred steps contain stairs, pets, toys, weather and customer preference. They are a high-friction boundary between factory robotics and everyday physical AI.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Build a Spot–Veho pilot scorecard. Upgrade PILOT to COMMERCIAL EVIDENCE only after accepted deliveries per route, human mapping and intervention minutes, damage or complaints, parallel driver output and cost per parcel are disclosed."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto capital",
+          "title": "Crypto capital: Bitcoin and Ether ETF flows diverge",
+          "why": "Settled fund flows provide a cleaner test of market breadth than price narratives or unidentified wallet transfers.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Keep the risk regime unchanged and build a five-complete-session BTC–ETH net-flow spread. Mark “breadth improvement pending verification” only after three consecutive Ether inflow days and positive combined BTC-plus-ETH flows."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 4,
+          "domain": "Stablecoins and payments",
+          "title": "Stablecoins and payments: Native USDC enters Canton’s private settlement rail",
+          "why": "Payments experience says settlement value comes from availability, reconciliation, permissions, redemption and recovery—not merely from the existence of a token.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Build a Canton USDC operating ledger covering registry uptime, transfer success, direct versus offer routes, DvP volume, liquidity, spreads, redemption time and incidents. Keep the classification WATCH until production evidence appears."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 5,
+          "domain": "The iamrobin.ai desk",
+          "title": "The iamrobin.ai desk: When the model enters the action loop",
+          "why": "This compresses Robin’s continuing interests in agent autonomy, computer use, actual completion and human–machine collaboration into one visible question: when should the model speak, stop or require human confirmation?",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Publish the English canonical article “The Model in the Loop.” Thesis: live vision lets AI join the task, but reliable autonomy depends on consent, least privilege, recovery and verifiable completion. Evidence spine: full-duplex video, practical use cases, early-customer tests, stated limitations, and privacy and acceptance boundaries. First derivative: a private LinkedIn draft below 250 words."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING.",
+          "deepDiveTitle": "The Intelligence That Notices What You Missed"
+        },
+        {
+          "signal": 6,
+          "domain": "AI infrastructure",
+          "title": "AI infrastructure: Move the data center toward wind and cooling water",
+          "why": "AI infrastructure constraints now extend from chips into land, interconnection, construction time and heat. Offshore infrastructure recombines those constraints while creating new engineering and financing risks.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Build a two-year trial ledger covering actual IT load, wind output, grid dependence, compute utilization, cooling efficiency, vessel visits, downtime, corrosion, environmental monitoring and total cost per megawatt. Keep the status EXPERIMENTAL until four consecutive quarters of operating data exist."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 7,
+          "domain": "Late-stage private markets",
+          "title": "Late-stage private markets: A $600 million commitment is not $600 million received",
+          "why": "The structure exposes how AI-infrastructure capital works: investors are conditionally financing deliverable power, liquid cooling and long-lived enterprise space, not merely a compute story.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Upgrade to INVESTIGATE only after preferred terms, actual draws, contracted customers, secured power, construction and service dates, project leverage and site returns are verified. Otherwise remain WATCH."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 8,
+          "domain": "Public equities",
+          "title": "Public equities: Micron turns memory scarcity into filed cash flow",
+          "why": "This is public-market evidence that AI-infrastructure value is spreading from GPUs into memory, packaging and supply constraints, with capex and free cash generation visible in one filing.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Build a quarterly Micron realization table for cloud memory and core data-center revenue, gross margin, operating cash flow, net capex, HBM supply, customer concentration and guidance delivery. Downgrade the thesis after two consecutive quarters below revenue or margin guidance."
+          ],
+          "done": "A dated artifact records the authority boundary, result and unresolved gap; otherwise keep this item WATCHING."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "每日行动流，2026年12月18日",
+      "description": "八项有边界的行动，审视实时辅助、住宅配送、完整 ETF 流量、代币化结算、海上计算、数据中心资本与内存供应。",
+      "centralJudgment": "当证据能区分系统观察到什么、推断出什么，以及哪些结果已被独立确认，系统才会赢得信任。",
+      "fieldLine": "八个信号。信号5追问：实时智能是否改善了最终完成的工作？",
+      "deepDiveTitle": "能察觉你遗漏之处的智能",
+      "reopen": "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+      "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。",
+      "inLanguage": "zh-Hans",
+      "languageSlug": "zh-hans",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型与 Agent",
+          "title": "前沿模型与 Agent：AI 开始同时看、听与说",
+          "why": "这类模型可以帮助排查设备、引导手机操作、翻译现场文字，或在通话中协调软件动作。它也为 RobinOS 的人机协作提供了更自然的输入界面。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "建立一个十项盲测：让 GPT-Live-1.2 通过共享屏幕指导完成手机或桌面任务，记录完成率、漏步、错误完成声明、干预次数、延迟与隐私边界；在没有通过验收前，不授予执行权限。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI：Spot 走进真实住宅区送包裹",
+          "why": "最后一百步包含楼梯、宠物、玩具、天气与客户偏好，是 Physical AI 从受控工厂进入日常生活的高摩擦边界。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "建立 Spot–Veho 试点计分卡，只在披露每路线合格配送、人工映射与干预分钟、损坏或投诉、并行司机产出和单件成本后，才从 PILOT 升级为 COMMERCIAL EVIDENCE。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto 资本",
+          "title": "Crypto 资本：BTC 与 ETH ETF 流量出现分化",
+          "why": "这是一个可以用已结算资金流检验市场广度的窗口，比价格叙事或匿名链上转账更可靠。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "保持风险状态不变，建立五个完整交易日的 BTC–ETH ETF 净流差；只有 ETH 连续三日净流入且 BTC/ETH 合计流量转正，才标记为“广度改善待验证”。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "稳定币与支付",
+          "title": "稳定币与支付：原生 USDC 进入 Canton 的私密结算轨道",
+          "why": "MerchantOS 与支付基础设施的经验表明，结算价值不只来自代币存在，还来自可用性、对账、权限、赎回与故障恢复。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "建立 Canton USDC 运行账本，记录 registry 正常时间、转账成功率、直接与要约路径、DvP 交易量、流动性、价差、赎回时间和事故；在没有生产数据前维持 WATCH。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 编辑台",
+          "title": "iamrobin.ai 编辑台：当模型进入行动回路",
+          "why": "这把 Robin 长期关注的 Agent 自主性、电脑操作、实际完成和人机协作压缩成一个可见的问题：模型什么时候应该说话，什么时候应该停下，什么时候必须要求人类确认？",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "发布英文主文《The Model in the Loop》，中文工作标题《进入行动回路的模型》；论点是实时视觉让 AI 加入任务过程，但可靠自主性取决于同意、最小权限、错误恢复和可核验完成。证据骨架：全双工视频、实际用例、早期客户测试、明确限制、隐私与验收边界。首个衍生版本为一篇不超过250词的 LinkedIn 私有草稿。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。",
+          "deepDiveTitle": "能察觉你遗漏之处的智能"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基建",
+          "title": "AI 基建：把数据中心送到风与冷却水旁边",
+          "why": "AI 基建的瓶颈正在从芯片扩展到土地、电网、建设周期和散热。海上方案把这些约束重新组合，也创造新的工程与融资风险。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "建立两年试验追踪表，记录实际 IT 负载、风能产出、电网依赖、计算利用率、冷却效率、维修船次、停机、腐蚀、环境监测与每兆瓦总成本；在连续四季运行数据前保持 EXPERIMENTAL。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "后期私募",
+          "title": "后期私募：6亿美元承诺不等于6亿美元到账",
+          "why": "它把 AI 基建融资的核心机制暴露出来：投资人不是只为算力故事定价，而是在为可交付电力、液冷和长期客户空间提供有条件资本。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "只有在优先股条款、实际提取额、已签客户、电力容量、开工与投运日期、项目杠杆和站点回报被验证后，才升级为 INVESTIGATE；否则保持 WATCH。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "上市公司",
+          "title": "上市公司：Micron 的财务报表把内存紧缺变成现金流",
+          "why": "这是 AI 基建价值从 GPU 向内存、封装与供应约束扩散的公开市场证据，也让资本开支与自由现金流可以被直接比较。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "建立 Micron 季度实现表，跟踪云内存与核心数据中心收入、毛利率、经营现金流、净资本开支、HBM 供给、客户集中和下一季指引兑现；连续两个季度低于收入或毛利指引即下调论点。"
+          ],
+          "done": "带日期的产物记录授权边界、结果与未解缺口；否则保持 WATCHING。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "每日行動流，2026年12月18日",
+      "description": "八項有邊界的行動，審視即時輔助、住宅配送、完整 ETF 流量、代幣化結算、海上運算、資料中心資本與記憶體供應。",
+      "centralJudgment": "當證據能區分系統觀察到甚麼、推斷出甚麼，以及哪些結果已獨立確認，系統才會贏得信任。",
+      "fieldLine": "八個訊號。訊號5追問：即時智能是否改善了最終完成的工作？",
+      "deepDiveTitle": "能察覺你遺漏之處的智能",
+      "reopen": "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+      "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。",
+      "inLanguage": "zh-Hant",
+      "languageSlug": "zh-hant",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型與 Agent",
+          "title": "前沿模型與 Agent：AI 開始同時看、聽與說",
+          "why": "這類模型可以幫助排查設備、引導手機操作、翻譯現場文字，或在通話中協調軟件動作。它也為 RobinOS 的人機協作提供了更自然的輸入界面。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "建立一個十項盲測：讓 GPT-Live-1.2 通過共享屏幕指導完成手機或桌面任務，記錄完成率、漏步、錯誤完成聲明、干預次數、延遲與隱私邊界；在沒有通過驗收前，不授予執行權限。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI：Spot 走進真實住宅區送包裹",
+          "why": "最後一百步包含樓梯、寵物、玩具、天氣與客戶偏好，是 Physical AI 從受控工廠進入日常生活的高摩擦邊界。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "建立 Spot–Veho 試點計分卡，只在披露每路線合格配送、人工映射與干預分鐘、損壞或投訴、並行司機產出和單件成本後，才從 PILOT 升級為 COMMERCIAL EVIDENCE。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto 資本",
+          "title": "Crypto 資本：BTC 與 ETH ETF 流量出現分化",
+          "why": "這是一個可以用已結算資金流檢驗市場廣度的窗口，比價格敘事或匿名鏈上轉賬更可靠。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "保持風險狀態不變，建立五個完整交易日的 BTC–ETH ETF 淨流差；只有 ETH 連續三日淨流入且 BTC/ETH 合計流量轉正，才標記為“廣度改善待驗證”。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "穩定幣與支付",
+          "title": "穩定幣與支付：原生 USDC 進入 Canton 的私密結算軌道",
+          "why": "MerchantOS 與支付基礎設施的經驗表明，結算價值不只來自代幣存在，還來自可用性、對賬、權限、贖回與故障恢復。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "建立 Canton USDC 運行賬本，記錄 registry 正常時間、轉賬成功率、直接與要約路徑、DvP 交易量、流動性、價差、贖回時間和事故；在沒有生產數據前維持 WATCH。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 編輯臺",
+          "title": "iamrobin.ai 編輯臺：當模型進入行動迴路",
+          "why": "這把 Robin 長期關注的 Agent 自主性、電腦操作、實際完成和人機協作壓縮成一個可見的問題：模型什麼時候應該說話，什麼時候應該停下，什麼時候必須要求人類確認？",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "發佈英文主文《The Model in the Loop》，中文工作標題《進入行動迴路的模型》；論點是實時視覺讓 AI 加入任務過程，但可靠自主性取決於同意、最小權限、錯誤恢復和可核驗完成。證據骨架：全雙工視頻、實際用例、早期客戶測試、明確限制、隱私與驗收邊界。首個衍生版本為一篇不超過250詞的 LinkedIn 私有草稿。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。",
+          "deepDiveTitle": "能察覺你遺漏之處的智能"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基建",
+          "title": "AI 基建：把數據中心送到風與冷卻水旁邊",
+          "why": "AI 基建的瓶頸正在從芯片擴展到土地、電網、建設週期和散熱。海上方案把這些約束重新組合，也創造新的工程與融資風險。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "建立兩年試驗追蹤表，記錄實際 IT 負載、風能產出、電網依賴、計算利用率、冷卻效率、維修船次、停機、腐蝕、環境監測與每兆瓦總成本；在連續四季運行數據前保持 EXPERIMENTAL。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "後期私募",
+          "title": "後期私募：6億美元承諾不等於6億美元到賬",
+          "why": "它把 AI 基建融資的核心機制暴露出來：投資人不是隻為算力故事定價，而是在為可交付電力、液冷和長期客戶空間提供有條件資本。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "只有在優先股條款、實際提取額、已籤客戶、電力容量、開工與投運日期、項目槓桿和站點回報被驗證後，才升級為 INVESTIGATE；否則保持 WATCH。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "上市公司",
+          "title": "上市公司：Micron 的財務報表把內存緊缺變成現金流",
+          "why": "這是 AI 基建價值從 GPU 向內存、封裝與供應約束擴散的公開市場證據，也讓資本開支與自由現金流可以被直接比較。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "建立 Micron 季度實現表，跟蹤雲內存與核心數據中心收入、毛利率、經營現金流、淨資本開支、HBM 供給、客戶集中和下一季指引兌現；連續兩個季度低於收入或毛利指引即下調論點。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、結果與未解缺口；否則保持 WATCHING。"
+        }
+      ]
+    },
+    "ja": {
+      "title": "デイリー・アクション・フロー、2026年12月18日",
+      "description": "8つの限定行動で、リアルタイム支援、住宅配送、確定ETFフロー、トークン化決済、洋上計算、データセンター資本、メモリー供給を確かめる。",
+      "centralJudgment": "観察、推論、独立に確認された完了を証拠が区別するとき、システムは信頼を得る。",
+      "fieldLine": "8つのシグナル。シグナル5は、リアルタイム知能が完成した仕事を改善するかを問う。",
+      "deepDiveTitle": "あなたが見落としたことに気づく知能",
+      "reopen": "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+      "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。",
+      "inLanguage": "ja",
+      "languageSlug": "ja",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "フロンティアモデルとエージェント",
+          "title": "フロンティアモデルとエージェント：AIが同時に見て、聞いて、話し始める",
+          "why": "ハードウェアの問題解決、スマートフォン操作、現場翻訳、通話中のソフトウェア操作を支援できる。RobinOSの人間とエージェントの協働にも、より自然な入口を作る。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "画面共有を使う10件のブラインドテストを行い、完了、手順漏れ、誤った完了宣言、介入回数、遅延、プライバシー境界を記録する。受け入れ試験を通るまで実行権限を与えない。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI：Spotが実際の住宅配送ルートへ入る",
+          "why": "最後の100歩には階段、ペット、玩具、天候、顧客の好みがある。工場ロボットが日常のPhysical AIへ出る高摩擦の境界だ。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "Spot–Veho試験のスコアカードを作る。ルート当たり合格配送、人による経路作成と介入時間、損傷や苦情、並行するドライバーの成果、荷物当たり費用が開示された後にだけ、PILOTをCOMMERCIAL EVIDENCEへ上げる。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 3,
+          "domain": "暗号資産の資本",
+          "title": "暗号資産の資本：BitcoinとEtherのETFフローが分岐する",
+          "why": "決済済みのファンドフローは、価格物語や所有者不明のウォレット移動より、市場の広がりをきれいに検証できる。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "リスク状態を変えず、完全な5取引日のBTC–ETH純フロー差を作る。Etherが3日連続で流入し、BTCとETHの合計がプラスになった場合だけ「広がり改善・検証待ち」と記録する。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 4,
+          "domain": "ステーブルコインと決済",
+          "title": "ステーブルコインと決済：ネイティブUSDCがCantonの非公開決済レールへ入る",
+          "why": "決済価値はトークンの存在だけでなく、可用性、照合、権限、償還、障害回復から生まれる。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "registry稼働率、送金成功率、directとofferの経路、DvP量、流動性、スプレッド、償還時間、事故を追うCanton USDC運用台帳を作る。実運用証拠が出るまでWATCHを維持する。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai編集デスク",
+          "title": "iamrobin.ai編集デスク：モデルが行動ループへ入るとき",
+          "why": "エージェント自律性、コンピューター操作、実際の完了、人機協働というRobinの関心が一つの問いになる。モデルはいつ話し、止まり、人の確認を求めるべきか。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "英語の正式記事「The Model in the Loop」を公開する。論旨は、ライブ視覚によってAIがタスクへ参加できる一方、信頼できる自律性は同意、最小権限、回復、検証可能な完了に依存すること。証拠は全二重動画、実用例、初期顧客試験、明記された限界、プライバシーと受け入れ境界。最初の派生物は250語未満の非公開LinkedIn草稿とする。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。",
+          "deepDiveTitle": "あなたが見落としたことに気づく知能"
+        },
+        {
+          "signal": 6,
+          "domain": "AIインフラ",
+          "title": "AIインフラ：データセンターを風と冷却水のそばへ移す",
+          "why": "AIインフラの制約はチップから土地、系統接続、建設時間、熱へ広がった。海上案は制約を組み替えるが、新しい技術・資金リスクを作る。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "実IT負荷、風力出力、系統依存、計算利用率、冷却効率、船舶訪問、停止、腐食、環境監視、MW当たり総費用を追う2年台帳を作る。連続4四半期の運用データまでEXPERIMENTALとする。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 7,
+          "domain": "後期未公開市場",
+          "title": "後期未公開市場：6億ドルのコミットメントは6億ドルの入金ではない",
+          "why": "投資家は計算物語だけでなく、提供可能な電力、液冷、長期企業スペースへ条件付き資金を供給している。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "優先条件、実際の引出額、契約顧客、確保済み電力、着工・稼働日、プロジェクト負債、拠点収益が検証された場合だけINVESTIGATEへ上げる。それまではWATCH。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 8,
+          "domain": "公開株式",
+          "title": "公開株式：Micronがメモリ不足を提出済みキャッシュフローへ変える",
+          "why": "AIインフラ価値がGPUからメモリ、パッケージング、供給制約へ広がる公開市場の証拠で、設備投資と現金創出を一つの提出資料で比較できる。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "クラウドメモリとコア・データセンター売上、粗利益率、営業キャッシュフロー、純設備投資、HBM供給、顧客集中、ガイダンス達成を追うMicron四半期表を作る。売上または利益率が2四半期連続でガイダンスを下回れば論点を引き下げる。"
+          ],
+          "done": "日付入り成果物に権限境界、結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        }
+      ]
+    }
+  }
+}
