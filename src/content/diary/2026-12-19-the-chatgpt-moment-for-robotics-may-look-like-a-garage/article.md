@@ -13,7 +13,7 @@ inLanguage: "en"
 originalLanguage: "en"
 source: "owner-document"
 sourceId: "2026-12-19-the-chatgpt-moment-for-robotics-may-look-like-a-garage"
-bodySha256: "14984bea03389852487329bbe44e5ffcdff2d5c2c76dbf8662a026671869f081"
+bodySha256: 5649efd8a12cbf2884aa677a64d811d78ed9b5fb3c89a50cfe9cfd397a5ac691
 draft: false
 ---
 
@@ -107,7 +107,9 @@ draft: false
 
 <p>An intelligent machine might observe the changing conditions inside the wok, adjust the heat and postpone the addition of the eggs.</p>
 
-<p>Eventually, it might even learn that my idea of perfectly cooked tomato and scrambled eggs bears a suspicious resemblance to something my mother made in Anhui Province thirty-seven years ago.</p>
+<p>Eventually, it might even learn that my idea of perfectly cooked tomato and scrambled eggs bears a suspicious resemblance to something my father made in Anhui Province thirty-seven years ago.</p>
+
+<figure style="margin:2.5rem auto;max-width:100%"><img src="/diary/2026-12-19-the-chatgpt-moment-for-robotics-may-look-like-a-garage/wok.webp" alt="In an Anhui kitchen, a little girl watches her father cook tomatoes and eggs." loading="lazy" style="display:block;width:100%;height:auto;margin:0"></figure>
 
 <p>Now imagine ten thousand such machines preparing millions of meals. Their collective experience, properly recorded and validated, could improve the cooking skills of the entire population.</p>
 
@@ -132,6 +134,8 @@ draft: false
 <p>Those familiar with leveraged financial markets will appreciate the potential expense of this little misunderstanding.</p>
 
 <p>An old engineering instinct immediately resurfaced. Sending a command to a hydraulic actuator establishes very little about the actual position of a subsea valve. You need independent instrumentation to establish what happened.</p>
+
+<figure style="margin:2.5rem auto;max-width:100%"><img src="/diary/2026-12-19-the-chatgpt-moment-for-robotics-may-look-like-a-garage/valve.webp" alt="An ROV illuminates the independent position indicator on a subsea valve." loading="lazy" style="display:block;width:100%;height:auto;margin:0"></figure>
 
 <p>I subsequently explored a similar problem in <a href="/research/honestagent/">my AI research</a>. In one experiment, an AI reviewer examining final reports detected zero of sixty-seven violations. Given access to the underlying action logs, it detected all sixty-seven.</p>
 
