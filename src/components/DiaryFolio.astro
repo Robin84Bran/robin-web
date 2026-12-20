@@ -30,7 +30,7 @@ const shortDate = new Intl.DateTimeFormat('en-GB', { timeZone: 'UTC', day: '2-di
           <article class="spread" id={page.id} aria-labelledby={page.id+'-title'}>
             <figure class="painting">
               <div class="canvas">
-                <img src={page.hero} alt={page.alt} loading={i === 0 ? 'eager' : 'lazy'} style={{objectPosition:page.focus}} />
+                <img src={page.hero} alt={page.slug === '2026-12-20-event-horizon' ? 'A girl holding a plush cat knocks at a door as stars trace infinity.' : page.alt} loading={i === 0 ? 'eager' : 'lazy'} style={{objectPosition:page.focus}} />
               </div>
               <figcaption><span aria-hidden="true"></span>{page.caption}</figcaption>
             </figure>
@@ -275,6 +275,8 @@ const shortDate = new Intl.DateTimeFormat('en-GB', { timeZone: 'UTC', day: '2-di
     .mini:hover, .mini:focus-visible { transform:translateY(-3px) rotate(-2deg); }
     .spread:hover .read span { transform:translateX(.25rem); }
   }
+  #diary-2026-12-20-event-horizon .canvas { aspect-ratio: 16/9; }
+  #diary-2026-12-20-event-horizon .canvas img { object-fit: contain; mask-image: none; }
 </style>
 
 <script>

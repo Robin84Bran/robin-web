@@ -31,6 +31,7 @@ interface Props {
   languageLinks: LanguageLink[];
   crumbs: Crumb[];
   indexLabel?: string;
+  coverByline?: string;
   intro: string;
   footerText: string;
   footerLink?: string;
@@ -56,6 +57,7 @@ const {
   languageLinks,
   crumbs,
   indexLabel,
+  coverByline,
   intro,
   footerText,
   footerLink,
@@ -71,15 +73,15 @@ const {
   {path}
   {image}
   {imageAlt}
-  imageWidth={1200}
-  imageHeight={630}
+  imageWidth={coverByline ? 1664 : 1200}
+  imageHeight={coverByline ? 936 : 630}
   type="article"
   {schema}
   {language}
   {alternates}
 >
   <article class:list={['publication', `publication--${kind}`, 'shell']}>
-    <header class="publication-hero">
+    <header class:list={['publication-hero', { 'cover-first': coverByline }]}>
       <div class="publication-kicker">
         {crumbs.map((crumb, index) => (
           <>
@@ -89,15 +91,18 @@ const {
         ))}
       </div>
       {indexLabel && <p class="publication-index">{indexLabel}</p>}
+      {coverByline && <figure class="publication-visual">
+        <img src={hero} alt={heroAlt} width="1664" height="936" fetchpriority="high" />
+      </figure>}
       {!contentHasH1 && <h1>{title}</h1>}
-      <p class="publication-date"><time datetime={publicationDate}>{displayDate}</time></p>
+      <p class="publication-date">{coverByline && <span>{coverByline} · </span>}<time datetime={publicationDate}>{displayDate}</time></p>
       <nav class="publication-languages" aria-label="Other language editions">
         {languageLinks.map((link) => <a href={link.path} hreflang={link.hreflang} lang={link.hreflang}>{link.label}</a>)}
       </nav>
-      <figure class="publication-visual">
+      {!coverByline && <figure class="publication-visual">
         <img src={hero} alt={heroAlt} width="1600" height="900" fetchpriority="high" />
-      </figure>
-      <p class="publication-intro">{intro}</p>
+      </figure>}
+      {!coverByline && <p class="publication-intro">{intro}</p>}
     </header>
 
     <div class="publication-body">
@@ -158,4 +163,8 @@ const {
     .publication h1 { max-width: min(22ch, 100%); font-size: clamp(1.6rem, 7vw, 2.1rem); line-height: 1.1; }
     .publication-languages { gap: .5rem .85rem; }
   }
+  .publication-hero.cover-first { display: flex; flex-direction: column; min-height: auto; width: min(100%, 47rem); margin: auto; }
+  .cover-first .publication-visual { margin: 0 auto 2rem; }
+  .cover-first .publication-date { text-transform: none; }
+  .cover-first + .publication-body { margin-top: 2rem; }
 </style>
