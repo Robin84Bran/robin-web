@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Revenue arrives one megawatt at a time</title>
+  <desc id="desc">Four IREN projects enter one verified 3.2 gigawatt total and then move separately through construction, energization, customer acceptance and continuous paying load.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071125"/><stop offset="1" stop-color="#17223b"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1d58d"/><stop offset="1" stop-color="#b98b37"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#61d4d7" stroke-width="1.8"/></marker>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="1450" cy="80" r="330" fill="#61d4d7" opacity="0.055"/>
+  <circle cx="1300" cy="900" r="390" fill="#d8b86b" opacity="0.05"/>
+  <text x="88" y="72" fill="#61d4d7" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="5">BINARY / INVEST</text>
+  <text x="88" y="154" fill="#f4f1e9" font-family="Georgia, serif" font-size="58" font-weight="700">3.2 gigawatts passed the gate.</text>
+  <text x="88" y="222" fill="#f4f1e9" font-family="Georgia, serif" font-size="58" font-weight="700">Revenue arrives one megawatt at a time.</text>
+  <text x="92" y="272" fill="#aebbd1" font-family="Arial, sans-serif" font-size="24">One verified total. Four projects. Six forms of evidence.</text>
+  <g transform="translate(88 340)">
+    <rect width="330" height="330" rx="22" fill="#111d33" stroke="#3b4b68" stroke-width="2"/>
+    <text x="28" y="42" fill="#d8b86b" font-family="Arial" font-size="16" font-weight="700" letter-spacing="3">VERIFIED TOTAL</text>
+    <text x="28" y="112" fill="#f4f1e9" font-family="Georgia" font-size="54" font-weight="700">3.2 GW</text>
+    <rect x="28" y="152" width="274" height="20" rx="10" fill="#61d4d7"/>
+    <rect x="28" y="190" width="120" height="18" rx="9" fill="#d8b86b"/><text x="162" y="205" fill="#aebbd1" font-family="Arial" font-size="17">Sweetwater 1 · 1.4 GW</text>
+    <rect x="28" y="226" width="52" height="18" rx="9" fill="#526683"/><text x="94" y="241" fill="#aebbd1" font-family="Arial" font-size="17">Sweetwater 2 · 0.6</text>
+    <rect x="28" y="262" width="52" height="18" rx="9" fill="#526683"/><text x="94" y="277" fill="#aebbd1" font-family="Arial" font-size="17">Childress · 0.6</text>
+    <rect x="28" y="298" width="52" height="18" rx="9" fill="#526683"/><text x="94" y="313" fill="#aebbd1" font-family="Arial" font-size="17">Roscoe · 0.6</text>
+  </g>
+  <path d="M438 505 H510" fill="none" stroke="#61d4d7" stroke-width="4" marker-end="url(#arrow)"/>
+  <g transform="translate(530 340)">
+    <rect width="470" height="330" rx="22" fill="#0e2238" stroke="#2a7d88" stroke-width="2"/>
+    <text x="26" y="42" fill="#61d4d7" font-family="Arial" font-size="16" font-weight="700" letter-spacing="3">SEPARATE JOURNEYS</text>
+    <g font-family="Arial" font-size="19" font-weight="700">
+      <rect x="26" y="72" width="418" height="48" rx="12" fill="#123a4a"/><text x="46" y="103" fill="#f4f1e9">1  ELIGIBILITY</text>
+      <rect x="26" y="132" width="360" height="48" rx="12" fill="#173149"/><text x="46" y="163" fill="#f4f1e9">2  GRID + ENERGIZATION</text>
+      <rect x="26" y="192" width="300" height="48" rx="12" fill="#1b2b44"/><text x="46" y="223" fill="#f4f1e9">3  CONSTRUCTION</text>
+      <rect x="26" y="252" width="238" height="48" rx="12" fill="#20293f"/><text x="46" y="283" fill="#f4f1e9">4  CUSTOMER</text>
+    </g>
+  </g>
+  <path d="M1020 505 H1092" fill="none" stroke="#61d4d7" stroke-width="4" marker-end="url(#arrow)"/>
+  <g transform="translate(1112 340)">
+    <rect width="400" height="330" rx="22" fill="#111d33" stroke="#3b4b68" stroke-width="2"/>
+    <text x="26" y="42" fill="#d8b86b" font-family="Arial" font-size="16" font-weight="700" letter-spacing="3">ECONOMIC RECEIPT</text>
+    <rect x="26" y="78" width="348" height="82" rx="14" fill="#0d3a4b" stroke="#61d4d7"/><text x="48" y="112" fill="#a9e9e7" font-family="Arial" font-size="15" font-weight="700">5  ENERGIZED MW</text><text x="48" y="142" fill="#f4f1e9" font-family="Georgia" font-size="25" font-weight="700">Available to use</text>
+    <rect x="26" y="180" width="348" height="116" rx="14" fill="url(#gold)"/><text x="48" y="216" fill="#071125" font-family="Arial" font-size="15" font-weight="700">6  CONTINUOUS PAYING LOAD</text><text x="48" y="254" fill="#071125" font-family="Georgia" font-size="27" font-weight="700">Used + paid</text><text x="48" y="280" fill="#31270e" font-family="Arial" font-size="17">Revenue arrives here</text>
+  </g>
+  <line x1="88" y1="754" x2="1512" y2="754" stroke="#31425f"/>
+  <text x="88" y="810" fill="#d8b86b" font-family="Georgia" font-size="31" font-weight="700">Count the conversion—not only the queue.</text>
+  <text x="1512" y="810" fill="#f4f1e9" font-family="Arial" font-size="22" font-weight="700" text-anchor="end">IAmRobin.ai</text>
+  <text x="88" y="850" fill="#8292ae" font-family="Arial" font-size="16">Conceptual evidence map · 28 TWh is a full-load arithmetic illustration, not a forecast</text>
+</svg>
