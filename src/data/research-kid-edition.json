@@ -1,5 +1,15 @@
 [
   {
+    "id": "last-check",
+    "title": "Where Should the Last Check Go?",
+    "direction": "evidence",
+    "play": "/intelligence/last-check/",
+    "imagine": "Your class packs twelve science-fair boxes. A risk list says which boxes are most likely to have a mistake, but a surprise could be anywhere. You may open only three boxes before the van leaves.",
+    "question": "Should your last check follow the risk list, use a lottery, or look across the whole line?",
+    "finding": "In the scripted default game, following the useful risk list left about 8 loss units uncaught on average. Saving one check for a lottery left about 8.6, while a full lottery left about 9.3. A random check did not automatically help because every box had the same chance of a surprise, while high-risk boxes also had more known-pattern mistakes. When we made the risk list completely blind, the policies became very close. These are results from rules we wrote, not a test of people or AI.",
+    "wonder": "Your move: what could the risk list be unable to see, and how would you give one check a real chance to find it?"
+  },
+  {
     "id": "show-or-finish",
     "title": "Show or Finish?",
     "direction": "coordination",
