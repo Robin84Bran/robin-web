@@ -1,0 +1,544 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-21",
+  "updated": "2026-12-21",
+  "signalCount": 8,
+  "briefingPath": "/ouroboros/202612/20261221/",
+  "actionItemPath": "/ouroboros/202612/20261221/action_item/",
+  "hero": "/daily-briefing/20261221/hero.webp",
+  "ogImage": "/daily-briefing/20261221/og.webp",
+  "actionHero": "/action-item/20261221/hero.webp",
+  "actions": [
+    {
+      "signal": 1,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "2026-12-18",
+      "visualLabel": "This is a provider-defined prospective safeguard. False refusals, effective scope, impact on legitimate research and independent capability measurements are not disclosed.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        }
+      ]
+    },
+    {
+      "signal": 2,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-19",
+      "visualLabel": "The controlled demonstration provides no cycle time, yield, intervention, exception-recovery, continuous-runtime, customer or unit-economics evidence.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.x-humanoid.com/ecology-conference"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeufkp9735006.shtml"
+        }
+      ]
+    },
+    {
+      "signal": 3,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-18",
+      "visualLabel": "Tether does not disclose affected balances, holders, activity or maintenance cost, and ending issuance is not immediate termination of eligible redemption.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://tether.io/news/tether-announces-strategic-transition-to-discontinue-usdt-support-on-tezos-and-kava/"
+        }
+      ]
+    },
+    {
+      "signal": 4,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "2026-12-21",
+      "visualLabel": "The rule initially concerns designated digital-asset and cryptocurrency futures, requires member implementation and notice, and supplies no evidence of actual deposits or volumes.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.ice.com/publicdocs/regulatory_filings/26-172_Amendmwnts_to_Rule_5.03%28j%29.pdf"
+        }
+      ]
+    },
+    {
+      "signal": 5,
+      "deepDiveAvailable": true,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "2026-12-18",
+      "visualLabel": "The article must distinguish provider policy from measured outcomes and must not claim that purposeful limitation is inherently correct, effective or harmless.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        },
+        {
+          "label": "Action Item",
+          "url": "https://iamrobin.ai/ouroboros/202612/20261221/action_item/"
+        }
+      ]
+    },
+    {
+      "signal": 6,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-18",
+      "visualLabel": "Batch classification is not an interconnection agreement, construction, contracted customer load, financing, energization or operating capacity.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://iren.gcs-web.com/static-files/aeb3649c-c09b-4d94-a319-1707f1143354"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.ercot.com/files/docs/2026/12/10/Cover-Letter-for-PUC-Filing-of-Batch-Zero-Eligibility-Verification-and-Audit-Report.pdf"
+        }
+      ]
+    },
+    {
+      "signal": 7,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-16",
+      "visualLabel": "The 91 percent experimental-work reduction and capacity target are company claims; prediction validity, repeatability, customers, revenue, valuation and economics are undisclosed.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.polyphron.com/news-and-updates/polyphrons-82m-series-a"
+        }
+      ]
+    },
+    {
+      "signal": 8,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-16",
+      "visualLabel": "Commitments depend on development milestones, features and specifications and do not establish delivery, acceptance, revenue, renewal or production operating economics.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://investors.agilityrobotics.com/news-releases/news-release-details/agility-robotics-highlights-growing-commercial-momentum-and"
+        }
+      ]
+    }
+  ],
+  "editions": {
+    "en": {
+      "title": "Daily Action Flow, December 21, 2026",
+      "description": "Eight bounded actions examine controlled model capability, robot assembly, stablecoin rail exits, USDC margin, capability provenance, grid queues, tissue foundries and conditional robot orders.",
+      "centralJudgment": "Autonomy becomes trustworthy when capability boundaries and unfinished delivery gates remain visible.",
+      "fieldLine": "Eight signals. Signal 5 asks who must reveal an intelligence boundary when a model is designed to know less.",
+      "deepDiveTitle": "The Model That Knows Less on Purpose",
+      "reopen": "Reopen the cited source and preserve its stated evidence limit before acting.",
+      "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING.",
+      "inLanguage": "en",
+      "languageSlug": "",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "Frontier models and agents",
+          "title": "Frontier models and agents: A Claude designed not to help train stronger models",
+          "why": "When agents do research or engineering work, a model name no longer explains the capability that was available. A task receipt needs the actual model, its policy boundary, refused steps and any fallback. Otherwise, an apparently complete result may hide a capability gap.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Add a “capability boundary” field to RobinOS routing receipts: model version, known use restriction, observed refusal, fallback model and outcome difference. Test five legitimate ML-research tasks for false refusal and recovery before adding the model to related workflows."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI: One robot assembles another",
+          "why": "Physical AI’s important transition is not more human-like movement. It is repeatable entry into manufacturing with responsibility for quality, downtime and cost. This demonstration provides a task worth tracking, not scale evidence.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Register the Tianyi assembly task as DEMO. Require at least 100 consecutive assemblies, first-pass yield, cycle time per unit, human-takeover minutes, exception-recovery rate and a production-site customer before upgrading it to PRODUCTION."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto rails",
+          "title": "Crypto rails: Tether closes two USDT issuance routes",
+          "why": "A multichain asset carries issuer-rail risk in addition to price and smart-contract risk. Any lasting holding or payment flow needs to know native issuance, redemption deadlines, bridge dependencies and the exit path.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Create a chain-level exit table for every stablecoin exposure: issuance method, direct-redemption eligibility, balance, deadline, bridge dependency and verified alternative route. First confirm whether Robin has any Tezos or Kava balance; do not move assets merely because of a headline."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 4,
+          "domain": "Stablecoins and payments",
+          "title": "Stablecoins and payments: USDC becomes eligible customer margin at ICE today",
+          "why": "Payment stablecoins are moving from transfer instruments into governed financial operating assets. Their value is potential movement during weekends and banking downtime; risk sits in valuation, custody, eligibility and implementation.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Build a one-page ICE USDC margin checklist. Assess operational value only after confirming the designated contract, participating member, custodian, actual haircut, settlement timing and customer legal rights. Do not treat rule eligibility as evidence of usage."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 5,
+          "domain": "The iamrobin.ai desk",
+          "title": "The iamrobin.ai desk: The model that knows less on purpose",
+          "why": "A trustworthy autonomous system cannot only deliver an answer. It should tell people which capabilities were removed by a provider, policy or routing decision. Capability provenance and limitations can change a research conclusion just as data provenance and experimental conditions do.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Publish the English canonical article “The Model That Knows Less on Purpose.” Central question: when safety requires a model to know less on purpose, who is responsible for making that boundary visible to the user? Build the story around capability provenance, honest routing and verifiable fallback, without declaring the provider’s policy right or wrong."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING.",
+          "deepDiveTitle": "The Model That Knows Less on Purpose"
+        },
+        {
+          "signal": 6,
+          "domain": "AI infrastructure",
+          "title": "AI infrastructure: 3.2 gigawatts enter a queue, not the grid",
+          "why": "AI-infrastructure returns depend on passing each gate between a grid queue and a paying load. Separating those stages prevents distant gigawatts from inflating near-term revenue or hiding capital and timing risk.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Build a gate table for the four projects: interconnection study, firm power agreement, permit, financing, customer, construction start, energized megawatts and paying load. Count capacity as an operating asset only after customer load runs continuously."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 7,
+          "domain": "Late-stage private markets",
+          "title": "Late-stage private markets: A tissue factory built for AI",
+          "why": "A foundry that can repeatedly manufacture experimental material reflecting human variation could reduce expensive false feedback in drug development. The moat would come from predictive validity and repeatable production, not the agent label.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "WATCH — Upgrade to INVESTIGATE only after blinded prediction results, cross-donor repeatability, customer renewal, cost per tissue, capacity utilization and financing terms become public. Remain WATCH for now."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 8,
+          "domain": "Public equities",
+          "title": "Public equities: Agility moves robot orders toward a 2027 delivery gate",
+          "why": "Public markets can now track humanoid robotics from commitments into revenue. The important evidence is not the order headline but when each condition is satisfied, whether robots keep working and whether customers buy again.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Build an AGLT conditional-order bridge separating signed, cancellable, milestone-satisfied, delivered, accepted, revenue-recognized and renewed value. Do not count committed orders as scale proof before Digit 5 reports production operating data."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "每日行动流，2026年12月21日",
+      "description": "八项有边界的行动，审视受控模型能力、机器人装配、稳定币轨道退出、USDC 保证金、能力来源、电网队列、组织工厂与条件机器人订单。",
+      "centralJudgment": "当能力边界与尚未完成的交付门槛保持可见时，自主性才值得信任。",
+      "fieldLine": "八个信号。信号5追问：当一个模型被设计为少知道一点，谁必须揭示这道智能边界？",
+      "deepDiveTitle": "故意少知道一点的模型",
+      "reopen": "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+      "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。",
+      "inLanguage": "zh-Hans",
+      "languageSlug": "zh-hans",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型与 Agent",
+          "title": "前沿模型与 Agent：一个故意不会帮助训练更强模型的 Claude",
+          "why": "当 Agent 被用来完成研究或工程任务时，模型名称不再足以说明能力。任务收据需要记录实际模型、政策边界、被拒绝的步骤和是否改用其他模型，否则一个看似完整的结果可能来自未被看见的能力缺口。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "在 RobinOS 路由收据中新增“能力边界”字段，记录模型版本、已知用途限制、实际拒绝、回退模型和结果差异；先用五个合法的 ML 研究任务测试误拒绝与可恢复性，再决定是否让该模型进入相关工作流。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI：一个机器人正在组装另一个机器人",
+          "why": "Physical AI 最重要的跃迁不是更像人的动作，而是可重复地进入制造流程，并对质量、停机和成本负责。这个演示给出了值得追踪的任务，却没有给出规模化证据。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "把天轶装配任务登记为 DEMO，并要求下一次升级至少包含100次连续装配、一次通过良率、每件循环时间、人工接管分钟、异常恢复率与生产环境客户；在此之前不标记为 PRODUCTION。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto 轨道",
+          "title": "Crypto 轨道：Tether 关闭两条 USDT 新发行通道",
+          "why": "多链资产的风险不仅是价格与智能合约，也包括发行人撤出运输层。任何长期持有或支付流程都需要知道原生发行、赎回期限、桥接依赖与退出路径。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "为所有稳定币敞口建立链级退出表，记录发行方式、直接赎回资格、余额、截止日期、桥接依赖和可验证替代路径；优先确认 Tezos 与 Kava 上是否存在任何实际余额，而不是仅凭标题迁移资产。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "稳定币与支付",
+          "title": "稳定币与支付：USDC 今天成为 ICE 指定期货的客户保证金",
+          "why": "支付稳定币正在从转账工具变成受规则约束的金融运营资产。价值来自周末和非银行时段的资金移动，风险则集中在估值、托管、资格与执行细节。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "建立一页 ICE USDC 保证金核对表，只在确认指定合约、会员是否参与、托管人、实际折扣、结算时间与客户法律权利后评估流程价值；不把规则资格当成已使用规模。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 编辑台",
+          "title": "iamrobin.ai 编辑台：故意少知道一点的模型",
+          "why": "自主系统若要赢得信任，不能只交付答案；它还应告诉人们哪些能力被供应商、政策或路由选择拿走了。能力来源与限制会改变研究结论，就像数据来源与实验条件一样。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "发布英文主文《The Model That Knows Less on Purpose》，中文工作标题《故意少知道一点的模型》。核心问题：当安全要求一个模型主动知道得更少，谁应负责让使用者看见这个边界？文章以能力来源、诚实路由与可验证回退为主线，不替供应商宣判政策对错。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。",
+          "deepDiveTitle": "故意少知道一点的模型"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基建",
+          "title": "AI 基建：3.2吉瓦进入队列，不是3.2吉瓦已经通电",
+          "why": "AI 基建回报取决于从电网队列穿过每一道门。把阶段分开，才能避免用远期吉瓦数字高估近期收入或低估资本与时间风险。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "为四个项目建立门槛表，分别记录互联研究、确定性电力协议、许可、融资、客户、开工、已通电兆瓦与付费负载；只有实际客户负载连续运行后才把相应容量计入运营资产。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "后期私募",
+          "title": "后期私募：一座为 AI 建造的组织工厂",
+          "why": "如果组织工厂能稳定制造更接近人类差异的实验材料，它可能减少药物开发中昂贵的错误反馈。真正的护城河会来自预测有效性和可重复生产，而不是 Agent 标签本身。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "WATCH — 只在公开盲测预测结果、跨捐赠者重复性、客户续约、每份组织成本、年产能利用率与融资条款后升级为 INVESTIGATE；目前保持 WATCH。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "上市公司",
+          "title": "上市公司：Agility 把机器人订单推到2027年交付门口",
+          "why": "上市市场现在可以追踪人形机器人从承诺到收入的转化。关键不是订单标题，而是每个条件何时满足、机器人是否持续工作、客户是否再次购买。",
+          "steps": [
+            "行动前重新打开所引来源，并保留它明确说明的证据限制。",
+            "建立 AGLT 条件订单桥，把3亿美元拆成已签、可取消、里程碑满足、已交付、已验收、已确认收入与续约；在 Digit 5 公开生产运行数据前，不把承诺订单计作规模化证明。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "每日行動流，2026年12月21日",
+      "description": "八項有邊界的行動，審視受控模型能力、機器人裝配、穩定幣軌道退出、USDC 保證金、能力來源、電網隊列、組織工廠與條件機器人訂單。",
+      "centralJudgment": "當能力邊界與尚未完成的交付門檻保持可見時，自主性才值得信任。",
+      "fieldLine": "八個訊號。訊號5追問：當一個模型被設計為少知道一點，誰必須揭示這道智能邊界？",
+      "deepDiveTitle": "故意少知道一點的模型",
+      "reopen": "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+      "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。",
+      "inLanguage": "zh-Hant",
+      "languageSlug": "zh-hant",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型與 Agent",
+          "title": "前沿模型與 Agent：一個故意不會幫助訓練更強模型的 Claude",
+          "why": "當 Agent 被用來完成研究或工程任務時，模型名稱不再足以說明能力。任務收據需要記錄實際模型、政策邊界、被拒絕的步驟和是否改用其他模型，否則一個看似完整的結果可能來自未被看見的能力缺口。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "在 RobinOS 路由收據中新增“能力邊界”字段，記錄模型版本、已知用途限制、實際拒絕、回退模型和結果差異；先用五個合法的 ML 研究任務測試誤拒絕與可恢復性，再決定是否讓該模型進入相關工作流。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI：一個機器人正在組裝另一個機器人",
+          "why": "Physical AI 最重要的躍遷不是更像人的動作，而是可重複地進入製造流程，並對質量、停機和成本負責。這個演示給出了值得追蹤的任務，卻沒有給出規模化證據。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "把天軼裝配任務登記為 DEMO，並要求下一次升級至少包含100次連續裝配、一次通過良率、每件循環時間、人工接管分鐘、異常恢復率與生產環境客戶；在此之前不標記為 PRODUCTION。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto 軌道",
+          "title": "Crypto 軌道：Tether 關閉兩條 USDT 新發行通道",
+          "why": "多鏈資產的風險不僅是價格與智能合約，也包括髮行人撤出運輸層。任何長期持有或支付流程都需要知道原生髮行、贖回期限、橋接依賴與退出路徑。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "為所有穩定幣敞口建立鏈級退出表，記錄發行方式、直接贖回資格、餘額、截止日期、橋接依賴和可驗證替代路徑；優先確認 Tezos 與 Kava 上是否存在任何實際餘額，而不是僅憑標題遷移資產。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "穩定幣與支付",
+          "title": "穩定幣與支付：USDC 今天成為 ICE 指定期貨的客戶保證金",
+          "why": "支付穩定幣正在從轉賬工具變成受規則約束的金融運營資產。價值來自週末和非銀行時段的資金移動，風險則集中在估值、託管、資格與執行細節。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "建立一頁 ICE USDC 保證金核對表，只在確認指定合約、會員是否參與、託管人、實際折扣、結算時間與客戶法律權利後評估流程價值；不把規則資格當成已使用規模。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 編輯臺",
+          "title": "iamrobin.ai 編輯臺：故意少知道一點的模型",
+          "why": "自主系統若要贏得信任，不能只交付答案；它還應告訴人們哪些能力被供應商、政策或路由選擇拿走了。能力來源與限制會改變研究結論，就像數據來源與實驗條件一樣。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "發佈英文主文《The Model That Knows Less on Purpose》，中文工作標題《故意少知道一點的模型》。核心問題：當安全要求一個模型主動知道得更少，誰應負責讓使用者看見這個邊界？文章以能力來源、誠實路由與可驗證回退為主線，不替供應商宣判政策對錯。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。",
+          "deepDiveTitle": "故意少知道一點的模型"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基建",
+          "title": "AI 基建：3.2吉瓦進入隊列，不是3.2吉瓦已經通電",
+          "why": "AI 基建回報取決於從電網隊列穿過每一道門。把階段分開，才能避免用遠期吉瓦數字高估近期收入或低估資本與時間風險。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "為四個項目建立門檻表，分別記錄互聯研究、確定性電力協議、許可、融資、客戶、開工、已通電兆瓦與付費負載；只有實際客戶負載連續運行後才把相應容量計入運營資產。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "後期私募",
+          "title": "後期私募：一座為 AI 建造的組織工廠",
+          "why": "如果組織工廠能穩定製造更接近人類差異的實驗材料，它可能減少藥物開發中昂貴的錯誤反饋。真正的護城河會來自預測有效性和可重複生產，而不是 Agent 標籤本身。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "WATCH — 只在公開盲測預測結果、跨捐贈者重複性、客戶續約、每份組織成本、年產能利用率與融資條款後升級為 INVESTIGATE；目前保持 WATCH。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "上市公司",
+          "title": "上市公司：Agility 把機器人訂單推到2027年交付門口",
+          "why": "上市市場現在可以追蹤人形機器人從承諾到收入的轉化。關鍵不是訂單標題，而是每個條件何時滿足、機器人是否持續工作、客戶是否再次購買。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留它明確說明的證據限制。",
+            "建立 AGLT 條件訂單橋，把3億美元拆成已籤、可取消、里程碑滿足、已交付、已驗收、已確認收入與續約；在 Digit 5 公開生產運行數據前，不把承諾訂單計作規模化證明。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        }
+      ]
+    },
+    "ja": {
+      "title": "デイリー・アクション・フロー、2026年12月21日",
+      "description": "8つの限定行動で、制御されたモデル能力、ロボット組立、ステーブルコイン撤退、USDC証拠金、能力の来歴、系統待ち行列、組織工場、条件付きロボット受注を確かめる。",
+      "centralJudgment": "能力境界と未完了の納入ゲートが見えるとき、自律性は信頼に値する。",
+      "fieldLine": "8つのシグナル。シグナル5は、モデルが意図的に知識を減らすとき誰がその境界を示すべきかを問う。",
+      "deepDiveTitle": "意図的に知識を減らしたモデル",
+      "reopen": "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+      "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。",
+      "inLanguage": "ja",
+      "languageSlug": "ja",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "フロンティアモデルとエージェント",
+          "title": "フロンティアモデルとエージェント：より強いモデルの訓練を助けないClaude",
+          "why": "エージェントが研究やエンジニアリングを担うとき、モデル名だけでは利用可能だった能力を説明できない。作業記録には実モデル、方針境界、拒否された手順、代替モデルを残す必要がある。そうしなければ、完成して見える成果に能力上の空白が隠れる。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "RobinOSのルーティング記録に「能力境界」を追加し、モデル版、既知の用途制限、実際の拒否、代替モデル、結果の差を残す。正当なML研究タスク5件で誤拒否と復旧を検証してから、関連ワークフローに加える。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI：一台のロボットが別のロボットを組み立てる",
+          "why": "Physical AIの重要な移行は、人間らしい動作ではなく、品質、停止、コストに責任を持って製造工程へ反復参加することだ。今回の実演は追跡すべきタスクを示したが、規模の証拠ではない。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "Tianyiの組立作業をDEMOとして登録する。連続100回以上の組立、初回合格率、単位サイクル時間、人の介入時間、例外復旧率、実生産拠点の顧客が示されるまでPRODUCTIONへ昇格しない。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 3,
+          "domain": "暗号資産レール",
+          "title": "暗号資産レール：Tetherが二つのUSDT発行経路を閉じる",
+          "why": "マルチチェーン資産には、価格やスマートコントラクトに加えて発行者のレール撤退リスクがある。継続保有や決済フローには、ネイティブ発行、償還期限、ブリッジ依存、退出経路の確認が必要だ。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "全ステーブルコイン残高について、発行方式、直接償還資格、残高、期限、ブリッジ依存、検証済み代替経路を示すチェーン別退出表を作る。見出しだけで資産を動かさず、まずTezosまたはKava上の実残高を確認する。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 4,
+          "domain": "ステーブルコインと決済",
+          "title": "ステーブルコインと決済：USDCが今日からICEの顧客証拠金に",
+          "why": "決済用ステーブルコインは送金手段から、規則に従う金融運用資産へ移りつつある。価値は週末や銀行休業時の資金移動にあり、リスクは評価、保管、資格、実装に集中する。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "ICEのUSDC証拠金チェック表を一枚作る。指定契約、参加会員、カストディアン、実際のヘアカット、決済時間、顧客の法的権利を確認してから運用価値を評価する。規則上の資格を利用規模と混同しない。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.aiデスク",
+          "title": "iamrobin.aiデスク：意図的に知識を減らしたモデル",
+          "why": "信頼できる自律システムは、答えを渡すだけでは足りない。提供者、方針、ルーティング判断によって何が取り除かれたかを知らせるべきだ。能力の来歴と制限は、データの来歴や実験条件と同じように研究結論を変え得る。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "英語の正式記事「The Model That Knows Less on Purpose」を公開する。中心の問いは、安全のためモデルが意図的に知識を減らすとき、その境界を利用者へ見せる責任は誰にあるのか。提供者の方針を正しいとも誤りとも断定せず、能力の来歴、正直なルーティング、検証可能な代替を軸にする。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。",
+          "deepDiveTitle": "意図的に知識を減らしたモデル"
+        },
+        {
+          "signal": 6,
+          "domain": "AIインフラ",
+          "title": "AIインフラ：3.2ギガワットが送電網ではなく待ち行列へ入る",
+          "why": "AIインフラの収益は、系統の待ち行列から有償負荷までの各ゲートを通過して初めて生まれる。段階を分ければ、将来のGW数字で短期収益を過大評価したり、資本と時間のリスクを隠したりせずに済む。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "4案件について、接続調査、確定電力契約、許認可、資金調達、顧客、着工、通電MW、有償負荷を分けたゲート表を作る。顧客負荷が連続稼働してから、その容量を運用資産として数える。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 7,
+          "domain": "レイトステージ未公開市場",
+          "title": "レイトステージ未公開市場：AIのための人体組織工場",
+          "why": "人の多様性を反映する実験材料を安定して作れるなら、創薬における高価な誤フィードバックを減らせる可能性がある。堀はエージェントという表示ではなく、予測妥当性と反復可能な生産から生まれる。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "WATCH — 盲検予測結果、ドナー間再現性、顧客更新、組織当たり費用、生産能力利用率、資金調達条件が公開された場合だけINVESTIGATEへ昇格する。現時点はWATCHを維持する。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 8,
+          "domain": "公開株式",
+          "title": "公開株式：Agilityのロボット受注が2027年の納入ゲートへ向かう",
+          "why": "公開市場はヒューマノイドロボットのコミットメントから売上への転換を追跡できるようになった。重要なのは注文額の見出しではなく、条件がいつ満たされ、ロボットが働き続け、顧客が再購入するかである。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "AGLTの条件付き受注を、署名済み、解約可能、マイルストーン達成、納入済み、検収済み、売上認識済み、更新済みに分けたブリッジを作る。Digit 5が生産運用データを公開するまで、注文コミットメントを規模の証明として数えない。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        }
+      ]
+    }
+  }
+}
