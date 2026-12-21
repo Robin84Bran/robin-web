@@ -46,7 +46,7 @@ export default defineConfig({
           '/asymmetry/btc-cycle-hypothesis/', '/asymmetry/btc-cycle-hypothesis/geometry-of-fear/', '/asymmetry/btc-cycle-hypothesis/symmetry-of-time/', '/asymmetry/quant_lab/', '/asymmetry/flash-crash-lab/', '/asymmetry/flash-crash-lab/the-alligator/',
           ...visiblePreyRoutes,
           '/asymmetry/bitfire-bitcoin-overlay-lab/',
-          '/', '/about/', '/identity/', '/network/', '/asymmetry/btc_probability_atlas/', '/resonance/eval/ai_berkshire/', '/intelligence/three-rule-swarm/', '/intelligence/one-door/', '/intelligence/receipt-gap/', '/intelligence/portable-self/', '/intelligence/signal-or-silence/', '/intelligence/useful-core/', '/intelligence/bridge-or-bus/', '/intelligence/work-or-proof/', '/intelligence/checkpoint-or-restart/', '/intelligence/your-queue-or-mine/', '/intelligence/one-strong-clue-or-many/', '/intelligence/work-or-mend/', '/intelligence/show-or-finish/',
+          '/', '/about/', '/identity/', '/network/', '/asymmetry/btc_probability_atlas/', '/resonance/eval/ai_berkshire/', '/intelligence/three-rule-swarm/', '/intelligence/one-door/', '/intelligence/receipt-gap/', '/intelligence/portable-self/', '/intelligence/signal-or-silence/', '/intelligence/useful-core/', '/intelligence/bridge-or-bus/', '/intelligence/work-or-proof/', '/intelligence/checkpoint-or-restart/', '/intelligence/your-queue-or-mine/', '/intelligence/one-strong-clue-or-many/', '/intelligence/work-or-mend/', '/intelligence/show-or-finish/', '/intelligence/last-check/',
           '/zh-hans/', '/zh-hans/about/', '/zh-hans/network/',
           '/zh-hant/', '/zh-hant/about/', '/zh-hant/network/',
           '/ja/', '/ja/about/', '/ja/network/',

@@ -5,6 +5,7 @@
     {"id":"memory","title":"Memory, adaptation and resilience","question":"What should a system retain or simplify as its circumstances change?","shortQuestion":"What should survive change?","image":"coordination.webp"}
   ],
   "experiments": [
+    {"id":"last-check","week":"2026-W52","title":"Where Should the Last Check Go?","question":"When should a checker follow the risk list, and when should it look somewhere the list may be blind?","direction":"evidence","maturity":"Playable seed"},
     {"id":"show-or-finish","week":"2026-W51","title":"Show or Finish?","question":"When should a worker reveal progress before the work is finished?","direction":"coordination","maturity":"Playable seed"},
     {"id":"work-or-mend","week":"2026-W50","title":"Work or Mend?","question":"When does a repair earn back the work it delays?","direction":"memory","maturity":"Playable seed"},
     {"id":"one-strong-clue-or-many","week":"2026-W49","title":"One Strong Clue or Many?","question":"When should a team repeat one strong source, and when should it seek independent clues?","direction":"evidence","maturity":"Playable seed"},
