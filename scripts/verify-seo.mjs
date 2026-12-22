@@ -176,7 +176,8 @@ if (existsSync(dist)) {
   const supplyChainArchives = ['/intelligence/supply-chain-map/historical/20260817/', '/intelligence/supply-chain-map/historical/20261201/'];
   for (const route of supplyChainArchives) check(routes.has(route), `missing supply-chain archive: ${route}`);
   const stonkRoutes = 1 + JSON.parse(readFileSync(join(root, 'src/data/stonk-portfolio.json'), 'utf8')).projects.length;
-  const expectedRoutes = 96 + Object.keys(albumFamily).length + bitcoinArticles.length + visiblePreyRoutes.length + stonkRoutes + supplyChainArchives.length + publicationRoutes.length + diaryRoutes.length + arcadeRoutes.length + arcadeUtilityRoutes.length + agentSwarmRoutes.length;
+  check(routes.has('/earth/'), 'Missing travel globe at /earth/');
+  const expectedRoutes = 96 + 1 /* /earth/ */ + Object.keys(albumFamily).length + bitcoinArticles.length + visiblePreyRoutes.length + stonkRoutes + supplyChainArchives.length + publicationRoutes.length + diaryRoutes.length + arcadeRoutes.length + arcadeUtilityRoutes.length + agentSwarmRoutes.length;
   check(routes.size === expectedRoutes, `expected ${expectedRoutes} HTML routes, found ${routes.size}.`);
   check(new Set(visiblePreyRoutes).size === 60, 'Expected three Visible Prey editions with an index, a prologue and 18 chapters.');
   for (const route of visiblePreyRoutes) check(routes.has(route), 'Missing Visible Prey route '+route);

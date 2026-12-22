@@ -531,3 +531,8 @@ Each print stays in view for 4.2 seconds. Tap the musical note to hear
 Tap again for quiet. The music and photographs have independent controls.
 
 This update starts from `1f8b1db` and keeps the original album links and all four editions.
+
+
+## 2026-12-22 · Earth
+
+[PR #560](https://github.com/Robin84Bran/robin-web/pull/560) adds /earth/ to the existing main site. The initial page revision is 5a53e0e. Visitors rotate a Natural Earth globe and keep two checklists on their own device, with 47 China heritage entries and 64 US national parks. Owner requested production release. Deployment verification pending at submission.
