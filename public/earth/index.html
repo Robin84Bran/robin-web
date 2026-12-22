@@ -44,10 +44,15 @@ function save(){try{localStorage.setItem(key,encode());$('notice').textContent='
 $('undo').onclick=()=>{seen=decode(historyStack.pop());save()};
 function toggle(i){historyStack.push(encode());if(has(i))seen.delete(id(i));else seen.add(id(i));save()}
 function rows(el,ids){
+ const focusedIndex=Array.from(el.children).indexOf(document.activeElement);
  el.replaceChildren();for(const i of ids){const [name,area,x,y,kind]=sets[tab][i],b=document.createElement('button');
  b.className='row';b.setAttribute('role','checkbox');b.setAttribute('aria-checked',has(i));b.innerHTML='<b>'+String(i+1).padStart(2,'0')+'</b><span>'+name+'<small>'+area+(tab?'':' · '+kind)+'</small></span><i>'+ (has(i)?'✓':'')+'</i>';
  b.onclick=()=>{toggle(i);if(el===$('list')){lon=x;lat=y;draw()}};el.append(b)}
- if(!ids.length)el.textContent='这里还没有地点。'
+ if(!ids.length)el.textContent='这里还没有地点。';
+ if(focusedIndex>=0){
+   const next=el.children[Math.min(focusedIndex,ids.length-1)] || (el===$('choices')?$('close'):$('filter'));
+   next.focus({preventScroll:true});
+ }
 }
 function matches(i){const v=$('filter').selectedIndex;return (!v||has(i)===(v===1))&&sets[tab][i].join(' ').toLowerCase().includes($('q').value.trim().toLowerCase())}
 function render(){
