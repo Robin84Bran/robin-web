@@ -14,50 +14,114 @@
 <title>Earth · 足迹 | I AM ROBIN</title>
 <style>
 *{box-sizing:border-box}body{margin:auto;max-width:780px;background:#071728;color:#f6f4ec;font:15px/1.55 -apple-system,system-ui,sans-serif;padding:12px 18px calc(48px + env(safe-area-inset-bottom))}main button,main input,main select{color:inherit;font:inherit;background:#122b40;border:1px solid #274259;border-radius:14px;min-height:44px;padding:0 12px;cursor:pointer}button{touch-action:manipulation}a{color:#9bdae5}header,nav,.flex,.row{display:flex;align-items:center;gap:8px}header,.flex{justify-content:space-between}header{font:12px Georgia;letter-spacing:3px;margin-bottom:12px}header a{text-decoration:none;color:#ffda92}nav button{flex:1;font-size:14px;padding:0 3px}button[aria-pressed=true]{background:#ffdb96;color:#14283a;font-weight:650}h1{font:42px Georgia;margin:13px 0 4px;color:#ffdc9b}small,p,summary{color:#a9c3d4;font-size:13px}p{margin:6px 0}#line{height:5px;background:linear-gradient(to right,#223e53 49.7%,white 50%,#223e53 50.3%);border-radius:5px}#fill{background:#ffc566;height:100%;border-radius:5px;transition:width .25s}#sky{position:relative;margin:10px -12px;background:radial-gradient(ellipse,#164367,#071728 70%)}canvas{display:block;width:100%;height:clamp(285px,40svh,470px);touch-action:none;border-radius:18px}aside{position:absolute;right:5px;bottom:6px;display:grid;gap:5px}aside button{width:44px;font-size:20px;padding:0;background:#0b2035df}#coord{position:absolute;top:4px;left:6px;font:11px monospace;color:#abd3dc;pointer-events:none}#hint{font-size:12px;text-align:center;margin:-3px 0 14px}input{width:100%;min-width:0;font-size:16px}select{padding:0 6px;max-width:31%}.row{width:100%;text-align:left;border:0;background:transparent;border-radius:0;border-bottom:1px solid #20374a;padding:11px 2px;min-height:65px}.row b{font:12px monospace;color:#81aabb;width:23px}.row span{flex:1}.row small{display:block}.row i{width:27px;height:27px;border-radius:50%;border:1px solid #638197;text-align:center;font:18px/25px system-ui}.row[aria-checked=true] i{background:#ffd78b;color:#102438}.row[aria-checked=true] span{color:#ffd78b}dialog{background:#0a1d2e;color:white;border:1px solid #35566a;border-radius:20px;width:min(92%,460px);max-height:70svh;padding:16px}dialog::backdrop{background:#020917a6}details{margin:12px 0}summary{cursor:pointer;padding:6px 0}#notice{color:#ffce92}#undo{font-size:13px}#undo:disabled{opacity:.4}#stat{text-align:right}#stat strong{font:22px Georgia;color:#ffdc9b}#stat small{display:block}#total{font-size:22px;color:#a9c3d4}#label{margin-top:10px;font:11px monospace;letter-spacing:2px;color:#92cddc}#clear{margin-top:10px;width:100%}[hidden]{display:none!important}
-header{padding-right:98px;letter-spacing:1px} .site-controls details{margin:0}</style></head><body><main>
+header{padding-right:98px;letter-spacing:1px} .site-controls details{margin:0}section{margin:14px 0 0}#allLayers{background:none;border:0;color:inherit}#caption{text-align:center;font-size:12px}.entry{border-bottom:1px solid #345166;padding-bottom:10px}.entry .row{border:0}.bar{display:flex;gap:5px}.bar button{flex:1;padding:0 2px;font-size:13px;border-radius:12px;min-height:44px;background:#10253b;color:white;border:1px solid var(--tone)}.bar button[aria-pressed=true]{background:var(--tone);color:#0b2131}.bar button[aria-pressed=true]:before{content:"✓ "}.bar button[aria-pressed=false]:before{content:"○ "}.entry .bar button{font-size:12px}dialog{padding:12px}dialog .flex{position:sticky;top:-12px;background:#0a1d2e;z-index:1;padding:6px 0}#list{padding-top:6px}#undo{white-space:nowrap}
+</style></head><body><main>
 <header><a href="/">I AM ROBIN</a> EARTH ✦ <button id="undo" disabled>撤销</button></header>
 <nav><button id="cn">中国 5A × 世界遗产</button><button id="us">美国国家公园</button></nav>
 <div class="flex" aria-live="polite"><div><div id="label"></div><h1><span id="count"></span><span id="total"></span></h1></div><div id="stat"><strong id="pct"></strong><small id="half"></small></div></div>
 <div id="line"><div id="fill"></div></div>
-<div id="sky"><canvas aria-label="拖动地球，点选地点。也可直接勾选下方清单"></canvas><span id="coord"></span><aside><button id="plus" aria-label="放大">＋</button><button id="minus" aria-label="缩小">−</button><button id="home" aria-label="回到初始视角">⌂</button><button id="world" aria-label="全球视角">◎</button></aside></div>
-<p id="hint">拖动旋转 · 双指缩放 · 点数字展开 · <span style="color:#ffcf76">● 已去</span>　○ 未去</p>
-<div class="flex"><input id="q" type="search" aria-label="搜索地点"><select id="filter" aria-label="筛选"><option>全部</option><option>已去</option><option>未去</option></select></div>
+<section><div class="flex"><strong>三代足迹</strong><button id="allLayers">全显</button></div><div class="bar" id="layers"></div>
+<p id="caption"></p></section><div id="sky"><canvas aria-label="拖动地球，点选地点。也可直接勾选下方清单"></canvas><span id="coord"></span><aside><button id="plus" aria-label="放大">＋</button><button id="minus" aria-label="缩小">−</button><button id="home" aria-label="回到初始视角">⌂</button><button id="world" aria-label="全球视角">◎</button></aside></div>
+<p id="hint">上方切换图层 · 点地图或下方标签记录同行<br>金色为同行待补，彩环为所选图层，重叠只计一次</p>
+<div class="flex"><input id="q" type="search" aria-label="搜索地点"><select id="filter" aria-label="筛选"><option>全部</option><option>已去</option><option>未去</option><option>同行待补</option></select></div>
 <p id="notice"></p>
 <details><summary>计分规则 · 本机保存 · 备份</summary>
 <p>中国沿用 47 项旅行清单。部分 5A 与遗产地仅局部重合，非官方交集名录。系列遗产选一处代表坐标，到过其中一处即可勾选，整项只计一次。不同项目可能共用同一景点。美国按 NPS 的 National Parks 类别计。点位为示意，非导航地图。</p>
-<p>记录只保存在本浏览器，清除网站数据会丢失。复制备份码到备忘录，可在其他设备导入两份清单。</p>
+<p>点击地名可标记或取消到访。点下方三种标签记录不同旅程，可以多选。上方图层仅控制地图，总进度按地点去重。旧勾选会保留，补上同行标签后又撤回，旧勾选仍在。系列项目可能在不同成员地点留下足迹。</p><p>记录只保存在本浏览器，清除网站数据会丢失。复制备份码到备忘录，可在其他设备导入两份清单。</p>
 <button id="backup">生成备份码</button> <button id="restore">导入备份码</button>
 <p><a href="https://whc.unesco.org/zh/list/?iso=cn">UNESCO</a> · <a href="https://zwfw.mct.gov.cn/wycx/5ajlyjq/">文旅部</a> · <a href="https://www.nps.gov/aboutus/national-park-system.htm">NPS</a> · <a href="https://www.naturalearthdata.com/">Natural Earth 1:110m</a> · 2026.12</p></details>
 <button hidden id="clear">清除筛选</button><div id="list"></div>
 <dialog><div class="flex"><strong>点亮足迹</strong><button id="close">完成</button></div><div id="choices"></div></dialog>
 </main><script>
-const sets=[[["黄山","安徽",118.17,30.13,"双遗产"],["泰山","山东",117.1,36.26,"双遗产"],["峨眉山与乐山大佛","四川",103.34,29.53,"双遗产"],["武夷山","福建·江西",117.96,27.66,"双遗产"],["武陵源","湖南·张家界",110.46,29.35,"自然"],["九寨沟","四川",103.92,33.2,"自然"],["黄龙","四川",103.82,32.75,"自然"],["三江并流","云南·普达措",99.98,27.87,"自然"],["四川大熊猫栖息地","四川·四姑娘山",102.9,31.1,"自然"],["中国南方喀斯特","石林·荔波·武隆·桂林·施秉·金佛山·环江",107.8,29.43,"自然"],["三清山","江西",118.06,28.91,"自然"],["中国丹霞","丹霞山·赤水·崀山等",113.74,25.03,"自然"],["新疆天山","新疆·天山天池",88.12,43.89,"自然"],["神农架","湖北",110.34,31.48,"自然"],["梵净山","贵州",108.7,27.91,"自然"],["黄渤海候鸟栖息地","山东·黄河口等",119.15,37.76,"自然"],["明清故宫","北京·沈阳",116.397,39.916,"文化"],["长城","八达岭·慕田峪·山海关等",116.01,40.36,"文化"],["秦始皇陵及兵马俑","陕西·西安",109.28,34.38,"文化"],["布达拉宫历史建筑群","西藏·拉萨",91.12,29.66,"文化"],["曲阜三孔","山东",116.98,35.59,"文化"],["避暑山庄及周围寺庙","河北·承德",117.94,40.99,"文化"],["武当山古建筑群","湖北",111,32.4,"文化"],["庐山","江西",115.98,29.56,"文化"],["平遥古城","山西",112.18,37.2,"文化"],["丽江古城","云南",100.23,26.87,"文化"],["苏州古典园林","江苏·拙政园·留园等",120.63,31.32,"文化"],["颐和园","北京",116.27,39.999,"文化"],["天坛","北京",116.41,39.88,"文化"],["大足石刻","重庆",105.79,29.75,"文化"],["明清皇家陵寝","明十三陵·明孝陵·清东陵等",118.84,32.06,"文化"],["皖南古村落","安徽·西递·宏村",117.99,30,"文化"],["青城山与都江堰","四川",103.61,31,"文化"],["龙门石窟","河南·洛阳",112.47,34.55,"文化"],["云冈石窟","山西·大同",113.13,40.11,"文化"],["高句丽王城、王陵及贵族墓葬","吉林·集安等",126.19,41.13,"文化"],["殷墟","河南·安阳",114.32,36.12,"文化"],["开平碉楼与村落","广东",112.57,22.35,"文化"],["福建土楼","福建·永定·南靖",117.06,24.66,"文化"],["五台山","山西",113.59,39.02,"文化"],["登封天地之中","河南·少林寺等",112.94,34.51,"文化"],["杭州西湖","浙江",120.14,30.24,"文化"],["丝绸之路长安—天山廊道路网","陕西·大雁塔等",108.96,34.22,"文化"],["大运河","北京·通州等",116.69,39.9,"文化"],["鼓浪屿","福建·厦门",118.07,24.45,"文化"],["泉州宋元中国的世界海洋商贸中心","福建·清源山相关遗产点",118.6,24.95,"文化"],["北京中轴线","北京·故宫·天坛等",116.39,39.9,"文化"]],[["Acadia","Maine",-68.21,44.34,"National Park"],["Arches","Utah",-109.59,38.68,"National Park"],["Badlands","South Dakota",-102.5,43.75,"National Park"],["Big Bend","Texas",-103.25,29.25,"National Park"],["Biscayne","Florida",-80.17,25.49,"National Park"],["Black Canyon of the Gunnison","Colorado",-107.72,38.57,"National Park"],["Bryce Canyon","Utah",-112.17,37.59,"National Park"],["Canyonlands","Utah",-109.93,38.2,"National Park"],["Capitol Reef","Utah",-111.17,38.2,"National Park"],["Carlsbad Caverns","New Mexico",-104.55,32.17,"National Park"],["Channel Islands","California",-119.4,34,"National Park"],["Chiricahua","Arizona",-109.35,32.01,"National Park"],["Congaree","South Carolina",-80.78,33.78,"National Park"],["Crater Lake","Oregon",-122.1,42.94,"National Park"],["Cuyahoga Valley","Ohio",-81.55,41.24,"National Park"],["Death Valley","California and Nevada",-116.82,36.24,"National Park"],["Denali","Alaska",-150.5,63.33,"National Park"],["Dry Tortugas","Florida",-82.87,24.63,"National Park"],["Everglades","Florida",-80.93,25.32,"National Park"],["Gates of the Arctic","Alaska",-153.3,67.78,"National Park"],["Gateway Arch","Missouri and Illinois",-90.18,38.625,"National Park"],["Glacier Bay","Alaska",-137,58.5,"National Park"],["Glacier","Montana",-113.8,48.7,"National Park"],["Grand Canyon","Arizona",-112.14,36.06,"National Park"],["Grand Teton","Wyoming",-110.8,43.73,"National Park"],["Great Basin","Nevada",-114.3,38.98,"National Park"],["Great Sand Dunes","Colorado",-105.5,37.73,"National Park"],["Great Smoky Mountains","North Carolina and Tennessee",-83.49,35.61,"National Park"],["Guadalupe Mountains","Texas",-104.87,31.92,"National Park"],["Haleakalā","Hawaii",-156.17,20.72,"National Park"],["Hawai'i Volcanoes","Hawaii",-155.23,19.42,"National Park"],["Hot Springs","Arkansas",-93.06,34.52,"National Park"],["Indiana Dunes","Indiana",-87.1,41.65,"National Park"],["Isle Royale","Michigan",-88.55,48.1,"National Park"],["Joshua Tree","California",-115.9,33.87,"National Park"],["Katmai","Alaska",-155,58.5,"National Park"],["Kenai Fjords","Alaska",-149.65,59.92,"National Park"],["Kings Canyon","California",-118.55,36.8,"National Park"],["Kobuk Valley","Alaska",-159.28,67.55,"National Park"],["Lake Clark","Alaska",-153.4,60.97,"National Park"],["Lassen Volcanic","California",-121.51,40.49,"National Park"],["Mammoth Cave","Kentucky",-86.1,37.19,"National Park"],["Mesa Verde","Colorado",-108.49,37.18,"National Park"],["Mount Rainier","Washington",-121.73,46.85,"National Park"],["American Samoa","American Samoa",-170.68,-14.26,"National Park"],["New River Gorge","West Virginia",-81.05,37.9,"National Park"],["North Cascades","Washington",-121.2,48.7,"National Park"],["Olympic","Washington",-123.6,47.8,"National Park"],["Petrified Forest","Arizona",-109.78,35.07,"National Park"],["Pinnacles","California",-121.18,36.49,"National Park"],["Redwood","California",-124,41.3,"National Park"],["Rocky Mountain","Colorado",-105.68,40.34,"National Park"],["Saguaro","Arizona",-110.74,32.25,"National Park"],["Sequoia","California",-118.56,36.49,"National Park"],["Shenandoah","Virginia",-78.47,38.53,"National Park"],["Theodore Roosevelt","North Dakota",-103.45,46.97,"National Park"],["Virgin Islands","Virgin Islands",-64.74,18.33,"National Park"],["Voyageurs","Minnesota",-92.88,48.5,"National Park"],["White Sands","New Mexico",-106.17,32.78,"National Park"],["Wind Cave","South Dakota",-103.48,43.57,"National Park"],["Wrangell-St. Elias","Alaska",-142,61,"National Park"],["Yellowstone","Idaho, Montana, and Wyoming",-110.5,44.6,"National Park"],["Yosemite","California",-119.55,37.75,"National Park"],["Zion","Utah",-113,37.3,"National Park"]]], $=id=>document.getElementById(id), canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d'),dialog=document.querySelector('main dialog');
-let tab=0,seen=new Set(),historyStack=[],selection=[],lon,lat,zoom,groups=[],W,H,R;
-const key='earth.visits.v1',id=i=>tab*47+i,has=i=>seen.has(id(i));
-function warn(){$('notice').textContent='浏览器未能保存。请在离开前生成备份码。'}
-function decode(s){if(!/^E1[01]{111}$/.test(s))throw Error();return new Set([...s.slice(2)].flatMap((v,i)=>v==='1'?[i]:[]))}
-function encode(){return 'E1'+Array.from({length:111},(_,i)=>+seen.has(i)).join('')}
-try{const saved=localStorage.getItem(key);if(saved)seen=decode(saved)}catch{warn()}
-$('backup').onclick=()=>prompt('长按复制两张地图的备份码',encode());
-$('restore').onclick=()=>{const s=prompt('粘贴备份码');if(!s)return;try{const v=decode(s.trim());if(confirm('用备份替换两张地图的本机记录？')){historyStack.push(encode());seen=v;save()}}catch{alert('备份码无效')}};
-function save(){try{localStorage.setItem(key,encode());$('notice').textContent=''}catch{warn()}render()}
-$('undo').onclick=()=>{seen=decode(historyStack.pop());save()};
-function toggle(i){historyStack.push(encode());if(has(i))seen.delete(id(i));else seen.add(id(i));save()}
-function rows(el,ids){
- const focusedIndex=Array.from(el.children).indexOf(document.activeElement);
- el.replaceChildren();for(const i of ids){const [name,area,x,y,kind]=sets[tab][i],b=document.createElement('button');
- b.className='row';b.setAttribute('role','checkbox');b.setAttribute('aria-checked',has(i));b.innerHTML='<b>'+String(i+1).padStart(2,'0')+'</b><span>'+name+'<small>'+area+(tab?'':' · '+kind)+'</small></span><i>'+ (has(i)?'✓':'')+'</i>';
- b.onclick=()=>{toggle(i);if(el===$('list')){lon=x;lat=y;draw()}};el.append(b)}
- if(!ids.length)el.textContent='这里还没有地点。';
- if(focusedIndex>=0){
-   const next=el.children[Math.min(focusedIndex,ids.length-1)] || (el===$('choices')?$('close'):$('filter'));
-   next.focus({preventScroll:true});
- }
+const sets=[[["黄山","安徽",118.17,30.13,"双遗产"],["泰山","山东",117.1,36.26,"双遗产"],["峨眉山与乐山大佛","四川",103.34,29.53,"双遗产"],["武夷山","福建·江西",117.96,27.66,"双遗产"],["张家界·武陵源","湖南·张家界国家森林公园·金鞭溪·天子山·袁家界",110.46,29.35,"自然"],["九寨沟","四川",103.92,33.2,"自然"],["黄龙","四川",103.82,32.75,"自然"],["三江并流","云南·香格里拉·普达措·属都湖",99.98,27.87,"自然"],["四川大熊猫栖息地","四川·四姑娘山",102.9,31.1,"自然"],["中国南方喀斯特","昆明石林·荔波小七孔·武隆天生三桥·桂林漓江·施秉·金佛山·环江",107.8,29.43,"自然"],["三清山","江西",118.06,28.91,"自然"],["中国丹霞","鹰潭龙虎山·丹霞山·赤水·崀山·江郎山·泰宁",113.74,25.03,"自然"],["新疆天山","新疆·天山天池",88.12,43.89,"自然"],["神农架","湖北",110.34,31.48,"自然"],["梵净山","贵州",108.7,27.91,"自然"],["黄渤海候鸟栖息地","山东·黄河口等",119.15,37.76,"自然"],["明清故宫","北京故宫·紫禁城·沈阳故宫",116.397,39.916,"文化"],["长城","八达岭·慕田峪·山海关等",116.01,40.36,"文化"],["秦始皇陵及兵马俑","陕西·西安·秦俑",109.28,34.38,"文化"],["布达拉宫历史建筑群","西藏·拉萨",91.12,29.66,"文化"],["曲阜三孔","山东·孔府·孔庙·孔林",116.98,35.59,"文化"],["避暑山庄及周围寺庙","河北·承德",117.94,40.99,"文化"],["武当山古建筑群","湖北",111,32.4,"文化"],["庐山","江西",115.98,29.56,"文化"],["平遥古城","山西",112.18,37.2,"文化"],["丽江古城","云南·大研·束河·白沙",100.23,26.87,"文化"],["苏州古典园林","江苏·拙政园·留园等",120.63,31.32,"文化"],["颐和园","北京",116.27,39.999,"文化"],["天坛","北京",116.41,39.88,"文化"],["大足石刻","重庆·宝顶山·北山",105.79,29.75,"文化"],["明清皇家陵寝","明十三陵·明孝陵·清东陵等",118.84,32.06,"文化"],["皖南古村落","安徽·西递·宏村",117.99,30,"文化"],["青城山与都江堰","四川",103.61,31,"文化"],["龙门石窟","河南·洛阳",112.47,34.55,"文化"],["云冈石窟","山西·大同",113.13,40.11,"文化"],["高句丽王城、王陵及贵族墓葬","吉林·集安等",126.19,41.13,"文化"],["殷墟","河南·安阳",114.32,36.12,"文化"],["开平碉楼与村落","广东",112.57,22.35,"文化"],["福建土楼","福建·永定·南靖",117.06,24.66,"文化"],["五台山","山西",113.59,39.02,"文化"],["登封天地之中","河南·嵩山·少林寺·嵩阳书院",112.94,34.51,"文化"],["杭州西湖","浙江",120.14,30.24,"文化"],["丝绸之路长安—天山廊道路网","陕西·西安·大雁塔·小雁塔等",108.96,34.22,"文化"],["大运河","北京·通州等",116.69,39.9,"文化"],["鼓浪屿","福建·厦门",118.07,24.45,"文化"],["泉州宋元中国的世界海洋商贸中心","福建·清源山相关遗产点",118.6,24.95,"文化"],["北京中轴线","北京·故宫·天坛等",116.39,39.9,"文化"]],[["Acadia","Maine",-68.21,44.34,"National Park"],["Arches","Utah · 犹他州·拱门",-109.59,38.68,"National Park"],["Badlands","South Dakota",-102.5,43.75,"National Park"],["Big Bend","Texas",-103.25,29.25,"National Park"],["Biscayne","Florida",-80.17,25.49,"National Park"],["Black Canyon of the Gunnison","Colorado",-107.72,38.57,"National Park"],["Bryce Canyon","Utah · 犹他州·布莱斯峡谷",-112.17,37.59,"National Park"],["Canyonlands","Utah · 犹他州·峡谷地",-109.93,38.2,"National Park"],["Capitol Reef","Utah · 犹他州·圆顶礁",-111.17,38.2,"National Park"],["Carlsbad Caverns","New Mexico",-104.55,32.17,"National Park"],["Channel Islands","California",-119.4,34,"National Park"],["Chiricahua","Arizona",-109.35,32.01,"National Park"],["Congaree","South Carolina",-80.78,33.78,"National Park"],["Crater Lake","Oregon",-122.1,42.94,"National Park"],["Cuyahoga Valley","Ohio",-81.55,41.24,"National Park"],["Death Valley","California and Nevada",-116.82,36.24,"National Park"],["Denali","Alaska",-150.5,63.33,"National Park"],["Dry Tortugas","Florida",-82.87,24.63,"National Park"],["Everglades","Florida",-80.93,25.32,"National Park"],["Gates of the Arctic","Alaska",-153.3,67.78,"National Park"],["Gateway Arch","Missouri and Illinois",-90.18,38.625,"National Park"],["Glacier Bay","Alaska",-137,58.5,"National Park"],["Glacier","Montana",-113.8,48.7,"National Park"],["Grand Canyon","Arizona · 大峡谷",-112.14,36.06,"National Park"],["Grand Teton","Wyoming",-110.8,43.73,"National Park"],["Great Basin","Nevada",-114.3,38.98,"National Park"],["Great Sand Dunes","Colorado",-105.5,37.73,"National Park"],["Great Smoky Mountains","North Carolina and Tennessee",-83.49,35.61,"National Park"],["Guadalupe Mountains","Texas",-104.87,31.92,"National Park"],["Haleakalā","Hawaii",-156.17,20.72,"National Park"],["Hawai'i Volcanoes","Hawaii",-155.23,19.42,"National Park"],["Hot Springs","Arkansas",-93.06,34.52,"National Park"],["Indiana Dunes","Indiana",-87.1,41.65,"National Park"],["Isle Royale","Michigan",-88.55,48.1,"National Park"],["Joshua Tree","California",-115.9,33.87,"National Park"],["Katmai","Alaska",-155,58.5,"National Park"],["Kenai Fjords","Alaska",-149.65,59.92,"National Park"],["Kings Canyon","California",-118.55,36.8,"National Park"],["Kobuk Valley","Alaska",-159.28,67.55,"National Park"],["Lake Clark","Alaska",-153.4,60.97,"National Park"],["Lassen Volcanic","California",-121.51,40.49,"National Park"],["Mammoth Cave","Kentucky",-86.1,37.19,"National Park"],["Mesa Verde","Colorado",-108.49,37.18,"National Park"],["Mount Rainier","Washington",-121.73,46.85,"National Park"],["American Samoa","American Samoa",-170.68,-14.26,"National Park"],["New River Gorge","West Virginia",-81.05,37.9,"National Park"],["North Cascades","Washington",-121.2,48.7,"National Park"],["Olympic","Washington",-123.6,47.8,"National Park"],["Petrified Forest","Arizona",-109.78,35.07,"National Park"],["Pinnacles","California",-121.18,36.49,"National Park"],["Redwood","California",-124,41.3,"National Park"],["Rocky Mountain","Colorado",-105.68,40.34,"National Park"],["Saguaro","Arizona",-110.74,32.25,"National Park"],["Sequoia","California",-118.56,36.49,"National Park"],["Shenandoah","Virginia",-78.47,38.53,"National Park"],["Theodore Roosevelt","North Dakota",-103.45,46.97,"National Park"],["Virgin Islands","Virgin Islands",-64.74,18.33,"National Park"],["Voyageurs","Minnesota",-92.88,48.5,"National Park"],["White Sands","New Mexico",-106.17,32.78,"National Park"],["Wind Cave","South Dakota",-103.48,43.57,"National Park"],["Wrangell-St. Elias","Alaska",-142,61,"National Park"],["Yellowstone","Idaho, Montana, and Wyoming · 黄石",-110.5,44.6,"National Park"],["Yosemite","California · 优胜美地",-119.55,37.75,"National Park"],["Zion","Utah · 犹他州·锡安",-113,37.3,"National Park"]]], $=id=>document.getElementById(id), canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d'),dialog=document.querySelector('main dialog');
+let tab=0,historyStack=[],selection=[],lon,lat,zoom,groups=[],W,H,R;
+// Each position keeps its original E1 index. Bit 8 preserves a visit without an assigned layer.
+const key='earth.visits.v1', familyKey='earth.family.v2';
+const names=['父母带我','自己走过','带孩子'],colors=['#ffb56d','#76e1ec','#fc94c1'];
+const id=i=>tab*47+i,has=i=>!!marks[id(i)];
+let marks=Array(111).fill(0),visible=7,stored=null,locked=false;
+function warn(text){$('notice').textContent=text||'保存失败，请先生成备份码。'}
+function decode(s){
+ if(/^E1[01]{111}$/.test(s))return [...s.slice(2)].map(c=>Number(c)*8);
+ if(/^E2[0-9a-f]{111}$/.test(s))return [...s.slice(2)].map(c=>parseInt(c,16));
+ throw Error('Invalid map code')
 }
-function matches(i){const v=$('filter').selectedIndex;return (!v||has(i)===(v===1))&&sets[tab][i].join(' ').toLowerCase().includes($('q').value.trim().toLowerCase())}
+function encode(){return 'E2'+marks.map(n=>n.toString(16)).join('')}
+try{
+ stored=localStorage.getItem(familyKey);
+ if(stored!==null)marks=decode(stored);
+ else{const old=localStorage.getItem(key);if(old!==null)marks=decode(old)}
+}catch{locked=true;warn('无法读取原记录，已暂停写入。请保留旧备份。')}
+$('backup').onclick=()=>prompt('复制备份码，可在另一台设备导入',encode());
+$('restore').onclick=()=>{
+ const s=prompt('粘贴 E1 或 E2 备份码，合并后保留现有足迹');
+ if(!s)return;
+ let v;try{v=decode(s.trim())}catch{alert('备份码无效');return}
+ if(!confirm('将备份合并到当前记录？'))return;
+ historyStack.push(encode());marks=marks.map((m,i)=>m|v[i]);save()
+};
+function save(){
+ if(!locked)try{
+   if(localStorage.getItem(familyKey)!==stored){locked=true;warn('其他页面更新了足迹。请复制备份码，刷新后合并。')}
+   else{const next=encode();localStorage.setItem(familyKey,next);stored=next;$('notice').textContent=''}
+ }catch{warn()}
+ render()
+}
+$('undo').onclick=()=>{marks=decode(historyStack.pop());save()};
+function toggle(i,bit){
+ const j=id(i);historyStack.push(encode());
+ // Clearing a layer keeps any pre-existing unclassified visit.
+ if(bit)marks[j]^=bit;
+ else if(!marks[j])marks[j]=8;
+ else if(marks[j]&7){historyStack.pop();return}
+ else marks[j]=0;
+ save()
+}
+function rows(el,ids){
+ const active=document.activeElement,old=Array.from(el.children).findIndex(row=>row.contains(active)),col=old<0?-1:Array.from(el.children[old].querySelectorAll('button')).indexOf(active);
+ el.replaceChildren();
+ for(const i of ids){
+  const [name,area,x,y,kind]=sets[tab][i],m=marks[id(i)],row=document.createElement('div');
+  row.className='entry';
+  const b=document.createElement('button');b.className='row';b.setAttribute('role','checkbox');b.setAttribute('aria-checked',!!m);
+  b.innerHTML='<b>'+String(i+1).padStart(2,'0')+'</b><span>'+name+'<small>'+area+(tab?'':' · '+kind)+'</small></span><i>'+(m?'✓':'')+'</i>';
+  b.onclick=()=>{
+   if(m&7){if(!confirm('取消此地的全部同行记录和到访标记？'))return;historyStack.push(encode());marks[id(i)]=0;save()}
+   else toggle(i,0);
+   if(el===$('list')){lon=x;lat=y;draw()}
+  };
+  row.append(b);
+  const bar=document.createElement('div');bar.className='bar';
+  names.forEach((label,k)=>{
+   const btn=document.createElement('button'),bit=1<<k;
+   btn.textContent=label;btn.style.setProperty('--tone',colors[k]);
+   btn.setAttribute('aria-label',name+' · '+label);btn.setAttribute('aria-pressed',!!(m&bit));
+   btn.onclick=()=>{toggle(i,bit);if(el===$('list')){lon=x;lat=y;draw()}};
+   bar.append(btn)
+  });
+  row.append(bar);el.append(row)
+ }
+ if(!ids.length)el.textContent='这里还没有地点。';
+ if(old>=0){const next=el.children[Math.min(old,ids.length-1)]?.querySelectorAll('button')[col]||$('filter');next.focus({preventScroll:true})}
+}
+function matches(i){
+ const v=$('filter').selectedIndex,m=marks[id(i)];
+ return (!v||(v===1?!!m:v===2?!m:!!m&&!(m&7)))&&sets[tab][i].join(' ').toLowerCase().includes($('q').value.trim().toLowerCase())
+}
+const layerButtons=names.map((label,k)=>{
+ const b=document.createElement('button');b.style.setProperty('--tone',colors[k]);
+ b.onclick=()=>{visible^=1<<k;render()};$('layers').append(b);return b
+});
+$('allLayers').onclick=()=>{visible=7;render()};
+function renderLayers(a){
+ const countIf=fn=>a.filter((_,i)=>fn(marks[id(i)])).length;
+ layerButtons.forEach((b,k)=>{const bit=1<<k;b.setAttribute('aria-pressed',!!(visible&bit));b.textContent=names[k]+' '+countIf(m=>m&bit)});
+ const pending=countIf(m=>m&&!(m&7));
+ $('caption').textContent='图层已选 '+countIf(m=>m&visible)+' 处 · 同行待补 '+pending+' 处 · 三层重叠 '+countIf(m=>(m&7)===7)+' 处';
+}
 function render(){
  const a=sets[tab],n=a.filter((_,i)=>has(i)).length,N=a.length,p=n/N*100;
- $('count').textContent=n;$('total').textContent=' / '+N;$('pct').textContent=+p.toFixed(1)+'%';$('fill').style.width=p+'%';
+ renderLayers(a);$('count').textContent=n;$('total').textContent=' / '+N;$('pct').textContent=+p.toFixed(1)+'%';$('fill').style.width=p+'%';
  $('half').textContent=n===N?'全数点亮 ✦':n>N/2?'已过半 · 还剩 '+(N-n)+' 处':(n===N/2?'刚好一半 · ':'')+'再去 '+(Math.floor(N/2)+1-n)+' 处就过半';
  $('undo').disabled=!historyStack.length;$('clear').hidden=!$('q').value&&!$('filter').selectedIndex;
  rows($('list'),a.map((_,i)=>i).filter(matches));if(dialog.open)rows($('choices'),selection);draw()
@@ -101,10 +165,12 @@ function paint(){
  if(!group){group={x,y,ids:[]};groups.push(group)}group.ids.push(i)
  });
  for(const {x,y,ids} of groups){
- const n=ids.filter(has).length,r=ids.length>1?15:8;
- ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fillStyle=n?'#ffce75':'#092236';ctx.shadowColor=n?'#ffb44c':'#001524';ctx.shadowBlur=n?15:4;ctx.fill();ctx.shadowBlur=0;ctx.strokeStyle='#daffff';ctx.lineWidth=1.5;ctx.stroke();
- if(n&&n<ids.length){ctx.beginPath();ctx.arc(x,y,r+2,-Math.PI/2,Math.PI*2*n/ids.length-Math.PI/2);ctx.strokeStyle='#ffbd48';ctx.lineWidth=3;ctx.stroke()}
- ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle=n?'#152236':'white';ctx.font='bold 12px system-ui';ctx.fillText(ids.length>1?(n?n+'/'+ids.length:ids.length):n?'✓':'',x,y)
+ const shown=ids.map(i=>marks[id(i)]).filter(m=>(m&visible)||(m===8&&visible===7));
+ const n=shown.length,r=ids.length>1?14:8,bits=shown.reduce((m,v)=>m|v,0)&visible;
+ const tones=colors.filter((_,k)=>bits&(1<<k));
+ ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fillStyle=n?(tones.length===1?tones[0]:tones.length?'#fcf6e8':'#ffce75'):'#092236';ctx.shadowColor=n?'#ffb44c':'#001524';ctx.shadowBlur=n?15:4;ctx.fill();ctx.shadowBlur=0;ctx.strokeStyle='#daffff';ctx.lineWidth=1.5;ctx.stroke();
+ tones.forEach((tone,k)=>{ctx.beginPath();ctx.arc(x,y,r+2,2*Math.PI*k/tones.length-Math.PI/2,2*Math.PI*(k+1)/tones.length-Math.PI/2);ctx.lineWidth=3;ctx.strokeStyle=tone;ctx.stroke()})
+ ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle=n?'#152236':'white';ctx.font='bold 10px system-ui';ctx.fillText(ids.length>1?(n?n+'/'+ids.length:ids.length):n?'✓':'',x,y)
  }
 }
 function scaleBy(v){zoom=Math.max(.88,Math.min(320,zoom*v));draw()}
