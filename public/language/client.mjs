@@ -14,6 +14,9 @@ const source = normalizeLanguage(sourceHtmlLang);
 const authoredDiaryPacket = document.getElementById('diary-authored-editions');
 const authoredDiaryPaths = authoredDiaryPacket
   ? Object.fromEntries(Object.entries(JSON.parse(authoredDiaryPacket.textContent)).map(([lang, path]) => [normalizeLanguage(lang), path])) : null;
+const inlineDiary = document.getElementById('diary-owner-copy');
+const localDiary = location.pathname.startsWith('/meaning/diary/') && Boolean(authoredDiaryPaths || inlineDiary);
+const inlineLanguages = new Set(inlineDiary ? Object.keys(JSON.parse(inlineDiary.textContent)) : []);
 const arcade = location.pathname.startsWith('/meaning/Bran_lab/');
 const atlas = location.pathname.startsWith('/asymmetry/btc_probability_atlas/');
 let menu = document.querySelector('#site-language');
@@ -118,6 +121,17 @@ async function translate(lang) {
     else { restoreTranslator(); selected(source); setStatus('Original authored edition.'); }
     return;
   }
+  if (localDiary) {
+    if (lang !== source && !inlineLanguages.has(lang)) return;
+    restoreTranslator();
+    if (lang !== source) editorial.apply(lang);
+    document.documentElement.lang = ({ 'zh-CN': 'zh-Hans', 'zh-TW': 'zh-Hant' })[lang] || sourceHtmlLang;
+    selected(lang);
+    badge.hidden = true;
+    menu.open = false;
+    setStatus('Original authored edition.');
+    return;
+  }
   const wasOpen = menu.open;
   busy = true;
   buttons.forEach((button) => { button.disabled = true; });
@@ -196,7 +210,14 @@ const preferred = initialLanguage(source, saved, arcade);
 window.addEventListener('load', () => nativeSimulationLanguage(active === 'auto' ? 'en' : active), { once: true });
 // The arcade is always local-only on arrival, even with a stored preference.
 // Its language choices are an explicit opt-in, not background third-party calls.
-if (authoredDiaryPaths) {
+if (localDiary) {
+  menu.querySelector('.site-language__note')?.remove();
+  for (const button of buttons) {
+    const lang = button.dataset.language;
+    if (lang !== source && !authoredDiaryPaths?.[lang] && !inlineLanguages.has(lang)) button.remove();
+  }
+  setStatus('Available editions · 原文版本');
+} else if (authoredDiaryPaths) {
   setStatus('Authored editions · choose a language to open its page.');
   editorial.names(source);
 } else if (arcade) {
