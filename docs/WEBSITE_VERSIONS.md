@@ -541,3 +541,8 @@ This update starts from `1f8b1db` and keeps the original album links and all fou
 ## 2026-12-22 · Earth, three generations
 
 [PR #561](https://github.com/Robin84Bran/robin-web/pull/561) builds on 8db9f16e. Three family layers share one count per location. The original visit record stays on the device. The new format can merge earlier backups. Owner requested deployment. Production verification pending.
+
+
+## 2026-12-24 · Where the Rivers Remember
+
+Owner requested publication from baseline 1c2a6fb8da3825c22b0d9ff7e069a8edc92f6508. Meaning Diary with English and Chinese manuscripts, Japanese literary adaptation, illustrated cover, Chongqing photographs and two archival viewer reproductions. Direct release. Live verification pending.
