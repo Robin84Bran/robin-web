@@ -5,12 +5,17 @@ import { diaryLanguage } from '../lib/editionMetadata';
 import { createDiarySchemas } from '../lib/seo';
 import { normalizeDiaryLinks } from '../lib/diaryLinks.mjs';
 import aihkChinese from '../data/diaryAIHKChinese.json';
-interface Props { entry: CollectionEntry<'diary'>; }
-const { entry } = Astro.props;
-await render(entry);
-const renderedHtml = (entry as CollectionEntry<'diary'> & { rendered?: { html?: string } }).rendered?.html;
+import { traditional, traditionalHtml, traditionalPath, traditionalSource } from '../lib/diaryScript';
+interface Props { traditionalView?: boolean; entry: CollectionEntry<'diary'>; }
+const { entry: sourceEntry, traditionalView = false } = Astro.props;
+const entry = traditionalView ? { ...sourceEntry, data: { ...sourceEntry.data,
+  title: traditional(sourceEntry.data.title), excerpt: traditional(sourceEntry.data.excerpt)
+} } : sourceEntry;
+await render(sourceEntry);
+const renderedHtml = (sourceEntry as CollectionEntry<'diary'> & { rendered?: { html?: string } }).rendered?.html;
 if (typeof renderedHtml !== 'string') throw new Error(`Diary ${entry.id} has no rendered HTML.`);
-const diaryHtml = normalizeDiaryLinks(renderedHtml);
+const sourceHtml = normalizeDiaryLinks(renderedHtml);
+const diaryHtml = traditionalView ? traditionalHtml(sourceHtml) : sourceHtml;
 // Owner-authorized Chinese revision, 2026-10-17. Keep the English source and
 // its intake hash unchanged; serve the approved text through the same globe UI.
 const isAIHK = entry.id === '2026-09-07-american-in-hong-kong/article';
@@ -19,10 +24,10 @@ const paragraphHtml = (paragraph: string) => '<p>' + paragraph
   .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>') + '</p>';
 const ownerCopy = isAIHK ? Object.fromEntries(Object.entries(aihkChinese).map(([lang, paragraphs]) =>
   [lang, {body: paragraphs.map(paragraphHtml).join('\n')}])) : null;
-const language = diaryLanguage(entry.data.inLanguage, diaryHtml, entry.data.originalLanguage);
+const language = traditionalView ? 'zh-Hant' : diaryLanguage(entry.data.inLanguage, diaryHtml, entry.data.originalLanguage);
 const publicationDate = entry.data.date.toISOString().slice(0, 10);
 const displayDate = entry.data.date.toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', day: 'numeric', year: 'numeric' });
-const path = new URL(entry.data.canonical).pathname;
+const path = traditionalView ? traditionalPath(sourceEntry) : new URL(entry.data.canonical).pathname;
 const family = (await getCollection('diary', ({data}) => !data.draft)).filter((item) => item.data.sourceId === entry.data.sourceId);
 const original = family.find((item) => item.data.inLanguage === entry.data.originalLanguage) ?? entry;
 const names: Record<string,string> = { en: 'English', 'zh-Hans': '简体中文', 'zh-Hant': '繁體中文', ja: '日本語', zh: '中文' };
@@ -30,6 +35,8 @@ const languages = family.map((item) => {
   const hreflang = diaryLanguage(item.data.inLanguage, item.body ?? '', item.data.originalLanguage);
   return { hreflang, path: new URL(item.data.canonical).pathname, label: names[hreflang] ?? hreflang };
 });
+const hans = traditionalSource(family);
+if (hans) languages.push({hreflang:'zh-Hant', path:traditionalPath(hans), label:names['zh-Hant']});
 const localized: Record<string,[string,string,string]> = {
   en: ['A conversation about cells, swarms, and learning to live without the ladder.', 'A diary conversation, with questions, metaphors and speculative ideas preserved as conversation—not medical advice.', 'Return to Diary →'],
   'zh-Hans': ['从细胞、智能体群聊到如何学会离开梯子。', '日记保留对话中的提问、比喻与思想实验，不作为医学建议。', '返回日记 →'],
@@ -82,7 +89,7 @@ const coverAlt = horizon
   ? (simplified ? '女孩抱着布偶猫叩门，门缝里流出无穷的星河。' : 'A girl holding a plush cat knocks at a door as stars trace infinity.')
   : entry.data.title;
 const rivers = entry.data.sourceId === '2026-12-24-where-the-rivers-remember';
-const words = rivers ? [entry.data.excerpt, '谢玢（Bin Xie, “Robin”)', simplified ? '返回日记 →' : language === 'ja' ? '日記に戻る →' : 'Return to Diary →'] : horizon
+const sourceWords = rivers ? [entry.data.excerpt, '谢玢（Bin Xie, “Robin”)', simplified ? '返回日记 →' : language === 'ja' ? '日記に戻る →' : 'Return to Diary →'] : horizon
   ? [entry.data.excerpt, simplified ? '文 · 谢玢' : 'Words by Robin Xie', simplified ? '返回日记 →' : 'Return to Diary →']
   : entry.data.sourceId === '2026-12-19-the-chatgpt-moment-for-robotics-may-look-like-a-garage'
   ? entry.data.inLanguage === 'zh-Hans' ? [entry.data.excerpt, '文、摄影 · 谢玢　插画 · AI 辅助创作', '返回日记 →']
@@ -93,15 +100,16 @@ const words = rivers ? [entry.data.excerpt, '谢玢（Bin Xie, “Robin”)', si
   : isAgentsDiary ? agentsWords[entry.data.inLanguage] : isCapybara ? capybaraWords[entry.data.inLanguage] : isPAIC ? paicWords[entry.data.inLanguage] : entry.data.sourceId === '2026-11-23-the-evolution-of-failure'
   ? evolutionWords[entry.data.inLanguage]
   : entry.data.source === 'owner-document' ? localized[entry.data.inLanguage] : ['A moment, kept in its own words.', 'Original text preserved. Use 🌐 for automatic translation.', 'Return to Diary →'];
-const authoredEditionPaths = rivers || horizon || entry.data.sourceId === '2026-12-19-the-chatgpt-moment-for-robotics-may-look-like-a-garage' || isAgentsDiary || isCapybara || isPAIC || entry.data.sourceId === '2026-11-23-the-evolution-of-failure'
+const words = traditionalView ? sourceWords.map(traditional) : sourceWords;
+const authoredEditionPaths = languages.length > 1
   ? Object.fromEntries(languages.map((item) => [item.hreflang, item.path])) : null;
 const labWords:Record<string,[string,string]>={en:['Explore eight small worlds →','From conversation to a playable Swarm Lab: change the rules, compare controls, inspect the results. Educational toy models—not biological experiments.'], 'zh-Hans':['亲手探索八个小世界 →','把这场聊天变成可以玩的 Swarm Lab：改变规则，对比结果，检查证据。这些是教学模型，不是生物实验。'], 'zh-Hant':['親手探索八個小世界 →','把這場聊天變成可以玩的 Swarm Lab：改變規則，對比結果，檢查證據。這些是教學模型，不是生物實驗。'],ja:['八つの小さな世界を探索する →','この対話から生まれた Swarm Lab。ルールを変え、比較し、結果を確かめられます。生物実験ではなく、学習用の簡略化したモデルです。']};
 const schemas = createDiarySchemas({title: entry.data.title, description: entry.data.excerpt, path, image: entry.data.ogImage,
   datePublished: publicationDate, dateModified: entry.data.updated.toISOString().slice(0,10), inLanguage: language });
 ---
 <OuroborosPublication kind="diary" title={entry.data.title} description={entry.data.excerpt} {path}
-  image={entry.data.ogImage} imageAlt={coverAlt} hero={entry.data.hero} heroAlt={coverAlt}
-  coverByline={rivers ? "Bin Xie" : horizon ? (simplified ? '谢玢' : 'Robin Xie') : undefined}
+  image={entry.data.ogImage} imageAlt={traditionalView ? traditional(coverAlt) : coverAlt} hero={entry.data.hero} heroAlt={traditionalView ? traditional(coverAlt) : coverAlt}
+  coverByline={rivers ? "Bin Xie" : horizon ? (traditionalView ? '謝玢' : simplified ? '谢玢' : 'Robin Xie') : undefined}
   {publicationDate} displayDate={horizon && simplified ? '2026年12月20日' : displayDate} schema={schemas} language={language}
   alternates={[...languages,{hreflang:'x-default',path:new URL(original.data.canonical).pathname}]}
   languageLinks={languages.filter((item)=> item.hreflang!==language)}
@@ -109,12 +117,12 @@ const schemas = createDiarySchemas({title: entry.data.title, description: entry.
   intro={words[0]} footerText={words[1]} footerLink="/meaning/#diary" footerLinkLabel={words[2]}>
   {ownerCopy && <script is:inline type="application/json" id="diary-owner-copy" set:html={JSON.stringify(ownerCopy).replaceAll('<', '\\u003c')} />}
   {authoredEditionPaths && <script is:inline type="application/json" id="diary-authored-editions" set:html={JSON.stringify(authoredEditionPaths).replaceAll('<', '\\u003c')} />}
-  <div class:list={['diary-document', {'diary-paic': isPAIC}]} data-diary-copy={isAIHK ? 'body' : undefined} data-diary-html={isAIHK ? '' : undefined} set:html={diaryHtml} />
+  <div translate={authoredEditionPaths || ownerCopy ? "no" : undefined} class:list={['diary-document', {'diary-paic': isPAIC}]} data-diary-copy={isAIHK ? 'body' : undefined} data-diary-html={isAIHK ? '' : undefined} set:html={diaryHtml} />
   {isAIHK && <aside class="diary-attachment" aria-label="PDF attachment">
     <p>Download the PDF · 10 pages · 2.1 MB</p>
     <a class="notranslate" translate="no" href="/diary/2026-09-07-american-in-hong-kong/Robin_Xie_AIHK.pdf" download="Robin_Xie_AIHK.pdf" type="application/pdf">Robin_Xie_AIHK.pdf ↓</a>
   </aside>}
-  {entry.data.sourceId==='2026-09-24-from-art-to-immortal-cells'&&<aside class="diary-lab"><a href="/intelligence/swarm-lab/">{labWords[entry.data.inLanguage][0]}</a><p>{labWords[entry.data.inLanguage][1]}</p></aside>}
+  {entry.data.sourceId==='2026-09-24-from-art-to-immortal-cells'&&<aside class="diary-lab"><a href="/intelligence/swarm-lab/">{labWords[traditionalView ? 'zh-Hant' : entry.data.inLanguage][0]}</a><p>{labWords[traditionalView ? 'zh-Hant' : entry.data.inLanguage][1]}</p></aside>}
 </OuroborosPublication>
 <style>
   .diary-attachment { margin-top: 3rem; padding-block: 1.5rem; border-top: 1px solid var(--line); }

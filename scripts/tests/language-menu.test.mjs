@@ -190,7 +190,7 @@ test('translation CSP is narrow and equal at edge and static fallback', () => {
 test('authored Diary language routes are complete, local and isolated from historical pages', () => {
   const root = new URL('../../dist/', import.meta.url);
   const base = '/meaning/diary/202611/2026-11-23-the-evolution-of-failure/';
-  const expected = { en: base, 'zh-Hans': base+'zh-hans/', ja: base+'ja/' };
+  const expected = { en: base, 'zh-Hans': base+'zh-hans/', 'zh-Hant': base+'zh-hant/', ja: base+'ja/' };
   for (const route of Object.values(expected)) {
     const html = readFileSync(new URL(route.slice(1)+'index.html',root),'utf8');
     const packet = JSON.parse(html.match(/id="diary-authored-editions"[^>]*>(.*?)<\/script>/s)[1]);
@@ -228,4 +228,34 @@ test('reviewed Daily Action Items open their authored language routes', () => {
       assert.ok(html.includes(`<html lang="${lang}"`));
     }
   }
+});
+
+test('Diary archive routes every available edition locally, including Chinese script variants', () => {
+  const root = new URL('../../dist/', import.meta.url);
+  const read = path => readFileSync(new URL(path.slice(1)+'index.html',root),'utf8');
+  const groups = new Map();
+  for (const file of readdirSync(new URL('meaning/diary/', root), {recursive:true})) {
+    if (!file.endsWith('/index.html')) continue;
+    const path = '/meaning/diary/'+file.slice(0,-10);
+    const base = path.replace(/\/(en|zh-hans|zh-hant|ja)\/$/, '/');
+    if (!groups.has(base)) groups.set(base, []);
+    groups.get(base).push(path);
+  }
+  let multi = 0;
+  for (const [base, paths] of groups) {
+    if (paths.length < 2) continue;
+    multi++;
+    for (const path of paths) {
+      const html = read(path);
+      const packet = JSON.parse(html.match(/id="diary-authored-editions"[^>]*>(.*?)<\/script>/s)?.[1] ?? '{}');
+      assert.deepEqual(Object.values(packet).sort(), [...paths].sort(), path);
+      if (packet['zh-Hans']) assert.ok(packet['zh-Hant'], base);
+    }
+    console.log('Diary editions',base,paths.map(p=>p.slice(base.length)||'original').join(' '));
+  }
+  console.log('Diary inventory',groups.size,'families,',multi,'with separate pages');
+  const rivers = read('/meaning/diary/202612/2026-12-24-where-the-rivers-remember/zh-hant/');
+  assert.match(rivers,/山河故人，青史何歸/);
+  assert.match(rivers,/我的外公，宓尚曾/);
+  assert.match(rivers,/謝玢/);
 });

@@ -551,3 +551,8 @@ Owner requested publication from baseline 1c2a6fb8da3825c22b0d9ff7e069a8edc92f65
 ## 2026-12-24 · 🌊 Where the Rivers Remember
 
 Owner requested the wave in the shared English title for the Diary index and article. The three permalinks and manuscripts remain unchanged.
+
+
+## 2026-12-24 · Diary language selection
+
+Use each diary's published editions and inline owner text. Derive missing Traditional Chinese views at build time from Simplified Chinese, keeping existing Traditional pages. Verify all published family links after build.
