@@ -546,3 +546,8 @@ This update starts from `1f8b1db` and keeps the original album links and all fou
 ## 2026-12-24 · Where the Rivers Remember
 
 Owner requested publication from baseline 1c2a6fb8da3825c22b0d9ff7e069a8edc92f6508. Meaning Diary with English and Chinese manuscripts, Japanese literary adaptation, illustrated cover, Chongqing photographs and two archival viewer reproductions. Direct release. Live verification pending.
+
+
+## 2026-12-24 · 🌊 Where the Rivers Remember
+
+Owner requested the wave in the shared English title for the Diary index and article. The three permalinks and manuscripts remain unchanged.
