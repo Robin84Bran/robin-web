@@ -1,5 +1,5 @@
 ---
-title: "Where the Rivers Remember"
+title: "🌊 Where the Rivers Remember"
 date: "2026-12-24"
 updated: "2026-12-24"
 section: "Meaning"
