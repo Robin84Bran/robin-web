@@ -29,7 +29,7 @@ const publicationDate = entry.data.date.toISOString().slice(0, 10);
 const displayDate = entry.data.date.toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', day: 'numeric', year: 'numeric' });
 const path = traditionalView ? traditionalPath(sourceEntry) : new URL(entry.data.canonical).pathname;
 const family = (await getCollection('diary', ({data}) => !data.draft)).filter((item) => item.data.sourceId === entry.data.sourceId);
-const original = family.find((item) => item.data.inLanguage === entry.data.originalLanguage) ?? entry;
+const original = family.find((item) => diaryLanguage(item.data.inLanguage, item.body ?? '', item.data.originalLanguage) === entry.data.originalLanguage) ?? entry;
 const names: Record<string,string> = { en: 'English', 'zh-Hans': '简体中文', 'zh-Hant': '繁體中文', ja: '日本語', zh: '中文' };
 const languages = family.map((item) => {
   const hreflang = diaryLanguage(item.data.inLanguage, item.body ?? '', item.data.originalLanguage);
@@ -85,24 +85,24 @@ const agentsWords: Record<string,[string,string,string]> = {
 };
 const horizon = entry.data.sourceId === '2026-12-20-event-horizon';
 const simplified = traditionalView || language === 'zh-Hans';
-const coverAlt = horizon
+const coverAlt = horizon && language === 'ja' ? '猫のぬいぐるみを抱く少女が扉を叩く。隙間から無限の星が流れ出す。' : horizon
   ? (simplified ? '女孩抱着布偶猫叩门，门缝里流出无穷的星河。' : 'A girl holding a plush cat knocks at a door as stars trace infinity.')
   : entry.data.title;
 const rivers = entry.data.sourceId === '2026-12-24-where-the-rivers-remember';
-const sourceWords = rivers ? [entry.data.excerpt, '谢玢（Bin Xie, “Robin”)', simplified ? '返回日记 →' : language === 'ja' ? '日記に戻る →' : 'Return to Diary →'] : horizon
+const commonWords = [entry.data.excerpt, simplified ? '文 · 谢玢' : language === 'ja' ? '文 · 谢玢' : 'Words by Robin Xie', simplified ? '返回日记 →' : language === 'ja' ? '日記に戻る →' : 'Return to Diary →'];
+const sourceWords = rivers ? [entry.data.excerpt, '谢玢（Bin Xie, “Robin”)', simplified ? '返回日记 →' : language === 'ja' ? '日記に戻る →' : 'Return to Diary →'] : language === 'ja' && (horizon || isPAIC) ? commonWords : horizon
   ? [entry.data.excerpt, simplified ? '文 · 谢玢' : 'Words by Robin Xie', simplified ? '返回日记 →' : 'Return to Diary →']
   : entry.data.sourceId === '2026-12-19-the-chatgpt-moment-for-robotics-may-look-like-a-garage'
-  ? entry.data.inLanguage === 'zh-Hans' ? [entry.data.excerpt, '文、摄影 · 谢玢　插画 · AI 辅助创作', '返回日记 →']
+  ? language === 'ja' ? [entry.data.excerpt, '文・写真　谢玢　挿絵はAIを活用', '日記に戻る →'] : entry.data.inLanguage === 'zh-Hans' ? [entry.data.excerpt, '文、摄影 · 谢玢　插画 · AI 辅助创作', '返回日记 →']
     : entry.data.inLanguage === 'zh-Hant' ? [entry.data.excerpt, '文、攝影 · 謝玢　插畫 · AI 輔助創作', '返回日記 →']
     : [entry.data.excerpt, 'Words and photographs by Robin Xie · AI-assisted illustrations.', 'Return to Diary →']
   : entry.data.sourceId === '2026-12-17-the-economics-of-wonder'
-  ? ['Special entry · Macau’s casinos won nearly twice as much as the entire state of Nevada in 2025. So why give hotel guests 30% off an art exhibition?', 'Words and photographs by Robin Xie.', 'Return to Diary →']
+  ? simplified ? [entry.data.excerpt, '文、摄影 · 谢玢', '返回日记 →'] : language === 'ja' ? [entry.data.excerpt, '文・写真　谢玢', '日記に戻る →'] : ['Special entry · Macau’s casinos won nearly twice as much as the entire state of Nevada in 2025. So why give hotel guests 30% off an art exhibition?', 'Words and photographs by Robin Xie.', 'Return to Diary →']
   : isAgentsDiary ? agentsWords[entry.data.inLanguage] : isCapybara ? capybaraWords[entry.data.inLanguage] : isPAIC ? paicWords[entry.data.inLanguage] : entry.data.sourceId === '2026-11-23-the-evolution-of-failure'
   ? evolutionWords[entry.data.inLanguage]
-  : entry.data.source === 'owner-document' ? localized[entry.data.inLanguage] : hans ? [entry.data.excerpt, '文 · 谢玢', '返回日记 →'] : ['A moment, kept in its own words.', 'Original text preserved. Use 🌐 for automatic translation.', 'Return to Diary →'];
+  : entry.data.sourceId === '2026-09-24-from-art-to-immortal-cells' ? localized[entry.data.inLanguage] : commonWords;
 const words = traditionalView ? sourceWords.map(traditional) : sourceWords;
-const authoredEditionPaths = languages.length > 1
-  ? Object.fromEntries(languages.map((item) => [item.hreflang, item.path])) : null;
+const authoredEditionPaths = Object.fromEntries(languages.map((item) => [item.hreflang, item.path]));
 const labWords:Record<string,[string,string]>={en:['Explore eight small worlds →','From conversation to a playable Swarm Lab: change the rules, compare controls, inspect the results. Educational toy models—not biological experiments.'], 'zh-Hans':['亲手探索八个小世界 →','把这场聊天变成可以玩的 Swarm Lab：改变规则，对比结果，检查证据。这些是教学模型，不是生物实验。'], 'zh-Hant':['親手探索八個小世界 →','把這場聊天變成可以玩的 Swarm Lab：改變規則，對比結果，檢查證據。這些是教學模型，不是生物實驗。'],ja:['八つの小さな世界を探索する →','この対話から生まれた Swarm Lab。ルールを変え、比較し、結果を確かめられます。生物実験ではなく、学習用の簡略化したモデルです。']};
 const schemas = createDiarySchemas({title: entry.data.title, description: entry.data.excerpt, path, image: entry.data.ogImage,
   datePublished: publicationDate, dateModified: entry.data.updated.toISOString().slice(0,10), inLanguage: language });
@@ -117,8 +117,8 @@ const schemas = createDiarySchemas({title: entry.data.title, description: entry.
   intro={words[0]} footerText={words[1]} footerLink="/meaning/#diary" footerLinkLabel={words[2]}>
   {ownerCopy && <script is:inline type="application/json" id="diary-owner-copy" set:html={JSON.stringify(ownerCopy).replaceAll('<', '\\u003c')} />}
   {authoredEditionPaths && <script is:inline type="application/json" id="diary-authored-editions" set:html={JSON.stringify(authoredEditionPaths).replaceAll('<', '\\u003c')} />}
-  <div translate={authoredEditionPaths || ownerCopy ? "no" : undefined} class:list={['diary-document', {'diary-paic': isPAIC}]} data-diary-copy={isAIHK ? 'body' : undefined} data-diary-html={isAIHK ? '' : undefined} set:html={diaryHtml} />
-  {isAIHK && <aside class="diary-attachment" aria-label="PDF attachment">
+  <div translate="no" class:list={['diary-document', {'diary-paic': isPAIC}]} data-diary-copy={isAIHK ? 'body' : undefined} data-diary-html={isAIHK ? '' : undefined} set:html={diaryHtml} />
+  {entry.id.startsWith("2026-09-07-american-in-hong-kong/") && <aside class="diary-attachment" aria-label="PDF attachment">
     <p>Download the PDF · 10 pages · 2.1 MB</p>
     <a class="notranslate" translate="no" href="/diary/2026-09-07-american-in-hong-kong/Robin_Xie_AIHK.pdf" download="Robin_Xie_AIHK.pdf" type="application/pdf">Robin_Xie_AIHK.pdf ↓</a>
   </aside>}

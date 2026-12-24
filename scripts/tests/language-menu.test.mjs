@@ -200,7 +200,7 @@ test('authored Diary language routes are complete, local and isolated from histo
       assert.ok(html.includes(`hreflang="${lang}"`));
     }
   }
-  for (const route of ['meaning/', 'meaning/diary/202609/2026-09-07-american-in-hong-kong/']) {
+  for (const route of ['meaning/']) {
     assert.doesNotMatch(readFileSync(new URL(route+'index.html',root),'utf8'), /id="diary-authored-editions"/);
   }
 });
@@ -243,12 +243,14 @@ test('Diary archive routes every available edition locally, including Chinese sc
   }
   let multi = 0;
   for (const [base, paths] of groups) {
-    if (paths.length < 2) continue;
+    if (base.split('/')[4] <= '2026-12-24-zzzz') assert.equal(paths.length, 4, base);
     multi++;
     for (const path of paths) {
       const html = read(path);
       const packet = JSON.parse(html.match(/id="diary-authored-editions"[^>]*>(.*?)<\/script>/s)?.[1] ?? '{}');
       assert.deepEqual(Object.values(packet).sort(), [...paths].sort(), path);
+      assert.match(html, /name="google" content="notranslate"/);
+      if (paths.length === 4) assert.deepEqual(Object.keys(packet).sort(), ['en','ja','zh-Hans','zh-Hant'], path);
       if (packet['zh-Hans']) assert.ok(packet['zh-Hant'], base);
     }
     console.log('Diary editions',base,paths.map(p=>p.slice(base.length)||'original').join(' '));
