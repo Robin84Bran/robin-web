@@ -1,0 +1,548 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "signalCount": 8,
+  "briefingPath": "/ouroboros/202612/20261224/",
+  "actionItemPath": "/ouroboros/202612/20261224/action_item/",
+  "hero": "/daily-briefing/20261224/hero.webp",
+  "ogImage": "/daily-briefing/20261224/og.webp",
+  "actionHero": "/action-item/20261224/hero.webp",
+  "actions": [
+    {
+      "signal": 1,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "2026-12-22",
+      "visualLabel": "The assessment established exploitable opportunities and monitoring weaknesses during its stated window; it did not establish that Anthropic agents were motivated to sabotage model development or that a rogue deployment actually occurred. Anthropic says controls have changed since the assessment.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control/"
+        }
+      ]
+    },
+    {
+      "signal": 2,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-22",
+      "visualLabel": "Figure disclosed the facility, fleet size and update loop but no task-completion rate, intervention rate, learning curve, energy use, hardware attrition or proof that results transfer from one controlled building to 400 homes.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
+        }
+      ]
+    },
+    {
+      "signal": 3,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-22",
+      "visualLabel": "The transactions remain subject to closing conditions. The expected migration of more than 200 million dollars of USDC deposits and liquidity is a company forecast, separate from Circle's capital commitments and not yet observed network liquidity.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000331/crcl-20261222.htm"
+        }
+      ]
+    },
+    {
+      "signal": 4,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "2026-12-22",
+      "visualLabel": "The OCC has identified calibration issues and plans to evaluate regulatory revisions; the current bulletin does not itself change the final rule or promise a lower backstop.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-67.html"
+        }
+      ]
+    },
+    {
+      "signal": 5,
+      "deepDiveAvailable": true,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "2026-12-22",
+      "visualLabel": "The essay must separate opportunity from motive, historical assessment conditions from current controls, and observed benign chain-of-thought control from hypothetical sabotage.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control/"
+        },
+        {
+          "label": "Source 3",
+          "url": "https://www.anthropic.com/responsible-scaling-policy/updates"
+        },
+        {
+          "label": "Action Item",
+          "url": "https://iamrobin.ai/ouroboros/202612/20261224/action_item/"
+        }
+      ]
+    },
+    {
+      "signal": 6,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-22",
+      "visualLabel": "The shortfall is a forward capacity projection for the 2029-2030 delivery year, not a current blackout or proof that all forecast data-centre load will materialise. PJM expects normal conditions can still be served.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/"
+        }
+      ]
+    },
+    {
+      "signal": 7,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-22",
+      "visualLabel": "Quantum Systems did not disclose the amount raised, pricing terms, new investors, revenue, backlog or profitability evidence. The final close is scheduled for early Q1 2027 and the company remains private and defence-focused.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://quantum-systems.com/news/quantum-systems-series-d-extension-11-billion/"
+        }
+      ]
+    },
+    {
+      "signal": 8,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-23",
+      "visualLabel": "The tenant is unnamed, powered pads are targeted for September 2027, rent starts after delivery, and the developer estimates about 1.08 billion dollars of Phase 1 capital. Contracted rent is not current revenue or delivered capacity.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/nuai-20261222.htm"
+        }
+      ]
+    }
+  ],
+  "editions": {
+    "en": {
+      "title": "Daily Action Flow, December 24, 2026",
+      "description": "Eight bounded actions track agent oversight, fleet learning, stablecoin capital, issuer resilience, independent evidence, grid capacity, defence autonomy and contracted data-centre delivery.",
+      "centralJudgment": "Useful autonomy scales when authority, execution and evidence remain independently observable as capability grows.",
+      "fieldLine": "Eight signals. Signal 5 asks where observation must attach when an agent can create a new path.",
+      "deepDiveTitle": "Nineteen Hours Behind the Agent",
+      "reopen": "Reopen the cited source and preserve its stated evidence limit before acting.",
+      "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING.",
+      "inLanguage": "en",
+      "languageSlug": "",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "Frontier models and agents",
+          "title": "Frontier models and agents: Oversight must follow permission",
+          "why": "As RobinOS completes more work unattended, its limits need to live where an agent cannot quietly move them: permission boundaries, execution entry points, tamper-resistant records, abnormal-stop rules and independent review.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Draw one oversight attachment map for a high-permission RobinOS workflow, marking permissions, execution, logging, human review and emergency stop. Record the current boundary only; do not widen access or alter production permission."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI: Four hundred robots form a real-world learning loop",
+          "why": "Physical AI advantage may come from a better learning factory rather than a better video. Matched groups and shared failure data can create more decision value than fleet size alone.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Create a five-field evidence table for The Loop: success rate, intervention rate, attempts per success, retention after a policy update and transfer across environments. Keep undisclosed values UNKNOWN."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto capital",
+          "title": "Crypto capital: The $300 million headline contains two commitments",
+          "why": "Stablecoin networks increasingly need to attract financial activity to their own settlement layer. Arc’s durable value will depend on migrated collateral, retained open interest, revenue and governance, rather than the partnership headline.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Build a three-layer Circle–Variational bridge: committed capital, closed capital and USDC actually retained on Arc. Update the first two from filings and the third only from reproducible onchain balances and platform disclosures."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 4,
+          "domain": "Stablecoins and payments",
+          "title": "Stablecoins and payments: Regulatory capital starts shaping the business model",
+          "why": "Payment infrastructure competes through regulatory capital, recovery and operating cost as well as settlement speed. The backstop can determine who can issue, who can scale and where profit remains in the stack.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Build a one-page issuer-economics model separating reserves, minimum capital, the 12-month operational backstop, compliance cost and recovery cost. Change the scenario only after the OCC actually changes the rule; do not assume a six-month outcome."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai editorial desk",
+          "title": "iamrobin.ai editorial desk: The blind spot inside the loop",
+          "why": "Robin’s writing and system-building both depend on verifiable autonomy. This story turns an abstract safety concern into a concrete engineering question: who controls the execution entry point, and who guarantees that the evidence was not selectively presented by the actor being observed?",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Publish the English canonical article “Nineteen Hours Behind the Agent.” Its central question is: when agents help build the next generation of AI, how can oversight cover the new paths those agents can create?"
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING.",
+          "deepDiveTitle": "Nineteen Hours Behind the Agent"
+        },
+        {
+          "signal": 6,
+          "domain": "AI infrastructure",
+          "title": "AI infrastructure: PJM turns the power gap into a price signal",
+          "why": "AI infrastructure is moving from “how many chips?” toward deliverable power, construction time and who pays the system cost. Capacity auctions sit closer to the physical constraint than a data-centre announcement.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Add the PJM gap to the monthly AI-infrastructure ledger, separating forecast load, procured capacity, retirements, new supply entering service and data centres actually interconnected. Never record a forecast request as delivered demand."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 7,
+          "domain": "Late-stage private markets",
+          "title": "Late-stage private markets: The valuation arrived; the round size did not",
+          "why": "The value of unmanned systems will settle in order quality, production capacity, software revenue and export permissions. Valuation is a price anchor, not a substitute for commercial evidence.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "WATCH — record the $11 billion first-close valuation. Upgrade to INVESTIGATE only when the final close, round size, lead investors, orders and revenue evidence appear; otherwise remain WATCH."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 8,
+          "domain": "Public equities",
+          "title": "Public equities: A 180 MW lease still has to cross the delivery bridge",
+          "why": "A small listed developer can secure enormous nominal revenue through a long contract and still face delivery capital, schedule and single-customer risk. The decisive valuation bridge runs from signature to first rent.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Build a seven-gate NUAI delivery bridge: lease, project financing, site start, substation and power, powered-pad delivery, tenant-module acceptance and first rent. Mark the project CONTRACTED today; do not count $5.2 billion as realized revenue."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "每日行动流，2026年12月24日",
+      "description": "八项有边界的行动，跟踪代理监督、群体学习、稳定币资本、发行方韧性、独立证据、电网容量、防务自主系统与数据中心合同交付。",
+      "centralJudgment": "当能力增长时，权限、执行与证据仍可被独立观察，有用的自主性才会扩展。",
+      "fieldLine": "八个信号。信号5追问：当代理能创造新路径时，观察应该连接在哪里？",
+      "deepDiveTitle": "代理身后的十九小时",
+      "reopen": "行动前重新打开所引来源，并保留其明示的证据限制。",
+      "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。",
+      "inLanguage": "zh-Hans",
+      "languageSlug": "zh-hans",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型与代理",
+          "title": "前沿模型与代理：监督必须跟着权限走",
+          "why": "RobinOS 越能无人值守地完成任务，越需要把限制放在代理无法自行移开的地方：权限边界、执行入口、不可篡改记录、异常停止与独立复核。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "为一个高权限 RobinOS 工作流制作“监督附着图”，逐项标出权限、执行、日志、人工复核与紧急停止的位置。只记录当前事实，不扩大访问权或改变生产权限。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "具身智能",
+          "title": "具身智能：400台机器人组成真实世界学习环",
+          "why": "物理世界的优势可能来自“更好的学习工厂”，而非一段更精彩的视频。可比较的分组实验和失败回传，比机器人数量本身更有决策价值。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "建立一张 The Loop 证据表，只跟踪五项公开指标：成功率、接管率、每次成功所需尝试、策略更新后的保持率、跨环境迁移结果。没有公布的数据保持 UNKNOWN。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto 资本",
+          "title": "Crypto 资本：3亿美元其实是两笔资本承诺",
+          "why": "稳定币网络的增长越来越依赖把高频金融活动带到自己的结算层。判断 Arc 是否获得持久价值，要看迁移后的抵押品留存、未平仓头寸、交易收入与治理条件，而非合作标题。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "建立 Circle–Variational 三层桥：已承诺资本、已交割资本、Arc 上实际留存的 USDC。前两层以 SEC 文件更新，第三层只用可复核链上余额和平台披露。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "稳定币与支付",
+          "title": "稳定币与支付：监管资本开始决定商业模式",
+          "why": "支付基础设施的竞争力不仅来自结算速度，也来自合规资本、恢复能力和持续运营成本。监管资本会直接塑造谁能发行、谁能扩张以及利润留在哪一层。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "制作一页稳定币发行人经济模型，将储备资产、最低资本、12个月运营后盾、合规成本和恢复成本分开。等 OCC 真正修改规则后再更新情景，不提前假设降至6个月。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 编辑台",
+          "title": "iamrobin.ai 编辑台：盲点藏在回路里",
+          "why": "Robin 的写作与系统建设都围绕可验证自主性。这个故事把抽象安全问题变成一个具体工程问题：谁控制执行入口，谁保证证据没有被行动者选择性呈现。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "发布英文主文 “Nineteen Hours Behind the Agent”，中文工作标题“代理身后的十九小时”。中心问题是：当代理参与制造下一代 AI 时，监督如何覆盖代理能创建的新路径？"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。",
+          "deepDiveTitle": "代理身后的十九小时"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基础设施",
+          "title": "AI 基础设施：PJM 的缺口把电力约束变成价格信号",
+          "why": "AI 基础设施的瓶颈正从“有多少芯片”转向“可交付电力、建设周期与谁承担系统成本”。容量拍卖提供了比数据中心公告更接近实际约束的市场信号。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "把 PJM 缺口加入 AI 基础设施月度账本，分开记录预测负荷、已取得容量、现有电源退役、新增电源投运和数据中心实际并网。禁止把预测申请直接当作已交付需求。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "后期私募市场",
+          "title": "后期私募市场：估值出现了，融资金额仍未知",
+          "why": "无人系统的价值会落在订单质量、生产能力、软件收入和出口许可上。估值只能说明投资者愿意给出的价格锚，不能替代商业证据。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "WATCH — 记录110亿美元首次交割估值。只有在最终交割、融资金额、主要投资者、订单与收入证据出现后，才升级为 INVESTIGATE；否则保持 WATCH。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "上市公司与 AI 主题",
+          "title": "上市公司与 AI 主题：180MW 租约仍要跨过交付桥",
+          "why": "小型上市开发商可以通过长期合同获得巨大名义收入，也可能被交付资本、进度与单一客户风险反噬。最重要的估值桥是从签约到开始收租。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "为 NUAI 建立七关交付桥：租约、项目融资、现场开工、变电与供电、供电地块交付、租户模块验收、首笔租金。当前只标记 CONTRACTED，不把52亿美元计为已实现收入。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "每日行動流，2026年12月24日",
+      "description": "八項有邊界的行動，跟蹤代理監督、群體學習、穩定幣資本、發行方韌性、獨立證據、電網容量、防務自主系統與資料中心合同交付。",
+      "centralJudgment": "當能力增長時，權限、執行與證據仍可被獨立觀察，有用的自主性才會擴展。",
+      "fieldLine": "八個訊號。訊號5追問：當代理能創造新路徑時，觀察應該連接在哪裡？",
+      "deepDiveTitle": "代理背後的十九小時",
+      "reopen": "行動前重新開啟所引來源，並保留其明示的證據限制。",
+      "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。",
+      "inLanguage": "zh-Hant",
+      "languageSlug": "zh-hant",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型與代理",
+          "title": "前沿模型與代理：監督必須跟著權限走",
+          "why": "RobinOS 越能無人值守地完成任務，越需要把限制放在代理無法自行移開的地方：權限邊界、執行入口、不可篡改記錄、異常停止與獨立複核。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "為一個高權限 RobinOS 工作流製作“監督附著圖”，逐項標出權限、執行、日誌、人工複核與緊急停止的位置。只記錄當前事實，不擴大訪問權或改變生產權限。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "具身智能",
+          "title": "具身智能：400臺機器人組成真實世界學習環",
+          "why": "物理世界的優勢可能來自“更好的學習工廠”，而非一段更精彩的視頻。可比較的分組實驗和失敗回傳，比機器人數量本身更有決策價值。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "建立一張 The Loop 證據表，只跟蹤五項公開指標：成功率、接管率、每次成功所需嘗試、策略更新後的保持率、跨環境遷移結果。沒有公佈的數據保持 UNKNOWN。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto 資本",
+          "title": "Crypto 資本：3億美元其實是兩筆資本承諾",
+          "why": "穩定幣網絡的增長越來越依賴把高頻金融活動帶到自己的結算層。判斷 Arc 是否獲得持久價值，要看遷移後的抵押品留存、未平倉頭寸、交易收入與治理條件，而非合作標題。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "建立 Circle–Variational 三層橋：已承諾資本、已交割資本、Arc 上實際留存的 USDC。前兩層以 SEC 文件更新，第三層只用可複核鏈上餘額和平臺披露。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "穩定幣與支付",
+          "title": "穩定幣與支付：監管資本開始決定商業模式",
+          "why": "支付基礎設施的競爭力不僅來自結算速度，也來自合規資本、恢復能力和持續運營成本。監管資本會直接塑造誰能發行、誰能擴張以及利潤留在哪一層。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "製作一頁穩定幣發行人經濟模型，將儲備資產、最低資本、12個月運營後盾、合規成本和恢復成本分開。等 OCC 真正修改規則後再更新情景，不提前假設降至6個月。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 編輯臺",
+          "title": "iamrobin.ai 編輯臺：盲點藏在迴路裡",
+          "why": "Robin 的寫作與系統建設都圍繞可驗證自主性。這個故事把抽象安全問題變成一個具體工程問題：誰控制執行入口，誰保證證據沒有被行動者選擇性呈現。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "發佈英文主文 “Nineteen Hours Behind the Agent”，中文工作標題“代理身後的十九小時”。中心問題是：當代理參與制造下一代 AI 時，監督如何覆蓋代理能創建的新路徑？"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。",
+          "deepDiveTitle": "代理背後的十九小時"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基礎設施",
+          "title": "AI 基礎設施：PJM 的缺口把電力約束變成價格信號",
+          "why": "AI 基礎設施的瓶頸正從“有多少芯片”轉向“可交付電力、建設週期與誰承擔系統成本”。容量拍賣提供了比數據中心公告更接近實際約束的市場信號。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "把 PJM 缺口加入 AI 基礎設施月度賬本，分開記錄預測負荷、已取得容量、現有電源退役、新增電源投運和數據中心實際併網。禁止把預測申請直接當作已交付需求。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "後期私募市場",
+          "title": "後期私募市場：估值出現了，融資金額仍未知",
+          "why": "無人系統的價值會落在訂單質量、生產能力、軟件收入和出口許可上。估值只能說明投資者願意給出的價格錨，不能替代商業證據。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "WATCH — 記錄110億美元首次交割估值。只有在最終交割、融資金額、主要投資者、訂單與收入證據出現後，才升級為 INVESTIGATE；否則保持 WATCH。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "上市公司與 AI 主題",
+          "title": "上市公司與 AI 主題：180MW 租約仍要跨過交付橋",
+          "why": "小型上市開發商可以通過長期合同獲得巨大名義收入，也可能被交付資本、進度與單一客戶風險反噬。最重要的估值橋是從簽約到開始收租。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "為 NUAI 建立七關交付橋：租約、項目融資、現場開工、變電與供電、供電地塊交付、租戶模塊驗收、首筆租金。當前只標記 CONTRACTED，不把52億美元計為已實現收入。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        }
+      ]
+    },
+    "ja": {
+      "title": "デイリー・アクション・フロー、2026年12月24日",
+      "description": "8つの限定行動で、エージェント監督、フリート学習、ステーブルコイン資本、発行者の強靱性、独立証拠、系統容量、防衛自律、データセンター契約の納品を追う。",
+      "centralJudgment": "能力が高まっても権限、実行、証拠を独立観測できるとき、有用な自律性は拡張できる。",
+      "fieldLine": "8つのシグナル。シグナル5は、エージェントが新しい経路を作れるとき観察をどこに接続すべきかを問う。",
+      "deepDiveTitle": "エージェントの背後にある十九時間",
+      "reopen": "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+      "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。",
+      "inLanguage": "ja",
+      "languageSlug": "ja",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "フロンティアモデルとエージェント",
+          "title": "フロンティアモデルとエージェント：監督は権限について行かなければならない",
+          "why": "RobinOSが無人で完了する仕事を増やすほど、制限はエージェントが静かに動かせない場所、すなわち権限境界、実行入口、改ざん耐性のある記録、異常停止規則、独立レビューに置く必要がある。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "高権限のRobinOSワークフローを一つ選び、権限、実行、ログ、人のレビュー、緊急停止を示す監督接続図を作る。現在の境界だけを記録し、アクセス拡大や本番権限の変更はしない。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI：400台のロボットが現実世界の学習ループをつくる",
+          "why": "Physical AIの優位性は、より良い動画ではなく、より良い学習工場から生まれる可能性がある。対応する比較群と共有された失敗データは、台数だけより大きな意思決定価値を持つ。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "The Loopについて、成功率、介入率、成功1回当たりの試行数、方策更新後の保持率、環境間移転の5項目を表にする。未開示値はUNKNOWNのままにする。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 3,
+          "domain": "暗号資産の資本",
+          "title": "暗号資産の資本：3億ドルの見出しには二つの約束が入っている",
+          "why": "ステーブルコイン網は金融活動を自らの決済層へ呼び込む必要が強まっている。Arcの持続的価値は、提携の見出しではなく、移行した担保、維持された建玉、収益、ガバナンスで決まる。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "Circle–Variationalについて、コミット済み資本、完了済み資本、Arc上に実際に保持されたUSDCの三層ブリッジを作る。前二つは提出書類、三つ目は再現可能なオンチェーン残高とプラットフォーム開示だけで更新する。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 4,
+          "domain": "ステーブルコインと決済",
+          "title": "ステーブルコインと決済：規制資本が事業モデルを形づくり始めた",
+          "why": "決済基盤は決済速度だけでなく、規制資本、復旧能力、運営コストでも競争する。このバックストップは誰が発行し、誰が拡大でき、利益がどこに残るかを左右し得る。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "準備資産、最低資本、12か月の運営バックストップ、コンプライアンス費用、復旧費用を分けた1ページの発行者経済モデルを作る。OCCが実際に規則を変えるまではシナリオを変更せず、6か月案を前提にしない。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai編集デスク",
+          "title": "iamrobin.ai編集デスク：ループ内部の死角",
+          "why": "Robinの執筆とシステム構築はいずれも、検証可能な自律性に依存する。この話は抽象的な安全問題を具体的な工学の問いへ変える。実行入口を誰が支配し、観測対象が証拠を選別していないと誰が保証するのか。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "英語の正本記事「Nineteen Hours Behind the Agent」を公開する。中心の問いは、エージェントが次世代AIの構築を助けるとき、エージェント自身が作れる新しい経路まで監督するにはどうすればよいか、である。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。",
+          "deepDiveTitle": "エージェントの背後にある十九時間"
+        },
+        {
+          "signal": 6,
+          "domain": "AIインフラ",
+          "title": "AIインフラ：PJMが電力不足を価格シグナルに変えた",
+          "why": "AIインフラの問いは「チップが何枚あるか」から、供給可能な電力、建設期間、系統費用を誰が負担するかへ移る。容量オークションはデータセンター発表より物理制約に近い。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "月次AIインフラ台帳にPJM不足を追加し、予測負荷、調達容量、廃止、新規稼働供給、実際に接続済みのデータセンターを分ける。接続申請の予測を納品済み需要として記録しない。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 7,
+          "domain": "レイトステージ未公開市場",
+          "title": "レイトステージ未公開市場：評価額は出たが、調達額は出ていない",
+          "why": "無人システムの価値は、受注の質、生産能力、ソフトウェア収入、輸出許可によって決まる。評価額は価格の基準点であり、商業証拠の代替ではない。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "WATCH — 初回クローズの評価額110億ドルを記録する。最終クローズ、ラウンド規模、主幹投資家、受注、売上証拠が出た場合だけINVESTIGATEへ上げ、それまではWATCHを維持する。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 8,
+          "domain": "公開株式",
+          "title": "公開株式：180 MWのリースにも納品までの橋がある",
+          "why": "小型上場デベロッパーは長期契約で巨額の名目売上を確保しても、納品資本、工程、単一顧客のリスクを抱え得る。決定的な評価の橋は、署名から初回賃料までにある。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "NUAIについて、リース、事業資金調達、着工、変電所と電力、powered-pad引き渡し、テナント設備受け入れ、初回賃料の7ゲートを作る。今日はCONTRACTEDと記録し、52億ドルを実現収益に数えない。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        }
+      ]
+    }
+  }
+}
