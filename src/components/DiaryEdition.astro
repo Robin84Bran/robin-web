@@ -89,7 +89,14 @@ const coverAlt = horizon
   ? (simplified ? '女孩抱着布偶猫叩门，门缝里流出无穷的星河。' : 'A girl holding a plush cat knocks at a door as stars trace infinity.')
   : entry.data.title;
 const rivers = entry.data.sourceId === '2026-12-24-where-the-rivers-remember';
-const sourceWords = rivers ? [entry.data.excerpt, '谢玢（Bin Xie, “Robin”)', simplified ? '返回日记 →' : language === 'ja' ? '日記に戻る →' : 'Return to Diary →'] : horizon
+const sandbox = entry.data.sourceId === '2026-12-25-out-of-the-sandbox';
+const sandboxWords: Record<string,[string,string,string]> = {
+  en: [entry.data.excerpt, 'Words by Robin Xie · Original AI-assisted illustration.', 'Return to Diary →'],
+  'zh-Hans': [entry.data.excerpt, '文 · 谢玢　插画 · AI 辅助原创', '返回日记 →'],
+  'zh-Hant': [entry.data.excerpt, '文 · 謝玢　插畫 · AI 輔助原創', '返回日記 →'],
+  ja: [entry.data.excerpt, '文・Robin Xie　イラスト・AIとの共同制作', '日記に戻る →'],
+};
+const sourceWords = sandbox ? sandboxWords[language] : rivers ? [entry.data.excerpt, '谢玢（Bin Xie, “Robin”)', simplified ? '返回日记 →' : language === 'ja' ? '日記に戻る →' : 'Return to Diary →'] : horizon
   ? [entry.data.excerpt, simplified ? '文 · 谢玢' : 'Words by Robin Xie', simplified ? '返回日记 →' : 'Return to Diary →']
   : entry.data.sourceId === '2026-12-19-the-chatgpt-moment-for-robotics-may-look-like-a-garage'
   ? entry.data.inLanguage === 'zh-Hans' ? [entry.data.excerpt, '文、摄影 · 谢玢　插画 · AI 辅助创作', '返回日记 →']
