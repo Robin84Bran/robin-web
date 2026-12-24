@@ -6,8 +6,7 @@ import { traditionalSource, traditionalPath } from '../../../../lib/diaryScript'
 interface Props { entry: CollectionEntry<'diary'> }
 export async function getStaticPaths() {
   const entries = await getCollection('diary', ({data}) => !data.draft);
-  return entries.filter(entry => entry.data.inLanguage === 'zh-Hans' &&
-    traditionalSource(entries.filter(e => e.data.sourceId === entry.data.sourceId)) === entry
+  return entries.filter(entry => traditionalSource(entries.filter(e => e.data.sourceId === entry.data.sourceId)) === entry
   ).map(entry => ({
     params: { diaryBase: traditionalPath(entry).split('/').slice(3,-2).join('/') },
     props: { entry }

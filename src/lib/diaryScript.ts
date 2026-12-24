@@ -1,11 +1,13 @@
+import { diaryLanguage } from './editionMetadata';
 import { Converter } from 'opencc-js';
 import { parseFragment, serialize, type DefaultTreeAdapterMap } from 'parse5';
 import type { CollectionEntry } from 'astro:content';
 
 type Diary = CollectionEntry<'diary'>;
 export function traditionalSource(family: Diary[]) {
-  if (family.some(e => e.data.inLanguage === 'zh-Hant')) return;
-  return family.find(e => e.data.inLanguage === 'zh-Hans');
+  const lang = (e: Diary) => diaryLanguage(e.data.inLanguage, e.body ?? '', e.data.originalLanguage);
+  if (family.some(e => lang(e) === 'zh-Hant')) return;
+  return family.find(e => lang(e) === 'zh-Hans');
 }
 export function traditionalPath(source: Diary) {
   return new URL(source.data.canonical).pathname.replace(/(?:zh-hans\/)?$/, 'zh-hant/');
