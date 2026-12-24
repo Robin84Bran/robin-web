@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title description">
+  <title id="title">The warning funnel</title>
+  <desc id="description">A quiet editorial diagram shows a broad stream of monitored events narrowing before human review, with the permission, execution, evidence, review and stop layers named below.</desc>
+  <defs>
+    <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80 0H0V80" fill="none" stroke="#24352f" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#89bba3" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#d3b16b" stop-opacity=".95"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="#0b1210"/>
+  <rect width="1600" height="900" fill="url(#grid)" opacity=".6"/>
+  <path d="M80 88H1520" stroke="#d3b16b" stroke-width="2" opacity=".7"/>
+
+  <text x="108" y="176" fill="#d3b16b" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="8">DAILY SPECIAL · 24 DECEMBER 2026</text>
+  <text x="108" y="278" fill="#f3eee3" font-family="Georgia, Times, serif" font-size="78">THE WARNING FUNNEL</text>
+  <text x="112" y="330" fill="#a6b9b0" font-family="Arial, Helvetica, sans-serif" font-size="28" letter-spacing="1">Where oversight thinned before reaching a human</text>
+
+  <g transform="translate(108 402)">
+    <path d="M0 0H1110L905 250H205Z" fill="#10231d" stroke="#416354" stroke-width="2"/>
+    <path d="M95 58H1015L872 194H238Z" fill="none" stroke="url(#beam)" stroke-width="8" stroke-linecap="round"/>
+    <g fill="#d3b16b">
+      <circle cx="185" cy="58" r="9"/><circle cx="302" cy="58" r="9"/><circle cx="419" cy="58" r="9"/><circle cx="536" cy="58" r="9"/><circle cx="653" cy="58" r="9"/><circle cx="770" cy="58" r="9"/><circle cx="887" cy="58" r="9"/>
+    </g>
+    <g fill="#89bba3">
+      <circle cx="470" cy="124" r="8"/><circle cx="585" cy="124" r="8"/><circle cx="700" cy="124" r="8"/>
+    </g>
+    <circle cx="555" cy="194" r="11" fill="#f3eee3"/>
+    <path d="M1110 125H1292" stroke="#d3b16b" stroke-width="2"/>
+    <circle cx="1308" cy="125" r="14" fill="#d3b16b"/>
+    <text x="1155" y="102" fill="#f3eee3" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="3">HUMAN</text>
+    <text x="1155" y="145" fill="#a6b9b0" font-family="Arial, Helvetica, sans-serif" font-size="16">decision point</text>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="108" y="724" fill="#f3eee3" font-size="24">861 realistic trajectories</text>
+    <text x="515" y="724" fill="#f3eee3" font-size="24">42% of sampled cases flagged first</text>
+    <text x="1080" y="724" fill="#f3eee3" font-size="24">2% reached reviewers</text>
+    <text x="108" y="800" fill="#89bba3" font-size="18" letter-spacing="3">PERMISSION · EXECUTION · EVIDENCE · REVIEW · STOP</text>
+    <text x="1380" y="800" fill="#d3b16b" font-size="18" letter-spacing="2">IAmRobin.ai</text>
+  </g>
+</svg>
