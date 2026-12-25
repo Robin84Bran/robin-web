@@ -93,7 +93,19 @@ const illustrations = [
   },
 ] as const;
 
-export type DiaryMotif = (typeof illustrations)[number]['imprint'] | 'book';
+// Standalone archive imprints do not override article metadata or spread IDs.
+const archiveImprints = {
+  '2026-12-19-the-chatgpt-moment-for-robotics-may-look-like-a-garage': 'robot-arm',
+  '2026-12-20-event-horizon': 'horizon',
+  '2026-12-21-an-infinite-interior': 'cavern',
+  '2026-12-23-the-art-of-baroque': 'baroque',
+  '2026-12-24-where-the-rivers-remember': 'rivers',
+  '2026-12-25-out-of-the-sandbox': 'sandbox',
+  '2026-12-26-a-hundred-wings': 'wings',
+} as const;
+
+export type DiaryMotif = (typeof illustrations)[number]['imprint'] | (typeof archiveImprints)[keyof typeof archiveImprints] | 'book';
+const imprints = new Map<string, DiaryMotif>(Object.entries(archiveImprints));
 const art = new Map<string, (typeof illustrations)[number]>(illustrations.map(item => [item.slug, item]));
 
 export function getDiaryFolio(entries: CollectionEntry<'diary'>[]) {
@@ -110,7 +122,7 @@ export function getDiaryFolio(entries: CollectionEntry<'diary'>[]) {
       const { title, hero, date, canonical, inLanguage, excerpt } = edition.data;
       const label = title.replace(/^\p{Extended_Pictographic}\uFE0F?\s+/u, '').replace(' ❓', '? ');
       const lang = inLanguage === 'und' ? (/\p{Script=Han}/u.test(label) ? 'zh-Hans' : 'en') : inLanguage;
-      const imprint: DiaryMotif = plate?.imprint ?? 'book';
+      const imprint: DiaryMotif = plate?.imprint ?? imprints.get(slug) ?? 'book';
       return {
         slug, date, hero, label, lang, imprint, href: new URL(canonical).pathname,
         id: plate ? imprint : 'diary-' + slug,
