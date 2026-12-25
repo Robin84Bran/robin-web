@@ -558,6 +558,11 @@ Owner requested the wave in the shared English title for the Diary index and art
 Use each diary's published editions and inline owner text. Derive missing Traditional Chinese views at build time from Simplified Chinese, keeping existing Traditional pages. Verify all published family links after build.
 
 
+## 2026-12-24 · Local Diary archive
+
+Parent df27f369. Complete the 17 Diary families through December 24 with authored English, Japanese and Simplified Chinese, including Robin’s AIHK Chinese, plus existing or build-time traditional script. Never fall back to third-party translation on Diary pages. Editorial pass by AI, pending CI and release.
+
+
 ## 2026-12-25 · 🍎 Out of the Sandbox
 
 Owner-approved Christmas Diary in English and Chinese, with a Japanese literary translation, original unmodified poster, and linked primary-source reports. Traditional Chinese is generated from the Chinese edition using the existing language route. Requested production publication: 09:00 HKT (01:00 UTC) on December 25. Release verification pending.

@@ -30,6 +30,7 @@ const nightDefault = /^\/(?:zh-hans\/|zh-hant\/|ja\/)?(?:asymmetry(?:\/|$))/.tes
 <!doctype html>
 <html lang={language} data-theme-family="robin" data-site-theme={nightDefault ? 'night' : undefined} data-site-tone={nightDefault ? 'night' : undefined}>
   <head>
+    {path.startsWith('/meaning/diary/') && <meta name="google" content="notranslate" />}
     <script is:inline src="/theme/init.js"></script>
     <link rel="stylesheet" href="/theme/theme.css" />
     <script is:inline type="module" src="/theme/client.mjs"></script>
