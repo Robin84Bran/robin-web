@@ -1,0 +1,560 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-25",
+  "updated": "2026-12-25",
+  "signalCount": 8,
+  "briefingPath": "/ouroboros/202612/20261225/",
+  "actionItemPath": "/ouroboros/202612/20261225/action_item/",
+  "hero": "/daily-briefing/20261225/hero.webp",
+  "ogImage": "/daily-briefing/20261225/og.webp",
+  "actionHero": "/action-item/20261225/hero.webp",
+  "actions": [
+    {
+      "signal": 1,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "2026-12-23",
+      "visualLabel": "The product generates new audio from text and can synchronize it to visual cues, but it does not edit uploaded audio, imitate a person, clone voices, create singing or lyrics, or expose an API. Availability is limited to paid ChatGPT and Codex plans on web and desktop.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://deploymentsafety.openai.com/sound"
+        }
+      ]
+    },
+    {
+      "signal": 2,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-22",
+      "visualLabel": "This is a fourteen-day Level 2 trial on a 2.1-kilometre route with an operator and security staff aboard, not a driverless commercial deployment. Its roadside sensing and stop-or-resume decisions still require measured winter results.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.macnica.co.jp/en/public-relations/news/2026/150810/"
+        }
+      ]
+    },
+    {
+      "signal": 3,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-23",
+      "visualLabel": "The 23 December Bitcoin inflow followed two larger outflow days and left Monday-through-Wednesday Bitcoin flows at negative 274.1 million dollars. The 24 December rows were incomplete at cutoff and were not treated as settled data.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://farside.co.uk/btc/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://farside.co.uk/eth/"
+        }
+      ]
+    },
+    {
+      "signal": 4,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "2026-12-18",
+      "visualLabel": "Both entries are pending applications, not approvals. The GENIUS Act framework takes effect on 18 January 2027; timing, waiver scope and final charter outcomes remain unknown.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html"
+        }
+      ]
+    },
+    {
+      "signal": 5,
+      "deepDiveAvailable": true,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "2026-12-23",
+      "visualLabel": "The essay must distinguish generated audio from audio editing, a synchronized soundtrack from autonomous creative judgment, and availability inside ChatGPT or Codex from a public API.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://deploymentsafety.openai.com/sound"
+        },
+        {
+          "label": "Action Item",
+          "url": "https://iamrobin.ai/ouroboros/202612/20261225/action_item/"
+        }
+      ]
+    },
+    {
+      "signal": 6,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-18",
+      "visualLabel": "Resumed processing applies only to verified Batch Zero Base Load projects that satisfied Planning Guide Section 9.6. It does not establish an energization date, delivered megawatts or commercial operation for any project.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.ercot.com/services/comm/mkt_notices/M-E121826-01"
+        }
+      ]
+    },
+    {
+      "signal": 7,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-22",
+      "visualLabel": "The 26.8 billion yen extension combines 11.2 billion yen of equity with 15.6 billion yen of debt. The disclosed cumulative financing includes refinancing and committed credit lines; valuation, revenue and deployment metrics were not disclosed.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.mujin.co.jp/news/11736/"
+        }
+      ]
+    },
+    {
+      "signal": 8,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-24",
+      "visualLabel": "At cutoff the measure was enrolled and the President had said he would sign it, but the cited evidence did not establish that it had become law. Company impact depends on signature, implementation, licensing decisions and covered-product definitions.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://apnews.com/article/315ba62255081296ea4ecfecb404d7b1"
+        }
+      ]
+    }
+  ],
+  "editions": {
+    "en": {
+      "title": "Daily Action Flow, December 25, 2026",
+      "description": "Eight bounded actions track creative audio, winter autonomy, ETF flows, stablecoin licensing, editorial evidence, grid delivery, Physical AI financing and chip policy.",
+      "centralJudgment": "Capability becomes decision-worthy when a creator or investor can see the delivery boundary and measure what crosses it.",
+      "fieldLine": "Eight signals. Signal 5 explores what changes when a picture can help compose its own soundtrack.",
+      "deepDiveTitle": "When Sound Starts With a Picture",
+      "reopen": "Reopen the cited source and preserve its stated evidence limit before acting.",
+      "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING.",
+      "inLanguage": "en",
+      "languageSlug": "",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "Frontier models and agents ",
+          "title": "Frontier models and agents | The picture gains a soundtrack",
+          "why": "Robin can sketch sound for videos and explainers inside the same environment before deciding which ideas deserve formal production. The saved resource is iteration time, not taste or rights judgment.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Take one existing ten-second silent visual and generate three versions that vary only ambience, a key sound effect and spoken line. Record generation time, synchronization errors and manual corrections. Do not publish the test."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI ",
+          "title": "Physical AI | Winter autonomy begins at the roadside",
+          "why": "Autonomy in difficult environments may improve when the vehicle and the road share the judgment. Infrastructure sensing also adds maintenance, liability and network-reliability costs that a polished demo can hide.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Build a result card for human takeovers, snow-and-ice false alarms, stop triggers, restart time and completed runs. Keep it WATCH until results are published."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto capital ",
+          "title": "Crypto capital | One green day did not reverse the week",
+          "why": "Flows reveal whether institutional allocation persists beneath a holiday-market headline. The proper comparison is a complete week, product composition and continuity, not one colour on the table.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Record Monday-to-Wednesday totals and fund-level composition in the weekly allocation sheet. Wait for a complete December 24 row before updating the weekly conclusion; never turn missing values into zeros."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 4,
+          "domain": "Stablecoins and payments ",
+          "title": "Stablecoins and payments | The application queue becomes observable",
+          "why": "Payment-stablecoin competition will increasingly turn on licensing path, capital, operational resilience and banking relationships. A public queue provides a more reliable institutional clock than a marketing announcement.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Create an OCC application tracker with receipt date, application type, requested waiver, supplement, approval or withdrawal. Keep every undisclosed field UNKNOWN."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai editorial desk ",
+          "title": "iamrobin.ai editorial desk | When the scene learned to speak",
+          "why": "This directly affects Robin's videos, motion graphics and explanatory work. It lowers the cost of testing an idea and makes the gap between generated and publishable output easier to inspect.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Publish the English canonical article “When the Scene Learned to Speak.” Its central question is: what changes when the same workspace can see a scene and generate synchronized sound, while still being unable to edit recorded audio?"
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING.",
+          "deepDiveTitle": "When Sound Starts With a Picture"
+        },
+        {
+          "signal": 6,
+          "domain": "AI infrastructure ",
+          "title": "AI infrastructure | ERCOT reopens a bounded gate",
+          "why": "AI-infrastructure valuations often present queued capacity as delivered capacity. ERCOT's change advances a defined cohort without removing grid, construction or customer risk.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Add four states to the Texas AI-power ledger: VERIFIED, PROCESSING, AUTHORIZED and ENERGIZED. Move eligible Batch Zero requests only to PROCESSING today."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 7,
+          "domain": "Late-stage private markets ",
+          "title": "Late-stage private markets | Mujin financed with equity and debt",
+          "why": "Capital quality in Physical AI should be read through financing structure and repeatable deployment. Debt can reduce equity dilution while bringing execution and cash-flow requirements forward.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "WATCH — record ¥11.2 billion of equity separately from ¥15.6 billion of debt. Upgrade to INVESTIGATE only when valuation, revenue, deployment scale and renewal evidence appear."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 8,
+          "domain": "Public equities ",
+          "title": "Public equities | Chip controls await one legal state",
+          "why": "Once export policy enters a statutory process, revenue scenarios need to move from speeches to products, customers, regions and licence probabilities. One status word can change the valuation model.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Build a four-column chip-policy bridge: enrolled, signed, implemented and licensed outcomes. Mark only enrolled and announced intent to sign today."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "每日行动流，2026年12月25日",
+      "description": "八项有边界的行动，跟踪创意音频、冬季自治、ETF 资金流、稳定币牌照、编辑证据、电网交付、Physical AI 融资与芯片政策。",
+      "centralJudgment": "当创作者或投资者能看见交付边界，并测量究竟有什么跨过去时，能力才拥有决策价值。",
+      "fieldLine": "八个信号。信号5探索：当画面可以参与编写自己的声轨，创作会发生什么变化？",
+      "deepDiveTitle": "当声音从画面开始",
+      "reopen": "行动前重新打开所引来源，并保留其明示的证据限制。",
+      "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。",
+      "inLanguage": "zh-Hans",
+      "languageSlug": "zh-hans",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型与代理",
+          "title": "前沿模型与代理｜画面开始拥有声音",
+          "why": "Robin 的视频与解释型内容可以在同一工作环境里先完成可审阅的声音草图，再决定哪些部分值得进入正式制作。节省的是往返时间，不是品味与版权判断。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "用一段现有的10秒无声视觉片段生成三个版本，只改变环境声、关键音效与对白层。记录生成时间、同步误差和人工修改点，不发布成品。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "具身智能",
+          "title": "具身智能｜冬季自治从路侧开始",
+          "why": "复杂环境中的自治能力可能来自车辆与道路共同承担判断，而非把所有智能塞进一台机器。基础设施型感知也带来维护、责任与网络可靠性的新成本。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "建立一张试验结果卡，只记录人工接管、冰雪误报、停车触发、恢复时间和班次完成率。没有公开结果前保持 WATCH。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto 资本",
+          "title": "Crypto 资本｜一个绿色交易日没有扭转资金周",
+          "why": "资金流比节日行情标题更能说明机构配置是否持续。正确比较对象是完整周、产品结构和持续性，而非一个颜色。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "在周度资产配置表中记录周一至周三的净流量与产品分项；等12月24日完整后再更新周结论，禁止用未结算行补零。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "稳定币与支付",
+          "title": "稳定币与支付｜申请队列终于变得可观察",
+          "why": "支付稳定币竞争将越来越取决于牌照路径、资本、运营韧性与银行关系。公开队列提供了比宣传稿更可靠的制度进度表。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "建立 OCC 申请跟踪器，分别记录收件日、申请类型、豁免请求、补件、批准或撤回。所有未披露栏位保持 UNKNOWN。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 编辑台",
+          "title": "iamrobin.ai 编辑台｜当画面学会开口",
+          "why": "这直接影响 Robin 的视频、动态图形与解释型内容。它可以降低验证创意的成本，同时让“生成完成”与“可以发布”之间的差异更容易被看见。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "发布英文正典文章《When the Scene Learned to Speak》。核心问题是：同一工作台能看见画面并生成同步声音、却不能编辑录音时，创作流程究竟改变了什么？"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。",
+          "deepDiveTitle": "当声音从画面开始"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基础设施",
+          "title": "AI 基础设施｜ERCOT 重新打开一个受限入口",
+          "why": "AI 基础设施估值常把排队容量写成交付容量。ERCOT 的通知提供了一个更准确的状态变化，但没有消除电网、建设或客户风险。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "在德州 AI 电力账本中加入四级状态：VERIFIED、PROCESSING、AUTHORIZED、ENERGIZED。今天只把符合条件的 Batch Zero 队列更新为 PROCESSING。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "一级市场",
+          "title": "一级市场｜Mujin 的融资同时包含股权与债务",
+          "why": "Physical AI 的资本质量要从融资结构与可复制部署看，而非只看总额。债务可以降低股权稀释，也会把执行与现金流要求提前。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "WATCH — 分开记录112亿日元股权与156亿日元债务。只有在估值、收入、交付规模与续约证据出现后，才升级为 INVESTIGATE。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "公开市场",
+          "title": "公开市场｜芯片管制还差最后一个法律状态",
+          "why": "当出口政策进入法定流程，收入情景需要从口头声明转向产品、客户、地区与许可概率。状态词本身会改变估值判断。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "建立一个四栏芯片政策桥：enrolled、signed、implemented、licensed outcomes。今天只标记 enrolled 与 announced intent to sign。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "每日行動流，2026年12月25日",
+      "description": "八項有邊界的行動，跟蹤創意音頻、冬季自治、ETF 資金流、穩定幣牌照、編輯證據、電網交付、Physical AI 融資與芯片政策。",
+      "centralJudgment": "當創作者或投資者能看見交付邊界，並測量究竟有甚麼跨過去時，能力才擁有決策價值。",
+      "fieldLine": "八個訊號。訊號5探索：當畫面可以參與編寫自己的聲軌，創作會發生甚麼變化？",
+      "deepDiveTitle": "當聲音從畫面開始",
+      "reopen": "行動前重新開啟所引來源，並保留其明示的證據限制。",
+      "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。",
+      "inLanguage": "zh-Hant",
+      "languageSlug": "zh-hant",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型與代理",
+          "title": "前沿模型與代理｜畫面開始擁有聲音",
+          "why": "Robin 的影片與解釋型內容可以在同一工作環境裡先完成可審閱的聲音草圖，再決定哪些部分值得進入正式製作。節省的是往返時間，不是品味與版權判斷。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "用一段現有的10秒無聲視覺片段生成三個版本，只改變環境聲、關鍵音效與對白層。記錄生成時間、同步誤差和人工修改點，不發佈成品。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "具身智能",
+          "title": "具身智能｜冬季自治從路側開始",
+          "why": "複雜環境中的自治能力可能來自車輛與道路共同承擔判斷，而非把所有智能塞進一臺機器。基礎設施型感知也帶來維護、責任與網絡可靠性的新成本。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "建立一張試驗結果卡，只記錄人工接管、冰雪誤報、停車觸發、恢復時間和班次完成率。沒有公開結果前保持 WATCH。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto 資本",
+          "title": "Crypto 資本｜一個綠色交易日沒有扭轉資金周",
+          "why": "資金流比節日行情標題更能說明機構配置是否持續。正確比較對象是完整週、產品結構和持續性，而非一個顏色。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "在周度資產配置表中記錄週一至週三的淨流量與產品分項；等12月24日完整後再更新周結論，禁止用未結算行補零。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "穩定幣與支付",
+          "title": "穩定幣與支付｜申請隊列終於變得可觀察",
+          "why": "支付穩定幣競爭將越來越取決於牌照路徑、資本、運營韌性與銀行關係。公開隊列提供了比宣傳稿更可靠的制度進度表。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "建立 OCC 申請跟蹤器，分別記錄收件日、申請類型、豁免請求、補件、批准或撤回。所有未披露欄位保持 UNKNOWN。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 編輯臺",
+          "title": "iamrobin.ai 編輯臺｜當畫面學會開口",
+          "why": "這直接影響 Robin 的影片、動態圖形與解釋型內容。它可以降低驗證創意的成本，同時讓“生成完成”與“可以發佈”之間的差異更容易被看見。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "發佈英文正典文章《When the Scene Learned to Speak》。核心問題是：同一工作臺能看見畫面並生成同步聲音、卻不能編輯錄音時，創作流程究竟改變了什麼？"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。",
+          "deepDiveTitle": "當聲音從畫面開始"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基礎設施",
+          "title": "AI 基礎設施｜ERCOT 重新打開一個受限入口",
+          "why": "AI 基礎設施估值常把排隊容量寫成交付容量。ERCOT 的通知提供了一個更準確的狀態變化，但沒有消除電網、建設或客戶風險。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "在德州 AI 電力賬本中加入四級狀態：VERIFIED、PROCESSING、AUTHORIZED、ENERGIZED。今天只把符合條件的 Batch Zero 隊列更新為 PROCESSING。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "一級市場",
+          "title": "一級市場｜Mujin 的融資同時包含股權與債務",
+          "why": "Physical AI 的資本質量要從融資結構與可複製部署看，而非只看總額。債務可以降低股權稀釋，也會把執行與現金流要求提前。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "WATCH — 分開記錄112億日元股權與156億日元債務。只有在估值、收入、交付規模與續約證據出現後，才升級為 INVESTIGATE。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "公開市場",
+          "title": "公開市場｜芯片管制還差最後一個法律狀態",
+          "why": "當出口政策進入法定流程，收入情景需要從口頭聲明轉向產品、客戶、地區與許可概率。狀態詞本身會改變估值判斷。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "建立一個四欄芯片政策橋：enrolled、signed、implemented、licensed outcomes。今天只標記 enrolled 與 announced intent to sign。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        }
+      ]
+    },
+    "ja": {
+      "title": "デイリー・アクション・フロー、2026年12月25日",
+      "description": "8つの限定行動で、創作音声、冬季自律、ETFフロー、ステーブルコイン免許、編集証拠、系統納品、Physical AI資金調達、半導体政策を追う。",
+      "centralJudgment": "制作者や投資家が納品境界を見て、何がそこを越えたか測れるとき、能力は意思決定価値を持つ。",
+      "fieldLine": "8つのシグナル。シグナル5は、映像が自分のサウンドトラック作りに参加すると何が変わるかを探る。",
+      "deepDiveTitle": "音が映像から始まるとき",
+      "reopen": "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+      "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。",
+      "inLanguage": "ja",
+      "languageSlug": "ja",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "フロンティアモデルとエージェント",
+          "title": "フロンティアモデルとエージェント｜映像が音を持ち始めた",
+          "why": "Robinは動画や解説作品の音を同じ環境で試作し、正式制作に進める案を選べる。節約できるのは反復時間であり、審美眼や権利判断ではない。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "既存の10秒の無音映像を一つ選び、環境音、主要効果音、台詞だけを変えた3案を作る。生成時間、同期ずれ、手作業の修正点を記録し、テストは公開しない。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI",
+          "title": "Physical AI｜冬の自律走行は路側から始まる",
+          "why": "難しい環境の自律性は、車と道路が判断を分担することで向上する可能性がある。路側センシングには保守、責任分界、通信信頼性という新しい費用も伴う。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "人の介入、雪氷の誤検知、停止判断、再開時間、運行完了率だけを記録する結果表を作る。公開結果が出るまではWATCHとする。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 3,
+          "domain": "暗号資産の資本",
+          "title": "暗号資産の資本｜一日の流入では週の流出は覆らない",
+          "why": "休日相場の見出しの下で機関配分が続いているかは、資金フローが教える。比較すべきは一色の数字ではなく、完結した週、商品別構成、持続性だ。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "週次配分表に月曜から水曜の合計と商品別内訳を記録する。12月24日の行が完成してから週の判断を更新し、欠損をゼロに置き換えない。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 4,
+          "domain": "ステーブルコインと決済",
+          "title": "ステーブルコインと決済｜申請の列が観測可能になった",
+          "why": "決済用ステーブルコインの競争は、免許経路、資本、運営強靱性、銀行関係で決まる比重が高まる。公開された申請列は宣伝文句より確かな制度時計になる。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "受領日、申請種類、免除要求、追加資料、承認または撤回を記録するOCC申請トラッカーを作る。未開示欄はUNKNOWNのままにする。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai編集デスク",
+          "title": "iamrobin.ai編集デスク｜シーンが話し始めたとき",
+          "why": "Robinの動画、モーショングラフィックス、解説制作に直結する。アイデア検証の費用を下げ、生成済みと公開可能の差を見つけやすくする。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "英語正本記事「When the Scene Learned to Speak」を公開する。中心の問いは、同じ作業面がシーンを見て同期音を作れる一方、録音編集はできないとき、創作工程の何が変わるのか、である。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。",
+          "deepDiveTitle": "音が映像から始まるとき"
+        },
+        {
+          "signal": 6,
+          "domain": "AIインフラ",
+          "title": "AIインフラ｜ERCOTが限定された入口を開き直した",
+          "why": "AIインフラの評価では、待機中容量が納品済み容量のように語られやすい。ERCOTの変更は定義された案件群を前進させたが、系統、建設、顧客のリスクは残る。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "テキサスAI電力台帳にVERIFIED、PROCESSING、AUTHORIZED、ENERGIZEDの四状態を加える。今日は対象Batch Zero申請だけをPROCESSINGへ移す。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 7,
+          "domain": "レイトステージ未公開市場",
+          "title": "レイトステージ未公開市場｜Mujinは株式と負債で調達した",
+          "why": "Physical AIの資本の質は、総額より調達構造と反復可能な導入で読むべきだ。負債は株式希薄化を抑え得る一方、実行とキャッシュフローの要求を早める。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "WATCH — 株式112億円と負債156億円を分けて記録する。評価額、売上高、展開規模、更新実績が出たときだけINVESTIGATEへ上げる。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 8,
+          "domain": "公開株式",
+          "title": "公開株式｜半導体規制は最後の法的状態を待つ",
+          "why": "輸出政策が法定手続きへ入れば、売上シナリオは演説から製品、顧客、地域、許可確率へ移す必要がある。一つの状態語が評価モデルを変える。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "enrolled、signed、implemented、licensed outcomesの四列で半導体政策ブリッジを作る。今日はenrolledと署名意思の表明だけを記録する。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        }
+      ]
+    }
+  }
+}
