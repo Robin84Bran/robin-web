@@ -566,3 +566,11 @@ Parent df27f369. Complete the 17 Diary families through December 24 with authore
 ## 2026-12-25 · 🍎 Out of the Sandbox
 
 Owner-approved Christmas Diary in English and Chinese, with a Japanese literary translation, original unmodified poster, and linked primary-source reports. Traditional Chinese is generated from the Chinese edition using the existing language route. Requested production publication: 09:00 HKT (01:00 UTC) on December 25. Release verification pending.
+
+## 2026-12-26 — 🐅 A Hundred Wings / 百翼成风 (scheduled release)
+
+- Status: **STAGED — owner-approved English and expanded Chinese; Japanese literary edition prepared. Production held until 2026-12-26 09:00 HKT.**
+- Branch: `diary/2026-12-26-a-hundred-wings`; baseline main: `029f31daeca7f11be4ab85351bd10b12426eff62`.
+- Three authored manuscripts; existing Traditional Chinese glyph-conversion route supplies the fourth edition. No Google Translate for authored editions.
+- Original AI-assisted cover, six owner photographs, three credited public-domain archive illustrations; conceptual network and statistical illustrations, historical chronology and source notes.
+- Release, production build, and live route receipts pending; append actual verified results after publication.
