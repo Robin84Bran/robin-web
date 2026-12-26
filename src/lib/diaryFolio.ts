@@ -95,6 +95,7 @@ const illustrations = [
 
 // Standalone archive imprints do not override article metadata or spread IDs.
 const archiveImprints = {
+  '2026-04-07-four-generations-beneath-one-sky': 'jiangnan-bridge',
   '2026-12-19-the-chatgpt-moment-for-robotics-may-look-like-a-garage': 'robot-arm',
   '2026-12-20-event-horizon': 'horizon',
   '2026-12-21-an-infinite-interior': 'cavern',
