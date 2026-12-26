@@ -584,3 +584,11 @@ Owner-approved retrospective Diary dated December 23, 2026, from baseline 1d1d68
 - Three authored manuscripts; existing Traditional Chinese glyph-conversion route supplies the fourth edition. No Google Translate for authored editions.
 - Original AI-assisted cover, six owner photographs, three credited public-domain archive illustrations; conceptual network and statistical illustrations, historical chronology and source notes.
 - Release, production build, and live route receipts pending; append actual verified results after publication.
+
+
+### Production verification · 2026-12-26 09:11 HKT
+
+- PR #576 merged at 09:06:03 HKT as `d0c058e0526b53f063dbcb70d90e5bf8ae95fd6d`. The three authored locale files and ten images match the approved Git blobs at `a23e411024e058cf773f34f7936c46ce7a7797f1`.
+- [PR verify](https://github.com/Robin84Bran/robin-web/actions/runs/51874645953), [main verify](https://github.com/Robin84Bran/robin-web/actions/runs/51875109548) and [Cloudflare Workers build](https://github.com/Robin84Bran/robin-web/runs/160381188034) succeeded.
+- HTTPS GET returned 200 for [English](https://iamrobin.ai/meaning/diary/202612/2026-12-26-a-hundred-wings/), Simplified Chinese (`zh-hans/`), Traditional Chinese (`zh-hant/`) and Japanese (`ja/`). Verified localized titles and prose, all 12 reciprocal language links, and the December 26 Diary archive entry and wings imprint reference.
+- All four editions referenced the same ten images. Each returned HTTP 200, decoded successfully and matched its approved Git blob SHA.
