@@ -602,3 +602,7 @@ PR #585, baseline e61d5b0fc70006da9947b7ff8589c37d6874749f. Japanese literary tr
 ## 2026-12-27 · 🍄 The Republic of Mushrooms — cover art
 
 Owner-approved replacement of the portrait-based cover with an original horizontal mycelium-network artwork (1600 × 900 WebP). All manuscripts, dates, timeline, archive imprint, eight Taipei photographs and two character portraits remain unchanged; Flowers of Freedom remains in the body. Baseline `64e6570d60d08670f7967922653bafa465f9a8dc` (PR #585). Release verification to be recorded in the cover-update PR conversation.
+
+## 2026-12-27 · ❤️ Four Generations Beneath One Sky
+
+Owner-approved retrospective dated April 7, 2026, covering Ma’anshan and Suzhou (April 7–9). Preserve the approved English and Simplified Chinese manuscripts; add a literary Japanese edition and existing build-time Traditional Chinese conversion. Original Jiangnan watercolor cover, eight owner photographs in three chronological galleries (six matched portrait crops, two intact landscape memorial photographs), and a new bridge archive imprint. Baseline `71cacb9ce9a5085c29c0d9c478912cdd003bbae0`. Live release receipt to follow in the PR conversation.
