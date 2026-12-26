@@ -102,6 +102,7 @@ const archiveImprints = {
   '2026-12-24-where-the-rivers-remember': 'rivers',
   '2026-12-25-out-of-the-sandbox': 'sandbox',
   '2026-12-26-a-hundred-wings': 'wings',
+  '2026-12-27-in-our-own-image': 'reflection',
 } as const;
 
 export type DiaryMotif = (typeof illustrations)[number]['imprint'] | (typeof archiveImprints)[keyof typeof archiveImprints] | 'book';
