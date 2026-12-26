@@ -592,3 +592,9 @@ Owner-approved retrospective Diary dated December 23, 2026, from baseline 1d1d68
 - [PR verify](https://github.com/Robin84Bran/robin-web/actions/runs/51874645953), [main verify](https://github.com/Robin84Bran/robin-web/actions/runs/51875109548) and [Cloudflare Workers build](https://github.com/Robin84Bran/robin-web/runs/160381188034) succeeded.
 - HTTPS GET returned 200 for [English](https://iamrobin.ai/meaning/diary/202612/2026-12-26-a-hundred-wings/), Simplified Chinese (`zh-hans/`), Traditional Chinese (`zh-hant/`) and Japanese (`ja/`). Verified localized titles and prose, all 12 reciprocal language links, and the December 26 Diary archive entry and wings imprint reference.
 - All four editions referenced the same ten images. Each returned HTTP 200, decoded successfully and matched its approved Git blob SHA.
+
+## 2026-12-26 · 🍄 The Republic of Mushrooms
+
+Owner-approved retrospective filed under October 5, 2026. English and Simplified Chinese manuscripts, intellectual timeline with later recollections, eight Taipei photographs, two illustrated character portraits with notes on their inspirations, and a mushroom archive imprint. The cover uses Flowers of Freedom.
+
+PR #585, baseline e61d5b0fc70006da9947b7ff8589c37d6874749f. Japanese literary translation added for the four-edition archive, with Traditional Chinese generated at build time. Production verification to follow in the PR conversation.
