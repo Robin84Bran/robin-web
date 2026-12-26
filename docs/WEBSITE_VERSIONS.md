@@ -598,3 +598,7 @@ Owner-approved retrospective Diary dated December 23, 2026, from baseline 1d1d68
 Owner-approved retrospective filed under October 5, 2026. English and Simplified Chinese manuscripts, intellectual timeline with later recollections, eight Taipei photographs, two illustrated character portraits with notes on their inspirations, and a mushroom archive imprint. The cover uses Flowers of Freedom.
 
 PR #585, baseline e61d5b0fc70006da9947b7ff8589c37d6874749f. Japanese literary translation added for the four-edition archive, with Traditional Chinese generated at build time. Production verification to follow in the PR conversation.
+
+## 2026-12-27 · 🍄 The Republic of Mushrooms — cover art
+
+Owner-approved replacement of the portrait-based cover with an original horizontal mycelium-network artwork (1600 × 900 WebP). All manuscripts, dates, timeline, archive imprint, eight Taipei photographs and two character portraits remain unchanged; Flowers of Freedom remains in the body. Baseline `64e6570d60d08670f7967922653bafa465f9a8dc` (PR #585). Release verification to be recorded in the cover-update PR conversation.
