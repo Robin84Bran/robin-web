@@ -1,0 +1,552 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-26",
+  "updated": "2026-12-26",
+  "signalCount": 8,
+  "briefingPath": "/ouroboros/202612/20261226/",
+  "actionItemPath": "/ouroboros/202612/20261226/action_item/",
+  "hero": "/daily-briefing/20261226/hero.webp",
+  "ogImage": "/daily-briefing/20261226/og.webp",
+  "actionHero": "/action-item/20261226/hero.webp",
+  "actions": [
+    {
+      "signal": 1,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "2026-12-21",
+      "visualLabel": "The release is five days old and selected under the quiet-day hierarchy. Anthropic reports product and benchmark improvements; those claims do not establish Robin-specific productivity without a matched task test. High-risk requests can be redirected to earlier models.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.anthropic.com/claude/sonnet"
+        }
+      ]
+    },
+    {
+      "signal": 2,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "2026-12-23",
+      "visualLabel": "Site acceptance establishes installation and integration against the shipyard's acceptance criteria. HII did not publish cycle time, quality defect rate, uptime, worker-hours saved, fleet scale or production economics.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.hii.com/news/hii-and-graymatter-robotics-deploy-first-physical-ai-capability-at-ingalls-shipbuilding"
+        }
+      ]
+    },
+    {
+      "signal": 3,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-24",
+      "visualLabel": "Christmas Eve was a shortened U.S. trading session and December 25 was a market holiday. A strong positive day does not establish persistent allocation or identify the investors behind creations.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://farside.co.uk/btc/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://farside.co.uk/eth/"
+        }
+      ]
+    },
+    {
+      "signal": 4,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-26",
+      "visualLabel": "Quiet is not zero activity. The finding is bounded to reopened public regulator and payment-network sources before cutoff; it does not establish that no private filing, transaction or unpublished supervisory step occurred.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/html/2026-25361.htm"
+        }
+      ]
+    },
+    {
+      "signal": 5,
+      "deepDiveAvailable": true,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "2026-12-23",
+      "visualLabel": "The essay must distinguish acceptance from scaled production, operator distance from human removal, and a safety improvement from proven throughput or financial return.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.hii.com/news/hii-and-graymatter-robotics-deploy-first-physical-ai-capability-at-ingalls-shipbuilding"
+        },
+        {
+          "label": "Action Item",
+          "url": "https://iamrobin.ai/ouroboros/202612/20261226/action_item/"
+        }
+      ]
+    },
+    {
+      "signal": 6,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "2026-12-25",
+      "visualLabel": "These are budget proposal amounts, not delivered investment or measured industrial output. The document separates ordinary budget authority from larger figures that include multi-year national-treasury commitments.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/07.pdf"
+        }
+      ]
+    },
+    {
+      "signal": 7,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-24",
+      "visualLabel": "The filing confirms the first tranche, not the full 150 million dollars. It does not disclose valuation, revenue, customer concentration or the conditions and timing for the remaining capital.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://nsearchives.nseindia.com/corporate/PFOCUS_24122026121457_PFLReg30Multiples24122026.pdf"
+        }
+      ]
+    },
+    {
+      "signal": 8,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-24",
+      "visualLabel": "The 10 billion dollars is a commitment ceiling and capital-call reserve, not money already deployed. The outside manager, holdings, geography, returns and exact draw schedule remain undisclosed or changeable.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://news.skhynix.com/en/sk-hynix-launches-ai-company-focusing-on-ai-solutions/"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://en.yna.co.kr/view/AEN20261224000800320"
+        }
+      ]
+    }
+  ],
+  "editions": {
+    "en": {
+      "title": "Daily Action Flow, December 26, 2026",
+      "description": "Eight bounded actions track frontier models, shipyard Physical AI, ETF flows, stablecoin regulation, editorial evidence, Japan’s AI budget, private funding and semiconductor investment.",
+      "centralJudgment": "Launch, acceptance, appropriation and delivery are four different forms of evidence.",
+      "fieldLine": "Eight signals. Signal 5 asks what site acceptance proves before production economics are public.",
+      "deepDiveTitle": "The Robot Inside the Blast Booth",
+      "reopen": "Reopen the cited source and preserve its stated evidence limit before acting.",
+      "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING.",
+      "inLanguage": "en",
+      "languageSlug": "",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "Frontier models and agents ",
+          "title": "Frontier models and agents | Stronger daily models enter the same price band",
+          "why": "If a same-priced model reads long material, uses tools and serves as a subagent more reliably, the cost of a completed workflow can fall. The gain still needs a matched task, input and acceptance standard.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Re-run one completed code-review task with Sonnet 5.6 and the current baseline. Compare only genuine findings, false positives, human correction time and total cost."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI and robotics ",
+          "title": "Physical AI and robotics | The robot passed the shipyard gate",
+          "why": "Physical AI value is easily inflated by a vivid video. A stronger evidence ladder runs from lab demo to factory test, site acceptance, stable production and repeatable economics. HII crossed the third rung.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Create a five-field result card for time per component, rework rate, availability, worker exposure inside the hazard zone and output per shift. Record ACCEPTED, not SCALED, until comparable before-and-after data appear."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto capital ",
+          "title": "Crypto capital | Christmas Eve brought a strong inflow",
+          "why": "Fund-level composition and a complete week distinguish broad allocation from a brief rebound driven by a few products. The fact here is fund creation, not a price forecast.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Freeze December 21–24 daily and fund-level Bitcoin and Ether flows in the weekly sheet. Wait for the December 28 reopening before judging persistence."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 4,
+          "domain": "Stablecoins and payments ",
+          "title": "Stablecoins and payments | Today's signal is quiet",
+          "why": "Payment rails are especially vulnerable to recycled headlines that manufacture false speed. Recording no new evidence protects the regulatory clock and keeps yesterday's pending state from becoming today's progress.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Maintain a January 18 watchlist. Change state only for an approval, withdrawal, supplement, final AML/CFT rule or actual issuance; otherwise keep the lane on WATCH."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai editorial desk ",
+          "title": "iamrobin.ai editorial desk | What acceptance still has to prove",
+          "why": "Robin's Physical AI research needs firmer language than “a robot moved on video.” Site acceptance is a meaningful threshold. Scale, quality and return must be earned by later evidence.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Publish the English canonical article “The Robot Passed the Shipyard Gate.” Ask: what have we learned when a Physical AI system passes site acceptance and moves people outside a hazard zone, while its production economics remain unpublished?"
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING.",
+          "deepDiveTitle": "The Robot Inside the Blast Booth"
+        },
+        {
+          "signal": 6,
+          "domain": "AI infrastructure ",
+          "title": "AI infrastructure | Japan separates models, chips and robots on the ledger",
+          "why": "Public capital for AI infrastructure is moving from broad vision into traceable programmes. Separate ledgers make it possible to compare appropriations, procurement, capacity and use later.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Build a Japan AI capital bridge with annual budget, multi-year commitment ceiling, cash disbursed, contracts signed and capability delivered. Enter only the budget layer today."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 7,
+          "domain": "Late-stage private markets ",
+          "title": "Late-stage private markets | Brahma received the first tranche, not the whole round",
+          "why": "Private-market headlines often collapse a total commitment into cash. Separating the signed round from funded capital gives a better view of the runway actually received.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Add committed, conditions satisfied, funded and remaining columns to the financing ledger. Record only $65 million as funded for Brahma AI today."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 8,
+          "domain": "Public equities ",
+          "title": "Public equities | SK hynix set a $10 billion ceiling",
+          "why": "A leading AI-memory supplier is turning part of its cash generation into broader AI and semiconductor exposure. For shareholders, governance, targets, fees, returns and transparency alongside core capital spending matter more than the ceiling alone.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Create a quarterly capital-call table for cash contributed, manager, asset class, disclosed holdings, fees, return and core capex. Keep the state COMMITTED until the first cash call appears."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "每日行动流，2026年12月26日",
+      "description": "八项有边界的行动，跟踪前沿模型、船厂 Physical AI、ETF 资金流、稳定币监管、编辑证据、日本 AI 预算、私人融资与半导体投资。",
+      "centralJudgment": "发布、验收、拨款与交付，是四种不同的证据。",
+      "fieldLine": "八个信号。信号5追问：在生产经济性公开之前，现场验收究竟证明了什么？",
+      "deepDiveTitle": "爆破间里的机器人",
+      "reopen": "行动前重新打开所引来源，并保留其明示的证据限制。",
+      "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。",
+      "inLanguage": "zh-Hans",
+      "languageSlug": "zh-hans",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型与代理",
+          "title": "前沿模型与代理｜更强的日常模型进入同一价格带",
+          "why": "当同价模型更可靠地阅读长材料、调用工具和担任子代理，工作流的单位成本可能下降。收益仍要用同一任务、同一输入和同一验收标准来测。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "选择一个已完成的代码审阅任务，用 Sonnet 5.6 与现有基线各跑一次。只比较发现的真实问题、误报、人工修正时间与总成本，不用排行榜替代结果。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI 与机器人",
+          "title": "Physical AI 与机器人｜机器人通过了造船厂的门",
+          "why": "Physical AI 的价值经常被视频热度放大。一个更好的证据阶梯是：实验室演示、工厂测试、现场验收、稳定生产、可复制经济性。HII 今天跨过了第三阶。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "为这项部署建立五项结果卡：单位构件处理时间、返工率、可用率、危险区人工暴露时间与每班产量。没有同口径前后数据前，只记录 ACCEPTED，不写成 SCALED。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto 资本",
+          "title": "Crypto 资本｜圣诞前夕出现强劲流入",
+          "why": "同时观察逐基金构成与完整周，可以区分广泛配置与少数产品推动的短暂回流。这里的事实是资金创建，不是价格预测。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "把12月21日至24日 Bitcoin 与 Ether 的逐日、逐基金流量冻结进周度表；等12月28日市场恢复后，再判断这次回流是否持续。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "稳定币与支付",
+          "title": "稳定币与支付｜今天的信号是安静",
+          "why": "支付轨道最容易被重复新闻制造虚假速度。把“没有新证据”单独记录，能保护监管时钟，也避免把昨日的 pending 写成今日的 progress。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "维持一个1月18日观察清单，只在出现批准、撤回、补件、最终 AML/CFT 规则或实际发行时更新状态；其余保持 WATCH。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 编辑台",
+          "title": "iamrobin.ai 编辑台｜验收之后，还要证明什么",
+          "why": "Robin 的 Physical AI 研究需要一种比“会动的视频”更坚实的语言。现场验收是重要里程碑；规模、质量与回报要由后续证据赢得。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "发布英文正典文章《The Robot Passed the Shipyard Gate》。核心问题是：当一套 Physical AI 系统通过现场验收、把人移出危险区，但生产经济性仍未公开时，我们究竟学到了什么？"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。",
+          "deepDiveTitle": "爆破间里的机器人"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基础设施",
+          "title": "AI 基础设施｜日本把模型、芯片与机器人分开记账",
+          "why": "AI 基础设施的公共资本正在从笼统愿景转向可追踪项目。分开记账，才能以后比较投入、采购、产能与实际使用。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "建立一张日本 AI 产业资本桥，分开记录年度预算、含多年承诺额度、实际拨款、已签合同与已交付能力。今天只录入预算层。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "一级市场",
+          "title": "一级市场｜Brahma AI 收到的是第一笔，不是全部",
+          "why": "一级市场标题常把总承诺当作现金。把签约总额与已融资金额分开，能更准确判断公司实际获得的跑道。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "在融资账本中建立 committed、conditions satisfied、funded 与 remaining 四栏；Brahma AI 今天只把6,500万美元记为 funded。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "公开市场",
+          "title": "公开市场｜SK hynix 设定了100亿美元的投资上限",
+          "why": "一家 AI 内存龙头正在把部分现金流转成更广的 AI 与半导体敞口。对股东而言，关键不是上限有多大，而是治理、标的、费用、回报与核心资本开支是否透明。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "建立季度资本调用表，记录实际缴款、管理人、资产类别、持仓披露、费用、收益与核心 capex。第一笔现金出现前，状态保持 COMMITTED。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "每日行動流，2026年12月26日",
+      "description": "八項有邊界的行動，跟蹤前沿模型、船廠 Physical AI、ETF 資金流、穩定幣監管、編輯證據、日本 AI 預算、私人融資與半導體投資。",
+      "centralJudgment": "發佈、驗收、撥款與交付，是四種不同的證據。",
+      "fieldLine": "八個訊號。訊號5追問：在生產經濟性公開之前，現場驗收究竟證明了甚麼？",
+      "deepDiveTitle": "爆破間裡的機器人",
+      "reopen": "行動前重新開啟所引來源，並保留其明示的證據限制。",
+      "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。",
+      "inLanguage": "zh-Hant",
+      "languageSlug": "zh-hant",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型與代理",
+          "title": "前沿模型與代理｜更強的日常模型進入同一價格帶",
+          "why": "當同價模型更可靠地閱讀長材料、調用工具和擔任子代理，工作流的單位成本可能下降。收益仍要用同一任務、同一輸入和同一驗收標準來測。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "選擇一個已完成的代碼審閱任務，用 Sonnet 5.6 與現有基線各跑一次。只比較發現的真實問題、誤報、人工修正時間與總成本，不用排行榜替代結果。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI 與機器人",
+          "title": "Physical AI 與機器人｜機器人通過了造船廠的門",
+          "why": "Physical AI 的價值經常被影片熱度放大。一個更好的證據階梯是：實驗室演示、工廠測試、現場驗收、穩定生產、可複製經濟性。HII 今天跨過了第三階。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "為這項部署建立五項結果卡：單位構件處理時間、返工率、可用率、危險區人工暴露時間與每班產量。沒有同口徑前後資料前，只記錄 ACCEPTED，不寫成 SCALED。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto 資本",
+          "title": "Crypto 資本｜聖誕前夕出現強勁流入",
+          "why": "同時觀察逐基金構成與完整週，可以區分廣泛配置與少數產品推動的短暫迴流。這裡的事實是資金創建，不是價格預測。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "把12月21日至24日 Bitcoin 與 Ether 的逐日、逐基金流量凍結進周度表；等12月28日市場恢復後，再判斷這次迴流是否持續。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "穩定幣與支付",
+          "title": "穩定幣與支付｜今天的信號是安靜",
+          "why": "支付軌道最容易被重複新聞製造虛假速度。把“沒有新證據”單獨記錄，能保護監管時鐘，也避免把昨日的 pending 寫成今日的 progress。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "維持一個1月18日觀察清單，只在出現批准、撤回、補件、最終 AML/CFT 規則或實際發行時更新狀態；其餘保持 WATCH。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 編輯臺",
+          "title": "iamrobin.ai 編輯臺｜驗收之後，還要證明什麼",
+          "why": "Robin 的 Physical AI 研究需要一種比“會動的影片”更堅實的語言。現場驗收是重要里程碑；規模、質量與回報要由後續證據贏得。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "發佈英文正典文章《The Robot Passed the Shipyard Gate》。核心問題是：當一套 Physical AI 系統通過現場驗收、把人移出危險區，但生產經濟性仍未公開時，我們究竟學到了什麼？"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。",
+          "deepDiveTitle": "爆破間裡的機器人"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基礎設施",
+          "title": "AI 基礎設施｜日本把模型、芯片與機器人分開記賬",
+          "why": "AI 基礎設施的公共資本正在從籠統願景轉向可追蹤項目。分開記賬，才能以後比較投入、採購、產能與實際使用。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "建立一張日本 AI 產業資本橋，分開記錄年度預算、含多年承諾額度、實際撥款、已籤合同與已交付能力。今天只錄入預算層。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "一級市場",
+          "title": "一級市場｜Brahma AI 收到的是第一筆，不是全部",
+          "why": "一級市場標題常把總承諾當作現金。把簽約總額與已融資金額分開，能更準確判斷公司實際獲得的跑道。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "在融資賬本中建立 committed、conditions satisfied、funded 與 remaining 四欄；Brahma AI 今天只把6,500萬美元記為 funded。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "公開市場",
+          "title": "公開市場｜SK hynix 設定了100億美元的投資上限",
+          "why": "一家 AI 內存龍頭正在把部分現金流轉成更廣的 AI 與半導體敞口。對股東而言，關鍵不是上限有多大，而是治理、標的、費用、回報與核心資本開支是否透明。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "建立季度資本調用表，記錄實際繳款、管理人、資產類別、持倉披露、費用、收益與核心 capex。第一筆現金出現前，狀態保持 COMMITTED。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        }
+      ]
+    },
+    "ja": {
+      "title": "デイリー・アクション・フロー、2026年12月26日",
+      "description": "8つの限定行動で、先端モデル、造船所のPhysical AI、ETFフロー、ステーブルコイン規制、編集証拠、日本のAI予算、非公開市場の資金調達、半導体投資を追う。",
+      "centralJudgment": "ローンチ、受け入れ、予算措置、納品は、それぞれ異なる証拠である。",
+      "fieldLine": "8つのシグナル。シグナル5は、生産経済性が公開される前に現場受け入れが何を証明するかを問う。",
+      "deepDiveTitle": "ブラストブースの中のロボット",
+      "reopen": "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+      "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。",
+      "inLanguage": "ja",
+      "languageSlug": "ja",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "フロンティアモデルとエージェント",
+          "title": "フロンティアモデルとエージェント｜日常モデルの能力が同じ価格帯で上がる",
+          "why": "同じ価格のモデルが長い資料を読み、ツールを使い、サブエージェントとしてより確実に働けば、完了した仕事1件当たりのコストは下がり得る。効果は、同じ課題、同じ入力、同じ合格基準で測る必要がある。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "完了済みのコードレビュー1件をSonnet 5.6と現行基準モデルで再実行する。実際に見つかった問題、誤検知、人の修正時間、総コストだけを比較する。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AIとロボティクス",
+          "title": "Physical AIとロボティクス｜ロボットが造船所の門を通過した",
+          "why": "Physical AIの価値は、印象的な動画で膨らみやすい。証拠の階段は、研究室デモ、工場試験、現地受入、安定生産、再現可能な経済性と続く。HIIは三段目を越えた。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "部材1点当たりの処理時間、手直し率、稼働率、危険区域内の人の滞在時間、シフト当たり生産量を記録する。比較可能な前後データが出るまではACCEPTEDとし、SCALEDとは記さない。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 3,
+          "domain": "暗号資産の資本フロー",
+          "title": "暗号資産の資本フロー｜クリスマスイブに強い流入",
+          "why": "ファンド別の内訳と1週間全体を見れば、広い配分と少数商品が生んだ一時的な反発を分けられる。ここで確認できるのはファンド持分の設定であり、価格予測ではない。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "12月21日から24日までのBitcoinとEtherのデイリーおよびファンド別フローを週次表に固定する。持続性の判断は12月28日の市場再開後に行う。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 4,
+          "domain": "ステーブルコインと決済",
+          "title": "ステーブルコインと決済｜今日のシグナルは静かだ",
+          "why": "決済分野では、古いニュースの再利用が進捗の錯覚を作りやすい。「新しい証拠なし」を記録すれば、規制の時計を守り、昨日のpendingを今日のprogressへ勝手に進めずに済む。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "1月18日の監視リストを維持する。承認、取下げ、追加資料、最終AML/CFT規則、実際の発行があった場合だけ状態を更新し、それ以外はWATCHとする。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai編集デスク",
+          "title": "iamrobin.ai編集デスク｜受入後に何を証明すべきか",
+          "why": "RobinのPhysical AI研究には、「動画でロボットが動いた」より確かな言葉が必要だ。現地受入は意味のある境界であり、規模、品質、収益性は後続証拠で獲得しなければならない。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "英語版の正典記事「The Robot Passed the Shipyard Gate」を公開する。Physical AIシステムが現地受入に合格して人を危険区域の外へ移した一方、生産経済性が未公表なら、何を学べたのかを問う。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。",
+          "deepDiveTitle": "ブラストブースの中のロボット"
+        },
+        {
+          "signal": 6,
+          "domain": "AIインフラ",
+          "title": "AIインフラ｜日本はモデル、半導体、ロボットを別勘定にする",
+          "why": "AIインフラ向け公的資本が、広い構想から追跡可能な事業へ移っている。勘定を分ければ、後から予算、調達、生産能力、利用実績を比較できる。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "日本のAI資本ブリッジを作り、年度予算、複数年の上限、実際の支出、契約、納入済み能力を別々に記録する。今日は予算段階だけを入力する。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 7,
+          "domain": "未公開市場",
+          "title": "未公開市場｜Brahmaが受け取ったのは全額ではなく第1回分",
+          "why": "未公開市場の見出しは総コミットメントを現金と同一視しがちだ。契約総額と実際の入金を分ければ、企業が本当に得たランウェイを正確に読める。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "資金調達台帳にcommitted、conditions satisfied、funded、remainingの4列を設ける。Brahma AIは今日、6,500万ドルだけをfundedとして記録する。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 8,
+          "domain": "公開市場",
+          "title": "公開市場｜SK hynixは100億ドルの上限を設定した",
+          "why": "AIメモリー大手が、得たキャッシュの一部をより広いAI・半導体エクスポージャーへ振り向ける。株主にとっては、上限額そのものより、ガバナンス、投資先、手数料、収益、コア設備投資との関係が重要だ。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "四半期の資本請求表を作り、拠出現金、運用者、資産クラス、開示された保有資産、手数料、収益、コア設備投資を記録する。最初の現金拠出まではCOMMITTEDとする。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        }
+      ]
+    }
+  }
+}
