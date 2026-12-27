@@ -623,3 +623,7 @@ Owner-authorized retrospective filed under June 23, 2026, covering the June 21�
 ## 2026-12-27 · 🌷 Until We Meet Again ♾️
 
 Owner-approved retrospective dated February 13, 2026 by Teddy L Turing. Chinese diary and postscript, two English sonnets, Japanese verses and four owner illustrations with an original panoramic cover.
+
+## 2026-12-27 · 🌸 He Was Just Early / 花落东京
+
+Owner-approved retrospective dated January 21, 2026, honouring Nobuyuki Idei and recalling the 2018 Monex meeting. Approved Chinese and English diaries, augmented Chinese passage on the two seed investments recorded in Robin’s circa-2020 LinkedIn post, independently authored literary Japanese adaptation, existing build-time Traditional Chinese script conversion. Original horizontal cover, four owner photographs and two owner-supplied LinkedIn archive screenshots in two uncropped galleries. Personal recollections and contemporary post are the sources. Production verification pending; receipt to follow in PR conversation.
