@@ -125,7 +125,7 @@ export function getDiaryFolio(entries: CollectionEntry<'diary'>[]) {
     .map(original => {
       const slug = original.id.split('/')[0];
       const plate = art.get(slug);
-      // The English book can open a published English edition. Titles in the index open the originals.
+      // Use the published English edition for both the book and the archive; keep the original URL intact.
       const edition = editions.get(slug + '/en') ?? original;
       const { title, hero, date, canonical, inLanguage, excerpt } = edition.data;
       const label = title.replace(/^\p{Extended_Pictographic}\uFE0F?\s+/u, '').replace(' ❓', '? ');
@@ -134,7 +134,7 @@ export function getDiaryFolio(entries: CollectionEntry<'diary'>[]) {
       return {
         slug, date, hero, label, lang, imprint, href: new URL(canonical).pathname,
         id: plate ? imprint : 'diary-' + slug,
-        title: original.data.title, originalHref: new URL(original.data.canonical).pathname,
+        title, originalHref: new URL(original.data.canonical).pathname,
         focus: plate?.focus ?? '50%',
         caption: plate?.caption ?? 'Robin’s Diary', alt: plate?.alt ?? '',
         quote: plate && edition.body?.includes(plate.quote) ? plate.quote : undefined,
