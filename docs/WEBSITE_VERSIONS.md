@@ -606,3 +606,7 @@ Owner-approved replacement of the portrait-based cover with an original horizont
 ## 2026-12-27 · ❤️ Four Generations Beneath One Sky
 
 Owner-approved retrospective dated April 7, 2026, covering Ma’anshan and Suzhou (April 7–9). Preserve the approved English and Simplified Chinese manuscripts; add a literary Japanese edition and existing build-time Traditional Chinese conversion. Original Jiangnan watercolor cover, eight owner photographs in three chronological galleries (six matched portrait crops, two intact landscape memorial photographs), and a new bridge archive imprint. Baseline `71cacb9ce9a5085c29c0d9c478912cdd003bbae0`. Live release receipt to follow in the PR conversation.
+
+## 2026-12-27 · ⛷️ No Butt, Let it Go
+
+Retrospective dated February 17, 2026, with the English and Simplified Chinese manuscripts from Robin’s conversation, Japanese literary edition, existing build-time Traditional Chinese conversion, an original snow-circle cover, ten owner photographs in matching portrait proportions, and a dedicated ski-circle archive imprint. Draft PR for review; live publication and verification pending.
