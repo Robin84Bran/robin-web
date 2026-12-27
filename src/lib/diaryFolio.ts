@@ -95,6 +95,7 @@ const illustrations = [
 
 // Standalone archive imprints do not override article metadata or spread IDs.
 const archiveImprints = {
+  '2026-12-28-the-day-we-did-nothing': 'capybara',
   '2026-01-21-he-was-just-early': 'blossom',
   '2026-02-13-until-we-meet-again': 'blossom',
   '2026-06-23-chengdu-revisited': 'rivers',
