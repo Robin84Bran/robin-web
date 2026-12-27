@@ -576,3 +576,37 @@ Owner requested retrospective publication in Meaning Diary, dated December 21 (c
 ## 2026-12-25 · 🏰 The Art of Baroque
 
 Owner-approved retrospective Diary dated December 23, 2026, from baseline 1d1d687a40b7e09f1b5a5659909720d163da224d. English and Simplified Chinese manuscripts with approved Rose Xavier and Chungking corrections, literary Japanese adaptation, build-time Traditional Chinese, one original AI-assisted Baroque cover and eight owner photographs. Production release requested now; live verification pending.
+
+## 2026-12-26 — 🐅 A Hundred Wings / 百翼成风 (scheduled release)
+
+- Status: **STAGED — owner-approved English and expanded Chinese; Japanese literary edition prepared. Production held until 2026-12-26 09:00 HKT.**
+- Branch: `diary/2026-12-26-a-hundred-wings`; baseline main: `029f31daeca7f11be4ab85351bd10b12426eff62`.
+- Three authored manuscripts; existing Traditional Chinese glyph-conversion route supplies the fourth edition. No Google Translate for authored editions.
+- Original AI-assisted cover, six owner photographs, three credited public-domain archive illustrations; conceptual network and statistical illustrations, historical chronology and source notes.
+- Release, production build, and live route receipts pending; append actual verified results after publication.
+
+
+### Production verification · 2026-12-26 09:11 HKT
+
+- PR #576 merged at 09:06:03 HKT as `d0c058e0526b53f063dbcb70d90e5bf8ae95fd6d`. The three authored locale files and ten images match the approved Git blobs at `a23e411024e058cf773f34f7936c46ce7a7797f1`.
+- [PR verify](https://github.com/Robin84Bran/robin-web/actions/runs/51874645953), [main verify](https://github.com/Robin84Bran/robin-web/actions/runs/51875109548) and [Cloudflare Workers build](https://github.com/Robin84Bran/robin-web/runs/160381188034) succeeded.
+- HTTPS GET returned 200 for [English](https://iamrobin.ai/meaning/diary/202612/2026-12-26-a-hundred-wings/), Simplified Chinese (`zh-hans/`), Traditional Chinese (`zh-hant/`) and Japanese (`ja/`). Verified localized titles and prose, all 12 reciprocal language links, and the December 26 Diary archive entry and wings imprint reference.
+- All four editions referenced the same ten images. Each returned HTTP 200, decoded successfully and matched its approved Git blob SHA.
+
+## 2026-12-26 · 🍄 The Republic of Mushrooms
+
+Owner-approved retrospective filed under October 5, 2026. English and Simplified Chinese manuscripts, intellectual timeline with later recollections, eight Taipei photographs, two illustrated character portraits with notes on their inspirations, and a mushroom archive imprint. The cover uses Flowers of Freedom.
+
+PR #585, baseline e61d5b0fc70006da9947b7ff8589c37d6874749f. Japanese literary translation added for the four-edition archive, with Traditional Chinese generated at build time. Production verification to follow in the PR conversation.
+
+## 2026-12-27 · 🍄 The Republic of Mushrooms — cover art
+
+Owner-approved replacement of the portrait-based cover with an original horizontal mycelium-network artwork (1600 × 900 WebP). All manuscripts, dates, timeline, archive imprint, eight Taipei photographs and two character portraits remain unchanged; Flowers of Freedom remains in the body. Baseline `64e6570d60d08670f7967922653bafa465f9a8dc` (PR #585). Release verification to be recorded in the cover-update PR conversation.
+
+## 2026-12-27 · ❤️ Four Generations Beneath One Sky
+
+Owner-approved retrospective dated April 7, 2026, covering Ma’anshan and Suzhou (April 7–9). Preserve the approved English and Simplified Chinese manuscripts; add a literary Japanese edition and existing build-time Traditional Chinese conversion. Original Jiangnan watercolor cover, eight owner photographs in three chronological galleries (six matched portrait crops, two intact landscape memorial photographs), and a new bridge archive imprint. Baseline `71cacb9ce9a5085c29c0d9c478912cdd003bbae0`. Live release receipt to follow in the PR conversation.
+
+## 2026-12-27 · ⛷️ No Butt, Let it Go
+
+Retrospective dated February 17, 2026, with the English and Simplified Chinese manuscripts from Robin’s conversation, Japanese literary edition, existing build-time Traditional Chinese conversion, an original snow-circle cover, ten owner photographs in matching portrait proportions, and a dedicated ski-circle archive imprint. Draft PR for review; live publication and verification pending.

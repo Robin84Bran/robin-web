@@ -95,9 +95,12 @@ const illustrations = [
 
 // Standalone archive imprints do not override article metadata or spread IDs.
 const archiveImprints = {
+  '2026-02-17-no-butt-let-it-go': 'ski-circle',
+  '2026-04-07-four-generations-beneath-one-sky': 'jiangnan-bridge',
   '2026-12-19-the-chatgpt-moment-for-robotics-may-look-like-a-garage': 'robot-arm',
   '2026-12-20-event-horizon': 'horizon',
   '2026-12-21-an-infinite-interior': 'cavern',
+  '2026-10-05-the-republic-of-mushrooms': 'mushrooms',
   '2026-12-23-the-art-of-baroque': 'baroque',
   '2026-12-24-where-the-rivers-remember': 'rivers',
   '2026-12-25-out-of-the-sandbox': 'sandbox',
