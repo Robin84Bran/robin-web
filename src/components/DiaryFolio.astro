@@ -68,9 +68,9 @@ const shortDate = new Intl.DateTimeFormat('en-GB', { timeZone: 'UTC', day: '2-di
               </span>
               <span aria-hidden="true"></span>
             </button>
-            <a href={page.originalHref}>
+            <a href={page.href}>
               <time datetime={iso(page.date)}>{shortDate.format(page.date)}</time>
-              <span>{page.title}</span>
+              <span lang={page.lang}>{page.title}</span>
               <i aria-hidden="true">↗</i>
             </a>
           </div>
