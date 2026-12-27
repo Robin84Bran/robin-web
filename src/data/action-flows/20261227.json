@@ -1,0 +1,560 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-27",
+  "updated": "2026-12-27",
+  "signalCount": 8,
+  "briefingPath": "/ouroboros/202612/20261227/",
+  "actionItemPath": "/ouroboros/202612/20261227/action_item/",
+  "hero": "/daily-briefing/20261227/hero.webp",
+  "ogImage": "/daily-briefing/20261227/og.webp",
+  "actionHero": "/action-item/20261227/hero.webp",
+  "actions": [
+    {
+      "signal": 1,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "2026-12-25",
+      "visualLabel": "Moonshot reports model and partner evaluations. The API and model weights were announced for later release, so broad product rollout does not yet establish reproducible developer availability or Robin-specific task gains.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.kimi.com/news/kimi-k3-2-flash"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.kimi.com/en/help/kimi-api/api-model-selection"
+        }
+      ]
+    },
+    {
+      "signal": 2,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "2026-12-24",
+      "visualLabel": "The reported success rates and time improvements are vendor evaluations. New hardware still requires interface configuration, low-level controller integration and calibration, and the public evidence does not establish independent factory reliability or economics.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.lightorigins.com/en/blog/lightmanip-0"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.prnewswire.com/news-releases/light-origins-unveils-lightmanip-0-a-general-purpose-foundation-model-for-zero-shot-manipulation-across-robots-environments-and-tasks-302974753.html"
+        }
+      ]
+    },
+    {
+      "signal": 3,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-24",
+      "visualLabel": "Volume and open interest describe contracts, not net capital inflow, investor identity or directional conviction. The holiday-shortened final session and expiry mechanics make the January roll a separate observation.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.cmegroup.com/markets/cryptocurrencies/bitcoin/bitcoin/calendar"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.cmegroup.com/markets/cryptocurrencies/bitcoin/bitcoin/settlements"
+        }
+      ]
+    },
+    {
+      "signal": 4,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12",
+      "visualLabel": "Visa reports its own network metrics. A 25 billion dollar annualized settlement run-rate is not 25 billion dollars of audited fiscal-year settlement volume, and program count does not equal unique issuers or users.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.sec.gov/Archives/edgar/data/1403161/000130817926000455/v015762-ars.pdf"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm"
+        }
+      ]
+    },
+    {
+      "signal": 5,
+      "deepDiveAvailable": true,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "2026-12-27",
+      "visualLabel": "The essay must preserve the distinction between an interpretable plan and a proven audit trail, between vendor benchmark success and independent deployment, and between API access and plug-and-play operation.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.lightorigins.com/en/blog/lightmanip-0"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://www.prnewswire.com/news-releases/light-origins-unveils-lightmanip-0-a-general-purpose-foundation-model-for-zero-shot-manipulation-across-robots-environments-and-tasks-302974753.html"
+        },
+        {
+          "label": "Action Item",
+          "url": "https://iamrobin.ai/ouroboros/202612/20261227/action_item/"
+        }
+      ]
+    },
+    {
+      "signal": 6,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "2026-12-24",
+      "visualLabel": "Signing definitive documents is a material step beyond July exclusivity. Closing still depends on regulatory approvals, and the earlier 400 MW target and 3 billion euro programme are plans rather than delivered capacity or committed cash.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://www.orange.com/en/assets/document/530084/download"
+        },
+        {
+          "label": "Source 2",
+          "url": "https://newsroom.orange.com/orange-et-morrison-annoncent-un-projet-de-creation-de-coentreprise-de-data-centers-pour-renforcer-la-souverainete-numerique-de-leurope-486247/?lang=eng"
+        }
+      ]
+    },
+    {
+      "signal": 7,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-24",
+      "visualLabel": "The headline total includes about 2.7 billion yen committed for future investment under options, while roughly 2 billion yen of secondary transactions changes ownership rather than funding the company. Overseas factory validation is not commercial-scale customer adoption.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://elephantech.com/en/news/press_release_20261224/"
+        }
+      ]
+    },
+    {
+      "signal": 8,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "2026-12-26",
+      "visualLabel": "The company still needs land through auction, project filing, environmental approval and construction permission. The four-year plan is approved investment intent, not installed capacity, revenue or customer qualification.",
+      "sources": [
+        {
+          "label": "Source 1",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225747535.PDF"
+        }
+      ]
+    }
+  ],
+  "editions": {
+    "en": {
+      "title": "Daily Action Flow, December 27, 2026",
+      "description": "Eight bounded actions track frontier models, Physical AI, Bitcoin futures, stablecoin payments, robot-planning evidence, European data centres, private funding and semiconductor equipment.",
+      "centralJudgment": "Visible interfaces separate a declared plan from delivered capability.",
+      "fieldLine": "Eight signals. Signal 5 asks whether an explicit robot plan becomes evidence beside its motion.",
+      "deepDiveTitle": "Before the Robot Moves",
+      "reopen": "Reopen the cited source and preserve its stated evidence limit before acting.",
+      "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING.",
+      "inLanguage": "en",
+      "languageSlug": "",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "Frontier models and agents ",
+          "title": "Frontier models and agents | Kimi moves frequent work into the Flash tier",
+          "why": "Everyday agent economics depend on total cost per accepted delivery. Low token prices, long context and multimodal input become useful productivity only when they reduce rework and waiting under the same acceptance standard.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Freeze one completed high-frequency document task. When the K3.2 Flash API is actually available, replay it with identical inputs, tools, acceptance criteria and retry limits; compare accepted output, human correction time, latency and total cost."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI and robotics ",
+          "title": "Physical AI and robotics | LightManip-0 puts a plan before the motion",
+          "why": "The hardest part of Physical AI often sits between a sentence and physical contact. An inspectable plan can become a better debugging and acceptance surface when tests show that plan, movement and outcome actually correspond.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Choose one published multi-step task and build a three-column replay card: plan, observed motion and result. Record visible divergence and recovery before extrapolating the vendor's success rate to other hardware."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto capital and Web3 health ",
+          "title": "Crypto capital and Web3 health | The year-end contract settled before the holiday",
+          "why": "Year-end narratives often mix expiry, rolling and new positioning. Keeping the December settlement separate from later January open interest reveals whether risk continued, exited or merely changed containers.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Freeze the December contract's final settlement, volume and open interest. After markets reopen on December 28, record January open interest; label the interval “awaiting roll evidence” instead of inferring direction."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 4,
+          "domain": "Stablecoins and payments ",
+          "title": "Stablecoins and payments | Visa carries onchain value into everyday spending",
+          "why": "When onchain value reaches food, travel and cross-border spending through a familiar card network, competition expands from token issuance to settlement, liquidity, compliance and user experience. The useful measure is value actually completed at each layer.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Build a four-layer payment table for stablecoin supply, card purchase volume, network settlement and fiat redemption. Record period, annualization, deduplication method and source for each number."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai editorial desk ",
+          "title": "iamrobin.ai editorial desk | What can we trust after the robot states its plan?",
+          "why": "This is an elegant engineering question. When a robot places “what I intend to do” before its motion, we can inspect intention, movement and outcome together. The discovery is a new testing interface, rather than a claim that interpretability is solved.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Publish the English canonical article “The Plan Before the Motion.” Ask whether an explicit plan becomes a genuine surface for testing and trust, or simply a more readable layer inside a vendor demonstration."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING.",
+          "deepDiveTitle": "Before the Robot Moves"
+        },
+        {
+          "signal": 6,
+          "domain": "AI infrastructure ",
+          "title": "AI infrastructure | Orange and Morrison move from exclusivity to definitive documents",
+          "why": "European AI infrastructure requires land, power, hosting customers, long-term capital and regulatory approval to align. Moving old telecom assets into a separate venture can make capital responsibility and returns more observable.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Create a transaction bridge for exclusivity, definitive documents, regulatory approval, closing, equity contributed, megawatts under construction and megawatts energized. Mark only the first two complete today."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 7,
+          "domain": "Late-stage private markets ",
+          "title": "Late-stage private markets | Elephantech's ¥11.1 billion is not all immediate cash",
+          "why": "This is a visible reallocation of resources: an old factory closes while capital, talent and a new U.S. office concentrate on an AI-server interconnect bottleneck. Funding should be read alongside customer qualification, yield, shipments and recurring materials revenue.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Separate executed primary equity, future commitments and secondary sales. Track commercial progress through equipment delivery, factory validation, customer qualification and volume orders; update only when each is disclosed."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        },
+        {
+          "signal": 8,
+          "domain": "Public equities ",
+          "title": "Public equities | Jingyi approves a four-year semiconductor-equipment expansion",
+          "why": "AI-chip expansion transmits demand into quiet equipment layers such as temperature control and vacuum. For shareholders, the useful evidence is land, permits, construction, customer qualification, utilization and service revenue rather than the planned total alone.",
+          "steps": [
+            "Reopen the cited source and preserve its stated evidence limit before acting.",
+            "Build a four-year milestone table for land, approvals, construction spending, equipment installation, customer qualification and utilization. Keep RMB 1.155 billion classified as planned investment until cash and assets are reported."
+          ],
+          "done": "A dated artifact records the authority boundary, measured result and unresolved gap; otherwise keep this item WATCHING."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "每日行动流，2026年12月27日",
+      "description": "八项有边界的行动，跟踪前沿模型、Physical AI、Bitcoin 期货、稳定币支付、机器人规划证据、欧洲数据中心、私人融资与半导体设备。",
+      "centralJudgment": "看得见的接口，能把已经宣布的计划与真正交付的能力分开。",
+      "fieldLine": "八个信号。信号5追问：机器人的明确计划，能否成为动作旁边的一份证据？",
+      "deepDiveTitle": "机器人移动之前",
+      "reopen": "行动前重新打开所引来源，并保留其明示的证据限制。",
+      "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。",
+      "inLanguage": "zh-Hans",
+      "languageSlug": "zh-hans",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型与智能体",
+          "title": "前沿模型与智能体｜Kimi 把高频工作放进 Flash 档",
+          "why": "日常智能体的经济性取决于一次有用交付的总成本。低单价、长上下文与多模态输入只有在更少返工、更短等待和相同验收标准下，才会转化为实际生产力。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "冻结一个已经完成的高频资料整理任务。等 K3.2 Flash API 实际开放后，用相同输入、工具、验收标准和重试上限复跑一次，只比较正确交付、人工修正时间、延迟与总成本。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI 与机器人",
+          "title": "Physical AI 与机器人｜LightManip-0 把计划放在动作之前",
+          "why": "Physical AI 最难管理的部分常发生在一句指令和真实接触之间。一个可检查的计划可以成为更好的调试和验收入口，前提是测试能够证明计划、动作与结果确实对应。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "从公开案例选一个多步骤任务，制作三栏重放卡：计划、实际动作、最终结果。先记录可见偏差与恢复行为，不把厂商成功率外推到新硬件。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "加密资本与 Web3 健康",
+          "title": "加密资本与 Web3 健康｜年末合约在假期前完成交割",
+          "why": "年末价格叙事常把到期、展期与新仓混在一起。把12月合约结算和1月合约的后续未平仓量分开，可以更清楚地看见风险是继续、退出还是只是换了容器。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "冻结12月合约的最终结算、成交量与未平仓量。12月28日市场恢复后，再记录1月合约未平仓量；在两者之间只写“等待展期证据”，不推断净方向。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "稳定币与支付",
+          "title": "稳定币与支付｜Visa 把链上余额带到日常消费",
+          "why": "当链上价值通过熟悉的卡网络进入食品、旅行与跨境支出，竞争焦点从“谁发行 token”扩展到结算、流动性、合规与用户体验。最有用的指标是每一层真实完成了多少价值移动。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "建立四层支付表：稳定币供应、卡购买额、网络结算额、法币赎回额。为每个数字记录期间、是否年化、去重口径与来源，避免把不同层的规模合并。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 编辑台",
+          "title": "iamrobin.ai 编辑台｜机器人说出计划之后，我们能相信什么",
+          "why": "这是一个漂亮的工程问题：当机器人把“我准备怎么做”放到动作之前，我们第一次有机会同时审视意图、运动与结果。故事的价值在于发现一个新的测试接口，而不是提前宣布可解释性已经解决。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "发布英文正典文章《The Plan Before the Motion》。核心问题是：机器人在移动前写出明确计划时，这个计划会成为测试与信任的真实接口，还是只会成为厂商演示里更易读的一层？"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。",
+          "deepDiveTitle": "机器人移动之前"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基础设施",
+          "title": "AI 基础设施｜Orange 与 Morrison 从排他谈判走到正式文件",
+          "why": "欧洲 AI 基础设施不只需要服务器，还需要土地、电力、托管客户、长期资本与监管批准同时对齐。旧电信资产进入独立合资平台，可能让每一层的资本责任与回报更容易追踪。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "建立交易状态桥：排他协议、正式文件、监管批准、交割、资本注入、在建 MW、已通电 MW。今天只把前两栏标为完成。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "后期私人市场",
+          "title": "后期私人市场｜Elephantech 的110亿日元并非全部立即到账",
+          "why": "这是一场清晰的资源再配置：公司关闭旧工厂，把资金、人才与美国办公室押在 AI 服务器互连瓶颈上。融资故事要与客户验证、良率、供货量和经常性材料收入一起阅读。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "把融资拆成已执行新股、未来承诺、二级交易三栏；把商业进度拆成设备交付、工厂验证、客户认证、批量订单四栏。只有实际披露到达时才更新。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "公开市场",
+          "title": "公开市场｜京仪装备批准四年半导体设备扩产计划",
+          "why": "AI 芯片扩张会把需求传到温控与真空等不显眼的设备层。对股东而言，真正的价值信号不是计划总额，而是土地和许可、建设进度、客户验证、利用率与服务收入逐步兑现。",
+          "steps": [
+            "行动前重新打开所引来源，并保留其明示的证据限制。",
+            "建立四年里程碑表，只跟踪土地取得、审批完成、建设支出、设备安装、客户认证与产能利用率。第一栏完成前，不把11.55亿元写成已部署资产。"
+          ],
+          "done": "带日期的产物记录授权边界、测量结果与未解缺口；否则保持 WATCHING。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "每日行動流，2026年12月27日",
+      "description": "八項有邊界的行動，跟蹤前沿模型、Physical AI、Bitcoin 期貨、穩定幣支付、機器人規劃證據、歐洲資料中心、私人融資與半導體設備。",
+      "centralJudgment": "看得見的介面，能把已經宣布的計劃與真正交付的能力分開。",
+      "fieldLine": "八個訊號。訊號5追問：機器人的明確計劃，能否成為動作旁邊的一份證據？",
+      "deepDiveTitle": "機器人移動之前",
+      "reopen": "行動前重新開啟所引來源，並保留其明示的證據限制。",
+      "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。",
+      "inLanguage": "zh-Hant",
+      "languageSlug": "zh-hant",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型與智能體",
+          "title": "前沿模型與智能體｜Kimi 把高頻工作放進 Flash 檔",
+          "why": "日常智能體的經濟性取決於一次有用交付的總成本。低單價、長上下文與多模態輸入只有在更少返工、更短等待和相同驗收標準下，才會轉化為實際生產力。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "凍結一個已經完成的高頻資料整理任務。等 K3.2 Flash API 實際開放後，用相同輸入、工具、驗收標準和重試上限復跑一次，只比較正確交付、人工修正時間、延遲與總成本。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI 與機器人",
+          "title": "Physical AI 與機器人｜LightManip-0 把計劃放在動作之前",
+          "why": "Physical AI 最難管理的部分常發生在一句指令和真實接觸之間。一個可檢查的計劃可以成為更好的除錯和驗收入口，前提是測試能夠證明計劃、動作與結果確實對應。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "從公開案例選一個多步驟任務，製作三欄重放卡：計劃、實際動作、最終結果。先記錄可見偏差與恢復行為，不把廠商成功率外推到新硬體。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 3,
+          "domain": "加密資本與 Web3 健康",
+          "title": "加密資本與 Web3 健康｜年末合約在假期前完成交割",
+          "why": "年末價格敘事常把到期、展期與新倉混在一起。把12月合約結算和1月合約的後續未平倉量分開，可以更清楚地看見風險是繼續、退出還是隻是換了容器。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "凍結12月合約的最終結算、成交量與未平倉量。12月28日市場恢復後，再記錄1月合約未平倉量；在兩者之間只寫“等待展期證據”，不推斷淨方向。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 4,
+          "domain": "穩定幣與支付",
+          "title": "穩定幣與支付｜Visa 把鏈上餘額帶到日常消費",
+          "why": "當鏈上價值通過熟悉的卡網絡進入食品、旅行與跨境支出，競爭焦點從“誰發行 token”擴展到結算、流動性、合規與用戶體驗。最有用的指標是每一層真實完成了多少價值移動。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "建立四層支付表：穩定幣供應、卡購買額、網絡結算額、法幣贖回額。為每個數字記錄期間、是否年化、去重口徑與來源，避免把不同層的規模合併。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 編輯臺",
+          "title": "iamrobin.ai 編輯臺｜機器人說出計劃之後，我們能相信什麼",
+          "why": "這是一個漂亮的工程問題：當機器人把“我準備怎麼做”放到動作之前，我們第一次有機會同時審視意圖、運動與結果。故事的價值在於發現一個新的測試介面，而不是提前宣佈可解釋性已經解決。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "發布英文正典文章《The Plan Before the Motion》。核心問題是：機器人在移動前寫出明確計劃時，這個計劃會成為測試與信任的真實介面，還是隻會成為廠商演示裡更易讀的一層？"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。",
+          "deepDiveTitle": "機器人移動之前"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基礎設施",
+          "title": "AI 基礎設施｜Orange 與 Morrison 從排他談判走到正式文件",
+          "why": "歐洲 AI 基礎設施不只需要服務器，還需要土地、電力、託管客戶、長期資本與監管批准同時對齊。舊電信資產進入獨立合資平臺，可能讓每一層的資本責任與回報更容易追蹤。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "建立交易狀態橋：排他協議、正式文件、監管批准、交割、資本注入、在建 MW、已通電 MW。今天只把前兩欄標為完成。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 7,
+          "domain": "後期私人市場",
+          "title": "後期私人市場｜Elephantech 的110億日元並非全部立即到賬",
+          "why": "這是一場清晰的資源再配置：公司關閉舊工廠，把資金、人才與美國辦公室押在 AI 服務器互連瓶頸上。融資故事要與客戶驗證、良率、供貨量和經常性材料收入一起閱讀。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "把融資拆成已執行新股、未來承諾、二級交易三欄；把商業進度拆成設備交付、工廠驗證、客戶認證、批量訂單四欄。只有實際披露到達時才更新。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        },
+        {
+          "signal": 8,
+          "domain": "公開市場",
+          "title": "公開市場｜京儀裝備批准四年半導體設備擴產計劃",
+          "why": "AI 芯片擴張會把需求傳到溫控與真空等不顯眼的設備層。對股東而言，真正的價值訊號不是計劃總額，而是土地和許可、建設進度、客戶驗證、利用率與服務收入逐步兌現。",
+          "steps": [
+            "行動前重新開啟所引來源，並保留其明示的證據限制。",
+            "建立四年裡程碑表，只跟蹤土地取得、審批完成、建設支出、設備安裝、客戶認證與產能利用率。第一欄完成前，不把11.55億元寫成已部署資產。"
+          ],
+          "done": "帶日期的產物記錄授權邊界、測量結果與未解缺口；否則保持 WATCHING。"
+        }
+      ]
+    },
+    "ja": {
+      "title": "デイリー・アクション・フロー 2026年12月27日",
+      "description": "8つの限定行動で、先端モデル、Physical AI、Bitcoin先物、ステーブルコイン決済、ロボット計画の証拠、欧州データセンター、未公開資金調達、半導体装置を追う。",
+      "centralJudgment": "見えるインターフェースは、宣言された計画と届いた能力を分ける。",
+      "fieldLine": "8つのシグナル。シグナル5は、明示されたロボット計画が動作の隣に置く証拠になるかを問う。",
+      "deepDiveTitle": "ロボットが動く前に",
+      "reopen": "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+      "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。",
+      "inLanguage": "ja",
+      "languageSlug": "ja",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "フロンティアモデルとエージェント",
+          "title": "フロンティアモデルとエージェント｜Kimi が高頻度業務を Flash 層へ移す",
+          "why": "日常業務を担うエージェントの採算は、採用できる成果物一件当たりの総費用で決まる。単価、長いコンテキスト、マルチモーダル入力が生産性になるのは、同じ受入基準のもとで手戻りと待ち時間を減らせたときだけだ。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "完了済みの高頻度な文書作業を一つ凍結する。K3.2 Flash API が実際に公開されたら、入力、ツール、受入基準、再試行上限をそろえて再実行し、採用できた出力、修正に要した人手、遅延、総費用を比較する。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI とロボティクス",
+          "title": "Physical AI とロボティクス｜LightManip-0 は動く前に計画を示す",
+          "why": "Physical AI の難所は、一文の指示と現実の接触の間にある。計画、動作、結果が実際に対応するなら、目に見える計画はデバッグと受入試験の良い表面になる。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "公開された複数工程の課題を一つ選び、「計画」「観測した動作」「結果」の三列で再生カードを作る。ベンダーの成功率を別のハードウェアへ外挿する前に、目に見える逸脱と復旧を記録する。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 3,
+          "domain": "暗号資産と Web3 の健全性",
+          "title": "暗号資産と Web3 の健全性｜年末限月は休日前に清算された",
+          "why": "年末の物語は、満期、ロール、新規ポジションを混ぜやすい。12月限の清算と、後日の1月限建玉を分ければ、リスクが継続したのか、退出したのか、器を替えただけなのかを見分けやすい。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "12月限の最終清算値、出来高、建玉を凍結する。市場が12月28日に再開したら1月限の建玉を記録し、それまでは方向を推測せず「ロールの証拠待ち」と表示する。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 4,
+          "domain": "ステーブルコインと決済",
+          "title": "ステーブルコインと決済｜Visa がオンチェーン価値を日常消費へ運ぶ",
+          "why": "オンチェーン価値が見慣れたカード網を通じて、食事、旅行、国境を越える支出へ届けば、競争はトークン発行から決済、流動性、規制対応、顧客体験へ広がる。各層で実際に完了した価値移転こそ測るべきだ。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "ステーブルコイン供給、カード購入、ネットワーク決済、法定通貨への償還を四層の表にする。各数値の期間、年率換算の有無、重複除外の方法、出典を記録する。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 編集デスク",
+          "title": "iamrobin.ai 編集デスク｜ロボットが計画を語ったあと、何を信頼できるか",
+          "why": "これは端正なエンジニアリングの問いである。ロボットが動く前に「何をするつもりか」を置けば、意図、運動、結果を同時に調べられる。発見は新しい試験インターフェースであり、解釈可能性が解決済みだという主張ではない。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "英語正典記事「The Plan Before the Motion」を公開する。明示された計画は試験と信頼の本物の表面になるのか、それともベンダーのデモを読みやすくする一層にすぎないのかを問う。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。",
+          "deepDiveTitle": "ロボットが動く前に"
+        },
+        {
+          "signal": 6,
+          "domain": "AI インフラ",
+          "title": "AI インフラ｜Orange と Morrison が独占協議から最終契約へ進む",
+          "why": "欧州の AI インフラには、土地、電力、顧客、長期資本、規制承認が同時に要る。既存の通信資産を別の合弁会社へ移せば、資本責任と収益を追いやすくなる可能性がある。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "独占契約、最終文書、規制承認、クロージング、出資、建設中 MW、通電済み MW を一本の取引ブリッジにする。今日完了と記せるのは最初の二つだけだ。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 7,
+          "domain": "レイトステージ未公開市場",
+          "title": "レイトステージ未公開市場｜Elephantech の111億円は全額が即時資金ではない",
+          "why": "これは資源配分の転換がよく見える案件だ。古い工場を閉じ、資本、人材、米国拠点を AI サーバーの配線ボトルネックへ寄せる。資金調達は、顧客認定、歩留まり、出荷量、継続的な材料収入と一緒に読まなければならない。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "実行済みの新株資金、将来コミットメント、セカンダリー売買を分ける。事業進捗は、装置納入、工場検証、顧客認定、量産受注の順に追い、各段階が開示されたときだけ更新する。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        },
+        {
+          "signal": 8,
+          "domain": "公開株式市場",
+          "title": "公開株式市場｜北京京儀が4年間の半導体装置増産計画を承認",
+          "why": "AI チップ増産の需要は、温度制御や真空といった目立たない装置層へ伝わる。株主にとって重要なのは計画総額ではなく、土地、許認可、建設、顧客認定、稼働率、サービス収入だ。",
+          "steps": [
+            "行動前に引用元を開き直し、明示された証拠の限界を保つ。",
+            "土地、承認、建設支出、装置設置、顧客認定、稼働率を4年間のマイルストーン表にする。現金支出と資産が報告されるまでは、11億5,500万元を「計画投資」と分類する。"
+          ],
+          "done": "日付入り成果物に権限境界、測定結果、未解決点を記録する。それまでは WATCHING を維持する。"
+        }
+      ]
+    }
+  }
+}
