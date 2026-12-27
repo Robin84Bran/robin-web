@@ -610,3 +610,7 @@ Owner-approved retrospective dated April 7, 2026, covering Ma’anshan and Suzho
 ## 2026-12-27 · ⛷️ No Butt, Let it Go
 
 Retrospective dated February 17, 2026, with the English and Simplified Chinese manuscripts from Robin’s conversation, Japanese literary edition, existing build-time Traditional Chinese conversion, an original snow-circle cover, ten owner photographs in matching portrait proportions, and a dedicated ski-circle archive imprint. Draft PR for review; live publication and verification pending.
+
+## 2026-12-27 · 🍀 Tracing my Root / 清明寻根
+
+Owner-approved retrospective dated April 4, 2026, covering Nanjing and Suzhou, April 4–9. English and Simplified Chinese manuscripts, a literary Japanese adaptation, existing build-time Traditional Chinese glyph conversion, original Qingming Jiangnan watercolor cover and ten owner photos in equal square gallery tiles with full-image links. Source notes distinguish archival records from family recollection. Baseline `95d944ad59d2afc435cc501536f9c294c5b9cdd8`. Production verification pending; receipt to follow in the PR conversation.
