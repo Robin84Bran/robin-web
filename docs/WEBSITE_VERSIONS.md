@@ -614,3 +614,8 @@ Retrospective dated February 17, 2026, with the English and Simplified Chinese m
 ## 2026-12-27 · 🍀 Tracing my Root / 清明寻根
 
 Owner-approved retrospective dated April 4, 2026, covering Nanjing and Suzhou, April 4–9. English and Simplified Chinese manuscripts, a literary Japanese adaptation, existing build-time Traditional Chinese glyph conversion, original Qingming Jiangnan watercolor cover and ten owner photos in equal square gallery tiles with full-image links. Source notes distinguish archival records from family recollection. Baseline `95d944ad59d2afc435cc501536f9c294c5b9cdd8`. Production verification pending; receipt to follow in the PR conversation.
+
+
+## 2026-12-27 · 🏞️ Chengdu Revisited / 九寨迷情
+
+Owner-authorized retrospective filed under June 23, 2026, covering the June 21–26 Sichuan family journey. Approved Chinese manuscript with retrospective clarification, English literary adaptation, Japanese edition and existing build-time Traditional Chinese conversion. Original 16:9 Jiuzhaigou-inspired cover and ten owner photos in fixed square galleries (four Chengdu, six Jiuzhaigou), full images linked and metadata stripped. Baseline `dab4a3bbb3eaec6cd5d0c7024a1ebd6d3607d0e7`. Release verification pending; receipt to follow in the PR conversation.
