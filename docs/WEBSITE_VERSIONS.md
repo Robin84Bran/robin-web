@@ -619,3 +619,11 @@ Owner-approved retrospective dated April 4, 2026, covering Nanjing and Suzhou, A
 ## 2026-12-27 · 🏞️ Chengdu Revisited / 九寨迷情
 
 Owner-authorized retrospective filed under June 23, 2026, covering the June 21–26 Sichuan family journey. Approved Chinese manuscript with retrospective clarification, English literary adaptation, Japanese edition and existing build-time Traditional Chinese conversion. Original 16:9 Jiuzhaigou-inspired cover and ten owner photos in fixed square galleries (four Chengdu, six Jiuzhaigou), full images linked and metadata stripped. Baseline `dab4a3bbb3eaec6cd5d0c7024a1ebd6d3607d0e7`. Release verification pending; receipt to follow in the PR conversation.
+
+
+## 2026-12-28 · ⛰️ The Geometry of Freedom / 壁立千仞 (scheduled release)
+
+- Status: **STAGED — owner-approved Chinese manuscript, English and Japanese literary adaptations; do not publish before December 28, 2026, Hong Kong time.**
+- Visit dateline December 26, 2026; archive date December 28. Baseline `9ed5677373921fb4292a4051ec4d2db698e8c8a6`.
+- Ten owner photographs (6 Wulong Three Natural Bridges, 2 Fairy Mountain, 2 Changjiahui drone spectacle), in proportional aligned two-column galleries with full-image links; stripped metadata. Original horizontal Cubist-inspired cover and two clearly labelled AI-assisted conceptual paintings, not Picasso originals. Traditional Chinese follows existing conversion; reuse stone archive imprint.
+- Release and actual live verification receipt to follow in PR conversation.

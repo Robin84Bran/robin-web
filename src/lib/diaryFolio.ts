@@ -95,6 +95,7 @@ const illustrations = [
 
 // Standalone archive imprints do not override article metadata or spread IDs.
 const archiveImprints = {
+  '2026-12-28-the-geometry-of-freedom': 'stone',
   '2026-06-23-chengdu-revisited': 'rivers',
   '2026-02-17-no-butt-let-it-go': 'ski-circle',
   '2026-04-04-tracing-my-root': 'blossom',
