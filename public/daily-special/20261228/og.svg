@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">The Market That Never Went on Holiday</title>
+  <desc id="desc">A quiet three-clock diagram for the Daily Special.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0c1d1c"/><stop offset="1" stop-color="#28574f"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g transform="translate(945 318)" fill="none">
+    <circle r="205" stroke="#d6c898" stroke-width="2" opacity=".35"/>
+    <circle r="150" stroke="#e8dfc1" stroke-width="3" stroke-dasharray="8 15" opacity=".75"/>
+    <circle r="92" stroke="#8fc7bd" stroke-width="16" stroke-dasharray="360 220" transform="rotate(-70)"/>
+    <path d="M0 0L-10-130M0 0L74 18" stroke="#f5edd5" stroke-width="6" stroke-linecap="round"/>
+    <circle r="10" fill="#f5edd5"/>
+  </g>
+  <g fill="#f6f1e4" font-family="Georgia,serif">
+    <text x="72" y="95" font-family="Arial,sans-serif" font-size="18" letter-spacing="5" fill="#a8c8bf">DAILY SPECIAL · SIGNAL 3</text>
+    <text x="72" y="220" font-size="57">The market that</text>
+    <text x="72" y="290" font-size="57">never went on holiday</text>
+    <text x="72" y="382" font-family="Arial,sans-serif" font-size="27" fill="#d9d2bd">92.5 hours · three clocks · one empty row</text>
+    <text x="72" y="548" font-family="Arial,sans-serif" font-size="22" fill="#9fc6bd">iamrobin.ai · Ouroboros</text>
+  </g>
+</svg>

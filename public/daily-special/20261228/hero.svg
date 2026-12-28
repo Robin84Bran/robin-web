@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">The Market That Never Went on Holiday</title>
+  <desc id="desc">Three concentric clocks represent the continuous crypto market, listed ETF sessions and fund settlement.</desc>
+  <defs>
+    <radialGradient id="bg" cx="68%" cy="35%" r="85%">
+      <stop offset="0" stop-color="#1f4d48"/>
+      <stop offset="0.52" stop-color="#173834"/>
+      <stop offset="1" stop-color="#0c1d1c"/>
+    </radialGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g fill="none" transform="translate(1160 455)">
+    <circle r="290" stroke="#d6c898" stroke-width="2" opacity=".25"/>
+    <circle r="220" stroke="#e8dfc1" stroke-width="3" stroke-dasharray="9 18" opacity=".7"/>
+    <circle r="142" stroke="#8fc7bd" stroke-width="20" stroke-dasharray="560 332" transform="rotate(-70)"/>
+    <circle r="72" stroke="#f0df9d" stroke-width="4"/>
+    <path d="M0 0L-18-190M0 0L105 22" stroke="#f5edd5" stroke-width="7" stroke-linecap="round"/>
+    <circle r="12" fill="#f5edd5"/>
+    <circle r="310" stroke="#9fd7cc" stroke-width="10" opacity=".08" filter="url(#glow)"/>
+  </g>
+  <g fill="#f6f1e4" font-family="Georgia,serif">
+    <text x="110" y="120" font-family="Arial,sans-serif" font-size="22" letter-spacing="6" fill="#a8c8bf">DAILY SPECIAL · 28 DECEMBER 2026</text>
+    <text x="110" y="280" font-size="72">The market that</text>
+    <text x="110" y="365" font-size="72">never went on holiday</text>
+    <text x="110" y="465" font-family="Arial,sans-serif" font-size="30" fill="#d9d2bd">92.5 hours · three clocks · one empty row</text>
+    <text x="110" y="760" font-family="Arial,sans-serif" font-size="25" fill="#9fc6bd">CRYPTO MARKET</text>
+    <text x="390" y="760" font-family="Arial,sans-serif" font-size="25" fill="#d8ceaa">LISTED SHARES</text>
+    <text x="680" y="760" font-family="Arial,sans-serif" font-size="25" fill="#e9e4d3">FUND PLUMBING</text>
+  </g>
+</svg>
