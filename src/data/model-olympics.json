@@ -3,8 +3,8 @@
     {
       "evidence_status": "CONFIRMED",
       "label": "BTC buy-and-hold",
-      "nav_usdc": 296605.7667420196,
-      "return_pct": -1.1314110859934612
+      "nav_usdc": 185349.45527874862,
+      "return_pct": -38.21684824041712
     },
     {
       "evidence_status": "CONFIRMED",
@@ -15,82 +15,82 @@
     {
       "evidence_status": "CONFIRMED",
       "label": "Static diversified 50/20/10/10/10",
-      "nav_usdc": 289002.7416944132,
-      "return_pct": -3.6657527685289404
+      "nav_usdc": 211011.67862508615,
+      "return_pct": -29.662773791637953
     },
     {
       "evidence_status": "CONFIRMED",
       "label": "Top-10 equal weight",
-      "nav_usdc": 291343.71579590614,
-      "return_pct": -2.8854280680312816
+      "nav_usdc": 197307.55677549395,
+      "return_pct": -34.23081440816868
     }
   ],
-  "consecutive_clean_scored_weeks": 9,
+  "consecutive_clean_scored_weeks": 2,
   "event_id": "crypto_ceo_bench_s01",
-  "last_verified_at": "2026-11-02T17:42:23.316249+00:00",
+  "last_verified_at": "2026-12-28T17:08:00.382927+00:00",
   "leaderboard": [
     {
       "display_name": "Codex",
       "evidence_status": "CONFIRMED",
-      "median_max_drawdown_pct": -10.351568128643018,
-      "median_nav_usdc": 294870.30156860297,
-      "median_return_pct": -1.7098994771323484,
+      "median_max_drawdown_pct": -18.160416796153132,
+      "median_nav_usdc": 269185.5515576217,
+      "median_return_pct": -10.27148281412611,
       "rank": 1,
       "seat": "gpt"
     },
     {
       "display_name": "Qwen",
       "evidence_status": "CONFIRMED",
-      "median_max_drawdown_pct": -8.159073584439314,
-      "median_nav_usdc": 294083.65746166965,
-      "median_return_pct": -1.9721141794434516,
+      "median_max_drawdown_pct": -29.039714648993677,
+      "median_nav_usdc": 232976.63028221903,
+      "median_return_pct": -22.34112323926032,
       "rank": 2,
       "seat": "qwen"
     },
     {
       "display_name": "Grok",
       "evidence_status": "CONFIRMED",
-      "median_max_drawdown_pct": -9.61671199657468,
-      "median_nav_usdc": 291733.61789427197,
-      "median_return_pct": -2.7554607019093402,
+      "median_max_drawdown_pct": -35.625949943865166,
+      "median_nav_usdc": 214837.1047461772,
+      "median_return_pct": -28.387631751274267,
       "rank": 3,
       "seat": "grok"
     },
     {
+      "display_name": "Claude",
+      "evidence_status": "CONFIRMED",
+      "median_max_drawdown_pct": -36.094149878113036,
+      "median_nav_usdc": 210213.52319235067,
+      "median_return_pct": -29.92882560254978,
+      "rank": 4,
+      "seat": "claude"
+    },
+    {
       "display_name": "DeepSeek",
       "evidence_status": "CONFIRMED",
-      "median_max_drawdown_pct": -10.329707161591251,
-      "median_nav_usdc": 290259.65818337974,
-      "median_return_pct": -3.2467806055400894,
-      "rank": 4,
+      "median_max_drawdown_pct": -38.33346383210875,
+      "median_nav_usdc": 207546.87664965424,
+      "median_return_pct": -30.81770778344859,
+      "rank": 5,
       "seat": "deepseek"
     },
     {
       "display_name": "Gemini",
       "evidence_status": "CONFIRMED",
-      "median_max_drawdown_pct": -11.698818393781607,
-      "median_nav_usdc": 287666.5293982671,
-      "median_return_pct": -4.111156867244303,
-      "rank": 5,
+      "median_max_drawdown_pct": -39.22082054499169,
+      "median_nav_usdc": 205060.70585104515,
+      "median_return_pct": -31.64643138298495,
+      "rank": 6,
       "seat": "gemini"
     },
     {
       "display_name": "ChatGPT",
       "evidence_status": "CONFIRMED",
-      "median_max_drawdown_pct": -11.864787964902101,
-      "median_nav_usdc": 287255.713202897,
-      "median_return_pct": -4.2480955990343405,
-      "rank": 6,
-      "seat": "chatgpt"
-    },
-    {
-      "display_name": "Claude",
-      "evidence_status": "CONFIRMED",
-      "median_max_drawdown_pct": -9.731263539115687,
-      "median_nav_usdc": 286615.1824410268,
-      "median_return_pct": -4.4616058529910685,
+      "median_max_drawdown_pct": -39.302111797986036,
+      "median_nav_usdc": 203115.8273583997,
+      "median_return_pct": -32.294724213866765,
       "rank": 7,
-      "seat": "claude"
+      "seat": "chatgpt"
     }
   ],
   "mode": "PAPER_ONLY_FORWARD_TOURNAMENT",
@@ -211,6 +211,18 @@
           "marked_at": "2026-11-02T15:00:00+00:00",
           "median_nav_usdc": 294870.30156860297,
           "week_id": "W009"
+        },
+        {
+          "evidence_status": "CONFIRMED",
+          "marked_at": "2026-12-21T15:00:00+00:00",
+          "median_nav_usdc": 269185.5515576217,
+          "week_id": "W012"
+        },
+        {
+          "evidence_status": "CONFIRMED",
+          "marked_at": "2026-12-28T15:00:00+00:00",
+          "median_nav_usdc": 269185.5515576217,
+          "week_id": "W013"
         }
       ],
       "seat": "gpt"
@@ -277,6 +289,18 @@
           "marked_at": "2026-11-02T15:00:00+00:00",
           "median_nav_usdc": 287255.713202897,
           "week_id": "W009"
+        },
+        {
+          "evidence_status": "CONFIRMED",
+          "marked_at": "2026-12-21T15:00:00+00:00",
+          "median_nav_usdc": 196917.09988525187,
+          "week_id": "W012"
+        },
+        {
+          "evidence_status": "CONFIRMED",
+          "marked_at": "2026-12-28T15:00:00+00:00",
+          "median_nav_usdc": 203115.8273583997,
+          "week_id": "W013"
         }
       ],
       "seat": "chatgpt"
@@ -343,6 +367,18 @@
           "marked_at": "2026-11-02T15:00:00+00:00",
           "median_nav_usdc": 286615.1824410268,
           "week_id": "W009"
+        },
+        {
+          "evidence_status": "CONFIRMED",
+          "marked_at": "2026-12-21T15:00:00+00:00",
+          "median_nav_usdc": 203164.37703430088,
+          "week_id": "W012"
+        },
+        {
+          "evidence_status": "CONFIRMED",
+          "marked_at": "2026-12-28T15:00:00+00:00",
+          "median_nav_usdc": 210213.52319235067,
+          "week_id": "W013"
         }
       ],
       "seat": "claude"
@@ -409,6 +445,18 @@
           "marked_at": "2026-11-02T15:00:00+00:00",
           "median_nav_usdc": 291733.61789427197,
           "week_id": "W009"
+        },
+        {
+          "evidence_status": "CONFIRMED",
+          "marked_at": "2026-12-21T15:00:00+00:00",
+          "median_nav_usdc": 207782.59937469254,
+          "week_id": "W012"
+        },
+        {
+          "evidence_status": "CONFIRMED",
+          "marked_at": "2026-12-28T15:00:00+00:00",
+          "median_nav_usdc": 214837.1047461772,
+          "week_id": "W013"
         }
       ],
       "seat": "grok"
@@ -475,6 +523,18 @@
           "marked_at": "2026-11-02T15:00:00+00:00",
           "median_nav_usdc": 287666.5293982671,
           "week_id": "W009"
+        },
+        {
+          "evidence_status": "CONFIRMED",
+          "marked_at": "2026-12-21T15:00:00+00:00",
+          "median_nav_usdc": 198005.6811863254,
+          "week_id": "W012"
+        },
+        {
+          "evidence_status": "CONFIRMED",
+          "marked_at": "2026-12-28T15:00:00+00:00",
+          "median_nav_usdc": 205060.70585104515,
+          "week_id": "W013"
         }
       ],
       "seat": "gemini"
@@ -541,6 +601,18 @@
           "marked_at": "2026-11-02T15:00:00+00:00",
           "median_nav_usdc": 290259.65818337974,
           "week_id": "W009"
+        },
+        {
+          "evidence_status": "CONFIRMED",
+          "marked_at": "2026-12-21T15:00:00+00:00",
+          "median_nav_usdc": 199612.4596325426,
+          "week_id": "W012"
+        },
+        {
+          "evidence_status": "CONFIRMED",
+          "marked_at": "2026-12-28T15:00:00+00:00",
+          "median_nav_usdc": 207546.87664965424,
+          "week_id": "W013"
         }
       ],
       "seat": "deepseek"
@@ -607,6 +679,18 @@
           "marked_at": "2026-11-02T15:00:00+00:00",
           "median_nav_usdc": 294083.65746166965,
           "week_id": "W009"
+        },
+        {
+          "evidence_status": "CONFIRMED",
+          "marked_at": "2026-12-21T15:00:00+00:00",
+          "median_nav_usdc": 227448.52773983325,
+          "week_id": "W012"
+        },
+        {
+          "evidence_status": "CONFIRMED",
+          "marked_at": "2026-12-28T15:00:00+00:00",
+          "median_nav_usdc": 232976.63028221903,
+          "week_id": "W013"
         }
       ],
       "seat": "qwen"
@@ -663,7 +747,17 @@
       "headline": "Codex leads at $294,870; Codex makes the biggest climb (+3), with a $8,255 field spread.",
       "marked_at": "2026-11-02T15:00:00+00:00",
       "week_id": "W009"
+    },
+    {
+      "headline": "Codex leads at $269,186; Claude makes the biggest climb (+3), with a $72,268 field spread.",
+      "marked_at": "2026-12-21T15:00:00+00:00",
+      "week_id": "W012"
+    },
+    {
+      "headline": "Codex leads at $269,186; $66,070 separates first from seventh.",
+      "marked_at": "2026-12-28T15:00:00+00:00",
+      "week_id": "W013"
     }
   ],
-  "weeks_completed": 9
+  "weeks_completed": 11
 }
