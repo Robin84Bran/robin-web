@@ -86,8 +86,15 @@ const recaps = data.weekly_recaps ?? [{
   headline: 'Twenty-one paper portfolios open at $300,000; the market has not separated the seven teams yet.',
 }];
 const latestScoredWeek = recaps.at(-1)?.week_id ?? 'GENESIS';
-const showRecoveryUpdate = latestScoredWeek.localeCompare('W013') < 0;
-const weeks = Array.from(new Set(series.flatMap((row) => row.points.map((point) => point.week_id))));
+const showRecoveryUpdate = latestScoredWeek.localeCompare('W014') < 0;
+const suppliedWeeks = new Set(series.flatMap((row) => row.points.map((point) => point.week_id)));
+const numberedWeeks = [...suppliedWeeks].filter((week) => /^W\d+$/.test(week));
+const lastWeekNumber = Math.max(0, ...numberedWeeks.map((week) => Number(week.slice(1))));
+// Keep calendar slots for unscored rounds without manufacturing score points.
+const weeks = [
+  ...(suppliedWeeks.has('GENESIS') ? ['GENESIS'] : []),
+  ...Array.from({ length: lastWeekNumber }, (_, index) => `W${String(index + 1).padStart(3, '0')}`),
+];
 const chartWidth = 1000;
 const chartHeight = 430;
 const chartLeft = 78;
@@ -108,14 +115,15 @@ const yMax = observedMax + yPadding;
 const xFor = (weekId: string) => chartLeft + (weeks.length <= 1 ? plotWidth / 2 : (weeks.indexOf(weekId) / (weeks.length - 1)) * plotWidth);
 const yFor = (nav: number) => chartTop + ((yMax - nav) / (yMax - yMin)) * plotHeight;
 const pathFor = (points: NavPoint[]) => {
-  let drawing = false;
+  let previousSlot: number | null = null;
   return points.map((point) => {
     if (point.evidence_status !== 'CONFIRMED' || point.median_nav_usdc == null) {
-      drawing = false;
+      previousSlot = null;
       return '';
     }
-    const command = drawing ? 'L' : 'M';
-    drawing = true;
+    const slot = weeks.indexOf(point.week_id);
+    const command = previousSlot !== null && slot === previousSlot + 1 ? 'L' : 'M';
+    previousSlot = slot;
     return `${command}${xFor(point.week_id).toFixed(1)},${yFor(Number(point.median_nav_usdc)).toFixed(1)}`;
   }).filter(Boolean).join(' ');
 };
@@ -171,11 +179,11 @@ const schema = publicReady
 
     {showRecoveryUpdate && (
       <aside class="olympics__update" aria-labelledby="round-update-title">
-        <p class="eyebrow">ROUND UPDATE · <time datetime="2026-12-27">27 DECEMBER 2026</time></p>
-        <h2 id="round-update-title">W013 decisions are closed. Published scores remain through {latestScoredWeek}.</h2>
-        <p>W012 completed its scheduled paper execution on <time datetime="2026-12-21T15:00:00Z">21 December, 23:00 HKT</time>. New score publication remains on hold pending the required consecutive-week checks.</p>
-        <p>W013’s evidence was frozen after its <time datetime="2026-12-25T21:00:00Z">26 December, 05:00 HKT</time> cutoff. The decision window closed on <time datetime="2026-12-27T12:00:00Z">27 December, 20:00 HKT</time>. Paper execution is scheduled for <time datetime="2026-12-28T15:00:00Z">28 December, 23:00 HKT</time>.</p>
-        <p>W010 remains unscored because the required execution-price evidence was unavailable. It will not be reconstructed using later prices. W011 remains unscored because its frozen evidence contains a stale data source. The chart and leaderboard below retain the last published verified results.</p>
+        <p class="eyebrow">ROUND UPDATE · <time datetime="2026-12-29">29 DECEMBER 2026</time></p>
+        <h2 id="round-update-title">W014 is next. Verified scores now run through {latestScoredWeek}.</h2>
+        <p>W013 completed its scheduled paper execution on <time datetime="2026-12-28T15:00:00Z">28 December, 23:00 HKT</time>. Two consecutive scored weeks passed verification, bringing the published history to eleven scored rounds.</p>
+        <p>W014 awaits its <time datetime="2027-01-01T21:00:00Z">2 January, 05:00 HKT</time> evidence cutoff. Decisions are due <time datetime="2027-01-03T12:00:00Z">3 January, 20:00 HKT</time>, followed by paper execution on <time datetime="2027-01-04T15:00:00Z">4 January, 23:00 HKT</time>.</p>
+        <p>W010 remains unscored because the required execution-price evidence was unavailable. It will not be reconstructed using later prices. W011 remains unscored because its frozen evidence contains a stale data source. The chart and leaderboard include verified rounds and preserve these historical gaps.</p>
       </aside>
     )}
 
