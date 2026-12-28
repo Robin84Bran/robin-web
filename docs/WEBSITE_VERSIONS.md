@@ -627,3 +627,11 @@ Owner-approved retrospective dated February 13, 2026 by Teddy L Turing. Chinese 
 ## 2026-12-27 · 🌸 He Was Just Early / 花落东京
 
 Owner-approved retrospective dated January 21, 2026, honouring Nobuyuki Idei and recalling the 2018 Monex meeting. Approved Chinese and English diaries, augmented Chinese passage on the two seed investments recorded in Robin’s circa-2020 LinkedIn post, independently authored literary Japanese adaptation, existing build-time Traditional Chinese script conversion. Original horizontal cover, four owner photographs and two owner-supplied LinkedIn archive screenshots in two uncropped galleries. Personal recollections and contemporary post are the sources. Production verification pending; receipt to follow in PR conversation.
+
+
+## 2026-12-28 · ⛰️ The Geometry of Freedom / 壁立千仞 (scheduled release)
+
+- Status: **STAGED — owner-approved Chinese manuscript, English and Japanese literary adaptations; do not publish before December 28, 2026, Hong Kong time.**
+- Visit dateline December 26, 2026; archive date December 28. Baseline `9ed5677373921fb4292a4051ec4d2db698e8c8a6`.
+- Ten owner photographs (6 Wulong Three Natural Bridges, 2 Fairy Mountain, 2 Changjiahui drone spectacle), in proportional aligned two-column galleries with full-image links; stripped metadata. Original horizontal Cubist-inspired cover and two clearly labelled AI-assisted conceptual paintings, not Picasso originals. Traditional Chinese follows existing conversion; reuse stone archive imprint.
+- Release and actual live verification receipt to follow in PR conversation.
