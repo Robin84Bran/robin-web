@@ -1,0 +1,116 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ExperimentResearchLinks from '../../components/ExperimentResearchLinks.astro';
+
+const path = '/intelligence/chance-to-object/';
+const description = 'A seeded decision game about the difference between choosing not to object and never receiving the proposal.';
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'LearningResource',
+  name: 'A Chance to Object',
+  url: `https://iamrobin.ai${path}`,
+  description,
+  inLanguage: 'en',
+  learningResourceType: 'Interactive simulation',
+  educationalUse: 'Experiment',
+  isAccessibleForFree: true,
+};
+
+const policies = [
+  ['consent', 'Silence means yes'],
+  ['veto', 'Silence means stop'],
+  ['lottery', 'Ask any silent reviewer'],
+  ['opportunity', 'Ask someone who never saw it'],
+];
+---
+
+<BaseLayout title="A Chance to Object — Intelligence — Robin Xie" {path} {description} {schema}>
+  <div class="experiment shell">
+    <a class="quiet-link" href="/intelligence/">← Intelligence</a>
+    <p class="eyebrow">Weekly small experiment · 2026-W53</p>
+    <h1>A chance<br /><em>to object.</em></h1>
+    <p class="lead">Six people are invited to review a proposal. Some approve. Some choose not to answer. Some never see it. Their silence looks identical—until we keep the receipt.</p>
+    <p class="intro">The proposal may contain a hidden defect. A reviewer with a red flag can object only if the invitation reaches them. You may follow up with one silent reviewer before you decide to launch or hold. Every comparison receives the same seeded proposal, private clues and delivery outcomes.</p>
+
+    <section class="playground" aria-label="Chance to Object experiment">
+      <form id="object-controls">
+        <label>Seed<input name="seed" type="number" min="0" max="4294967295" step="1" value="1" required /></label>
+        <label>World<select name="preset"><option value="default" selected>Mixed opportunity</option><option value="seen">Everyone sees it</option><option value="missed">Many never see it</option><option value="quiet">Many choose silence</option><option value="risky">More hidden defects</option><option value="custom">Custom controls</option></select></label>
+        <label>Reviewers<select name="reviewers"><option value="4">4 reviewers</option><option value="6" selected>6 reviewers</option><option value="10">10 reviewers</option></select></label>
+        <label>Hidden defect<select name="defectChance"><option value="8">8% · rare</option><option value="25" selected>25% · possible</option><option value="45">45% · common</option></select></label>
+        <label>Initial reach<select name="initialReach"><option value="40">40% · patchy</option><option value="70" selected>70% · mixed</option><option value="100">100% · everyone</option></select></label>
+        <label>Seen but abstains<select name="abstainChance"><option value="0">0% · everyone answers</option><option value="35" selected>35% · sometimes</option><option value="70">70% · often</option></select></label>
+        <label>Follow-up reach<select name="followupReach"><option value="40">40% · patchy</option><option value="90" selected>90% · likely</option><option value="100">100% · certain</option></select></label>
+        <input type="hidden" name="followups" value="1" />
+        <input type="hidden" name="signalChance" value="70" />
+        <input type="hidden" name="unseenTolerance" value="1" />
+        <input type="hidden" name="failureLoss" value="12" />
+        <input type="hidden" name="holdCost" value="2" />
+        <input type="hidden" name="followupCost" value="0.25" />
+      </form>
+      <div class="buttons"><button id="new-proposal" type="button">New hidden proposal</button><button id="next-seed" type="button">Next seed</button><button id="defaults" type="button">Defaults</button></div>
+      <p id="lab-status" role="status">Loading the seeded proposal…</p>
+      <div id="review-board" class="board" aria-label="Reviewer opportunity receipts"></div>
+      <div class="buttons decisions" aria-label="Make the final decision"><button type="button" data-decision="launch">Launch proposal</button><button type="button" data-decision="hold">Hold proposal</button></div>
+      <p class="shortcut-label">Or replay one decision rule</p>
+      <div class="buttons policy-buttons">{policies.map(([id, label]) => <button type="button" data-policy-pick={id}>{label}</button>)}</div>
+      <p id="player-result" class="player-result" hidden></p>
+      <ul id="policy-comparison" class="comparison" hidden></ul>
+      <div class="buttons"><button id="download" type="button">Download this run</button></div>
+      <noscript>JavaScript is needed to play. The complete frozen batch, method and source are available below.</noscript>
+    </section>
+
+    <section class="story">
+      <p class="eyebrow">What we discovered</p>
+      <h2>The receipt changed the meaning of silence. It did not choose the answer for us.</h2>
+      <p>In the default scripted world, launching unless someone objected produced <strong>one unsafe launch in 512 proposals</strong> and the lowest mean decision loss, 0.023 units. Asking one silent reviewer cost time but found no additional default defect: the same one unsafe launch remained, and mean loss rose to 0.266.</p>
+      <p>The opportunity-aware rule removed unsafe launches, but safety was not free. It held 96 safe proposals because more than one reviewer still had no chance to respond. Its mean loss was 0.594. Treating every silence as a veto also removed unsafe launches, yet held 368 safe proposals and reached 1.438 mean loss.</p>
+
+      <h2>A follow-up earned its place when invitations often failed.</h2>
+      <p>When initial reach fell from 70% to 40%, the fast rule launched 22 defective proposals. Following up with one seeded silent reviewer reduced that to nine and lowered mean loss from 0.516 to 0.461. The stricter opportunity rule allowed none through, but it held 301 safe proposals and reached 1.425 mean loss.</p>
+      <p>When everyone received the invitation, the distinction became beautifully plain. The opportunity-aware rule and the fast rule made the same decisions with zero loss in these seeds. The blanket veto still held 346 safe proposals because it treated deliberate abstention as missing opportunity.</p>
+
+      <div class="table-wrap"><table>
+        <caption>Frozen batch · 512 matched proposals per world · mean decision loss, lower is better</caption>
+        <thead><tr><th>World</th><th>Silence = yes</th><th>Silence = stop</th><th>Ask any silence</th><th>Ask the unseen</th></tr></thead>
+        <tbody>
+          <tr><th>Default</th><td><strong>0.023</strong></td><td>1.438</td><td>0.266</td><td>0.594</td></tr>
+          <tr><th>Everyone sees</th><td><strong>0.000</strong></td><td>1.352</td><td>0.207</td><td><strong>0.000</strong></td></tr>
+          <tr><th>Low reach</th><td>0.516</td><td>1.449</td><td><strong>0.461</strong></td><td>1.425</td></tr>
+          <tr><th>Many abstain</th><td><strong>0.023</strong></td><td>1.449</td><td>0.269</td><td>0.594</td></tr>
+          <tr><th>Costly hold</th><td><strong>0.023</strong></td><td>4.313</td><td>0.266</td><td>1.344</td></tr>
+        </tbody>
+      </table></div>
+
+      <h2>What the controls change</h2>
+      <dl>
+        <dt>Seed</dt><dd>Replays the same proposal, red flags, invitation receipts and follow-up outcomes.</dd>
+        <dt>Hidden defect</dt><dd>How often the proposal contains the scripted problem.</dd>
+        <dt>Initial reach</dt><dd>How many reviewers get a real chance to answer the first invitation.</dd>
+        <dt>Seen but abstains</dt><dd>How often a reached reviewer without a red flag deliberately passes.</dd>
+        <dt>Follow-up reach</dt><dd>How often the second invitation reaches the selected silent reviewer.</dd>
+      </dl>
+
+      <h2>What this small world can teach us.</h2>
+      <p>A non-response is not yet an abstention. The opportunity receipt tells us whether someone could choose; it does not tell us how costly delay is, how likely a hidden problem may be, or how many missing voices should stop a decision. Those judgments still need a policy.</p>
+      <p>This is a scripted decision game, not a study of a real council, organization or AI system. Detection, delivery, abstention and costs are rules we wrote. All <strong>5,120 matched proposals and 20,480 policy outcomes</strong> are retained across ten settings fixed before the batch; no seed was removed. The empirical study is <strong>upcoming</strong>.</p>
+      <p class="downloads"><a href="/chance-to-object/README.md" download>Method &amp; parameter guide ↓</a><a href="/chance-to-object/source.zip" download>Source package ↓</a><a href="/chance-to-object/results.json" download>Frozen batch results ↓</a><a href="/chance-to-object/model.mjs">Read the model</a></p>
+      <p class="fine">Previously: <a href="/intelligence/last-check/">Where Should the Last Check Go?</a> · Explore the <a href="/intelligence/swarm-lab/">eight small worlds</a>.</p>
+    </section>
+  </div>
+  <script is:inline type="module" src="/chance-to-object/client.mjs"></script>
+  <ExperimentResearchLinks {path} />
+</BaseLayout>
+
+<style>
+  .experiment{padding-block:3rem 5rem}.experiment>.eyebrow{margin-top:3rem}h1{font:400 clamp(3.2rem,7.5vw,6.7rem)/.98 var(--serif);letter-spacing:-.055em;margin:1.5rem 0}h1 em{color:#42665b}.lead{font:400 clamp(1.3rem,3vw,2rem)/1.45 var(--serif);max-width:54rem}.intro,.story{max-width:50rem;line-height:1.85}.intro,.fine,dd{color:var(--muted)}
+  .playground{margin-block:2.5rem;padding:clamp(1rem,3vw,2rem);border:1px solid var(--line);background:#f7f3eb;border-radius:12px}form{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}label{display:grid;gap:.4rem;font-size:.8rem}select,input[type=number],button{font:inherit;min-height:44px;padding:.65rem;border:1px solid #aaa391;border-radius:4px;background:#fffdf7;color:#292822;min-width:0;width:100%}.buttons{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}.buttons button{width:auto;cursor:pointer}#new-proposal,.decisions button:first-child{background:#42665b;color:white}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #a96d29;outline-offset:3px}button:disabled{cursor:default;opacity:.7}#lab-status{font-size:.85rem;min-height:2.5em}
+  .board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem}.shortcut-label{font-size:.72rem;color:var(--muted);margin:1.3rem 0 -.7rem}.policy-buttons button{font-size:.76rem}.player-result{font:400 1.25rem/1.5 var(--serif);color:#42665b}.player-result[hidden],.comparison[hidden]{display:none}.comparison{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}.comparison li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.15rem 0;border-top:1px solid var(--line);padding:.7rem 0}.comparison li>span{grid-row:1/3;align-self:center}.comparison strong,.comparison small{grid-column:2;border-left:1px solid var(--line);padding-left:.8rem;margin-left:.8rem;white-space:nowrap;text-align:right}.comparison small{color:var(--muted)}
+  .story h2{font:400 clamp(1.6rem,4vw,2.5rem)/1.2 var(--serif);margin-top:2.5rem}.table-wrap{overflow:auto;margin-block:1.5rem}table{border-collapse:collapse;width:100%;font-size:.84rem}caption{text-align:left;color:var(--muted);padding-bottom:.7rem}th,td{text-align:left;padding:.75rem .5rem;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}th{font-weight:500}dt{font-weight:600;margin-top:1rem}dd{margin-left:0}.downloads{display:flex;flex-wrap:wrap;gap:1rem;font-size:.9rem}.fine{font-size:.8rem}
+  @media(max-width:900px){form{grid-template-columns:1fr 1fr}.playground{margin-inline:-.3rem}}
+  @media(max-width:520px){form{grid-template-columns:1fr}.board,.comparison{grid-template-columns:1fr}h1{font-size:3.15rem}}
+</style>
+<style is:global>
+  #review-board .reviewer{font:inherit;color:#292822;background:#fffdf7;border:1px solid #aaa391;border-radius:4px;width:100%;min-width:0;min-height:88px;display:grid;text-align:left;gap:.2rem;padding:.8rem}#review-board .reviewer span{font:.7rem/1.3 var(--sans);color:var(--muted)}#review-board .reviewer strong{font:400 1.1rem/1.3 var(--serif);color:#42665b}#review-board .reviewer small{font:.65rem/1.4 var(--sans);color:var(--muted)}#review-board .reviewer-unseen{border-style:dashed}#review-board .reviewer-object{background:#f4e7df;border-color:#b76645}#review-board .reviewer:enabled{cursor:pointer;box-shadow:inset 0 -3px 0 #42665b}#review-board .reviewer:focus-visible{outline:3px solid #a96d29;outline-offset:3px}
+  #policy-comparison li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.15rem 0;border-top:1px solid var(--line);padding:.7rem 0}#policy-comparison li>span{grid-row:1/3;align-self:center}#policy-comparison strong,#policy-comparison small{grid-column:2;border-left:1px solid var(--line);padding-left:.8rem;margin-left:.8rem;white-space:nowrap;text-align:right}#policy-comparison small{color:var(--muted)}
+</style>
