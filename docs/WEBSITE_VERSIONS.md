@@ -635,3 +635,7 @@ Owner-approved retrospective dated January 21, 2026, honouring Nobuyuki Idei and
 - Visit dateline December 26, 2026; archive date December 28. Baseline `9ed5677373921fb4292a4051ec4d2db698e8c8a6`.
 - Ten owner photographs (6 Wulong Three Natural Bridges, 2 Fairy Mountain, 2 Changjiahui drone spectacle), in proportional aligned two-column galleries with full-image links; stripped metadata. Original horizontal Cubist-inspired cover and two clearly labelled AI-assisted conceptual paintings, not Picasso originals. Traditional Chinese follows existing conversion; reuse stone archive imprint.
 - Release and actual live verification receipt to follow in PR conversation.
+
+## 2026-12-28 · Diary chronology correction
+
+Owner-authorized correction of the diary/archive dates to the days experienced: A Hundred Wings (December 24), In Our Own Image (December 25), The Geometry of Freedom (December 26), and The Day We Did Nothing (December 27). All twelve source editions updated consistently; A Hundred Wings also has its opening dateline corrected in the three editions. Existing source IDs, source hashes, canonical URLs, artwork, photographs and other entries are preserved; Git retains the actual release chronology. Baseline `98a4ac53aed5d19bf7cb3a638bbbc0c01922fe29`. Production verification pending; receipt to follow in the PR conversation.

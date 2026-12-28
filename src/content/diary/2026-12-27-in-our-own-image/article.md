@@ -1,7 +1,7 @@
 ---
 title: "🪞 In Our Own Image"
-date: "2026-12-27"
-updated: "2026-12-27"
+date: "2026-12-25"
+updated: "2026-12-28"
 section: "Meaning"
 series: "Diary"
 excerpt: "At Zhijin Cave, nature made something that looked like art. At Dazu, people made art that looked like gods."

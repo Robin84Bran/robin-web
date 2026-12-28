@@ -1,7 +1,7 @@
 ---
 title: "🪞 神々の鏡"
-date: "2026-12-27"
-updated: "2026-12-27"
+date: "2026-12-25"
+updated: "2026-12-28"
 section: "Meaning"
 series: "Diary"
 excerpt: "山河に神を探し、神々の中に自分を見つける。"
