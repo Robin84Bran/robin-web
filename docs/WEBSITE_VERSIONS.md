@@ -639,3 +639,7 @@ Owner-approved retrospective dated January 21, 2026, honouring Nobuyuki Idei and
 ## 2026-12-28 · Diary chronology correction
 
 Owner-authorized correction of the diary/archive dates to the days experienced: A Hundred Wings (December 24), In Our Own Image (December 25), The Geometry of Freedom (December 26), and The Day We Did Nothing (December 27). All twelve source editions updated consistently; A Hundred Wings also has its opening dateline corrected in the three editions. Existing source IDs, source hashes, canonical URLs, artwork, photographs and other entries are preserved; Git retains the actual release chronology. Baseline `98a4ac53aed5d19bf7cb3a638bbbc0c01922fe29`. Production verification pending; receipt to follow in the PR conversation.
+
+## 2026-12-29 · 🧲 Maxwell The Unifying Field
+
+Owner-authorized retrospective Diary dated March 12, 2025, reconstructed in December 2026. English original, Simplified Chinese and Japanese literary adaptations, existing build-time Traditional Chinese conversion. Ten owner-authorized archival fan-art/fictional-world posters (DKC 4, A Kinder World 6) preserved uncropped as WebP derivatives and one newly AI-assisted horizontal cover. The original business-account thread remains unrecovered; oral recollection and later records are distinguished from fiction and real research. The Art of Drifting is the narrative culmination. Baseline `3e3b406f723b40313df960c177b80d812a9e771f`. Production verification pending; receipt to follow in the PR conversation.
