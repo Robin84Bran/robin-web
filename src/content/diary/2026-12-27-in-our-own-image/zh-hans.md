@@ -1,7 +1,7 @@
 ---
 title: "🪞 诸神之镜"
-date: "2026-12-27"
-updated: "2026-12-27"
+date: "2026-12-25"
+updated: "2026-12-28"
 section: "Meaning"
 series: "Diary"
 excerpt: "天地本无相，众生自有心。于山川之间寻神，于诸神之间见己。"

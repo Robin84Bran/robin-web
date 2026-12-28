@@ -1,7 +1,7 @@
 ---
 title: "🐅 A Hundred Wings"
-date: "2026-12-26"
-updated: "2026-12-26"
+date: "2026-12-24"
+updated: "2026-12-28"
 section: "Meaning"
 series: "Diary"
 excerpt: "A true architect of cooperation helps others discover that they, too, possess wings."
@@ -17,7 +17,7 @@ bodySha256: 8862c7c7183e2dba3c76eebc0800e84f15497d965e2419850a608f9549e966fe
 draft: false
 ---
 
-*December 26, 2026 · Chongqing*
+*December 24, 2026 · Chongqing*
 
 > A hundred wings may grace the heavens,  
 > A thousand eyes behold the earth.  

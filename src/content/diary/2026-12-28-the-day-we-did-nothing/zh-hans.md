@@ -1,6 +1,6 @@
 ---
 title: "🦫 无所事事的一天"
-date: "2026-12-28"
+date: "2026-12-27"
 updated: "2026-12-28"
 section: "Meaning"
 series: "Diary"

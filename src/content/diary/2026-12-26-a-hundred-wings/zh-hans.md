@@ -1,7 +1,7 @@
 ---
 title: "🐅 百翼成风"
-date: "2026-12-26"
-updated: "2026-12-26"
+date: "2026-12-24"
+updated: "2026-12-28"
 section: "Meaning"
 series: "Diary"
 excerpt: "愿有千眼，得见真实。愿有千心，各怀天地。愿有百翼，共赴苍穹。"
@@ -18,7 +18,7 @@ bodySha256: 9fc1f921accc818fb1443e2b645a9403ca3e8a940ef680a8ac4e4083c88e37ff
 draft: false
 ---
 
-*December 26, 2026 · Chongqing, China*
+*December 24, 2026 · Chongqing, China*
 
 > A hundred wings may grace the heavens,  
 > But a thousand watchful eyes belong to the earth.  
