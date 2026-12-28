@@ -87,7 +87,14 @@ const recaps = data.weekly_recaps ?? [{
 }];
 const latestScoredWeek = recaps.at(-1)?.week_id ?? 'GENESIS';
 const showRecoveryUpdate = latestScoredWeek.localeCompare('W014') < 0;
-const weeks = Array.from(new Set(series.flatMap((row) => row.points.map((point) => point.week_id))));
+const suppliedWeeks = new Set(series.flatMap((row) => row.points.map((point) => point.week_id)));
+const numberedWeeks = [...suppliedWeeks].filter((week) => /^W\d+$/.test(week));
+const lastWeekNumber = Math.max(0, ...numberedWeeks.map((week) => Number(week.slice(1))));
+// Keep calendar slots for unscored rounds without manufacturing score points.
+const weeks = [
+  ...(suppliedWeeks.has('GENESIS') ? ['GENESIS'] : []),
+  ...Array.from({ length: lastWeekNumber }, (_, index) => `W${String(index + 1).padStart(3, '0')}`),
+];
 const chartWidth = 1000;
 const chartHeight = 430;
 const chartLeft = 78;
@@ -108,14 +115,15 @@ const yMax = observedMax + yPadding;
 const xFor = (weekId: string) => chartLeft + (weeks.length <= 1 ? plotWidth / 2 : (weeks.indexOf(weekId) / (weeks.length - 1)) * plotWidth);
 const yFor = (nav: number) => chartTop + ((yMax - nav) / (yMax - yMin)) * plotHeight;
 const pathFor = (points: NavPoint[]) => {
-  let drawing = false;
+  let previousSlot: number | null = null;
   return points.map((point) => {
     if (point.evidence_status !== 'CONFIRMED' || point.median_nav_usdc == null) {
-      drawing = false;
+      previousSlot = null;
       return '';
     }
-    const command = drawing ? 'L' : 'M';
-    drawing = true;
+    const slot = weeks.indexOf(point.week_id);
+    const command = previousSlot !== null && slot === previousSlot + 1 ? 'L' : 'M';
+    previousSlot = slot;
     return `${command}${xFor(point.week_id).toFixed(1)},${yFor(Number(point.median_nav_usdc)).toFixed(1)}`;
   }).filter(Boolean).join(' ');
 };
