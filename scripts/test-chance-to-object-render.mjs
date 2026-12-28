@@ -43,6 +43,7 @@ assert.ok(kid.includes('Empirical study · upcoming'));
 const client = read('chance-to-object/client.mjs');
 assert.ok(client.includes("form.addEventListener('submit'"));
 assert.ok(client.includes('event.preventDefault(); start()'));
+assert.ok(client.includes('outcome: playerOutcome'));
 const results = JSON.parse(read('chance-to-object/results.json'));
 assert.equal(results.worlds, 5120);
 assert.equal(results.policyOutcomes, 20480);

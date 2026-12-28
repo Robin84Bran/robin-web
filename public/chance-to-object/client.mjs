@@ -9,6 +9,7 @@ const decisionButtons = [...document.querySelectorAll('[data-decision]')];
 let world;
 let followedId = null;
 let playerStatuses = [];
+let playerOutcome = null;
 let revealed = false;
 
 const presets = {
@@ -77,6 +78,7 @@ function resultText(outcome) {
 
 function reveal(outcome, headline) {
   revealed = true;
+  playerOutcome = outcome;
   playerStatuses = outcome.statuses;
   result.hidden = false;
   result.textContent = `${headline} ${resultText(outcome)}`;
@@ -109,6 +111,7 @@ function start() {
   if (!form.reportValidity()) return;
   world = simulateWorld(read(), Number(form.elements.seed.value));
   followedId = null;
+  playerOutcome = null;
   playerStatuses = world.proposal.reviewers.map((reviewer) => reviewer.initialStatus);
   revealed = false;
   result.hidden = true;
@@ -135,7 +138,7 @@ document.querySelector('#defaults').addEventListener('click', () => { form.reset
 decisionButtons.forEach((button) => button.addEventListener('click', () => decide(button.dataset.decision)));
 document.querySelectorAll('[data-policy-pick]').forEach((button) => button.addEventListener('click', () => replayPolicy(button.dataset.policyPick)));
 document.querySelector('#download').addEventListener('click', () => {
-  const blob = new Blob([JSON.stringify({ ...world, player: { followedId, statuses: playerStatuses } }, null, 2)], { type: 'application/json' });
+  const blob = new Blob([JSON.stringify({ ...world, player: { followedId, statuses: playerStatuses, outcome: playerOutcome } }, null, 2)], { type: 'application/json' });
   const link = document.createElement('a');
   link.href = URL.createObjectURL(blob);
   link.download = `chance-to-object-seed-${world.seed}.json`;
