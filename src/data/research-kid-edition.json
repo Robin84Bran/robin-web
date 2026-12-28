@@ -1,5 +1,15 @@
 [
   {
+    "id": "chance-to-object",
+    "title": "A Chance to Object",
+    "direction": "coordination",
+    "play": "/intelligence/chance-to-object/",
+    "imagine": "Your class is choosing a science-fair plan. Mia reads the note and decides not to vote. Leo never receives it. Both are silent, but only one had a chance to object.",
+    "question": "When can a team count silence as a choice, and when should it check whether the invitation arrived?",
+    "finding": "In the scripted default game, launching unless someone objected let 1 defective proposal through in 512. A stricter opportunity rule let none through, but held 96 safe proposals. When only 40% saw the first invitation, one follow-up cut unsafe launches from 22 to 9 and slightly lowered the game's decision cost. The receipt explained the silence; it did not make the choice for us. These are results from rules we wrote, not a test of people or AI.",
+    "wonder": "Your move: how many people need a real chance to object before your class can decide?"
+  },
+  {
     "id": "last-check",
     "title": "Where Should the Last Check Go?",
     "direction": "evidence",

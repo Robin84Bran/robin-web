@@ -133,6 +133,17 @@ their previous paragraphs, URLs and artwork are preserved.
 
 Use the existing `binaryStory` content collection (`src/content/binary-stories/SLUG/{article,zh-hans,zh-hant,ja}.md`) and `/binary/stories/[...story].astro` for new Special-derived stories. Do not overwrite the dated Blog collection or owner articles. Each four-language set carries `storySlug`, `lane`, `date`, `updated`, `title`, `excerpt`, `hero`, `ogImage`, `keywords`, exact `canonical`, `inLanguage`, `translationReview: PASS` after actual editorial review, `sourceSpecial`, `sourceArtifactSha256`, and `carouselPdf`, `carouselCaption`, `carouselPages` (6–12). PDF/caption paths are `/carousels/SLUG.pdf` and `/carousels/SLUG.txt`. The renderer adds native language links, Article/Person schema, source and download links, and lists the English story in its Binary lane. `autonomy:check` rejects incomplete editions, duplicate source hashes, drifted sources and missing/mismatched PDFs. A page download is not a LinkedIn posting receipt.
 
+## Weekly Intelligence — A Chance to Object
+
+`/intelligence/chance-to-object/` is the 2026-W53 experiment: six scripted
+reviewers may approve, abstain, object or never receive a proposal. It retains
+all 5,120 matched proposals and 20,480 policy outcomes across ten predeclared
+settings, with the same opportunity receipts and potential follow-up outcomes
+for every rule. Canonical research:
+`06_intelligence/AI_research/AI_swarm/23_chance_to_object/`. The release is a
+playable seed, not a study of a real council, organization, person or AI model.
+Its empirical study remains upcoming under the separate Research workflow.
+
 ## Weekly Intelligence — One Door, Many Hands
 
 `/intelligence/one-door/` is the 2026-W40 experiment: fixed carrying capacity

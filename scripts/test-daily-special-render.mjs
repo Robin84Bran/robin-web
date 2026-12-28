@@ -1,5 +1,5 @@
 // Build synthetic content only in a disposable tree. Never publish this fixture.
-import { mkdtempSync, realpathSync, cpSync, symlinkSync, mkdirSync, writeFileSync, readFileSync, rmSync } from 'node:fs';
+import { mkdtempSync, realpathSync, cpSync, symlinkSync, mkdirSync, writeFileSync, readFileSync, rmSync, readdirSync, linkSync, copyFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { createHash } from 'node:crypto';
@@ -9,8 +9,30 @@ import { verifySpecial } from './verify-daily-special.mjs';
 
 const source = process.cwd();
 const root = realpathSync(mkdtempSync(join(tmpdir(), 'daily-special-render-')));
+
+function cloneFixtureTree(from, to) {
+  mkdirSync(to, { recursive: true });
+  for (const entry of readdirSync(from, { withFileTypes: true })) {
+    const sourcePath = join(from, entry.name);
+    const targetPath = join(to, entry.name);
+    if (entry.isDirectory()) {
+      cloneFixtureTree(sourcePath, targetPath);
+    } else if (entry.isSymbolicLink()) {
+      cpSync(sourcePath, targetPath, { dereference: false });
+    } else {
+      try {
+        linkSync(sourcePath, targetPath);
+      } catch (error) {
+        if (error.code !== 'EXDEV' && error.code !== 'EPERM') throw error;
+        copyFileSync(sourcePath, targetPath);
+      }
+    }
+  }
+}
+
 try {
-  for (const path of ['src', 'public', 'scripts', 'package.json', 'astro.config.mjs', 'tsconfig.json']) cpSync(join(source, path), join(root, path), {recursive: true});
+  for (const path of ['src', 'scripts', 'package.json', 'astro.config.mjs', 'tsconfig.json']) cpSync(join(source, path), join(root, path), {recursive: true});
+  cloneFixtureTree(join(source, 'public'), join(root, 'public'));
   symlinkSync(join(source, 'node_modules'), join(root, 'node_modules'), 'dir');
   // Shared dependencies are read-only; all Astro/Vite caches must be local.
   const config = join(root, 'astro.config.mjs');
