@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { getDiaryFolio } from '../../src/lib/diaryFolio.ts';
 import { briefingHeadlines, diaryLanguage, editionDescription } from '../../src/lib/editionMetadata.ts';
 
 test('extracts story headlines across historical heading formats', () => {
@@ -32,4 +33,29 @@ test('resolves legacy diary text without overruling explicit metadata or guessin
   assert.equal(diaryLanguage('zh-Hant', 'English text'), 'zh-Hant');
   assert.equal(diaryLanguage('und', '', 'zh-Hans'), 'zh-Hans');
   assert.throws(() => diaryLanguage('und', ''), /Cannot infer/);
+});
+
+test('Diary book and archive prefer a published English edition without changing any locale URL', () => {
+  const base = 'https://iamrobin.ai/meaning/diary/202601/2026-01-21-test/';
+  const entry = (id, title, inLanguage, originalLanguage, canonical, draft = false) => ({
+    id, body: '', data: {title, inLanguage, originalLanguage, canonical, draft,
+      hero: '/cover.webp', date: new Date('2026-01-21'), excerpt: title}
+  });
+  const chinese = entry('2026-01-21-test/article', '🌸 花落东京', 'zh-Hans', 'zh-Hans', base);
+  const english = entry('2026-01-21-test/en', '🌸 He Was Just Early', 'en', 'zh-Hans', base + 'en/');
+  const japanese = entry('2026-01-21-test/ja', '🌸 東京、花の散るころ', 'ja', 'zh-Hans', base + 'ja/');
+  const {archive, pages} = getDiaryFolio([chinese, english, japanese]);
+  assert.equal(archive.length, 1);
+  assert.equal(archive[0].title, english.data.title);
+  assert.equal(archive[0].href, new URL(english.data.canonical).pathname);
+  assert.equal(archive[0].originalHref, new URL(chinese.data.canonical).pathname);
+  assert.equal(archive[0].lang, 'en');
+  assert.equal(pages[0].href, archive[0].href);
+  assert.equal(chinese.data.canonical, base);
+  assert.equal(japanese.data.canonical, base + 'ja/');
+  const fallback = getDiaryFolio([chinese, {...english, data: {...english.data, draft: true}}, japanese]).archive[0];
+  assert.equal(fallback.title, chinese.data.title);
+  assert.equal(fallback.href, new URL(base).pathname);
+  const originalEnglish = entry('2026-01-21-test/article', 'An English original', 'en', 'en', base);
+  assert.equal(getDiaryFolio([originalEnglish]).archive[0].href, new URL(base).pathname);
 });

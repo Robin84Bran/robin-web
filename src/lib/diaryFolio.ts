@@ -96,6 +96,9 @@ const illustrations = [
 // Standalone archive imprints do not override article metadata or spread IDs.
 const archiveImprints = {
   '2026-12-28-the-geometry-of-freedom': 'stone',
+  '2026-12-28-the-day-we-did-nothing': 'capybara',
+  '2026-01-21-he-was-just-early': 'blossom',
+  '2026-02-13-until-we-meet-again': 'blossom',
   '2026-06-23-chengdu-revisited': 'rivers',
   '2026-02-17-no-butt-let-it-go': 'ski-circle',
   '2026-04-04-tracing-my-root': 'blossom',
@@ -124,7 +127,7 @@ export function getDiaryFolio(entries: CollectionEntry<'diary'>[]) {
     .map(original => {
       const slug = original.id.split('/')[0];
       const plate = art.get(slug);
-      // The English book can open a published English edition. Titles in the index open the originals.
+      // Use the published English edition for both the book and the archive; keep the original URL intact.
       const edition = editions.get(slug + '/en') ?? original;
       const { title, hero, date, canonical, inLanguage, excerpt } = edition.data;
       const label = title.replace(/^\p{Extended_Pictographic}\uFE0F?\s+/u, '').replace(' ❓', '? ');
@@ -133,7 +136,7 @@ export function getDiaryFolio(entries: CollectionEntry<'diary'>[]) {
       return {
         slug, date, hero, label, lang, imprint, href: new URL(canonical).pathname,
         id: plate ? imprint : 'diary-' + slug,
-        title: original.data.title, originalHref: new URL(original.data.canonical).pathname,
+        title, originalHref: new URL(original.data.canonical).pathname,
         focus: plate?.focus ?? '50%',
         caption: plate?.caption ?? 'Robin’s Diary', alt: plate?.alt ?? '',
         quote: plate && edition.body?.includes(plate.quote) ? plate.quote : undefined,
