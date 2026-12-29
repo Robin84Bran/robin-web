@@ -13,7 +13,7 @@ inLanguage: "en"
 originalLanguage: "en"
 source: "owner-document"
 sourceId: "2026-12-29-money-does-grow-on-trees"
-bodySha256: 1517f38548a8a14e7e2c4688717cd433183d11b0836799b8af9aa00e0484c9ce
+bodySha256: 6a09835e27ae636ea1b1ab877153b6e7e1699b51d06c88676674de797add06a6
 draft: false
 ---
 
@@ -35,7 +35,7 @@ I was rather proud of this impromptu lesson. After all, I had reached the age of
 
 He went to a museum. He accidentally enrolled in an MBA.
 
-![Bran inside the enormous ancient Chinese coin display](/diary/2026-12-29-money-does-grow-on-trees/photo-01.webp)
+<figure style="margin:2.6em auto"><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:start"><a href="/diary/2026-12-29-money-does-grow-on-trees/photo-05.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/photo-05.webp" alt="Bran peering through the giant coin" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2026-12-29-money-does-grow-on-trees/photo-06.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/photo-06.webp" alt="Robin peering through the giant coin" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a></div><figcaption>Two generations, one coin</figcaption></figure>
 
 ## II. The Secret of Money
 
@@ -57,6 +57,8 @@ According to the [Federal Reserve Bank of Minneapolis historical CPI series](htt
 
 Still, fortyfold is quite enough to make anyone pause. A dollar has lost about 97.5 percent of its purchasing power against that historical consumption basket. The numbers alone are a small history lesson.
 
+<figure style="margin:2.6em auto"><div style="display:grid;grid-template-columns:repeat(1,minmax(0,1fr));gap:8px;align-items:start"><a href="/diary/2026-12-29-money-does-grow-on-trees/purchasing-power.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/purchasing-power.webp" alt="Purchasing power of one US dollar, relative to 1900; 2026 estimate: 2.5%" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a></div><figcaption>Historical US consumer prices, selected years (1900 = 100%; 2026 estimated). Source: Federal Reserve Bank of Minneapolis. <a href="https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1800-" target="_blank" rel="noopener">CPI</a></figcaption></figure>
+
 ## III. From a String of Coins to a Line of Code
 
 We continued through the exhibition, travelling backwards in time.
@@ -67,7 +69,7 @@ A few decades earlier, the familiar medium had been paper currency, complete wit
 
 One exhibit described zinc smelting along the Three Gorges in the Ming and Qing periods: how ore and metal travelled by river to distant markets and supplied the mints. The history of currency had become the history of mining, metallurgy, transport and trade.
 
-![A reconstruction of river transport and the Three Gorges zinc-smelting exhibition](/diary/2026-12-29-money-does-grow-on-trees/photo-02.webp)
+<figure style="margin:2.6em auto"><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:start"><a href="/diary/2026-12-29-money-does-grow-on-trees/photo-07.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/photo-07.webp" alt="Ba-Shu symbols on the museum wall" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2026-12-29-money-does-grow-on-trees/photo-08.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/photo-08.webp" alt="Model of a historical Yangtze warship" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2026-12-29-money-does-grow-on-trees/photo-09.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/photo-09.webp" alt="A reconstructed river transport boat" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2026-12-29-money-does-grow-on-trees/photo-02.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/photo-02.webp" alt="Three Gorges zinc smelting and transport exhibition" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a></div><figcaption>Three Gorges Museum · Symbols, ships and trade</figcaption></figure>
 
 And then came a rather wonderful historical coincidence. We were standing in southwestern China, the very region where, around 1010, Sichuan merchants had begun issuing *jiaozi* (交子), paper claims redeemable in iron coins. The government later assumed control of their issuance. A millennium before I entered FinTech, those merchants had already found a way to make claims travel more easily than cumbersome metal currency. [The history of Chinese currency](https://www.shanghaimuseum.cn/mu/frontend/pg/article/id/RI00004052) and [research on Song and Yuan paper money](https://onlinelibrary.wiley.com/doi/10.1111/ehr.13305) tell the story.
 
@@ -102,6 +104,8 @@ This is closely related to my Enabler Thesis. We need to create, produce and act
 Our FinTech revolution introduced another possibility: issuing coins or tokens on a blockchain. Yet the ability to issue a token is the easy part. A community, meaningful utility, sound rules and enduring trust are far harder to establish. The creation of a token or a listed share does not automatically create economic value.
 
 To me, entrepreneurship at its best is the creation of a new possibility for society.
+
+<figure style="margin:2.6em auto"><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:start"><a href="/diary/2026-12-29-money-does-grow-on-trees/flywheel-01.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/flywheel-01.webp" alt="Self-Fulfilling Prophecy: family office strategy" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2026-12-29-money-does-grow-on-trees/flywheel-02.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/flywheel-02.webp" alt="TokenUSD: dollar-denominated cognition" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2026-12-29-money-does-grow-on-trees/flywheel-03.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/flywheel-03.webp" alt="GENIUS: machine-readable settlement" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2026-12-29-money-does-grow-on-trees/flywheel-04.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/flywheel-04.webp" alt="Flywheel: a productive loop that touches reality" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a></div><figcaption>Flywheel · Family office conceptual illustrations</figcaption></figure>
 
 ## V. The Rise and Fall of Promises
 

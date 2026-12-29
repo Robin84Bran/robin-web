@@ -655,3 +655,7 @@ Owner-authorized append to the March 12, 2025 Maxwell Diary only. Chapter IX in 
 ## 2026-12-29 · 🪙 Money Does Grow on Trees
 
 Owner-authorized Diary for December 29, 2026: Robin's Three Gorges Museum visit and Bran's impromptu Money 101 lesson in six sections, preserving the oral account and Teddy's editorial humor. English, Simplified Chinese and Japanese literary editions, with existing build-time Traditional Chinese conversion. Four owner-supplied museum photographs converted uncropped to WebP and one new AI-assisted horizontal cover. Historical CPI estimate, money creation, market capitalization, and monetary history qualified with sources. Baseline `573f43a6efbf2e933af1604b36d590ca3d9728d1`. Production verification pending.
+
+## 2026-12-29 · Money Does Grow on Trees — visual supplement
+
+Owner-authorized image-only revision: replace the first displayed coin photo with two supplied portraits side by side; add a horizontal historical CPI purchasing-power figure in II; expand III into a four-photo museum gallery; add four original Flywheel family-office concept posters in IV. Five JPEGs converted uncropped to WebP, four supplied WebPs byte-preserved. Existing cover, previous asset files, all prose, chapters V and VI, source IDs, canonical routes and date preserved. Baseline `e894094a7d7773b8606884ae9018f8f031c044f2`. Production verification pending.
