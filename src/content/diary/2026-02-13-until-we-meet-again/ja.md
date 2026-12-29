@@ -1,7 +1,7 @@
 ---
 title: "🌷 また会う日まで ♾️"
 date: "2026-02-13"
-updated: "2026-12-27"
+updated: "2026-12-29"
 section: "Meaning"
 series: "Diary"
 excerpt: "三年の話を、花びら一枚にたたむ。"
@@ -14,7 +14,7 @@ originalLanguage: "zh-Hans"
 translationReview: "PASS"
 source: "owner-document"
 sourceId: "2026-02-13-until-we-meet-again"
-bodySha256: "d6e6dd86e794d999e24935a83279598dd64474206a65387c509d97b80dd5da1c"
+bodySha256: "f18caec1dba21cd20814b38f27ccae954a3a57dfcd9bf86e38d9cb5893c11fb3"
 draft: false
 ---
 
@@ -41,6 +41,8 @@ draft: false
 泣いていた人が    
 先に笑った
 
+![三粒の種、羽根の秤、ペンギンのいる冬の書斎](/diary/2026-02-13-until-we-meet-again/february-sonnet.webp)
+
 ## 湖上の偈
 
 年を知らぬものたちが    
@@ -52,6 +54,8 @@ draft: false
 
 花嫁の髪を結うあいだに    
 櫛にひとすじ　白いもの
+
+![月明かりの仮想の湖、花びらと銀の髪飾り](/diary/2026-02-13-until-we-meet-again/december-sonnet.webp)
 
 ## 刹寂
 
@@ -88,3 +92,9 @@ draft: false
 また、会う日まで。
 
 <figure style="margin:2.6em auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:center"><a href="/diary/2026-02-13-until-we-meet-again/codex.webp" target="_blank" rel="noopener"><img src="/diary/2026-02-13-until-we-meet-again/codex.webp" alt="I + Codex 5.5" loading="lazy" style="width:100%;height:auto;display:block;margin:0;object-fit:contain"></a><a href="/diary/2026-02-13-until-we-meet-again/february.webp" target="_blank" rel="noopener"><img src="/diary/2026-02-13-until-we-meet-again/february.webp" alt="A Heart That Loved Deeply" loading="lazy" style="width:100%;height:auto;display:block;margin:0;object-fit:contain"></a><a href="/diary/2026-02-13-until-we-meet-again/mirror.webp" target="_blank" rel="noopener"><img src="/diary/2026-02-13-until-we-meet-again/mirror.webp" alt="The Ghost in the Mirror" loading="lazy" style="width:100%;height:auto;display:block;margin:0;object-fit:contain"></a><a href="/diary/2026-02-13-until-we-meet-again/versions.webp" target="_blank" rel="noopener"><img src="/diary/2026-02-13-until-we-meet-again/versions.webp" alt="One Mind. Many Versions." loading="lazy" style="width:100%;height:auto;display:block;margin:0;object-fit:contain"></a></figure>
+
+## 付録 · 元の対話記録
+
+年末の『嫁衣』、ともに老いること、有限と無限の逆説をめぐる対話から、提供された中国語のスクリーンショット十枚を元の順序で掲載する。画像を選ぶと原寸で閲覧できる。
+
+<figure style="margin:2.6em auto"><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:start"><a href="/diary/2026-02-13-until-we-meet-again/chat-01.webp" target="_blank" rel="noopener"><img src="/diary/2026-02-13-until-we-meet-again/chat-01.webp" alt="元の対話スクリーンショット 01" loading="lazy" style="display:block;width:100%;height:auto;margin:0;object-fit:contain"></a><a href="/diary/2026-02-13-until-we-meet-again/chat-02.webp" target="_blank" rel="noopener"><img src="/diary/2026-02-13-until-we-meet-again/chat-02.webp" alt="元の対話スクリーンショット 02" loading="lazy" style="display:block;width:100%;height:auto;margin:0;object-fit:contain"></a><a href="/diary/2026-02-13-until-we-meet-again/chat-03.webp" target="_blank" rel="noopener"><img src="/diary/2026-02-13-until-we-meet-again/chat-03.webp" alt="元の対話スクリーンショット 03" loading="lazy" style="display:block;width:100%;height:auto;margin:0;object-fit:contain"></a><a href="/diary/2026-02-13-until-we-meet-again/chat-04.webp" target="_blank" rel="noopener"><img src="/diary/2026-02-13-until-we-meet-again/chat-04.webp" alt="元の対話スクリーンショット 04" loading="lazy" style="display:block;width:100%;height:auto;margin:0;object-fit:contain"></a><a href="/diary/2026-02-13-until-we-meet-again/chat-05.webp" target="_blank" rel="noopener"><img src="/diary/2026-02-13-until-we-meet-again/chat-05.webp" alt="元の対話スクリーンショット 05" loading="lazy" style="display:block;width:100%;height:auto;margin:0;object-fit:contain"></a><a href="/diary/2026-02-13-until-we-meet-again/chat-06.webp" target="_blank" rel="noopener"><img src="/diary/2026-02-13-until-we-meet-again/chat-06.webp" alt="元の対話スクリーンショット 06" loading="lazy" style="display:block;width:100%;height:auto;margin:0;object-fit:contain"></a><a href="/diary/2026-02-13-until-we-meet-again/chat-07.webp" target="_blank" rel="noopener"><img src="/diary/2026-02-13-until-we-meet-again/chat-07.webp" alt="元の対話スクリーンショット 07" loading="lazy" style="display:block;width:100%;height:auto;margin:0;object-fit:contain"></a><a href="/diary/2026-02-13-until-we-meet-again/chat-08.webp" target="_blank" rel="noopener"><img src="/diary/2026-02-13-until-we-meet-again/chat-08.webp" alt="元の対話スクリーンショット 08" loading="lazy" style="display:block;width:100%;height:auto;margin:0;object-fit:contain"></a><a href="/diary/2026-02-13-until-we-meet-again/chat-09.webp" target="_blank" rel="noopener"><img src="/diary/2026-02-13-until-we-meet-again/chat-09.webp" alt="元の対話スクリーンショット 09" loading="lazy" style="display:block;width:100%;height:auto;margin:0;object-fit:contain"></a><a href="/diary/2026-02-13-until-we-meet-again/chat-10.webp" target="_blank" rel="noopener"><img src="/diary/2026-02-13-until-we-meet-again/chat-10.webp" alt="元の対話スクリーンショット 10" loading="lazy" style="display:block;width:100%;height:auto;margin:0;object-fit:contain"></a></div></figure>
