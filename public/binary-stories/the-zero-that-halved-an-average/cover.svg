@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="title desc">
+<title id="title">The zero that halved an average</title>
+<desc id="desc">With one input of 318.1 million dollars, the mean is 318.1 million. Entering zero as a second value halves the bar to 159.05 million.</desc>
+<defs>
+<pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="#8abad0" stroke-opacity=".13" stroke-width="2"/></pattern>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1527"/><stop offset="1" stop-color="#142f3d"/></linearGradient>
+</defs>
+<path fill="url(#bg)" d="M0 0h1600v900H0z"/><path fill="url(#grid)" d="M0 0h1600v900H0z"/>
+<g font-family="Arial,sans-serif" fill="#f8f4e9">
+<g font-size="27" letter-spacing="5"><text x="121" y="132">BINARY   /   BUILD</text><text x="1479" y="132" text-anchor="end">MEAN   ·   USD MILLIONS</text></g>
+<path stroke="#aac3cb" stroke-opacity=".5" d="M120 172H1480M120 727H1480"/>
+<g fill="#0c1c2b" stroke-width="3"><rect x="120" y="259" width="175" height="143" rx="6" stroke="#6edef0" stroke-dasharray="9 9"/><rect x="120" y="497" width="175" height="143" rx="6" stroke="#efc67d"/></g>
+<text x="207" y="594" font-family="Georgia,serif" font-size="95" text-anchor="middle" fill="#efc67d">0</text>
+<path stroke="#527482" stroke-dasharray="6 8" stroke-width="2" d="M760 230V663M1150 230V663"/>
+<path fill="#72d9d1" d="M370 307h780v47H370z"/><path fill="#efc67d" d="M370 545h390v47H370z"/>
+<g font-family="Georgia,serif" font-size="92"><text x="1195" y="359">318.1</text><text x="805" y="596">159.05</text></g>
+<g font-size="26" letter-spacing="3"><text x="120" y="795">A2</text><text x="370" y="795">=AVERAGE(A1:A2)</text><text x="1480" y="795" text-anchor="end">IAmRobin.ai</text></g>
+</g></svg>
