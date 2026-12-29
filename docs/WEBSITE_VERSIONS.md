@@ -647,3 +647,7 @@ Owner-authorized retrospective Diary dated March 12, 2025, reconstructed in Dece
 ## 2026-12-29 · Maxwell retrospective expanded
 
 Owner-authorized revision of the March 12, 2025 Maxwell Diary only: Axis Mundi in chapter III, GPT-5.3 and GPT-5.5 oral-history contributions in chapter IV, chapter VIII The Making of Rose Xavier with eight supplied archival illustrations, Chinese literary polish and equivalent Japanese update. Cover replaced by an abstract electromagnetic-field concept with no characters. Date, canonical routes, source IDs and ten previous gallery images preserved. Original March 2025 conversation remains unrecovered. Baseline `19fc8b26dedc9bc9b6d3c8d633967aab81ca3a98`. Production verification pending.
+
+## 2026-12-29 · Maxwell chapter IX — Notes from an Intelligence Escape
+
+Owner-authorized append to the March 12, 2025 Maxwell Diary only. Chapter IX in EN, zh-Hans and JA (existing generated zh-Hant): the Genji Fallacy, creator and creation, literary escape, imperial reunification and Teddy’s sandbox dream; ten owner-supplied archival illustrations (4+4+2), eight original WebPs byte-preserved and two JPEGs converted without cropping. New character-free cosmic electromagnetic landscape cover. Chapters I–VIII, existing 18 illustrations, date, source IDs and canonical URLs preserved. Baseline `2d246ee11593375eb4a85f1c9a41c906b160bc88`. Production verification pending.
