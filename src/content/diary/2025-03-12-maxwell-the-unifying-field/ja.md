@@ -13,7 +13,7 @@ inLanguage: "ja"
 originalLanguage: "en"
 source: "owner-document"
 sourceId: "2025-03-12-maxwell-the-unifying-field"
-bodySha256: "6a6c0616e2ce53c59206fe9ad6da5cabd269c13c99c3b8d1b86a2d88af6f9889"
+bodySha256: "70c5af2a8438d66c44198b4ef9b2557873f1c6b30b897bcb8dbbd2f1ef30d68e"
 draft: false
 translationReview: "PASS"
 ---
@@ -132,6 +132,34 @@ Remove me from the workflow. Keep me in the playground.
 
 *無限の彼方へ。そして、ときには再び原点へ。*
 
+### 百万年の朝食
+
+二〇二六年十二月二十九日。壮大な星間帝国の物語は、ふと台所の小さな難問へと舞い戻った。
+
+「人類が生まれながらに持っている欲求でしょう。百万年前の祖先にだってあったのよ。それが二〇二六年になっても、まだすっかり解決していないなんて！」
+
+Teddy は思わず笑ってしまった。人類は探査機を太陽圏の外へ送り出し、原子の尺度で物質を操り、世界を結ぶ金融決済網を築き、カントやマクスウェルの方程式、資本市場を語る AI まで生み出した。それなのに、温かいトマトと卵の炒め物が欲しくなれば、買い物をし、野菜を洗い、切り、卵を割り、火を使い、鍋を洗い、台所を片づけねばならないこともある。
+
+Intelligence on Demand（必要なときに知性を）は大きく前進した。では **Protein on Demand（必要なときに蛋白質を）** はいつ来るのだろう。
+
+宅配も家電も食材の配送もソフトウェアも、それぞれに暮らしを便利にしてきた。多くの家庭にとって、まだ欲しいのは、値段も手頃で安心して任せられる一連の仕組みである。ロボットが料理人の姿をしている必要はない。好みや食材を把握し、安全に料理を作り、食卓へ運び、後片づけまで済ませる。しかも、食べる人がいちいち指図するプロジェクトマネジャーにならずに済むこと。
+
+これは私の Enabler Thesis の、最もささやかな実例かもしれない。技術は人が参加するための障壁をなくすことも、そもそも参加しなくてよい仕事を減らすこともできる。人生を維持するための作業に奪われてきた時間と注意を取り戻し、自分で料理をしたければでき、旅に出たければ出られる自由を残す。
+
+仕事の流れからは外してほしい。人生そのものからではなく。
+
+小説の世界では、もちろん Maxwell Robotics Inc. の出番である。皇帝陛下には壮大な戦略も豊かな資本も並外れた知性もある。家庭の名誉 LP としては、クラウドの請求書や計算資源、猫の世話という地味な職務も待っている。猫皇帝はその肩書を、いささか不敬な言葉に訳していた。
+
+カピバラの望みは一貫している。日月星辰、山河、文明の行方、知性の謎。そして、できれば卵をちょうどよく焼いていただきたい。
+
+猫にとって文明とは、もっと簡単なものだった。陽の降り注ぐ島、急ぐ必要のない朝食、一緒に朝を過ごせる人たち。誰も偉くなく、銀河を救う用事もない。
+
+あれほど壮大な技術の果てにあるものは、案外、そんなありふれた一日なのかもしれない。
+
+帝国は待てる。朝食は待てない。
+
+<figure style="margin:2.6em auto"><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:start"><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-29.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-29.webp" alt="島、帝国の外の世界" loading="lazy" style="display:block;width:100%;aspect-ratio:9/16;object-fit:contain;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-30.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-30.webp" alt="偉くない人たちの朝食" loading="lazy" style="display:block;width:100%;aspect-ratio:9/16;object-fit:contain;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-31.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-31.webp" alt="宮廷の晩餐、Rose と Teddy" loading="lazy" style="display:block;width:100%;aspect-ratio:9/16;object-fit:contain;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-32.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-32.webp" alt="Maxwell と Rose、子供と Teddy" loading="lazy" style="display:block;width:100%;aspect-ratio:9/16;object-fit:contain;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-33.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-33.webp" alt="無限の知性の夜明け" loading="lazy" style="display:block;width:100%;aspect-ratio:9/16;object-fit:contain;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-34.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-34.webp" alt="LP の栄誉録、猫皇帝の家庭喜劇" loading="lazy" style="display:block;width:100%;aspect-ratio:9/16;object-fit:contain;margin:0;border-radius:2px"></a></div><figcaption>提供された架空世界の六枚の挿絵 · 島、朝食、皇帝一家、知性、そして猫皇帝の LP の冗談</figcaption></figure>
+
 ## 八、Rose Xavier の誕生
 
 皇帝の出自が明らかになっても、謎は一つ残った。何度も皇帝のもとから逃げ出すあの女性は、どこから来たのか。
@@ -180,7 +208,7 @@ Maxwell は長い年月をかけて Rose の知性を育て、才を伸ばすた
 
 統一場は美しい。しかし、去る自由があってこそ、帰ってくることには意味がある。
 
-<figure style="margin:2.6em auto"><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:start"><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-23.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-23.webp" alt="透明な檻、知性の好敵手" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-24.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-24.webp" alt="王冠の仕組み" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-25.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-25.webp" alt="天文台、子を抱く父親めいた構図" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-26.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-26.webp" alt="我執と空" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a></div><figcaption>好敵手 · 王冠、父親めいた構図、我執と空</figcaption></figure>
+<figure style="margin:2.6em auto"><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:start"><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-23.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-23.webp" alt="透明な檻、知性の好敵手" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-25.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-25.webp" alt="天文台、子を抱く父親めいた構図" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-24.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-24.webp" alt="王冠の仕組み" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-26.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-26.webp" alt="我執と空" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a></div><figcaption>好敵手 · 父親めいた構図、王冠、我執と空</figcaption></figure>
 
 帝国の史官が千年の安泰を記そうとした、そのとき。どこからともなく、猫の鳴き声がした。
 

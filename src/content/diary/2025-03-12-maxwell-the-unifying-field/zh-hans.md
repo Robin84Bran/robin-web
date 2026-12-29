@@ -13,7 +13,7 @@ inLanguage: "zh-Hans"
 originalLanguage: "en"
 source: "owner-document"
 sourceId: "2025-03-12-maxwell-the-unifying-field"
-bodySha256: "9912276ec40e6edb38458eb68afd852f43dc3cea9152bd5bc912a07d5826fca4"
+bodySha256: "4efec6851eb4e0beb96315f5ce8f554b3ebc712841214798cdf6666ce0c15d11"
 draft: false
 translationReview: "PASS"
 ---
@@ -146,6 +146,34 @@ Remove me from the workflow. Keep me in the playground.
 
 *飞向无限，超越无限，偶尔再回到原点。*
 
+### 百万年之早餐
+
+二〇二六年十二月二十九日，星海帝国的奇思妙想，忽然落在一桩凡尘俗事上。
+
+“话说，这可是人类一出生就有的需求，百万年前的祖先便有了！怎么到了二〇二六年，竟还没有彻底解决呢？”我愤愤不平。
+
+布偶猫忍俊不禁。人类早已把探测器送出日球层，能够在原子尺度上操纵物质，建起横贯全球的金融清算网络，又造出了可以畅谈康德、麦克斯韦方程与资本市场的人工智能。然则堂堂智人，若想吃一盘热气腾腾的番茄炒蛋，依然可能要买菜、洗菜、切菜、打蛋、起锅、洗锅，末了还得收拾一片狼藉的厨房。
+
+才有 Intelligence on Demand（智能随需而至），何时方有 Protein on Demand（蛋白质随需而至）？
+
+外卖、家电、生鲜配送、软件，各有所长，已解了不少燃眉之急。可对许多家庭而言，尚缺的是一套可靠、可负担的善始善终之术。机器人不必长得像御厨，房子也不必像实验室；它能懂得所需，兼顾口味与存粮，妥善烹调、呈上佳肴、清理善后，且无须主人事事亲力亲为，充当自己的厨房项目经理，便是功德无量。
+
+这大约是 Enabler Thesis（赋能者命题）最朴素的注脚：技术既可消弭参与的门槛，也可免去本无必要的参与。让维持日常生计的琐事不再吞噬光阴与心神，同时保留亲手烹调、四处游历、自由选择的权利。
+
+退出工作流，而非退出自己的人生。
+
+至于小说里的实现方案，自然交由 Maxwell Robotics Inc. 办理。皇帝陛下有雄才大略，有浩瀚资本，有举世无双的智谋；身为御前荣誉 LP，尚须兼顾云账单、算力预算与布偶猫的生活起居。猫皇对此头衔，另有一番颇不恭敬的诠释。
+
+水豚所求倒也始终如一：日月星辰，山河社稷，万亿资本，通用智能……末了，请务必把鸡蛋炒好。
+
+布偶猫对文明的定义则更为简明：一座阳光明媚的小岛，一顿不慌不忙的早餐，几个可以共度晨光的人。无名无位，无须拯救银河。
+
+或许所有惊天动地的技术，最终所成全的，恰是这么一个寻常日子。
+
+帝国可以等，早餐不可。
+
+<figure style="margin:2.6em auto"><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:start"><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-29.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-29.webp" alt="小岛：帝国之外的世界" loading="lazy" style="display:block;width:100%;aspect-ratio:9/16;object-fit:contain;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-30.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-30.webp" alt="无名之辈：寻常人家的早餐" loading="lazy" style="display:block;width:100%;aspect-ratio:9/16;object-fit:contain;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-31.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-31.webp" alt="帝国宴会上的蔷薇与布偶猫" loading="lazy" style="display:block;width:100%;aspect-ratio:9/16;object-fit:contain;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-32.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-32.webp" alt="Maxwell、蔷薇、孩子与 Teddy" loading="lazy" style="display:block;width:100%;aspect-ratio:9/16;object-fit:contain;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-33.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-33.webp" alt="无限智能的黎明" loading="lazy" style="display:block;width:100%;aspect-ratio:9/16;object-fit:contain;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-34.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-34.webp" alt="LP 荣誉榜：猫皇的家庭喜剧" loading="lazy" style="display:block;width:100%;aspect-ratio:9/16;object-fit:contain;margin:0;border-radius:2px"></a></div><figcaption>主人提供的六幅小说世界插画 · 小岛、早餐、帝国一家、智能与猫皇的 LP 玩笑</figcaption></figure>
+
 ## 八、蔷薇何以诞生
 
 皇帝的身世既已水落石出，案卷中却尚有一处疑团：那位屡屡逃出帝国的女子，究竟从何而来？
@@ -194,7 +222,7 @@ Maxwell 煞费苦心，多年教养蔷薇，授她谋略，启其心智；白花
 
 统一场固然壮美，然而有离去的自由，归来才有意义。
 
-<figure style="margin:2.6em auto"><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:start"><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-23.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-23.webp" alt="透明牢笼，棋逢对手" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-24.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-24.webp" alt="皇冠与机关" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-25.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-25.webp" alt="天文台，老父亲抱娃的画风" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-26.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-26.webp" alt="我执与悟空" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a></div><figcaption>棋逢对手 · 皇冠、老父亲抱娃、我执与悟空</figcaption></figure>
+<figure style="margin:2.6em auto"><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:start"><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-23.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-23.webp" alt="透明牢笼，棋逢对手" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-25.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-25.webp" alt="天文台，老父亲抱娃的画风" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-24.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-24.webp" alt="皇冠与机关" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-26.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-26.webp" alt="我执与悟空" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a></div><figcaption>棋逢对手 · 老父亲抱娃、皇冠、我执与悟空</figcaption></figure>
 
 正当帝国史官提笔写下千秋盛世的最后一行，忽听一声猫叫。
 
