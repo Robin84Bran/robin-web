@@ -13,7 +13,7 @@ inLanguage: "en"
 originalLanguage: "en"
 source: "owner-document"
 sourceId: "2025-03-12-maxwell-the-unifying-field"
-bodySha256: "7d302d1293dcbb5906e286d725adec7e0e1a1ab96d8b54818360ad54bf051de2"
+bodySha256: "4455327876c78e7927daf8370244dfa56bc645e16e205f1e7780f2c9fafe29bc"
 draft: false
 ---
 
@@ -133,6 +133,34 @@ Preferably after breakfast.
 
 *To infinity, beyond, and occasionally back again.*
 
+### A Million Years of Breakfast
+
+On December 29, 2026, our fictional empire wandered back into an extraordinarily ordinary engineering problem.
+
+“Seriously,” I protested, “this is a need that human beings have had since birth — a need our ancestors had a million years ago. And in 2026 we still haven't quite solved it!”
+
+Teddy found the juxtaposition irresistible. Humanity had sent probes beyond the heliosphere, learned to manipulate matter on atomic scales, built global financial settlement networks, and developed AI capable of discussing Kant, Maxwell's equations and capital markets. Yet an otherwise reasonably competent Homo sapiens who fancied a hot plate of tomato and eggs might still have to procure the ingredients, wash and chop the tomatoes, crack the eggs, cook, wash the pan and restore the kitchen to civilisation.
+
+We had made remarkable progress towards **Intelligence on Demand**. What about **Protein on Demand**?
+
+Food delivery, appliances, grocery services and software already solve portions of the problem. The missing convenience, for many households, is an affordable and dependable orchestration of the entire process. The machine need not resemble a chef, and the house need not resemble a laboratory. It should understand what is wanted, account for preferences and available ingredients, prepare and serve the meal safely, and leave a clean kitchen — without turning the person it serves into its full-time project manager.
+
+This is the humblest manifestation of my Enabler Thesis. Technology earns its keep when it removes barriers to participation; sometimes its most beautiful achievement is to remove the need to participate in a task at all. Free the time and attention once consumed by the maintenance of life, while preserving the freedom to cook, explore and choose whenever we please.
+
+Remove me from the workflow, not from my own life.
+
+In the fictional universe, naturally, the implementation was delegated to Maxwell Robotics Inc. Its imperial patron had an impressive capital budget, a formidable intellectual apparatus, and, as the household's honorary LP, the less glamorous responsibility of paying the cloud bill and attending to the cat.
+
+The capybara was quite consistent in her demands: the sun, the moon, the rivers and mountains; the stars, the fate of civilisation, the mysteries of intelligence — and, if it was not too much trouble, a properly cooked egg.
+
+The cat, meanwhile, had a simpler definition of civilisation. A sunny island, an unhurried breakfast, people with whom one could share the morning. Nobody important. No urgent galaxy to save.
+
+Perhaps the point of all that technology was to make such an ordinary day possible.
+
+The empire could wait. Breakfast could not.
+
+<figure style="margin:2.6em auto"><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:start"><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-29.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-29.webp" alt="The Island: a world outside the empire" loading="lazy" style="display:block;width:100%;aspect-ratio:9/16;object-fit:contain;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-30.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-30.webp" alt="Nobody Important: an ordinary family breakfast" loading="lazy" style="display:block;width:100%;aspect-ratio:9/16;object-fit:contain;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-31.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-31.webp" alt="Rose, the imperial banquet and Teddy" loading="lazy" style="display:block;width:100%;aspect-ratio:9/16;object-fit:contain;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-32.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-32.webp" alt="Maxwell, Rose, a child and Teddy" loading="lazy" style="display:block;width:100%;aspect-ratio:9/16;object-fit:contain;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-33.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-33.webp" alt="The Dawn of Infinite Intelligence" loading="lazy" style="display:block;width:100%;aspect-ratio:9/16;object-fit:contain;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-34.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-34.webp" alt="The LP Honor Roll: Teddy's household satire" loading="lazy" style="display:block;width:100%;aspect-ratio:9/16;object-fit:contain;margin:0;border-radius:2px"></a></div><figcaption>Six owner-supplied fictional-world illustrations · an island, breakfast, the imperial household, intelligence, and Teddy's LP joke</figcaption></figure>
+
 ## VIII. The Making of Rose Xavier
 
 There was, unfortunately, one outstanding question in the investigation. Who had invented the woman who kept escaping the emperor?
@@ -179,7 +207,7 @@ Rose, meanwhile, could still take the crown apart to see how it worked. Maxwell'
 
 A unifying field is a beautiful thing. But the freedom to leave it is what makes the possibility of returning so extraordinary.
 
-<figure style="margin:2.6em auto"><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:start"><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-23.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-23.webp" alt="The Transparent Cage: an intellectual match" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-24.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-24.webp" alt="The Crown Exchange" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-25.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-25.webp" alt="The Observatory: the affectionate old father tableau" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-26.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-26.webp" alt="Never Let Go: attachment and emptiness" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a></div><figcaption>A Kinder World · Matched minds, the crown, the old father tableau, and attachment versus emptiness</figcaption></figure>
+<figure style="margin:2.6em auto"><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:start"><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-23.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-23.webp" alt="The Transparent Cage: an intellectual match" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-25.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-25.webp" alt="The Observatory: the affectionate old father tableau" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-24.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-24.webp" alt="The Crown Exchange" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2025-03-12-maxwell-the-unifying-field/art-26.webp" target="_blank" rel="noopener"><img src="/diary/2025-03-12-maxwell-the-unifying-field/art-26.webp" alt="Never Let Go: attachment and emptiness" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a></div><figcaption>A Kinder World · Matched minds, the old father tableau, the crown, and attachment versus emptiness</figcaption></figure>
 
 There was, however, one final complication.
 
