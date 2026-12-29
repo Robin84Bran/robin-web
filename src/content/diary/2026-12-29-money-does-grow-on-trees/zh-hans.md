@@ -14,7 +14,7 @@ originalLanguage: "en"
 translationReview: "PASS"
 source: "owner-document"
 sourceId: "2026-12-29-money-does-grow-on-trees"
-bodySha256: c2e6d73fc38489c33e10a39120a2061f685861e3ab5d12e1dfe0020ff73b278c
+bodySha256: 7215c13f965605617284e8cd04b96b7deb7778183e66476cd168dd4e7b1f6790
 draft: false
 ---
 
@@ -36,7 +36,7 @@ draft: false
 
 本是参观博物馆，岂料误入商学院。
 
-![Bran 在巨型古钱币展品的方孔之中](/diary/2026-12-29-money-does-grow-on-trees/photo-01.webp)
+<figure style="margin:2.6em auto"><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:start"><a href="/diary/2026-12-29-money-does-grow-on-trees/photo-05.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/photo-05.webp" alt="Bran 从巨型古钱方孔中探出头" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2026-12-29-money-does-grow-on-trees/photo-06.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/photo-06.webp" alt="Robin 在同一枚巨型古钱的方孔中" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a></div><figcaption>母子二人，同一枚古钱</figcaption></figure>
 
 ## 二、方寸账簿，别有乾坤
 
@@ -60,6 +60,8 @@ draft: false
 
 四十倍已足令人瞠目结舌。按这一消费价格尺度，一美元在一百二十六年间损失了约百分之九十七点五的购买力。寥寥几个数字，竟也藏着一部长篇历史。
 
+<figure style="margin:2.6em auto"><div style="display:grid;grid-template-columns:repeat(1,minmax(0,1fr));gap:8px;align-items:start"><a href="/diary/2026-12-29-money-does-grow-on-trees/purchasing-power.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/purchasing-power.webp" alt="一美元购买力相对于1900年的变化，2026年估计为2.5%" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a></div><figcaption>美国历史消费者价格（选取年份；1900年为100%，2026年为估计值）。数据：明尼阿波利斯联储。 <a href="https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1800-" target="_blank" rel="noopener">CPI</a></figcaption></figure>
+
 ## 三、一串铜钱，一纸交子，一枚二维码
 
 且随展馆的时光长廊，逆流而上。
@@ -70,7 +72,7 @@ draft: false
 
 馆中有一处「江畔烟火冶锌忙」的展陈，讲的是明清时期三峡地区的冶锌业。矿石、金属与商船沿江往来，供铸币与贸易之需。一枚小小的钱币，背后竟有采矿、冶炼、航运与商贸的万里烟波。
 
-![三峡古代航运与冶锌展陈](/diary/2026-12-29-money-does-grow-on-trees/photo-02.webp)
+<figure style="margin:2.6em auto"><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:start"><a href="/diary/2026-12-29-money-does-grow-on-trees/photo-07.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/photo-07.webp" alt="展馆中的巴蜀符号" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2026-12-29-money-does-grow-on-trees/photo-08.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/photo-08.webp" alt="长江古代战船模型" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2026-12-29-money-does-grow-on-trees/photo-09.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/photo-09.webp" alt="三峡古代运输船复原场景" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2026-12-29-money-does-grow-on-trees/photo-02.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/photo-02.webp" alt="三峡冶锌与水运展陈" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a></div><figcaption>三峡博物馆 · 巴蜀符号、舟楫往来</figcaption></figure>
 
 更妙的是，今日我们所在的中国西南，恰是世界货币创新史上一片风云际会的土地。北宋约一〇一〇年前后，四川商人发行可兑铁钱的交子，后由官府接管发行。千年前的商贾，已懂得让纸上的权利凭证代替沉甸甸的金属钱币远行。可参见 [上海博物馆中国历代货币介绍](https://www.shanghaimuseum.cn/mu/frontend/pg/article/id/RI00004052) 与 [宋元纸币经济史研究](https://onlinelibrary.wiley.com/doi/10.1111/ehr.13305)。
 
@@ -105,6 +107,8 @@ draft: false
 我当年亲历的金融科技变革，也拓展了发行链上代币的可能性。然而发币易，立信难；写下一行数字易，使它具有实际用途，得到长久共识，且经得起考验，则非一朝一夕之功。
 
 创业之乐，正在于为天下增添一种原本不存在的可能。
+
+<figure style="margin:2.6em auto"><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:start"><a href="/diary/2026-12-29-money-does-grow-on-trees/flywheel-01.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/flywheel-01.webp" alt="自证预言：家族办公室策略" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2026-12-29-money-does-grow-on-trees/flywheel-02.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/flywheel-02.webp" alt="TokenUSD：美元计价的智能" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2026-12-29-money-does-grow-on-trees/flywheel-03.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/flywheel-03.webp" alt="GENIUS：机器可读的结算" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2026-12-29-money-does-grow-on-trees/flywheel-04.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/flywheel-04.webp" alt="Flywheel：创造真实产出的生产性循环" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a></div><figcaption>Flywheel · 家办概念同人图</figcaption></figure>
 
 ## 五、乱世兴衰，尽在方圆
 

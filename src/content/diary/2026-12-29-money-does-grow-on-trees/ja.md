@@ -14,7 +14,7 @@ originalLanguage: "en"
 translationReview: "PASS"
 source: "owner-document"
 sourceId: "2026-12-29-money-does-grow-on-trees"
-bodySha256: ffbeeb275b75471d3725730b01214246196f1dfa6aaff6e839f28fcf0e44d5a4
+bodySha256: fcb0568c2072a5a3a172c682909370898adb8541f64db66bbe93f0b6d359f7e8
 draft: false
 ---
 
@@ -36,7 +36,7 @@ draft: false
 
 博物館へ行ったはずが、いつの間にか MBA に入学していたのである。
 
-![巨大な古銭の四角い穴から顔をのぞかせる Bran](/diary/2026-12-29-money-does-grow-on-trees/photo-01.webp)
+<figure style="margin:2.6em auto"><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:start"><a href="/diary/2026-12-29-money-does-grow-on-trees/photo-05.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/photo-05.webp" alt="巨大な古銭の穴から顔をのぞかせる Bran" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2026-12-29-money-does-grow-on-trees/photo-06.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/photo-06.webp" alt="同じ巨大な古銭の穴から顔をのぞかせる Robin" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a></div><figcaption>二世代、一枚の古銭</figcaption></figure>
 
 ## 二、帳簿の中の秘密
 
@@ -60,6 +60,8 @@ FinTech に携わって初めて、貨幣がいかに精妙な抽象的発明で
 
 それでも四十倍とは、なかなか壮観だ。この消費財の尺度では、一ドルの購買力は約九七・五パーセント失われたことになる。
 
+<figure style="margin:2.6em auto"><div style="display:grid;grid-template-columns:repeat(1,minmax(0,1fr));gap:8px;align-items:start"><a href="/diary/2026-12-29-money-does-grow-on-trees/purchasing-power.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/purchasing-power.webp" alt="1900年を基準とした米ドル1ドルの購買力、2026年の推計は2.5パーセント" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a></div><figcaption>米国の歴史的消費者物価（抜粋年、1900年＝100%、2026年は推計）。出典：ミネアポリス連銀。 <a href="https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1800-" target="_blank" rel="noopener">CPI</a></figcaption></figure>
+
 ## 三、銅銭から紙幣へ、そして QR コードへ
 
 展示を進みながら、私たちは時代を遡った。
@@ -70,7 +72,7 @@ FinTech に携わって初めて、貨幣がいかに精妙な抽象的発明で
 
 展示には、明・清時代の三峡における亜鉛の精錬と川の輸送を紹介する一角があった。小さな銭の背後には、鉱山、炉、商船、交易の長い物語があったのである。
 
-![三峡の水運と亜鉛精錬を紹介する展示](/diary/2026-12-29-money-does-grow-on-trees/photo-02.webp)
+<figure style="margin:2.6em auto"><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:start"><a href="/diary/2026-12-29-money-does-grow-on-trees/photo-07.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/photo-07.webp" alt="展示された巴蜀の記号" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2026-12-29-money-does-grow-on-trees/photo-08.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/photo-08.webp" alt="長江の歴史的な軍船の模型" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2026-12-29-money-does-grow-on-trees/photo-09.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/photo-09.webp" alt="三峡の水運船の復元展示" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2026-12-29-money-does-grow-on-trees/photo-02.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/photo-02.webp" alt="三峡の亜鉛精錬と水運の展示" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a></div><figcaption>三峡博物館 · 記号、船、交易</figcaption></figure>
 
 そして、なんとも愉快な歴史の縁に気づいた。私たちのいた中国西南部は、貨幣の革新の舞台でもあった。北宋の一〇一〇年頃、四川の商人たちは鉄銭と交換できる紙の証文、交子（こうし）を発行し始め、のちに政府が発行を引き継いだ。私が FinTech に足を踏み入れる千年も前から、商人たちは重い金属の代わりに帳簿上の権利を持ち運ぶ術を考えていたのである。[上海博物館の貨幣史](https://www.shanghaimuseum.cn/mu/frontend/pg/article/id/RI00004052) と [宋・元の紙幣についての経済史研究](https://onlinelibrary.wiley.com/doi/10.1111/ehr.13305) を参照したい。
 
@@ -105,6 +107,8 @@ FinTech に携わって初めて、貨幣がいかに精妙な抽象的発明で
 金融テクノロジーの革命では、私自身、ブロックチェーン上でコインやトークンを発行できる世界も経験した。だが発行するのは容易である。実際の用途を生み、共同体の信頼を得て、健全な規則によってそれを維持するのは、はるかに難しい。
 
 起業の面白さとは、社会に新しい可能性を一つ増やすことなのだ。
+
+<figure style="margin:2.6em auto"><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:start"><a href="/diary/2026-12-29-money-does-grow-on-trees/flywheel-01.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/flywheel-01.webp" alt="自己成就予言：ファミリーオフィス戦略" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2026-12-29-money-does-grow-on-trees/flywheel-02.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/flywheel-02.webp" alt="TokenUSD：ドル建ての知性" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2026-12-29-money-does-grow-on-trees/flywheel-03.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/flywheel-03.webp" alt="GENIUS：機械可読な決済" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a><a href="/diary/2026-12-29-money-does-grow-on-trees/flywheel-04.webp" target="_blank" rel="noopener"><img src="/diary/2026-12-29-money-does-grow-on-trees/flywheel-04.webp" alt="Flywheel：実際の生産につながる循環" loading="lazy" style="display:block;width:100%;height:auto;margin:0;border-radius:2px"></a></div><figcaption>Flywheel · ファミリーオフィスのコンセプトイラスト</figcaption></figure>
 
 ## 五、貨幣は歴史の地震計
 
