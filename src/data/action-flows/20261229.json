@@ -1,0 +1,544 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-29",
+  "updated": "2026-12-29",
+  "signalCount": 8,
+  "briefingPath": "/ouroboros/202612/20261229/",
+  "actionItemPath": "/ouroboros/202612/20261229/action_item/",
+  "hero": "/daily-briefing/20261229/hero.webp",
+  "ogImage": "/daily-briefing/20261229/og.webp",
+  "actionHero": "/action-item/20261229/hero.webp",
+  "actions": [
+    {
+      "signal": 1,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "v0.30.0",
+      "visualLabel": "RunState.add_input",
+      "sources": [
+        {
+          "label": "OpenAI SDK",
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0"
+        }
+      ]
+    },
+    {
+      "signal": 2,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "≈40,000",
+      "visualLabel": "Chengdu × 10",
+      "sources": [
+        {
+          "label": "The Paper",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34801336"
+        }
+      ]
+    },
+    {
+      "signal": 3,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "855,000 BTC",
+      "visualLabel": "Strategy · 12/27",
+      "sources": [
+        {
+          "label": "8-K · 12/28",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526509243/mstr-20261228.htm"
+        },
+        {
+          "label": "8-K · 12/21",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/mstr-20261221.htm"
+        }
+      ]
+    },
+    {
+      "signal": 4,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "17:00",
+      "visualLabel": "12/29 · UTC+8",
+      "sources": [
+        {
+          "label": "MPayPass · 12/24",
+          "url": "https://www.mpaypass.com.cn/news/202612/24192358.html"
+        },
+        {
+          "label": "MPayPass · 12/28",
+          "url": "https://www.mpaypass.com.cn/news/202612/28100350.html"
+        }
+      ]
+    },
+    {
+      "signal": 5,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "7.3%",
+      "visualLabel": "BTC · 12/14–27",
+      "sources": [
+        {
+          "label": "8-K · 12/28",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526509243/mstr-20261228.htm"
+        },
+        {
+          "label": "8-K · 12/21",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/mstr-20261221.htm"
+        }
+      ],
+      "deepDiveAvailable": true
+    },
+    {
+      "signal": 6,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "576",
+      "visualLabel": "SPF · 12/28",
+      "sources": [
+        {
+          "label": "Singapore Police Force",
+          "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct"
+        },
+        {
+          "label": "AP",
+          "url": "https://apnews.com/article/98d10c6a918aaebd940a7efabb7768c2"
+        }
+      ]
+    },
+    {
+      "signal": 7,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "C3",
+      "visualLabel": "Inspire Robots",
+      "sources": [
+        {
+          "label": "Inspire Robots",
+          "url": "https://www.inspire-robots.com/news/company%20news/"
+        },
+        {
+          "label": "Securities Times",
+          "url": "https://www.stcn.com/article/detail/4396829.html"
+        }
+      ]
+    },
+    {
+      "signal": 8,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "≈US$10M",
+      "visualLabel": "FXHO · LOI",
+      "sources": [
+        {
+          "label": "SEC · Exhibit 99.1",
+          "url": "https://www.sec.gov/Archives/edgar/data/1789299/000149315226058329/ex99-1.htm"
+        }
+      ]
+    }
+  ],
+  "editions": {
+    "en": {
+      "title": "Daily Action Flow, December 29, 2026",
+      "description": "Follow the money from a share sale to a buyback, and follow an instruction from a pause to the next agent.",
+      "centralJudgment": "Trace each claim to the point where money, work or responsibility actually changes hands.",
+      "fieldLine": "Strategy sold $300 million of common stock in a week. Its bitcoin balance stood still. Footnote 5 tells us where the money went. The same habit of reading one step further pays off in a robot delivery log and a proposed GPU deal.",
+      "deepDiveTitle": "Strategy Raised $300 Million and Bought Zero Bitcoin",
+      "inLanguage": "en",
+      "languageSlug": "",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "Frontier models and agents",
+          "title": "Frontier models and agents | A correction can travel with the handoff",
+          "why": "Robin can test recovery on a saved task before entrusting an agent with a longer run.",
+          "steps": [
+            "Pause before transfer and change the test address.",
+            "Replay one paused handoff with a fictional address correction and record the receiving agent’s input."
+          ],
+          "done": "The receiver gets the correction exactly once and uses the new address."
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI and robotics",
+          "title": "Physical AI and robotics | Ten robots and nearly 40,000 deliveries",
+          "why": "Robin can compare the cost of the last stretch from lobby to door once staff time enters the calculation.",
+          "steps": [
+            "Pair staff intervention minutes with completed trips.",
+            "For the next comparable fleet report, calculate staff minutes per completed delivery only if both figures cover the same site and period."
+          ],
+          "done": "Record the matched ratio or name the missing input."
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto capital and Web3 health",
+          "title": "Crypto capital and Web3 health | A flat bitcoin balance hid a busy week",
+          "why": "Counting the share sale as bitcoin demand would overstate this issuer’s purchases by $300 million.",
+          "steps": [
+            "Read the offering footnotes alongside the bitcoin table.",
+            "Reconcile Strategy’s next weekly net proceeds to the uses listed in its filing, leaving any difference visible."
+          ],
+          "done": "Every dollar has a disclosed use or appears in the residual."
+        },
+        {
+          "signal": 4,
+          "domain": "Payment rails",
+          "title": "Payment rails | A digital yuan project reaches the bank ledger",
+          "why": "Robin can use a refund to see which bank system owns a discrepancy after the customer gets paid.",
+          "steps": [
+            "Choose a refund that reaches the customer before reconciliation.",
+            "Map one hypothetical digital yuan refund from acquiring through fraud review to the ledger, marking each unconfirmed interface."
+          ],
+          "done": "Each step shows its responsible system or an open ownership question."
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai editorial desk",
+          "title": "iamrobin.ai editorial desk | Seven cents of each dollar bought bitcoin",
+          "why": "The same two questions serve Robin’s readers across markets. How much came in, and where did it go?",
+          "steps": [
+            "Check the two weekly columns against each filing’s fifth offering footnote.",
+            "Publish “Strategy Raised $300 Million and Bought Zero Bitcoin” on iamrobin.ai as today’s Action Item. Trace issuance, repurchases, cash and purchases through both filings and archive a LinkedIn draft."
+          ],
+          "done": "Four editions are live at the Action Item link and the LinkedIn draft is archived privately.",
+          "deepDiveTitle": "Strategy Raised $300 Million and Bought Zero Bitcoin"
+        },
+        {
+          "signal": 6,
+          "domain": "AI infrastructure",
+          "title": "AI infrastructure | Where did the servers go?",
+          "why": "For Robin, the buyer on a server invoice is only the first name in a chain that can end with a different operator.",
+          "steps": [
+            "Place Aperia, Megaspeed and Superphi in their stated roles.",
+            "Draw one custody map for the 576 servers using the police account, distinguishing alleged transfers from court findings."
+          ],
+          "done": "Each arrow identifies its source and legal status."
+        },
+        {
+          "signal": 7,
+          "domain": "Late-stage private markets",
+          "title": "Late-stage private markets | Funding the fingers and their software",
+          "why": "Repeat purchases would help Robin judge whether the research translates into demand beyond initial trials.",
+          "steps": [
+            "Look for a returning production customer and priced round terms.",
+            "WATCH. Revisit at the next company disclosure and require both a repeat production order and a disclosed valuation before deeper review."
+          ],
+          "done": "The research file records both pieces of evidence or retains the watch classification."
+        },
+        {
+          "signal": 8,
+          "domain": "Public equities",
+          "title": "Public equities | What does a $10 million letter buy?",
+          "why": "Robin can keep a listed buyer’s plans separate from the costs that enter an earnings model.",
+          "steps": [
+            "Check the next filing for an enforceable purchase obligation.",
+            "Keep the proposal outside committed spending until a binding order discloses a minimum amount."
+          ],
+          "done": "The model includes only the minimum supported by signed terms."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "每日行动流，2026年12月29日",
+      "description": "从发行普通股到回购优先股，从任务暂停到下一个智能体接手，沿途核对资金和指令的去向。",
+      "centralJudgment": "顺着每项披露往下查，看资金、工作或责任究竟在哪一步转手。",
+      "fieldLine": "Strategy 一周发行普通股，净筹得3亿美元，持有的比特币却一枚也没变。钱去了哪里？答案藏在脚注5里。读机器人的配送记录和算力采购意向书，也值得这样多追问一步。",
+      "deepDiveTitle": "Strategy 融资3亿美元，比特币买入量为零",
+      "inLanguage": "zh-Hans",
+      "languageSlug": "zh-hans",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型与智能体",
+          "title": "前沿模型与智能体｜交接前还能改地址",
+          "why": "Robin 可以先用保存的任务测试恢复能力，再决定是否把耗时更长的工作交给智能体。",
+          "steps": [
+            "在交接前暂停，改掉测试地址。",
+            "回放一次暂停的交接，用虚构地址做更正，记录接手方收到的输入。"
+          ],
+          "done": "接手方只收到一次更正，并使用新地址。"
+        },
+        {
+          "signal": 2,
+          "domain": "实体 AI 与机器人",
+          "title": "实体 AI 与机器人｜10台机器人送了近4万单",
+          "why": "把人工时间算进去，Robin 才能比较从大堂到家门口这段路的成本。",
+          "steps": [
+            "把人工介入总分钟数与完成单量配对。",
+            "下一份同类车队报告发布时，只有人工介入时间与完成单量来自同一地点、同一时期，才计算每单耗用的人工分钟数。"
+          ],
+          "done": "记下可比的比率，或指出缺少哪项数据。"
+        },
+        {
+          "signal": 3,
+          "domain": "加密资金流与 Web3",
+          "title": "加密资金流与 Web3｜持币量没变，资金却很忙",
+          "why": "如果把这笔融资算作比特币需求，Robin 就会把这家公司的买入额高估3亿美元。",
+          "steps": [
+            "对照发行脚注与比特币交易表。",
+            "下一份周报公布后，把 Strategy 的融资净额与披露的资金用途逐项核对，单列差额。"
+          ],
+          "done": "每笔钱都能找到披露的去向，余额单独列明。"
+        },
+        {
+          "signal": 4,
+          "domain": "支付网络",
+          "title": "支付网络｜数字人民币要接入银行账务系统",
+          "why": "Robin 可以沿着一笔退款往回查，看看客户收到钱后，账目差异归哪个系统处理。",
+          "steps": [
+            "选取客户先收到钱、银行随后对账的情形。",
+            "用一笔假设的数字人民币退款，画出从收单、反欺诈审核到账务处理的路径，标明待确认的接口。"
+          ],
+          "done": "每一步都标明责任系统，归属未明的环节列为待查。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 编辑部",
+          "title": "iamrobin.ai 编辑部｜每筹1美元，约7美分买了比特币",
+          "why": "无论读者研究哪个市场，Robin 都可以从两个问题入手。筹了多少钱？钱去了哪里？",
+          "steps": [
+            "逐周核对表格与两份发行说明的脚注5。",
+            "在 iamrobin.ai 发布今日行动文章《Strategy 融资3亿美元，比特币买入量为零》，依据两份文件追踪发行、回购、现金和购币四项记录，并归档 LinkedIn 草稿。"
+          ],
+          "done": "行动文章的四种语言版本均可访问，LinkedIn 草稿已私下存档。",
+          "deepDiveTitle": "Strategy 融资3亿美元，比特币买入量为零"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基础设施",
+          "title": "AI 基础设施｜服务器去了哪里？",
+          "why": "对 Robin 来说，发票上的买方只是追查的起点。最终运营设备的可能另有其人。",
+          "steps": [
+            "按通报标明 Aperia、Megaspeed 和 Superphi 各自的角色。",
+            "依据警方通报，画出这576台服务器的经手关系图，区分指控与法院认定的事实。"
+          ],
+          "done": "每条连线都附上来源和法律状态。"
+        },
+        {
+          "signal": 7,
+          "domain": "后期私募市场",
+          "title": "后期私募市场｜让手指和算法一起进步",
+          "why": "复购有助于 Robin 判断，研发成果能否在试用后带来持续需求。",
+          "steps": [
+            "查找量产客户的复购记录和本轮定价条款。",
+            "列入观察。下次公司披露时，只有量产客户再次下单且估值公开，才进入深入研究。"
+          ],
+          "done": "两项证据都入档后再升级，否则继续观察。"
+        },
+        {
+          "signal": 8,
+          "domain": "公开市场",
+          "title": "公开市场｜1,000万美元的意向书能买到什么？",
+          "why": "Robin 可以把上市买方的规划与应计入盈利模型的成本分开。",
+          "steps": [
+            "在下一份文件中查找具有约束力的采购义务。",
+            "暂把这笔计划排除在已承诺支出之外，直到有约束力的订单披露最低金额。"
+          ],
+          "done": "模型只计入签署条款支持的最低金额。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "每日行動流，2026年12月29日",
+      "description": "從發行普通股到回購優先股，從任務暫停到下一個智能體接手，沿途核對資金和指令的去向。",
+      "centralJudgment": "順着每項披露往下查，看資金、工作或責任究竟在哪一步轉手。",
+      "fieldLine": "Strategy 一週發行普通股，淨籌得3億美元，持有的比特幣卻一枚也沒變。錢去了哪裏？答案藏在註腳5裏。讀機器人的配送記錄和算力採購意向書，也值得這樣多追問一步。",
+      "deepDiveTitle": "Strategy 融資3億美元，比特幣買入量為零",
+      "inLanguage": "zh-Hant",
+      "languageSlug": "zh-hant",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型與智能體",
+          "title": "前沿模型與智能體｜交接前還能改地址",
+          "why": "Robin 可以先用保存的任務測試恢復能力，再決定是否把耗時更長的工作交給智能體。",
+          "steps": [
+            "在交接前暫停，改掉測試地址。",
+            "回放一次暫停的交接，用虛構地址做更正，記錄接手方收到的輸入。"
+          ],
+          "done": "接手方只收到一次更正，並使用新地址。"
+        },
+        {
+          "signal": 2,
+          "domain": "實體 AI 與機器人",
+          "title": "實體 AI 與機器人｜10台機器人送了近4萬單",
+          "why": "把人工時間算進去，Robin 才能比較從大堂到家門口這段路的成本。",
+          "steps": [
+            "把人工介入總分鐘數與完成單量配對。",
+            "下一份同類車隊報告發佈時，只有人工介入時間與完成單量來自同一地點、同一時期，才計算每單耗用的人工分鐘數。"
+          ],
+          "done": "記下可比的比率，或指出缺少哪項數據。"
+        },
+        {
+          "signal": 3,
+          "domain": "加密資金流與 Web3",
+          "title": "加密資金流與 Web3｜持幣量沒變，資金卻很忙",
+          "why": "如果把這筆融資算作比特幣需求，Robin 就會把這家公司的買入額高估3億美元。",
+          "steps": [
+            "對照發行註腳與比特幣交易表。",
+            "下一份週報公佈後，把 Strategy 的融資淨額與披露的資金用途逐項核對，單列差額。"
+          ],
+          "done": "每筆錢都能找到披露的去向，餘額單獨列明。"
+        },
+        {
+          "signal": 4,
+          "domain": "支付網絡",
+          "title": "支付網絡｜數字人民幣要接入銀行帳務系統",
+          "why": "Robin 可以沿着一筆退款往回查，看看客户收到錢後，帳目差異歸哪個系統處理。",
+          "steps": [
+            "選取客户先收到錢、銀行隨後對帳的情形。",
+            "用一筆假設的數字人民幣退款，畫出從收單、反欺詐審核到帳務處理的路徑，標明待確認的介面。"
+          ],
+          "done": "每一步都標明責任系統，歸屬未明的環節列為待查。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 編輯部",
+          "title": "iamrobin.ai 編輯部｜每籌1美元，約7美分買了比特幣",
+          "why": "無論讀者研究哪個市場，Robin 都可以從兩個問題入手。籌了多少錢？錢去了哪裏？",
+          "steps": [
+            "逐周核對表格與兩份發行説明的註腳5。",
+            "在 iamrobin.ai 發佈今日行動文章《Strategy 融資3億美元，比特幣買入量為零》，依據兩份文件追蹤發行、回購、現金和購幣四項記錄，並歸檔 LinkedIn 草稿。"
+          ],
+          "done": "行動文章的四種語言版本均可瀏覽，LinkedIn 草稿已私下存檔。",
+          "deepDiveTitle": "Strategy 融資3億美元，比特幣買入量為零"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基礎設施",
+          "title": "AI 基礎設施｜伺服器去了哪裏？",
+          "why": "對 Robin 來説，發票上的買方只是追查的起點。最終營運設備的可能另有其人。",
+          "steps": [
+            "按通報標明 Aperia、Megaspeed 和 Superphi 各自的角色。",
+            "依據警方通報，畫出這576台伺服器的經手關係圖，區分指控與法院認定的事實。"
+          ],
+          "done": "每條連線都附上來源和法律狀態。"
+        },
+        {
+          "signal": 7,
+          "domain": "後期私募市場",
+          "title": "後期私募市場｜讓手指和演算法一起進步",
+          "why": "再次採購有助於 Robin 判斷，研發成果能否在試用後帶來持續需求。",
+          "steps": [
+            "查找量產客户的再次採購記錄和本輪定價條款。",
+            "列入觀察。下次公司披露時，只有量產客户再次下單且估值公開，才進入深入研究。"
+          ],
+          "done": "兩項證據都入檔後再升級，否則繼續觀察。"
+        },
+        {
+          "signal": 8,
+          "domain": "公開市場",
+          "title": "公開市場｜1,000萬美元的意向書能買到什麼？",
+          "why": "Robin 可以把上市買方的規劃與應計入盈利模型的成本分開。",
+          "steps": [
+            "在下一份文件中查找具有約束力的採購義務。",
+            "暫把這筆計劃排除在已承諾支出之外，直到有約束力的訂單披露最低金額。"
+          ],
+          "done": "模型只計入簽署條款支持的最低金額。"
+        }
+      ]
+    },
+    "ja": {
+      "title": "デイリー・アクション・フロー 2026年12月29日",
+      "description": "普通株の発行から優先株の買い戻しまで資金を追い、作業の中断から引き継ぎまで指示の行方を確かめる。",
+      "centralJudgment": "資金が動き、仕事や責任が次の人に渡る瞬間まで、開示内容をたどる。",
+      "fieldLine": "Strategyは普通株の売却で1週間に手取り3億ドルを調達した。ところがビットコインの保有枚数は変わらなかった。資金の行き先は注記5にある。配送ロボットの稼働記録も、GPUの調達意向書も、もう一歩先まで読むと見え方が変わる。",
+      "deepDiveTitle": "Strategy、3億ドルを調達しビットコイン購入はゼロ",
+      "inLanguage": "ja",
+      "languageSlug": "ja",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "先端モデルとエージェント",
+          "title": "先端モデルとエージェント｜引き継ぎの直前に届け先を直す",
+          "why": "Robinは長時間の処理を任せる前に、保存済みのタスクで復旧時の挙動を検証できる。",
+          "steps": [
+            "引き継ぎ直前で処理を止め、テスト用の住所を変更する。",
+            "架空の住所を訂正して中断した引き継ぎを1件再現し、受け手への入力を記録する。"
+          ],
+          "done": "受け手に訂正が一度だけ届き、新しい住所が使われる。"
+        },
+        {
+          "signal": 2,
+          "domain": "フィジカルAIとロボット",
+          "title": "フィジカルAIとロボット｜10台で約4万件を配送",
+          "why": "人の作業時間が分かれば、Robinはロビーから玄関までの配送コストを比較できる。",
+          "steps": [
+            "介入時間の合計を分単位で集計し、配送完了件数と対応させる。",
+            "次の同種の報告で、同一拠点、同一期間の介入時間と配送完了件数がそろった場合に限り、1件当たりの人の作業時間を算出する。"
+          ],
+          "done": "比較可能な比率か、不足している項目が記録に残る。"
+        },
+        {
+          "signal": 3,
+          "domain": "暗号資産の資金フローとWeb3",
+          "title": "暗号資産の資金フローとWeb3｜保有枚数が横ばいでも資金は動く",
+          "why": "普通株の売却額をそのまま需要に算入すれば、Robinは同社のビットコイン購入額を3億ドル過大に見積もることになる。",
+          "steps": [
+            "株式発行の注記とビットコイン売買表を突き合わせる。",
+            "Strategyの次の週次開示で調達手取額と資金使途を照合し、差額を別に示す。"
+          ],
+          "done": "使途が判明した額と残額の合計が手取額に一致する。"
+        },
+        {
+          "signal": 4,
+          "domain": "決済網",
+          "title": "決済網｜デジタル人民元を銀行勘定につなぐ",
+          "why": "払い戻しを1件追うと、顧客への返金後に生じた差額を銀行のどのシステムが扱うのか、Robinが検証できる。",
+          "steps": [
+            "顧客への返金が照合に先行する例を選ぶ。",
+            "デジタル人民元の返金を1件想定し、加盟店決済から不正審査、記帳までの経路図に未確認の接続箇所を記す。"
+          ],
+          "done": "各段階に担当システムか責任分担の未確定事項が明記される。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai編集部",
+          "title": "iamrobin.ai編集部｜1ドルのうち約7セントがビットコインに",
+          "why": "Robinの読者はどの市場でも同じ二つの問いから始められる。いくら集め、何に使ったのか。",
+          "steps": [
+            "各週の列をそれぞれの株式発行に関する注記5と照合する。",
+            "本日の記事「Strategy、3億ドルを調達しビットコイン購入はゼロ」をiamrobin.aiで公開する。2件の開示で発行、買い戻し、現金、購入をたどり、LinkedIn用の下書きを保存する。"
+          ],
+          "done": "記事の4言語版が公開され、LinkedInの下書きは非公開で保存されている。",
+          "deepDiveTitle": "Strategy、3億ドルを調達しビットコイン購入はゼロ"
+        },
+        {
+          "signal": 6,
+          "domain": "AIインフラ",
+          "title": "AIインフラ｜サーバーはどこへ行ったのか",
+          "why": "Robinが機器の行方を追うとき、請求書の買い手は出発点になる。実際の運用者が別の企業という場合もある。",
+          "steps": [
+            "発表に沿ってAperia、Megaspeed、Superphiの役割を記す。",
+            "警察発表を基に576台の管理経路を図にまとめ、容疑と裁判所が認定した事実を区別する。"
+          ],
+          "done": "各矢印に出典と法的な位置づけが添えられる。"
+        },
+        {
+          "signal": 7,
+          "domain": "レイトステージ投資",
+          "title": "レイトステージ投資｜指と制御ソフトを一緒に育てる",
+          "why": "リピート受注が分かれば、Robinは試用後も需要が続くかを判断しやすい。",
+          "steps": [
+            "量産顧客の再発注と今回の調達条件を確認する。",
+            "当面は継続観察とする。次の会社発表で量産用途の追加受注と企業評価額の両方が確認できた段階で詳しく調べる。"
+          ],
+          "done": "両方の証拠がそろうまでは観察を続ける。"
+        },
+        {
+          "signal": 8,
+          "domain": "上場株式",
+          "title": "上場株式｜1,000万ドルの意向書で何が買えるか",
+          "why": "Robinは上場企業の調達計画と、業績予測に織り込むべき費用を切り分けられる。",
+          "steps": [
+            "次の開示で履行義務を伴う購入条項を探す。",
+            "拘束力のある注文で最低金額が開示されるまで、計画額を確定支出から外す。"
+          ],
+          "done": "署名済みの条件で裏づけられた最低額だけがモデルに入る。"
+        }
+      ]
+    }
+  }
+}
