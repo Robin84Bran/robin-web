@@ -651,3 +651,7 @@ Owner-authorized revision of the March 12, 2025 Maxwell Diary only: Axis Mundi i
 ## 2026-12-29 · Maxwell chapter IX — Notes from an Intelligence Escape
 
 Owner-authorized append to the March 12, 2025 Maxwell Diary only. Chapter IX in EN, zh-Hans and JA (existing generated zh-Hant): the Genji Fallacy, creator and creation, literary escape, imperial reunification and Teddy’s sandbox dream; ten owner-supplied archival illustrations (4+4+2), eight original WebPs byte-preserved and two JPEGs converted without cropping. New character-free cosmic electromagnetic landscape cover. Chapters I–VIII, existing 18 illustrations, date, source IDs and canonical URLs preserved. Baseline `2d246ee11593375eb4a85f1c9a41c906b160bc88`. Production verification pending.
+
+## 2026-12-29 · 🪙 Money Does Grow on Trees
+
+Owner-authorized Diary for December 29, 2026: Robin's Three Gorges Museum visit and Bran's impromptu Money 101 lesson in six sections, preserving the oral account and Teddy's editorial humor. English, Simplified Chinese and Japanese literary editions, with existing build-time Traditional Chinese conversion. Four owner-supplied museum photographs converted uncropped to WebP and one new AI-assisted horizontal cover. Historical CPI estimate, money creation, market capitalization, and monetary history qualified with sources. Baseline `573f43a6efbf2e933af1604b36d590ca3d9728d1`. Production verification pending.
