@@ -671,3 +671,7 @@ Owner-authorized illustrated supplement to the existing February 13 diary. Two o
 ## 2026-12-29 · Until We Meet Again — unabridged English literary edition
 
 Owner-authorized English literary rendering of the existing Chinese preface, seven chapters and postscript; retain the prior English poems and Wabi-Sabi passage in a poetic coda. Relocate the existing One Mind, Many Versions illustration to the preface, and A Heart That Loved Deeply and The Ghost in the Mirror to the end of chapter I in EN and zh-Hans (with generated zh-Hant). Three original AI-assisted horizontal illustrations at the end of chapters IV, V and VI. Append eight byte-preserved owner-supplied conversation screenshots (18 total) across EN, zh-Hans, generated zh-Hant and JA; Japanese prose and original illustration placement unchanged. Preserve original Chinese prose, prior assets, cover, byline, source IDs, dates and canonical URLs. Baseline `1f3fe3d62053a61bb4b9810aa637ecc3317229cd`. Production verification pending.
+
+## 2026-12-30 · ⏳ Time Written in Stone / 刻在石头上的时间
+
+Owner-approved December 30 Fuling diary: English original, literary Simplified Chinese and Japanese editions, existing build-time Traditional Chinese conversion. Eight owner photographs in chapter-specific uncropped galleries, metadata stripped, and an original AI-assisted horizontal Three Gorges landscape cover. Historical sources linked; new diary only. Baseline `2c212940a27138ac05930c6bfc753247c26c1378`. Production verification pending.

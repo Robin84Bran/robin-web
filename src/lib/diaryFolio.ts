@@ -95,6 +95,7 @@ const illustrations = [
 
 // Standalone archive imprints do not override article metadata or spread IDs.
 const archiveImprints = {
+  '2026-12-30-time-written-in-stone': 'stone',
   '2026-12-28-the-geometry-of-freedom': 'stone',
   '2026-12-28-the-day-we-did-nothing': 'capybara',
   '2026-01-21-he-was-just-early': 'blossom',
