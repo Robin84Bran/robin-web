@@ -13,7 +13,7 @@ inLanguage: "zh-Hans"
 originalLanguage: "en"
 source: "owner-document"
 sourceId: "2026-12-30-time-written-in-stone"
-bodySha256: "9c71afde8145fe7ca8d423e94ca5cec8d9a6382b11c415b3ffed1ab2310176ea"
+bodySha256: "e2e7fe7c7b2911754372b60e5d8d4f9ca2a3e9ef33a54a33f433b92989c90e5b"
 translationReview: "PASS"
 draft: false
 ---
