@@ -1,0 +1,560 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-30",
+  "updated": "2026-12-30",
+  "signalCount": 8,
+  "briefingPath": "/ouroboros/202612/20261230/",
+  "actionItemPath": "/ouroboros/202612/20261230/action_item/",
+  "hero": "/daily-briefing/20261230/hero.webp",
+  "ogImage": "/daily-briefing/20261230/og.webp",
+  "actionHero": "/action-item/20261230/hero.webp",
+  "actions": [
+    {
+      "signal": 1,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "Live",
+      "visualLabel": "LLaDA3.0 · Agent-Venus",
+      "sources": [
+        {
+          "label": "InclusionAI",
+          "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live"
+        },
+        {
+          "label": "Zhidongxi",
+          "url": "https://tech.ifeng.com/c/8zG3z9eNZQL"
+        }
+      ]
+    },
+    {
+      "signal": 2,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "5,000",
+      "visualLabel": "UBTECH · Liuzhou",
+      "sources": [
+        {
+          "label": "Xinhua",
+          "url": "https://www2.xinhuanet.com/tech/20261228/221c2f448fd0418292eb0c55cec89e18/c.html"
+        },
+        {
+          "label": "Guangxi News",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34798369"
+        }
+      ]
+    },
+    {
+      "signal": 3,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "98.6%",
+      "visualLabel": "IBIT + FBTC · 12/28",
+      "sources": [
+        {
+          "label": "Farside",
+          "url": "https://farside.co.uk/BTC/"
+        }
+      ]
+    },
+    {
+      "signal": 4,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "12/28",
+      "visualLabel": "OCC · Fidelity",
+      "sources": [
+        {
+          "label": "OCC",
+          "url": "https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html"
+        }
+      ]
+    },
+    {
+      "signal": 5,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "$714,816",
+      "visualLabel": "USD / month",
+      "sources": [
+        {
+          "label": "Digi Power X · 12/29",
+          "url": "https://www.digipowerx.com/press-releases/digi-power-x-receives-214-million-customer-deposit-for-1716-million-16-mw-ai-compute-contract-nsyu5yj3m9idfdyytjha6tud"
+        },
+        {
+          "label": "GPU Rental Agreement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1854368/000121390026132452/ea031607401ex10-1.htm"
+        },
+        {
+          "label": "Form 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1854368/000121390026132452/ea0316074-8k_digi.htm"
+        },
+        {
+          "label": "Digi Power X · 12/18",
+          "url": "https://www.digipowerx.com/press-releases/digi-power-x-announces-1716-million-five-year-ai-compute-contract-with-a-leading-ai-compute-platform-idakc787hjwbm6zdxg549ypj"
+        }
+      ],
+      "deepDiveAvailable": true
+    },
+    {
+      "signal": 6,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "$21.4M",
+      "visualLabel": "Digi Power X · 12/29",
+      "sources": [
+        {
+          "label": "Digi Power X",
+          "url": "https://www.digipowerx.com/press-releases/digi-power-x-receives-214-million-customer-deposit-for-1716-million-16-mw-ai-compute-contract-nsyu5yj3m9idfdyytjha6tud"
+        },
+        {
+          "label": "GPU Rental Agreement",
+          "url": "https://www.sec.gov/Archives/edgar/data/1854368/000121390026132452/ea031607401ex10-1.htm"
+        },
+        {
+          "label": "Form 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1854368/000121390026132452/ea0316074-8k_digi.htm"
+        }
+      ]
+    },
+    {
+      "signal": 7,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "CNY 6B",
+      "visualLabel": "Ant Lingbo · A",
+      "sources": [
+        {
+          "label": "Securities Times",
+          "url": "https://www.stcn.com/article/detail/4400646.html"
+        },
+        {
+          "label": "Dahe Finance",
+          "url": "https://www.dahecube.com/article/297345.html"
+        }
+      ]
+    },
+    {
+      "signal": 8,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "100,000",
+      "visualLabel": "MTT · Design",
+      "sources": [
+        {
+          "label": "Moore Threads",
+          "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12788744&stockid=688795"
+        },
+        {
+          "label": "The Paper",
+          "url": "https://m.thepaper.cn/expressNews?contId=34557174&startTime=1798536130743"
+        }
+      ]
+    }
+  ],
+  "editions": {
+    "en": {
+      "title": "Daily Action Flow, December 30, 2026",
+      "description": "Follow a customer advance from the bank account to the invoice, and a spoken correction from the microphone to the finished task.",
+      "centralJudgment": "Read the next document in the sequence. The invoice reveals what the deposit bought.",
+      "fieldLine": "A customer has already put up $21.4 million for GPUs targeted to enter service next June. The interesting part comes later, when the money starts travelling back to the customer, one invoice at a time.",
+      "deepDiveTitle": "The Customer Who Financed the GPUs",
+      "inLanguage": "en",
+      "languageSlug": "",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "Frontier models and agents",
+          "title": "Frontier models and agents | Can you change the date mid-sentence?",
+          "why": "Robin could correct a search in progress and leave the rest of the job running.",
+          "steps": [
+            "Prepare two sample files, one for each day.",
+            "Run one mock search with a spoken change from Thursday to Friday and inspect the saved result."
+          ],
+          "done": "The log shows which file the agent saved and whether a stale copy survived."
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI and robotics",
+          "title": "Physical AI and robotics | The 5,000th robot leaves the line",
+          "why": "Robin needs a measure of productive time to compare a robot with the work it takes on.",
+          "steps": [
+            "Keep the cumulative production count in its own column.",
+            "Open a separate field for customer-confirmed hours per robot on the next deployment report."
+          ],
+          "done": "Record the customer, observation period and hours, or leave the hours open."
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto capital and Web3 health",
+          "title": "Crypto capital and Web3 health | Two funds took almost every dollar",
+          "why": "Robin can gauge how widely demand spread by looking at the remaining funds.",
+          "steps": [
+            "Subtract the two funds from the daily total.",
+            "Calculate the December 29 net flow outside IBIT and FBTC once every entry is populated."
+          ],
+          "done": "Compare the residual with December 28’s $2.1 million."
+        },
+        {
+          "signal": 4,
+          "domain": "Payment rails",
+          "title": "Payment rails | Fidelity enters the waiver queue",
+          "why": "For Robin, the economics depend on which obligations ultimately apply.",
+          "steps": [
+            "Use the waiver table and its receipt date.",
+            "Add Fidelity to the waiver register with a separate field for the regulator’s decision."
+          ],
+          "done": "Keep the outcome pending until the OCC publishes a disposition."
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai editorial desk",
+          "title": "iamrobin.ai editorial desk | The advance returns one invoice at a time",
+          "why": "Robin can show readers how a single dollar helps pay for a machine today and settles part of a future bill.",
+          "steps": [
+            "Reconcile the signed terms with the cash receipt.",
+            "Publish “The Customer Who Financed the GPUs” on iamrobin.ai with a LinkedIn draft for review, tracing the advance, readiness tests and invoice credits."
+          ],
+          "done": "The published calculation ties each monthly credit back to the advance.",
+          "deepDiveTitle": "The Customer Who Financed the GPUs"
+        },
+        {
+          "signal": 6,
+          "domain": "AI infrastructure",
+          "title": "AI infrastructure | The second cheque depends on a test",
+          "why": "Robin can now put a cash figure against the December 23 contract entry while keeping customer acceptance separate.",
+          "steps": [
+            "Match the receipt to the first contractual installment.",
+            "Update the Buffalo project record to show the first receipt and leave the second installment open."
+          ],
+          "done": "The entry shows one payment received and the evidence required for the next."
+        },
+        {
+          "signal": 7,
+          "domain": "Private markets",
+          "title": "Private markets | A Series A on an industrial scale",
+          "why": "Robin can distinguish investors offering capital from customers paying for another deployment.",
+          "steps": [
+            "Check the customer’s relationship to the investors.",
+            "Keep Ant Lingbo on watch until an independent customer discloses a paid repeat order with unit counts."
+          ],
+          "done": "Revisit the classification when a buyer confirms both orders and their size."
+        },
+        {
+          "signal": 8,
+          "domain": "Public equities",
+          "title": "Public equities | A design for 100,000 cards",
+          "why": "Robin can keep engineering ambition separate from the units that support a revenue estimate.",
+          "steps": [
+            "Look for the buyer, model and acceptance date.",
+            "Make the first customer-confirmed count of accepted S6000 cards the trigger for revisiting the volume estimate."
+          ],
+          "done": "Use the accepted quantity as the first observation."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "每日行动流，2026年12月30日",
+      "description": "追一笔预付款，从银行账户追到账单。再追一句口头更正，看它能否改变智能体交付的文件。",
+      "centralJudgment": "顺着交易往下读一份文件。看到账单，才知道预付款买到了什么。",
+      "fieldLine": "一批计划明年6月投入服务的 GPU，客户已经预付了2,140万美元。有意思的是接下来这笔钱怎样回到客户手里。答案就在往后每个月的账单上。",
+      "deepDiveTitle": "为 GPU 采购垫资的客户",
+      "inLanguage": "zh-Hans",
+      "languageSlug": "zh-hans",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型与智能体",
+          "title": "前沿模型与智能体｜说到一半，能改日期吗？",
+          "why": "Robin 可以在搜索途中纠正条件，让其余工作继续进行。",
+          "steps": [
+            "为两天各准备一份样本文件。",
+            "做一次模拟搜索，口头把星期四改成星期五，检查最终保存的结果。"
+          ],
+          "done": "日志列明智能体保存了哪份文件，以及旧版本是否仍在。"
+        },
+        {
+          "signal": 2,
+          "domain": "实体 AI 与机器人",
+          "title": "实体 AI 与机器人｜第5,000台机器人下线",
+          "why": "Robin 要拿机器人和它承接的工作作比较，得先知道它实际干了多久。",
+          "steps": [
+            "累计下线量另列。",
+            "在下一份部署记录里，为客户确认的单台工作时数单列一栏。"
+          ],
+          "done": "填上客户、观察期和工时。工时待确认就留空。"
+        },
+        {
+          "signal": 3,
+          "domain": "加密资金与 Web3 生态",
+          "title": "加密资金与 Web3 生态｜净流入几乎全进了两只基金",
+          "why": "看其他基金分到了多少，Robin 就知道需求覆盖面有多广。",
+          "steps": [
+            "用当日净额减去这两只基金的净额。",
+            "等12月29日各栏数据齐备，算出扣除 IBIT 和 FBTC 后的当日净流量。"
+          ],
+          "done": "把余额与12月28日的210万美元作比较。"
+        },
+        {
+          "signal": 4,
+          "domain": "支付网络",
+          "title": "支付网络｜富达排队申请豁免",
+          "why": "哪些义务最终适用，会影响 Robin 对经营成本的估算。",
+          "steps": [
+            "以豁免表所列的收件日为准。",
+            "把富达列入豁免跟踪表，为监管决定单设一栏。"
+          ],
+          "done": "在 OCC 公布决定前，保留“审核中”。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 编辑室",
+          "title": "iamrobin.ai 编辑室｜客户逐月抵回预付款",
+          "why": "Robin 可以用一美元讲清楚，一笔钱如何在今天帮助购置设备，日后又抵掉部分账单。",
+          "steps": [
+            "把签署版条款与到账金额逐项核对。",
+            "在 iamrobin.ai 刊发《为 GPU 采购垫资的客户》，沿着预付款、就绪测试和账单抵扣讲清资金流向，并留存 LinkedIn 审阅稿。"
+          ],
+          "done": "读者能从文中的每月抵扣额反推预付款总额。",
+          "deepDiveTitle": "为 GPU 采购垫资的客户"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基础设施",
+          "title": "AI 基础设施｜第二笔钱要等测试",
+          "why": "Robin 可以给12月23日记录的合同补上实收金额，另行跟进客户验收。",
+          "steps": [
+            "把到账金额与合同首款核对。",
+            "更新布法罗项目记录，注明首款到账，第二笔保留待确认。"
+          ],
+          "done": "记录列明已收一笔，以及下一笔需要哪些凭据。"
+        },
+        {
+          "signal": 7,
+          "domain": "私募市场",
+          "title": "私募市场｜60亿元的 A 轮融资",
+          "why": "Robin 可以把出资的股东和再次掏钱部署的客户分开看。",
+          "steps": [
+            "核对客户与投资者的关系。",
+            "维持观察，直至独立客户披露付费复购及采购台数。"
+          ],
+          "done": "买方确认两次订单及各自数量后，重新评估。"
+        },
+        {
+          "signal": 8,
+          "domain": "上市公司",
+          "title": "上市公司｜一张十万卡集群蓝图",
+          "why": "Robin 可以把工程目标与支撑营收预测的实际数量分开。",
+          "steps": [
+            "查明买方、型号和验收日期。",
+            "等客户首次披露验收的 S6000 数量，再重估销量。"
+          ],
+          "done": "以实际验收量作为首个数据点。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "每日行動流，2026年12月30日",
+      "description": "追一筆預付款，從銀行戶口追到帳單。再追一句口頭更正，看它能否改變智能體交付的文件。",
+      "centralJudgment": "順着交易往下讀一份文件。看到帳單，才知道預付款買到了什麼。",
+      "fieldLine": "一批計劃明年6月投入服務的 GPU，客戶已經預付了2,140萬美元。有意思的是接下來這筆錢怎樣回到客戶手裏。答案就在往後每個月的帳單上。",
+      "deepDiveTitle": "為 GPU 採購墊資的客戶",
+      "inLanguage": "zh-Hant",
+      "languageSlug": "zh-hant",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型與智能體",
+          "title": "前沿模型與智能體｜說到一半，能改日期嗎？",
+          "why": "Robin 可以在搜尋途中糾正條件，讓其餘工作繼續進行。",
+          "steps": [
+            "為兩天各準備一份樣本文件。",
+            "做一次模擬搜尋，口頭把星期四改成星期五，檢查最終保存的結果。"
+          ],
+          "done": "日誌列明智能體保存了哪份文件，以及舊版本是否仍在。"
+        },
+        {
+          "signal": 2,
+          "domain": "實體 AI 與機器人",
+          "title": "實體 AI 與機器人｜第5,000台機器人下線",
+          "why": "Robin 要拿機器人和它承接的工作作比較，得先知道它實際工作了多久。",
+          "steps": [
+            "累計下線量另列。",
+            "在下一份部署記錄裏，為客戶確認的單台工作時數單列一欄。"
+          ],
+          "done": "填上客戶、觀察期和工時。工時待確認就留空。"
+        },
+        {
+          "signal": 3,
+          "domain": "加密資金與 Web3 生態",
+          "title": "加密資金與 Web3 生態｜淨流入幾乎全進了兩隻基金",
+          "why": "看其他基金分到了多少，Robin 就知道需求覆蓋面有多廣。",
+          "steps": [
+            "用當日淨額減去這兩隻基金的淨額。",
+            "等12月29日各欄數據齊備，算出扣除 IBIT 和 FBTC 後的當日淨流量。"
+          ],
+          "done": "把餘額與12月28日的210萬美元作比較。"
+        },
+        {
+          "signal": 4,
+          "domain": "支付網絡",
+          "title": "支付網絡｜富達排隊申請豁免",
+          "why": "哪些義務最終適用，會影響 Robin 對經營成本的估算。",
+          "steps": [
+            "以豁免表所列的收件日為準。",
+            "把富達列入豁免跟蹤表，為監管決定單設一欄。"
+          ],
+          "done": "在 OCC 公佈決定前，保留「審核中」。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 編輯室",
+          "title": "iamrobin.ai 編輯室｜客戶逐月抵回預付款",
+          "why": "Robin 可以用一美元講清楚，一筆錢如何在今天幫助購置設備，日後又抵掉部分帳單。",
+          "steps": [
+            "把簽署版條款與到帳金額逐項核對。",
+            "在 iamrobin.ai 刊發《為 GPU 採購墊資的客戶》，沿着預付款、就緒測試和帳單抵扣講清資金流向，並留存 LinkedIn 審閱稿。"
+          ],
+          "done": "讀者能從文中的每月抵扣額反推預付款總額。",
+          "deepDiveTitle": "為 GPU 採購墊資的客戶"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基礎設施",
+          "title": "AI 基礎設施｜第二筆錢要等測試",
+          "why": "Robin 可以給12月23日記錄的合約補上實收金額，另行跟進客戶驗收。",
+          "steps": [
+            "把到帳金額與合約首款核對。",
+            "更新水牛城項目記錄，註明首款到帳，第二筆保留待確認。"
+          ],
+          "done": "記錄列明已收一筆，以及下一筆需要哪些憑據。"
+        },
+        {
+          "signal": 7,
+          "domain": "私募市場",
+          "title": "私募市場｜60億元的 A 輪融資",
+          "why": "Robin 可以把出資的股東和再次掏錢部署的客戶分開看。",
+          "steps": [
+            "核對客戶與投資者的關係。",
+            "維持觀察，直至獨立客戶披露已付款的追加訂單及採購數量。"
+          ],
+          "done": "買方確認兩次訂單及各自數量後，重新評估。"
+        },
+        {
+          "signal": 8,
+          "domain": "上市公司",
+          "title": "上市公司｜一張十萬卡集群藍圖",
+          "why": "Robin 可以把工程目標與支撐營收預測的實際數量分開。",
+          "steps": [
+            "查明買方、型號和驗收日期。",
+            "等客戶首次披露驗收的 S6000 數量，再重估銷量。"
+          ],
+          "done": "以實際驗收量作為首個數據點。"
+        }
+      ]
+    },
+    "ja": {
+      "title": "デイリー・アクションフロー、2026年12月30日",
+      "description": "前払い金を銀行口座から請求書まで追う。口頭での訂正も、マイクから納品ファイルまで追ってみる。",
+      "centralJudgment": "取引をもう一つ先の書類まで追う。前払いで何を買ったかは、請求書に表れる。",
+      "fieldLine": "来年6月の稼働を目指すGPUに、顧客はすでに2,140万ドルを支払った。面白いのは、このお金が月々の請求書を通じて少しずつ顧客の手元に戻る仕組みだ。",
+      "deepDiveTitle": "GPUの購入資金を出した借り手",
+      "inLanguage": "ja",
+      "languageSlug": "ja",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "最先端モデルとエージェント",
+          "title": "最先端モデルとエージェント｜話の途中で日付を変えられるか",
+          "why": "Robinは検索条件だけを途中で訂正し、残りの作業を続けてもらえる。",
+          "steps": [
+            "両日分のサンプルファイルを1件ずつ用意する。",
+            "模擬検索の途中で木曜から金曜へ音声で変更し、保存結果を確かめる。"
+          ],
+          "done": "どのファイルを保存したか、古い版が残ったかをログで判別できる。"
+        },
+        {
+          "signal": 2,
+          "domain": "フィジカルAIとロボット",
+          "title": "フィジカルAIとロボット｜5,000台目がラインを出た",
+          "why": "Robinが任せた仕事とロボットの働きぶりを比べるには、実働時間が要る。",
+          "steps": [
+            "累計生産台数は別の欄に置く。",
+            "次回の導入記録に、顧客が確認した1台当たりの実働時間の欄を設ける。"
+          ],
+          "done": "顧客名、観測期間、実働時間を記し、確認待ちの時間欄は空けておく。"
+        },
+        {
+          "signal": 3,
+          "domain": "暗号資産の資金動向とWeb3",
+          "title": "暗号資産の資金動向とWeb3｜純流入のほぼ全額が2本に集中",
+          "why": "残りのファンドを見れば、Robinは需要の広がりを測れる。",
+          "steps": [
+            "当日の合計から2本の純流入額を引く。",
+            "12月29日の全数値がそろった段階で、IBITとFBTCを除く資金の純増減を計算する。"
+          ],
+          "done": "差額を12月28日の210万ドルと比べる。"
+        },
+        {
+          "signal": 4,
+          "domain": "決済基盤",
+          "title": "決済基盤｜フィデリティの適用免除申請が審査中に",
+          "why": "最終的にどの義務が課されるかで、Robinの採算の見積もりが変わる。",
+          "steps": [
+            "免除申請表の受理日を使う。",
+            "免除申請の一覧にフィデリティを加え、当局の判断を記す欄を別に設ける。"
+          ],
+          "done": "OCCの決定公表まで審査中と記す。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 編集室",
+          "title": "iamrobin.ai 編集室｜前払い金は毎月の請求額から引かれる",
+          "why": "今日の機器購入を支えた1ドルが、後日の支払いにも充てられる。Robinはその仕組みを読者に示せる。",
+          "steps": [
+            "契約書と入金額を照合する。",
+            "「GPUの購入資金を出した借り手」をiamrobin.aiに掲載する。前払い、稼働準備の試験、請求時の控除をたどり、確認用のLinkedIn原稿を残す。"
+          ],
+          "done": "記事の月次控除額から前払い総額を逆算できる。",
+          "deepDiveTitle": "GPUの購入資金を出した借り手"
+        },
+        {
+          "signal": 6,
+          "domain": "AIインフラ",
+          "title": "AIインフラ｜2回目の支払いを左右する試験",
+          "why": "Robinは12月23日に記録した契約に入金額を追記し、顧客の検収を別に追える。",
+          "steps": [
+            "入金額を契約上の初回支払額と照合する。",
+            "バッファロー案件の記録に初回入金を反映し、第2回分は確認待ちとする。"
+          ],
+          "done": "入金1件と次回の支払いに必要な証拠が記録に残る。"
+        },
+        {
+          "signal": 7,
+          "domain": "未公開市場",
+          "title": "未公開市場｜シリーズAで60億元",
+          "why": "Robinは出資者と、再び対価を払って導入する顧客を区別できる。",
+          "steps": [
+            "顧客と出資者の関係を確認する。",
+            "独立した顧客が有償の追加発注と台数を公表するまで、注視を続ける。"
+          ],
+          "done": "買い手が初回と追加の注文とそれぞれの台数を確認した時点で評価を見直す。"
+        },
+        {
+          "signal": 8,
+          "domain": "上場株",
+          "title": "上場株｜カード10万枚の設計図",
+          "why": "Robinは技術目標と、売上予想の裏付けになる数量を分けて扱える。",
+          "steps": [
+            "買い手、型番、検収日を確認する。",
+            "顧客がS6000の検収枚数を初めて開示した時点で販売数量の見積もりを見直す。"
+          ],
+          "done": "検収済みの枚数を最初の実績値とする。"
+        }
+      ]
+    }
+  }
+}
