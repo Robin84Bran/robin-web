@@ -675,3 +675,7 @@ Owner-authorized English literary rendering of the existing Chinese preface, sev
 ## 2026-12-30 · ⏳ Time Written in Stone / 刻在石头上的时间
 
 Owner-approved December 30 Fuling diary: English original, literary Simplified Chinese and Japanese editions, existing build-time Traditional Chinese conversion. Eight owner photographs in chapter-specific uncropped galleries, metadata stripped, and an original AI-assisted horizontal Three Gorges landscape cover. Historical sources linked; new diary only. Baseline `2c212940a27138ac05930c6bfc753247c26c1378`. Production verification pending.
+
+## 2026-12-30.2 · 🏡 The House as the Bot / 以屋为机
+
+Owner-approved second December 30 diary, independent of Time Written in Stone. English original, literary Simplified Chinese and Japanese, generated Traditional Chinese. Four owner photographs in two uncropped galleries with metadata stripped; exact original HouseOS cutaway as cover, plus two clearly labeled AI-assisted engineering concept illustrations. Historical precedents linked; research status is commissioned, not verified simulation results. Baseline `f6f272bda2c87396225e2126b8514c24a39b4783`. PR and production verification pending.
