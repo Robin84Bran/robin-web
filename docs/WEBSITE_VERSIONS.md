@@ -679,3 +679,7 @@ Owner-approved December 30 Fuling diary: English original, literary Simplified C
 ## 2026-12-30.2 · 🏡 The House as the Bot / 以屋为机
 
 Owner-approved second December 30 diary, independent of Time Written in Stone. English original, literary Simplified Chinese and Japanese, generated Traditional Chinese. Four owner photographs in two uncropped galleries with metadata stripped; exact original HouseOS cutaway as cover, plus two clearly labeled AI-assisted engineering concept illustrations. Historical precedents linked; research status is commissioned, not verified simulation results. Baseline `f6f272bda2c87396225e2126b8514c24a39b4783`. PR and production verification pending.
+
+## 2026-12-31 · 🌊 The River Remembers / 山河记得
+
+Owner-authorized year-end diary. English, literary Simplified Chinese and Japanese, plus existing generated Traditional Chinese. Five uncropped owner photographs from the Longgupo exhibition, metadata stripped; original AI-assisted horizontal Three Gorges cover. Private WeChat screenshot excluded; only the approved message excerpts appear in prose. Historical sources linked; existing diaries retained. Baseline `1c2a6ea15fd90e8f493ca0846c4f9b49acca46d3`. PR and production verification pending.

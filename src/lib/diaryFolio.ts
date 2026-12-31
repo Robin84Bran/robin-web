@@ -95,6 +95,7 @@ const illustrations = [
 
 // Standalone archive imprints do not override article metadata or spread IDs.
 const archiveImprints = {
+  '2026-12-31-the-river-remembers': 'rivers',
   '2026-12-30-the-house-as-the-bot': 'robot-arm',
   '2026-12-30-time-written-in-stone': 'stone',
   '2026-12-28-the-geometry-of-freedom': 'stone',
