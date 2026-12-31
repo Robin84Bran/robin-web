@@ -1,0 +1,544 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-31",
+  "updated": "2026-12-31",
+  "signalCount": 8,
+  "briefingPath": "/ouroboros/202612/20261231/",
+  "actionItemPath": "/ouroboros/202612/20261231/action_item/",
+  "hero": "/daily-briefing/20261231/hero.webp",
+  "ogImage": "/daily-briefing/20261231/og.webp",
+  "actionHero": "/action-item/20261231/hero.webp",
+  "actions": [
+    {
+      "signal": 1,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "5.5",
+      "visualLabel": "MiniCPM-o · Mac",
+      "sources": [
+        {
+          "label": "OpenBMB",
+          "url": "https://github.com/OpenBMB/CPM-o-Desktop"
+        }
+      ]
+    },
+    {
+      "signal": 2,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "3,294",
+      "visualLabel": "Xiaomi · 20 h",
+      "sources": [
+        {
+          "label": "Xiaomi",
+          "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html"
+        },
+        {
+          "label": "IT Home",
+          "url": "https://www.ithome.com/1/049/685.htm"
+        }
+      ]
+    },
+    {
+      "signal": 3,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "−$12.7M",
+      "visualLabel": "BTC · 12/29",
+      "sources": [
+        {
+          "label": "Farside BTC",
+          "url": "https://farside.co.uk/BTC/"
+        },
+        {
+          "label": "Farside ETH",
+          "url": "https://farside.co.uk/ETH/"
+        }
+      ]
+    },
+    {
+      "signal": 4,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "12/30",
+      "visualLabel": "CITIC · e-CNY",
+      "sources": [
+        {
+          "label": "21st Century Business Herald",
+          "url": "https://m.21jingji.com/article/20261230/herald/73dd5522838fc1d06233bddc446f0740.html"
+        }
+      ]
+    },
+    {
+      "signal": 5,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "$410M",
+      "visualLabel": "Albury · Initial",
+      "sources": [
+        {
+          "label": "Sharon AI",
+          "url": "https://sharonai.com/press-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park/"
+        },
+        {
+          "label": "Stark Focus Group",
+          "url": "https://www.sec.gov/Archives/edgar/data/1794942/000149315226058708/ex99-1.htm"
+        }
+      ],
+      "deepDiveAvailable": true
+    },
+    {
+      "signal": 6,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "80 MW",
+      "visualLabel": "Albury · Phase 1",
+      "sources": [
+        {
+          "label": "Stark Focus Group",
+          "url": "https://www.sec.gov/Archives/edgar/data/1794942/000149315226058708/ex99-1.htm"
+        },
+        {
+          "label": "Sharon AI",
+          "url": "https://sharonai.com/press-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park/"
+        }
+      ]
+    },
+    {
+      "signal": 7,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "CNY 1B",
+      "visualLabel": "Angkun",
+      "sources": [
+        {
+          "label": "ChinaVenture",
+          "url": "https://m.chinaventure.com.cn/news/114-20261230-394701.html"
+        },
+        {
+          "label": "Zhangtongshe",
+          "url": "https://www.zhangtongshe.com/article/detail?id=105255"
+        }
+      ]
+    },
+    {
+      "signal": 8,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "1.2 GW",
+      "visualLabel": "NRG · Texas",
+      "sources": [
+        {
+          "label": "NRG Energy · 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/tm2632852d1_8k.htm"
+        }
+      ]
+    }
+  ],
+  "editions": {
+    "en": {
+      "title": "Daily Action Flow, December 31, 2026",
+      "description": "Follow a $100 million cheque through two companies, count boxes on a factory floor and trace a spoken request across a Mac.",
+      "centralJudgment": "Draw a boundary around the project before adding up the cheques.",
+      "fieldLine": "Two companies announced up to $610 million in financing for a project at a former Australian paper mill. Follow one cheque across the table and the outside money shrinks by $100 million.",
+      "deepDiveTitle": "The Paper Mill With Two Financing Headlines",
+      "inLanguage": "en",
+      "languageSlug": "",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "Frontier models and agents",
+          "title": "Frontier models and agents | How much of the job stays on the Mac?",
+          "why": "Robin can check where a spoken request travels before entrusting the assistant with a document.",
+          "steps": [
+            "Use a test folder and a local model for the conversation.",
+            "Trace one request to sort three fictitious receipts by date with the network disconnected."
+          ],
+          "done": "Record which step finished, which needed a connection and whether the order was correct."
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI and robotics",
+          "title": "Physical AI and robotics | Two robots folded 3,294 boxes",
+          "why": "Robin can compare the station with a staffed shift once both count acceptable output.",
+          "steps": [
+            "Keep the two robots together as one station.",
+            "Use accepted boxes per station hour as the comparison measure in the next factory report."
+          ],
+          "done": "Enter a rate only when the report gives both accepted units and elapsed hours."
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto capital and Web3 health",
+          "title": "Crypto capital and Web3 health | Investors withdrew money from both groups of funds",
+          "why": "Robin can measure how long the inflow lasts by keeping the two daily totals side by side.",
+          "steps": [
+            "Check that every fund has reported for the session.",
+            "Compare the next fully reported bitcoin session with the $135.1 million net inflow across December 28 and 29."
+          ],
+          "done": "Record the three-session sum with its sign."
+        },
+        {
+          "signal": 4,
+          "domain": "Payment rails",
+          "title": "Payment rails | A bank gets the green light to serve customers",
+          "why": "Robin can time the rollout from the first task a wallet holder can actually finish.",
+          "steps": [
+            "Keep April admission and December clearance on separate lines.",
+            "Mark the first date a CITIC guide shows customers how to open a digital yuan wallet as an operator service."
+          ],
+          "done": "The entry links to the bank’s instructions and names the customer channel."
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai editorial desk",
+          "title": "iamrobin.ai editorial desk | One cheque appears in two announcements",
+          "why": "Robin can show how a single cheque changes the total when the reader moves from one company’s accounts to the project.",
+          "steps": [
+            "Match the subscription across both issuers’ announcements.",
+            "Publish “The Paper Mill With Two Financing Headlines” on iamrobin.ai with a LinkedIn draft for review, tracing the two rounds, the shared cheque and the conditional funding."
+          ],
+          "done": "Readers can reconstruct the initial and maximum outside amounts.",
+          "deepDiveTitle": "The Paper Mill With Two Financing Headlines"
+        },
+        {
+          "signal": 6,
+          "domain": "AI infrastructure",
+          "title": "AI infrastructure | The next $100 million depends on two phases",
+          "why": "Robin can track the two milestones separately from the developer’s target of having the first phase ready in the second half of 2027.",
+          "steps": [
+            "Check the lease support and the expansion decision against the draw conditions.",
+            "Keep the $100 million conditional until a closing disclosure confirms funding."
+          ],
+          "done": "The entry cites a funding date or keeps the amount conditional."
+        },
+        {
+          "signal": 7,
+          "domain": "Private markets",
+          "title": "Private markets | The next order for a wafer inspection tool",
+          "why": "Robin can assess demand while valuation and access to the round remain unclear.",
+          "steps": [
+            "Match the factory and equipment model across the two orders.",
+            "Keep Angkun on watch until a chipmaker confirms a repeat order for the same inspection model."
+          ],
+          "done": "A dated customer disclosure establishes the repeat purchase."
+        },
+        {
+          "signal": 8,
+          "domain": "Public equities",
+          "title": "Public equities | A power contract puts two dates on the calendar",
+          "why": "Robin can model the months when the plant may be running below its full contract volume.",
+          "steps": [
+            "Use the December 30 filing as the baseline.",
+            "Give the Texas project separate start and full-volume dates in the earnings model."
+          ],
+          "done": "The model applies full volume only from the second milestone."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "每日行动流，2026年12月31日",
+      "description": "跟着一张1亿美元的支票看两家公司的账，到车间数料箱，再查一句语音指令在 Mac 上走了多远。",
+      "centralJudgment": "先划清项目的边界，再把支票上的金额相加。",
+      "fieldLine": "澳大利亚一座旧造纸厂要改建，两家公司宣布的融资额合计最高达6.1亿美元。顺着一张支票查下去，来自双方以外的资金就少了1亿美元。",
+      "deepDiveTitle": "一座造纸厂，两则融资公告",
+      "inLanguage": "zh-Hans",
+      "languageSlug": "zh-hans",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型与智能体",
+          "title": "前沿模型与智能体｜一项任务有多少能留在 Mac 上？",
+          "why": "交给助手一份文件之前，Robin 可以先查清语音指令去了哪里。",
+          "steps": [
+            "在测试文件夹里准备样本，选用本地对话模型。",
+            "断网后，用语音让助手将三张虚构的收据按日期排序，跟踪一遍执行过程。"
+          ],
+          "done": "记录哪些步骤顺利完成，哪一步需要联网，最后的顺序是否正确。"
+        },
+        {
+          "signal": 2,
+          "domain": "实体智能与机器人",
+          "title": "实体智能与机器人｜两台机器人折了3,294个料箱",
+          "why": "只要两边都按合格品计数，Robin 就能把这个工位与人工班组比较。",
+          "steps": [
+            "两台机器人合计为一个工位。",
+            "下次读工厂报告时，统一按每个工位每小时的合格料箱数比较。"
+          ],
+          "done": "只有报告同时列出合格数与用时，才计算效率。"
+        },
+        {
+          "signal": 3,
+          "domain": "加密资金与 Web3 活跃度",
+          "title": "加密资金与 Web3 活跃度｜两类基金同时净流出",
+          "why": "把两天的数字放在一起，Robin 就能判断流入的资金留住了多少。",
+          "steps": [
+            "先确认每只基金都已报数。",
+            "以下一个数据齐全的交易日为准，把当天的比特币基金净流量与12月28日和29日合计净流入的1.351亿美元相加。"
+          ],
+          "done": "记录三个交易日的合计金额，保留正负号。"
+        },
+        {
+          "signal": 4,
+          "domain": "支付网络",
+          "title": "支付网络｜银行何时能直接服务客户？",
+          "why": "Robin 可以从持有人实际能办成的第一笔钱包业务开始衡量推广进度。",
+          "steps": [
+            "把4月入选与12月获准面客分开记录。",
+            "记下中信银行首次以运营机构身份发布数字人民币钱包开通指南的日期。"
+          ],
+          "done": "条目应附上银行指南链接，注明客户通过什么渠道办理。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 编辑室",
+          "title": "iamrobin.ai 编辑室｜同一张支票出现在两份公告里",
+          "why": "从单家公司的账本切换到整个项目，Robin 可以用一张支票解释总数为何变了。",
+          "steps": [
+            "对照两家公司的公告，核实认购金额。",
+            "在 iamrobin.ai 刊发《一座造纸厂，两则融资公告》，沿着两笔融资、同一张支票和附条件的后续资金梳理账目，并留存 LinkedIn 审阅稿。"
+          ],
+          "done": "读者可以自行算出外部资金的首期金额和上限。",
+          "deepDiveTitle": "一座造纸厂，两则融资公告"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基础设施",
+          "title": "AI 基础设施｜下一笔1亿美元牵动两期工程",
+          "why": "Robin 可以把这两项进度与开发商计划在2027年下半年完成首期交付准备的目标分开跟踪。",
+          "steps": [
+            "按提款条件逐项核对租约的信用支持和扩建决定。",
+            "在交割公告确认资金到位之前，将这1亿美元列为附条件资金。"
+          ],
+          "done": "有凭据就注明资金到位日期，否则保留附条件标记。"
+        },
+        {
+          "signal": 7,
+          "domain": "非上市企业融资",
+          "title": "非上市企业融资｜晶圆检测设备的下一张订单",
+          "why": "即使估值和参与投资的渠道仍不明朗，Robin 也可以先判断需求。",
+          "steps": [
+            "核对两张订单上的工厂和设备型号。",
+            "将昂坤列入观察名单，等芯片厂确认再次订购同型号检测设备时再评估。"
+          ],
+          "done": "以带日期的客户披露确认复购。"
+        },
+        {
+          "signal": 8,
+          "domain": "上市公司",
+          "title": "上市公司｜一份购电协议，两个投产节点",
+          "why": "Robin 可以单独估算电厂投运后尚未达到合同全部供电量的那几个月。",
+          "steps": [
+            "以12月30日的披露为基准。",
+            "在盈利模型中，为得州项目分别设定投运日期和达到合同全部容量的日期。"
+          ],
+          "done": "模型从第二个节点起才按全部合同容量计算。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "每日行動流，2026年12月31日",
+      "description": "跟着一張1億美元的支票看兩家公司的帳，到車間數料箱，再查一句語音指令在 Mac 上走了多遠。",
+      "centralJudgment": "先劃清項目的邊界，再把支票上的金額相加。",
+      "fieldLine": "澳大利亞一座舊造紙廠要改建，兩家公司宣佈的融資額合計最高達6.1億美元。順着一張支票查下去，來自雙方以外的資金就少了1億美元。",
+      "deepDiveTitle": "一座造紙廠，兩則融資公告",
+      "inLanguage": "zh-Hant",
+      "languageSlug": "zh-hant",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型與智能體",
+          "title": "前沿模型與智能體｜一項任務有多少能留在 Mac 上？",
+          "why": "交給助理一份文件之前，Robin 可以先查清語音指令去了哪裏。",
+          "steps": [
+            "在測試資料夾裏準備樣本，選用本地對話模型。",
+            "斷網後，用語音讓助理將三張虛構的收據按日期排序，追蹤一遍執行過程。"
+          ],
+          "done": "記錄哪些步驟順利完成，哪一步需要連線，最後的順序是否正確。"
+        },
+        {
+          "signal": 2,
+          "domain": "實體智能與機器人",
+          "title": "實體智能與機器人｜兩台機器人摺了3,294個料箱",
+          "why": "只要兩邊都按合格品計數，Robin 就能把這個工位與人手作業的班次比較。",
+          "steps": [
+            "兩台機器人合計為一個工位。",
+            "下次讀工廠報告時，統一按每個工位每小時的合格料箱數比較。"
+          ],
+          "done": "只有報告同時列出合格數與用時，才計算效率。"
+        },
+        {
+          "signal": 3,
+          "domain": "加密資金與 Web3 活躍度",
+          "title": "加密資金與 Web3 活躍度｜兩類基金同時淨流出",
+          "why": "把兩天的數字放在一起，Robin 就能判斷流入的資金留住了多少。",
+          "steps": [
+            "先確認每隻基金都已報數。",
+            "以下一個數據齊全的交易日為準，把當天的比特幣基金淨流量與12月28日和29日合計淨流入的1.351億美元相加。"
+          ],
+          "done": "記錄三個交易日的合計金額，保留正負號。"
+        },
+        {
+          "signal": 4,
+          "domain": "支付網絡",
+          "title": "支付網絡｜銀行何時能直接服務客戶？",
+          "why": "Robin 可以從持有人實際能辦成的第一筆錢包業務開始衡量推廣進度。",
+          "steps": [
+            "把4月入選與12月獲准直接服務客戶分開記錄。",
+            "記下中信銀行首次以運營機構身份發佈數字人民幣錢包開通指南的日期。"
+          ],
+          "done": "條目應附上銀行指南連結，註明客戶透過哪個渠道辦理。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 編輯室",
+          "title": "iamrobin.ai 編輯室｜同一張支票出現在兩份公告裏",
+          "why": "從單家公司的帳本切換到整個項目，Robin 可以用一張支票解釋總數為何變了。",
+          "steps": [
+            "對照兩家公司的公告，核實認購金額。",
+            "在 iamrobin.ai 刊發《一座造紙廠，兩則融資公告》，沿着兩筆融資、同一張支票和附條件的後續資金梳理帳目，並留存 LinkedIn 審閲稿。"
+          ],
+          "done": "讀者可以自行算出外部資金的首期金額和上限。",
+          "deepDiveTitle": "一座造紙廠，兩則融資公告"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基礎設施",
+          "title": "AI 基礎設施｜下一筆1億美元牽動兩期工程",
+          "why": "Robin 可以把這兩項進度與開發商計劃在2027年下半年完成首期交付準備的目標分開追蹤。",
+          "steps": [
+            "按提款條件逐項核對租約的信用支持和擴建決定。",
+            "在交割公告確認資金到位之前，將這1億美元列為附條件資金。"
+          ],
+          "done": "有憑據就註明資金到位日期，否則保留附條件標記。"
+        },
+        {
+          "signal": 7,
+          "domain": "非上市企業融資",
+          "title": "非上市企業融資｜晶圓檢測設備的下一張訂單",
+          "why": "即使估值和參與投資的渠道仍不明朗，Robin 也可以先判斷需求。",
+          "steps": [
+            "核對兩張訂單上的工廠和設備型號。",
+            "將昂坤列入觀察名單，等晶片廠確認再次訂購同型號檢測設備時再評估。"
+          ],
+          "done": "以帶日期的客戶披露確認再次採購。"
+        },
+        {
+          "signal": 8,
+          "domain": "上市公司",
+          "title": "上市公司｜一份購電協議，兩個投產節點",
+          "why": "Robin 可以單獨估算電廠投運後尚未達到合約全部供電量的那幾個月。",
+          "steps": [
+            "以12月30日的披露為基準。",
+            "在盈利模型中，為德州項目分別設定投運日期和達到合約全部容量的日期。"
+          ],
+          "done": "模型從第二個節點起才按全部合約容量計算。"
+        }
+      ]
+    },
+    "ja": {
+      "title": "デイリー・アクションフロー、2026年12月31日",
+      "description": "2社の間を動く1億ドルを追い、工場で箱を数え、Macに話しかけた言葉の行き先を確かめる。",
+      "centralJudgment": "まず事業の範囲を決めてから、小切手の金額を足していく。",
+      "fieldLine": "オーストラリアの製紙工場跡地を巡り、2社が発表した資金調達額は合計で最大6億1,000万米ドル。小切手を1枚追ってみると、外部から入る資金はそこから1億ドル減る。",
+      "deepDiveTitle": "一つの製紙工場、二つの資金調達発表",
+      "inLanguage": "ja",
+      "languageSlug": "ja",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "最先端モデルとエージェント",
+          "title": "最先端モデルとエージェント｜Macの中でどこまで完結するか",
+          "why": "Robinは書類を預ける前に、音声で出した指示の行き先を確かめられる。",
+          "steps": [
+            "テスト用フォルダーに見本を置き、会話にはローカルモデルを選ぶ。",
+            "ネットを切った状態で架空の領収書3枚を日付順に並べるよう声で頼み、処理を追う。"
+          ],
+          "done": "完了した工程と接続が必要だった工程、並び順の正誤を記録する。"
+        },
+        {
+          "signal": 2,
+          "domain": "フィジカルAIとロボット",
+          "title": "フィジカルAIとロボット｜2台で3,294箱を折り畳む",
+          "why": "合格品に限って数えれば、Robinはこの工程と人手による作業を比較できる。",
+          "steps": [
+            "2台を1組として扱う。",
+            "次の工場報告では、作業場所1カ所当たりの毎時合格個数を比較の基準にする。"
+          ],
+          "done": "合格個数と経過時間の両方がそろった段階で計算する。"
+        },
+        {
+          "signal": 3,
+          "domain": "暗号資産の資金動向とWeb3",
+          "title": "暗号資産の資金動向とWeb3｜両方のETFから資金が流出",
+          "why": "2日分を並べれば、流入した資金がどれだけ残ったかをRobinが判断できる。",
+          "steps": [
+            "全銘柄の報告がそろったか確かめる。",
+            "12月28日と29日のビットコインETFの純流入額1億3,510万ドルに、次に全銘柄がそろう日の純流出入額を加える。"
+          ],
+          "done": "3営業日の合計を正負の符号付きで記録する。"
+        },
+        {
+          "signal": 4,
+          "domain": "決済網",
+          "title": "決済網｜銀行が顧客にサービスを提供できる日",
+          "why": "Robinは利用者が実際に手続きを一つ終えられる時点を普及の起点にできる。",
+          "steps": [
+            "4月の選定と12月の認可は別々に記載する。",
+            "中信銀行が運営機関としてデジタル人民元ウォレットの開設手順を初めて公表した日を記録する。"
+          ],
+          "done": "銀行の案内へのリンクと利用窓口を添える。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai 編集室",
+          "title": "iamrobin.ai 編集室｜同じ小切手が二つの発表に登場する",
+          "why": "企業単体から事業全体へと視点を移すと、なぜ合計が変わるのか。Robinは小切手1枚で説明できる。",
+          "steps": [
+            "両社の発表で引受額を照合する。",
+            "「一つの製紙工場、二つの資金調達発表」をiamrobin.aiに掲載する。二つの資金調達、共通の小切手、条件付きの追加資金を追い、確認用のLinkedIn原稿を残す。"
+          ],
+          "done": "読者が外部資金の当初額と上限を自分で計算できる。",
+          "deepDiveTitle": "一つの製紙工場、二つの資金調達発表"
+        },
+        {
+          "signal": 6,
+          "domain": "AIインフラ",
+          "title": "AIインフラ｜次の1億ドルを左右する二つの工期",
+          "why": "Robinは二つの進捗を、第1期の供用準備を2027年後半に整えるという開発会社の目標と分けて追える。",
+          "steps": [
+            "賃貸借契約の信用補完と拡張の決定を資金実行の条件と照合する。",
+            "取引完了の開示で入金が確認できるまで、1億ドルは条件付きとする。"
+          ],
+          "done": "入金日を出典付きで記すか、条件付きの扱いを維持する。"
+        },
+        {
+          "signal": 7,
+          "domain": "未公開市場",
+          "title": "未公開市場｜ウエハー検査装置の次の注文",
+          "why": "評価額や出資機会が不明な段階でも、Robinは需要を見極められる。",
+          "steps": [
+            "二つの注文で工場名と機種を照合する。",
+            "昂坤を継続観察とし、半導体メーカーが同一機種の追加発注を確認した時点で再評価する。"
+          ],
+          "done": "日付の入った顧客側の発表で追加発注を確認する。"
+        },
+        {
+          "signal": 8,
+          "domain": "上場株式",
+          "title": "上場株式｜電力購入契約に二つの時期",
+          "why": "Robinは運転開始後、供給量が契約容量に達するまでの数カ月を別に見積もれる。",
+          "steps": [
+            "12月30日の開示を基準にする。",
+            "テキサス事業の利益予測に運転開始日と契約容量到達日を別々に設定する。"
+          ],
+          "done": "全量供給を織り込むのは二つ目の節目からとする。"
+        }
+      ]
+    }
+  }
+}
