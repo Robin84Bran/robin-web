@@ -1,5 +1,5 @@
 ---
-title: "80メガワットの支払いを誰が保証するのか"
+title: "80MWを支える支払保証"
 date: "2026-12-31"
 updated: "2026-12-31"
 section: "Ouroboros"
@@ -21,7 +21,7 @@ researchScope: "オーストラリアの製紙工場跡地にAIデータセン�
 artifactSha256: "6a76030335f3c8890dddaa637564206f4e432ee0203371ab61c30176112b5bd6"
 evidenceSources: ["https://www.sec.gov/Archives/edgar/data/1794942/000149315226058904/form8-k.htm", "https://www.sec.gov/Archives/edgar/data/1794942/000149315226058904/ex10-6.htm", "https://www.sec.gov/Archives/edgar/data/1794942/000149315226058708/ex99-1.htm", "https://sharonai.com/press-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park/"]
 ---
-# 80メガワットの支払いを誰が保証するのか
+# 80MWを支える支払保証
 
 契約上のサービス容量は80MW。賃貸期間は5年。支払いを保証する条項もある。
 

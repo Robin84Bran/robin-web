@@ -1,5 +1,5 @@
 ---
-title: "誰為這80兆瓦的付款承諾提供擔保？"
+title: "80兆瓦背後的付款擔保"
 date: "2026-12-31"
 updated: "2026-12-31"
 section: "Ouroboros"
@@ -21,7 +21,7 @@ researchScope: "澳洲一座舊造紙廠要改建成人工智能數據中心，�
 artifactSha256: "6a76030335f3c8890dddaa637564206f4e432ee0203371ab61c30176112b5bd6"
 evidenceSources: ["https://www.sec.gov/Archives/edgar/data/1794942/000149315226058904/form8-k.htm", "https://www.sec.gov/Archives/edgar/data/1794942/000149315226058904/ex10-6.htm", "https://www.sec.gov/Archives/edgar/data/1794942/000149315226058708/ex99-1.htm", "https://sharonai.com/press-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park/"]
 ---
-# 誰為這80兆瓦的付款承諾提供擔保？
+# 80兆瓦背後的付款擔保
 
 80兆瓦的合約服務容量。五年租期。還有一條付款擔保條款。
 
