@@ -687,3 +687,7 @@ Owner-authorized year-end diary. English, literary Simplified Chinese and Japane
 ## 2027-01-01 · 👻 New Year Ghost Town / 丰都鬼城
 
 Owner-authorized New Year diary: English, literary Simplified Chinese, Japanese, and existing build-generated Traditional Chinese. Ten owner photographs in seven galleries, uncropped, metadata stripped; original AI-assisted horizontal Fengdu mythology cover. Folklore identified as legend and the Noah comparison clarified. The Meng Po Protocol and BranLab concept are exploratory, not experimental results or a launched game. Baseline `1f66e8504b25e357af94933ada81af6619725b5d`. PR and production verification pending.
+
+## 2027-01-01 · New Year Ghost Town — HellOS 4.0 supplement
+
+Owner-approved final chapter in English, Simplified Chinese and Japanese, plus existing generated Traditional Chinese. Adds six speculative ethics and design sections culminating in decentralized governance, and two AI-assisted editorial concept illustrations; preserves the original diary, cover, ten photographs and canonical routes. No actual system deployment implied. Baseline `42ece5adb68f442fc60d1cf4075d037b1786ab7c`. PR and production verification pending.
