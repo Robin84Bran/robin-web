@@ -683,3 +683,7 @@ Owner-approved second December 30 diary, independent of Time Written in Stone. E
 ## 2026-12-31 · 🌊 The River Remembers / 山河记得
 
 Owner-authorized year-end diary. English, literary Simplified Chinese and Japanese, plus existing generated Traditional Chinese. Five uncropped owner photographs from the Longgupo exhibition, metadata stripped; original AI-assisted horizontal Three Gorges cover. Private WeChat screenshot excluded; only the approved message excerpts appear in prose. Historical sources linked; existing diaries retained. Baseline `1c2a6ea15fd90e8f493ca0846c4f9b49acca46d3`. PR and production verification pending.
+
+## 2027-01-01 · 👻 New Year Ghost Town / 丰都鬼城
+
+Owner-authorized New Year diary: English, literary Simplified Chinese, Japanese, and existing build-generated Traditional Chinese. Ten owner photographs in seven galleries, uncropped, metadata stripped; original AI-assisted horizontal Fengdu mythology cover. Folklore identified as legend and the Noah comparison clarified. The Meng Po Protocol and BranLab concept are exploratory, not experimental results or a launched game. Baseline `1f66e8504b25e357af94933ada81af6619725b5d`. PR and production verification pending.
