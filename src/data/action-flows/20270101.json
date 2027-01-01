@@ -1,0 +1,540 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-01",
+  "updated": "2027-01-01",
+  "signalCount": 8,
+  "briefingPath": "/ouroboros/202701/20270101/",
+  "actionItemPath": "/ouroboros/202701/20270101/action_item/",
+  "hero": "/daily-briefing/20270101/hero.webp",
+  "ogImage": "/daily-briefing/20270101/og.webp",
+  "actionHero": "/action-item/20270101/hero.webp",
+  "actions": [
+    {
+      "signal": 1,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "18",
+      "visualLabel": "Grok 5 · rounds",
+      "sources": [
+        {
+          "label": "Grok 5",
+          "url": "https://spacexsi.com/news/grok-5"
+        }
+      ]
+    },
+    {
+      "signal": 2,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "3,000+",
+      "visualLabel": "AiMOGA",
+      "sources": [
+        {
+          "label": "Chery · Yin Tongyue",
+          "url": "https://finance.eastmoney.com/a/202612313969504573.html"
+        },
+        {
+          "label": "Sina",
+          "url": "https://finance.sina.com.cn/roll/2026-12-31/doc-inkfzcth4748058.shtml"
+        }
+      ]
+    },
+    {
+      "signal": 3,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "+$53.2M",
+      "visualLabel": "BTC · 12/30",
+      "sources": [
+        {
+          "label": "Farside BTC",
+          "url": "https://farside.co.uk/BTC/"
+        },
+        {
+          "label": "Farside ETH",
+          "url": "https://farside.co.uk/ETH/"
+        }
+      ]
+    },
+    {
+      "signal": 4,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "Apr 1",
+      "visualLabel": "RMB · 2027",
+      "sources": [
+        {
+          "label": "Xinhua · NPC",
+          "url": "https://www.xinhuanet.com/legal/20261231/af61c4724f04404ea67bc2db78a1a48b/c.html"
+        }
+      ]
+    },
+    {
+      "signal": 5,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "4,400 MW",
+      "visualLabel": "Generation",
+      "sources": [
+        {
+          "label": "Xcel Energy · 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm"
+        },
+        {
+          "label": "NRG Energy · 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/tm2632852d1_8k.htm"
+        }
+      ],
+      "deepDiveAvailable": true
+    },
+    {
+      "signal": 6,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "20 yrs",
+      "visualLabel": "Xcel Energy",
+      "sources": [
+        {
+          "label": "Xcel Energy · 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm"
+        }
+      ]
+    },
+    {
+      "signal": 7,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "B1",
+      "visualLabel": "Qianjue",
+      "sources": [
+        {
+          "label": "STAR Market Daily",
+          "url": "https://www.chinastarmarket.cn/detail/2577586"
+        },
+        {
+          "label": "Zhitong Finance",
+          "url": "https://cn.investing.com/news/stock-market-news/article-3732098"
+        }
+      ]
+    },
+    {
+      "signal": 8,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "Mar 31",
+      "visualLabel": "Fermi · 2027",
+      "sources": [
+        {
+          "label": "Fermi · 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026133866/ea0316765-8k_fermi.htm"
+        }
+      ]
+    }
+  ],
+  "editions": {
+    "en": {
+      "title": "Daily Action Flow, January 1, 2027",
+      "description": "Read a power agreement, put AI reviewers to a blind test and see how one fund changed the direction of US bitcoin ETF flows.",
+      "centralJudgment": "Ask what the customer actually uses before putting a price on capacity.",
+      "fieldLine": "Xcel Energy has put a figure on the new generating capacity behind a single data centre. A reader with a calculator and the full filing still has to guess at the electricity bill.",
+      "deepDiveTitle": "The Electricity Bill Behind 4,400 Megawatts",
+      "inLanguage": "en",
+      "languageSlug": "",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "Frontier models and agents",
+          "title": "Frontier models and agents | Who picks the better version?",
+          "why": "Robin can test the value of an extra reviewer with a task that has a known answer.",
+          "steps": [
+            "Give both reviewers the same two candidate fixes and time limit.",
+            "Design one blind comparison of self-review and separate review on the same spreadsheet repair."
+          ],
+          "done": "A hidden test scores the chosen fix in each case, alongside minutes of human work."
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI and robotics",
+          "title": "Physical AI and robotics | Which robots come back for a second shift?",
+          "why": "For Robin, a customer buying again offers a way to test how useful the robots proved on site.",
+          "steps": [
+            "Match the site and job in the original and follow-up orders.",
+            "Flag the first documented repeat order for the same task at a named customer site."
+          ],
+          "done": "Record the order dates and quantities together."
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto capital and Web3 health",
+          "title": "Crypto capital and Web3 health | One fund carried the bitcoin rebound",
+          "why": "Robin can see how widely investors shared the appetite for bitcoin funds.",
+          "steps": [
+            "Use a row with a figure for every fund.",
+            "Calculate the net flow excluding the top recipient for the next complete US bitcoin ETF session."
+          ],
+          "done": "Report the session date, total, largest inflow and remaining balance."
+        },
+        {
+          "signal": 4,
+          "domain": "Payment rails",
+          "title": "Payment rails | Digital yuan enters the text of the law",
+          "why": "Robin can separate a legal effective date from a checkout software release.",
+          "steps": [
+            "Quote the effective provision alongside the merchant’s acceptance procedure.",
+            "Prepare a one-page April 1 readiness note for a merchant taking digital yuan."
+          ],
+          "done": "Each checkout change has a supporting instruction or an open question."
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai",
+          "title": "iamrobin.ai | The Electricity Bill Behind 4,400 Megawatts",
+          "why": "Robin can give readers a way to read the next data centre headline with a pencil.",
+          "steps": [
+            "Put the two filings side by side and mark the numbers each company supplies.",
+            "Publish “The Electricity Bill Behind 4,400 Megawatts” on iamrobin.ai with a private LinkedIn draft, following capacity, demand, consumption and price."
+          ],
+          "done": "Readers can calculate a day’s energy use at a constant load and identify which bill inputs remain open.",
+          "deepDiveTitle": "The Electricity Bill Behind 4,400 Megawatts"
+        },
+        {
+          "signal": 6,
+          "domain": "AI infrastructure",
+          "title": "AI infrastructure | Who pays for the new load?",
+          "why": "Robin can test how closely the customer’s obligation follows the utility’s spending.",
+          "steps": [
+            "Look for the payment trigger and applicable credit support.",
+            "At the first regulatory filing, extract the minimum payment due during a slow ramp."
+          ],
+          "done": "Cite the clause and amount, or mark the amount undisclosed."
+        },
+        {
+          "signal": 7,
+          "domain": "Late-stage private markets",
+          "title": "Late-stage private markets | Can the same robot software earn twice?",
+          "why": "Robin can judge the economics of a second installation against the first.",
+          "steps": [
+            "Match the robot model and task at both sites.",
+            "WATCH until a paying customer discloses engineering hours for two comparable deployments."
+          ],
+          "done": "A customer record shows the hours required per installation."
+        },
+        {
+          "signal": 8,
+          "domain": "Public equities",
+          "title": "Public equities | A second exit sits inside the first",
+          "why": "Robin can see how a tenant negotiation could affect the listed developer’s right to the site.",
+          "steps": [
+            "Check for a signed amendment or an exercise of the exit right.",
+            "At the March deadline, classify the sublease from the latest filing as agreed, extended, terminated or unresolved."
+          ],
+          "done": "Cite the filing and keep any landlord notice separate from the tenant decision."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "每日行动流，2027年1月1日",
+      "description": "读懂一份供电协议，让智能体盲评两份方案，再看看一只基金怎样改变了比特币 ETF 市场的资金流向。",
+      "centralJudgment": "给产能估价之前，先问客户实际用了多少。",
+      "fieldLine": "为了给一座数据中心供电，Xcel Energy 公布了要新增多少发电能力。即使拿着计算器读完公告，读者依然算不出这座数据中心的电费。",
+      "deepDiveTitle": "4,400兆瓦背后的电费单",
+      "inLanguage": "zh-Hans",
+      "languageSlug": "zh-hans",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型与智能体",
+          "title": "前沿模型与智能体｜谁更会挑出好方案？",
+          "why": "Robin 可以选一道有标准答案的题，看看多请一个评审值不值。",
+          "steps": [
+            "两组拿到相同的两份修复方案，时限相同。",
+            "用同一道电子表格纠错题，设计一次自评与独立评审的盲测。"
+          ],
+          "done": "用隐藏测试给双方选中的方案打分，同时记录人工投入的分钟数。"
+        },
+        {
+          "signal": 2,
+          "domain": "实体智能与机器人",
+          "title": "实体智能与机器人｜哪些机器人能等到客户加单？",
+          "why": "对 Robin 来说，老客户再次采购，是检验机器人现场表现的好机会。",
+          "steps": [
+            "核对首单和追加订单上的地点与任务。",
+            "找出首笔有据可查、由具名客户在同一地点为同一工种追加的订单。"
+          ],
+          "done": "把两次订购的日期和数量并排列出。"
+        },
+        {
+          "signal": 3,
+          "domain": "加密资金与 Web3 生态",
+          "title": "加密资金与 Web3 生态｜一只基金撑起比特币资金回流",
+          "why": "Robin 可以据此判断，投资者对比特币基金的兴趣有多广泛。",
+          "steps": [
+            "选用每只基金都有数字的一行。",
+            "等下一个美国交易日的比特币 ETF 数据齐备，算出扣除净流入最多的基金后还剩多少。"
+          ],
+          "done": "列出交易日期、净流入总额、最大单只净流入额和余下净额。"
+        },
+        {
+          "signal": 4,
+          "domain": "支付体系",
+          "title": "支付体系｜数字人民币写入法律条文",
+          "why": "Robin 可以把法律生效日和收银系统上线日分开安排。",
+          "steps": [
+            "把届时生效的条文与商户收款流程并排列出。",
+            "为受理数字人民币的商户拟一页4月1日准备清单。"
+          ],
+          "done": "每项收银调整都有对应指引，或注明待解问题。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai",
+          "title": "iamrobin.ai｜4,400兆瓦背后的电费单",
+          "why": "Robin 可以教读者下次看见数据中心的新闻时，自己动笔算一算。",
+          "steps": [
+            "对照两份公告，标出各自披露的数字。",
+            "在 iamrobin.ai 刊登《4,400兆瓦背后的电费单》，从发电容量、用电负荷和用电量讲到电价，另存一份 LinkedIn 草稿供审阅。"
+          ],
+          "done": "读者能算出恒定负荷下一天的用电量，也知道算电费还缺哪些资料。",
+          "deepDiveTitle": "4,400兆瓦背后的电费单"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基础设施",
+          "title": "AI 基础设施｜新增用电的成本由谁承担？",
+          "why": "Robin 可以比较客户的付款义务与电力公司的支出进度。",
+          "steps": [
+            "找出触发付款的条件及相应的信用保障。",
+            "等首份监管申请公开，查明用电负荷增长缓慢时客户的最低应付款。"
+          ],
+          "done": "列明条款和金额，金额尚未公开就如实注明。"
+        },
+        {
+          "signal": 7,
+          "domain": "后期私募市场",
+          "title": "后期私募市场｜同一套机器人软件能赚两次钱吗？",
+          "why": "Robin 可以拿第二次安装跟第一次比较，看这门生意的成本怎么变。",
+          "steps": [
+            "核对两处现场的机器人型号和任务是否相同。",
+            "列入观察，等付费客户披露两次同类部署的工程工时。"
+          ],
+          "done": "客户记录列明每次安装耗用的工时。"
+        },
+        {
+          "signal": 8,
+          "domain": "上市公司",
+          "title": "上市公司｜租户退出，土地出租方也能解约",
+          "why": "Robin 可以看清，租户谈判如何影响这家上市开发商的土地使用权。",
+          "steps": [
+            "查看双方是否签订修订协议，或租户是否行使解约权。",
+            "到3月底，按最新公告把转租协议归为已达成共识、延期、终止或待定。"
+          ],
+          "done": "注明公告出处，把土地出租方的通知与租户的决定分开记录。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "每日行動流，2027年1月1日",
+      "description": "讀懂一份供電協議，讓智能體盲評兩份方案，再看看一隻基金怎樣改變了比特幣 ETF 市場的資金流向。",
+      "centralJudgment": "給產能估價之前，先問客戶實際用了多少。",
+      "fieldLine": "為了給一座數據中心供電，Xcel Energy 公佈了要新增多少發電能力。即使拿着計算器讀完公告，讀者依然算不出這座數據中心的電費。",
+      "deepDiveTitle": "4,400兆瓦背後的電費單",
+      "inLanguage": "zh-Hant",
+      "languageSlug": "zh-hant",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型與智能體",
+          "title": "前沿模型與智能體｜誰更會挑出好方案？",
+          "why": "Robin 可以選一道有標準答案的題，看看多請一個評審值不值。",
+          "steps": [
+            "兩組拿到相同的兩份修復方案，時限相同。",
+            "用同一道電子表格糾錯題，設計一次自評與獨立評審的盲測。"
+          ],
+          "done": "用隱藏測試給雙方選中的方案打分，同時記錄人工投入的分鐘數。"
+        },
+        {
+          "signal": 2,
+          "domain": "實體智能與機器人",
+          "title": "實體智能與機器人｜哪些機器人能等到客戶加單？",
+          "why": "對 Robin 來說，老客戶再次採購，是檢驗機器人現場表現的好機會。",
+          "steps": [
+            "核對首單和追加訂單上的地點與任務。",
+            "找出首筆有據可查、由具名客戶在同一地點為同一工種追加的訂單。"
+          ],
+          "done": "把兩次訂購的日期和數量並排列出。"
+        },
+        {
+          "signal": 3,
+          "domain": "加密資金與 Web3 生態",
+          "title": "加密資金與 Web3 生態｜一隻基金撐起比特幣資金迴流",
+          "why": "Robin 可以據此判斷，投資者對比特幣基金的興趣有多廣泛。",
+          "steps": [
+            "選用每隻基金都有數字的一行。",
+            "等下一個美國交易日的比特幣 ETF 數據齊備，算出扣除淨流入最多的基金後還剩多少。"
+          ],
+          "done": "列出交易日期、淨流入總額、最大單隻淨流入額和餘下淨額。"
+        },
+        {
+          "signal": 4,
+          "domain": "支付體系",
+          "title": "支付體系｜數字人民幣寫入法律條文",
+          "why": "Robin 可以把法律生效日和收銀系統上線日分開安排。",
+          "steps": [
+            "把屆時生效的條文與商戶收款流程並排列出。",
+            "為受理數字人民幣的商戶擬一頁4月1日準備清單。"
+          ],
+          "done": "每項收銀調整都有對應指引，或註明待解問題。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai",
+          "title": "iamrobin.ai｜4,400兆瓦背後的電費單",
+          "why": "Robin 可以教讀者下次看見數據中心的新聞時，自己動筆算一算。",
+          "steps": [
+            "對照兩份公告，標出各自披露的數字。",
+            "在 iamrobin.ai 刊登《4,400兆瓦背後的電費單》，從發電容量、用電負荷和用電量講到電價，另存一份 LinkedIn 草稿供審閱。"
+          ],
+          "done": "讀者能算出恆定負荷下一天的用電量，也知道算電費還缺哪些資料。",
+          "deepDiveTitle": "4,400兆瓦背後的電費單"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基礎設施",
+          "title": "AI 基礎設施｜新增用電的成本由誰承擔？",
+          "why": "Robin 可以比較客戶的付款義務與電力公司的支出進度。",
+          "steps": [
+            "找出觸發付款的條件及相應的信用保障。",
+            "等首份監管申請公開，查明用電負荷增長緩慢時客戶的最低應付款。"
+          ],
+          "done": "列明條款和金額，金額尚未公開就如實註明。"
+        },
+        {
+          "signal": 7,
+          "domain": "後期私募市場",
+          "title": "後期私募市場｜同一套機器人軟件能賺兩次錢嗎？",
+          "why": "Robin 可以拿第二次安裝跟第一次比較，看這門生意的成本怎麼變。",
+          "steps": [
+            "核對兩處現場的機器人型號和任務是否相同。",
+            "列入觀察，等付費客戶披露兩次同類部署的工程工時。"
+          ],
+          "done": "客戶記錄列明每次安裝耗用的工時。"
+        },
+        {
+          "signal": 8,
+          "domain": "上市公司",
+          "title": "上市公司｜租戶退出，土地出租方也能解約",
+          "why": "Robin 可以看清，租戶談判如何影響這家上市開發商的土地使用權。",
+          "steps": [
+            "查看雙方是否簽訂修訂協議，或租戶是否行使解約權。",
+            "到3月底，按最新公告把轉租協議歸為已達成共識、延期、終止或待定。"
+          ],
+          "done": "註明公告出處，把土地出租方的通知與租戶的決定分開記錄。"
+        }
+      ]
+    },
+    "ja": {
+      "title": "デイリー・アクションフロー、2027年1月1日",
+      "description": "電力供給契約を読み、AIに作成者を伏せて二つの案を比べてもらう。一本のファンドが市場全体の資金の流れを変えた例も追う。",
+      "centralJudgment": "設備の価値を見積もる前に、顧客が実際にどれだけ使うかを確かめる。",
+      "fieldLine": "データセンター1カ所に電力を供給するため、Xcel Energyが新たに確保する発電容量を公表した。電卓を片手に開示資料を読み通しても、電気料金は謎のままだ。",
+      "deepDiveTitle": "4,400メガワットの電気代はいくらか",
+      "inLanguage": "ja",
+      "languageSlug": "ja",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "最先端モデルとエージェント",
+          "title": "最先端モデルとエージェント｜どちらが良い案を選べるか",
+          "why": "正解のある課題なら、Robinは評価役を増やす効果を検証できる。",
+          "steps": [
+            "両者に同じ二つの修正案を提示し、制限時間をそろえる。",
+            "同じ表計算シートの修正課題で、自己評価と第三者評価を比べるブラインドテストを1件設計する。"
+          ],
+          "done": "それぞれが選んだ案を非公開のテストで採点し、人の作業時間も分単位で記録する。"
+        },
+        {
+          "signal": 2,
+          "domain": "フィジカルAIとロボット",
+          "title": "フィジカルAIとロボット｜顧客はどのロボットを追加発注するか",
+          "why": "Robinは既存顧客の再購入を手掛かりに、現場での実用性を見極められる。",
+          "steps": [
+            "初回と追加分の納入先と用途を照合する。",
+            "顧客名が明らかで、同じ現場の同じ仕事向けに追加発注した最初の事例を探す。"
+          ],
+          "done": "両方の発注日と台数を並べて示す。"
+        },
+        {
+          "signal": 3,
+          "domain": "暗号資産とWeb3",
+          "title": "暗号資産とWeb3｜ビットコインへの資金回帰を支えた一本",
+          "why": "RobinはビットコインETFの買いがどこまで広がったかを判断できる。",
+          "steps": [
+            "各ファンドの金額がすべて入った行を使う。",
+            "次に全銘柄の数字がそろう米国取引日について、純流入首位のビットコインETFを除いた資金収支を計算する。"
+          ],
+          "done": "取引日、全体の純流入額、首位の純流入額、残りの収支を記す。"
+        },
+        {
+          "signal": 4,
+          "domain": "決済基盤",
+          "title": "決済基盤｜法律にデジタル人民元を明記",
+          "why": "Robinは法律の施行日とレジシステムの切り替え日を分けて考えられる。",
+          "steps": [
+            "施行される条文と店頭の決済手順を並べる。",
+            "デジタル人民元を受け付ける加盟店向けに、4月1日までの準備項目を1枚にまとめる。"
+          ],
+          "done": "レジの変更点ごとに根拠となる指針か未解決の問いを示す。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai",
+          "title": "iamrobin.ai｜4,400メガワットの電気代はいくらか",
+          "why": "次にデータセンターの見出しを見たとき、読者が自分で計算できるようRobinが手順を示せる。",
+          "steps": [
+            "両社の開示資料を並べ、それぞれが公表した数値に印を付ける。",
+            "発電容量、需要、使用電力量、料金をたどる「4,400メガワットの電気代はいくらか」をiamrobin.aiに掲載し、LinkedIn用の草稿を非公開で保存する。"
+          ],
+          "done": "読者が一定の負荷での1日の使用電力量を計算し、料金の算出に足りない情報を挙げられる。",
+          "deepDiveTitle": "4,400メガワットの電気代はいくらか"
+        },
+        {
+          "signal": 6,
+          "domain": "AIインフラ",
+          "title": "AIインフラ｜需要の増加分は誰が負担するか",
+          "why": "Robinは顧客の支払義務が電力会社の支出とどこまで連動するかを確かめられる。",
+          "steps": [
+            "支払いが発生する条件と信用補完の内容を確認する。",
+            "最初の認可申請で、需要の伸びが鈍い間の最低支払額を調べる。"
+          ],
+          "done": "該当条項と金額を示し、金額が非開示ならその旨を記す。"
+        },
+        {
+          "signal": 7,
+          "domain": "レイターステージ投資",
+          "title": "レイターステージ投資｜同じロボット用ソフトで二度稼げるか",
+          "why": "Robinは初回と2回目の導入コストを比較できる。",
+          "steps": [
+            "両現場の機種と作業内容をそろえる。",
+            "有料顧客が条件の近い2件の導入工数を開示するまで、継続観察とする。"
+          ],
+          "done": "顧客側の記録から1件ごとの工数が分かる。"
+        },
+        {
+          "signal": 8,
+          "domain": "上場株式",
+          "title": "上場株式｜転借人の解約が地主にも選択肢を開く",
+          "why": "Robinはテナント交渉が上場開発会社の土地利用権に及ぼす影響を追える。",
+          "steps": [
+            "変更契約への署名か、解除権の行使を確認する。",
+            "3月末の期限に、最新の開示に基づいて転貸借契約の状況を合意、延長、解除、未決のいずれかに分類する。"
+          ],
+          "done": "出典を示し、地主からの通知と転借人の判断を分けて記録する。"
+        }
+      ]
+    }
+  }
+}
