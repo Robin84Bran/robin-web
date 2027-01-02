@@ -95,6 +95,7 @@ const illustrations = [
 
 // Standalone archive imprints do not override article metadata or spread IDs.
 const archiveImprints = {
+  '2027-01-02-beyond-ten-thousand-mountains': 'wings',
   '2027-01-01-new-year-ghost-town': 'gate',
   '2026-12-31-the-river-remembers': 'rivers',
   '2026-12-30-the-house-as-the-bot': 'robot-arm',
