@@ -695,3 +695,7 @@ Owner-approved final chapter in English, Simplified Chinese and Japanese, plus e
 ## 2027-01-02 · 🐉 Beyond Ten Thousand Mountains / 万重山
 
 Owner-authorized Baidicheng diary for January 2, 2027; eleven narrative sections in English, literary Simplified Chinese and Japanese, plus the existing build-generated Traditional Chinese. Ten owner photographs (uncropped, metadata stripped), two AI-assisted Hidden Verse Art phoenix plates (artwork and decoding key), and an original AI-assisted horizontal Baidicheng–Kuimen cover. Literary interpretations and historical sources distinguished; Operation Perpetuity is a research plan, not a completed experiment. Adds only this diary, its assets, the folio motif and this record. Baseline `92c10eb54452c75f520d34f1f63227bc19dba355`. PR and production verification pending.
+
+## 2027-01-02 · Beyond Ten Thousand Mountains — two kinds of freedom
+
+Owner-authorized trilingual supplement within the existing diary: Teddy’s playful quatrain on Bran’s behalf, the digital exile metaphor, and the historical distinction between ancient Yelang, Tang-era Yelang and modern Guiyang. Preserves all original content, images and routes; refreshes body hashes. Baseline `da74fe428a789bd8e7ad2c3bb0e68d72c62d1ac2`. PR and production verification pending.

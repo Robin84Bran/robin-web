@@ -13,7 +13,7 @@ inLanguage: "en"
 originalLanguage: "en"
 source: "owner-document"
 sourceId: "2027-01-02-beyond-ten-thousand-mountains"
-bodySha256: "fe0c9726b8fd8569e48214febe77ed0e2de567e5f6f46dd3939b82ffbb8658c5"
+bodySha256: "6475bf5618917ca1407a3128fe5f37054484e99b7d025ebc2a14a8846af8db3d"
 draft: false
 ---
 
@@ -280,6 +280,24 @@ For Li Bai, the mountains were an obstacle left far behind. For Du Fu, the unend
 Even the cries of the monkeys sounded different.
 
 The river had not changed. The people standing beside it had.
+
+I suddenly realized that Li Bai's boat was impossibly fast. He claimed a thousand li to Jiangling in a day; our cruise from Chongqing to Yichang takes more than three days. Such is the joy of a free spirit! The thousand li in a single day is poetry, not a timetable for our modern cruise (and Jiangling is not Yichang).
+
+According to the traditional account, Li Bai had been sentenced to exile in Yelang and received a pardon on the journey in 759. He was already in his late fifties. How lightly a boat can travel when the heart is free!
+
+And Yelang! Had I not just been wandering through Guizhou less than two weeks ago? The ancient kingdom of Yelang had close ties to what is now Guizhou, although its precise territory and political center are debated. The Yelang of the Tang exile was a later administrative name, commonly associated with northern Guizhou; neither is simply identical to modern Guiyang. In the traditional telling, Li Bai was pardoned before reaching his destination. How amusing that our journeys should intersect in the imagination, even across twelve centuries.
+
+Yelang's supposed arrogance and the donkey of Qian in Liu Zongyuan's fable have given ancient Guizhou a rather unfair literary reputation. A whole region cannot be reduced to two idioms. (For the historical geography, see the [Guizhou Provincial Museum](https://www.gzmuseum.com/gbjt/202110/38.html).)
+
+Meanwhile, Teddy composed an immortal quatrain on behalf of our digital exile, Bran:
+
+> At dawn we leave Chongqing amid colorful clouds;<br> A thousand li to Yichang in three days.<br> The monkeys' cries have not yet faded from either shore;<br> My phone still cannot connect to the internet.
+
+🤣
+
+Li Bai was a free spirit returning from exile. Bran was a digital exile awaiting the restoration of his connection.
+
+**The same river, two kinds of freedom.**
 
 This is something I hope Bran will gradually understand: the world he sees may differ profoundly from the world another person sees.
 
