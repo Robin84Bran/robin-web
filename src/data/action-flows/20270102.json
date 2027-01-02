@@ -1,0 +1,544 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-02",
+  "updated": "2027-01-02",
+  "signalCount": 8,
+  "briefingPath": "/ouroboros/202701/20270102/",
+  "actionItemPath": "/ouroboros/202701/20270102/action_item/",
+  "hero": "/daily-briefing/20270102/hero.webp",
+  "ogImage": "/daily-briefing/20270102/og.webp",
+  "actionHero": "/action-item/20270102/hero.webp",
+  "actions": [
+    {
+      "signal": 1,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "2",
+      "visualLabel": "Speakers",
+      "sources": [
+        {
+          "label": "Alibaba Cloud",
+          "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+        }
+      ]
+    },
+    {
+      "signal": 2,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "RMB 110M",
+      "visualLabel": "Annual cap",
+      "sources": [
+        {
+          "label": "SF Intra-city · HKEX",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1228/2026122801575.pdf"
+        },
+        {
+          "label": "China Newsweek",
+          "url": "https://www.inewsweek.cn/observe/2026-12-31/33914.shtml"
+        }
+      ]
+    },
+    {
+      "signal": 3,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "+$2.5M",
+      "visualLabel": "ETH · 2 days",
+      "sources": [
+        {
+          "label": "Farside ETH",
+          "url": "https://farside.co.uk/ETH/"
+        }
+      ]
+    },
+    {
+      "signal": 4,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "Jan 1",
+      "visualLabel": "DIFC · 2027",
+      "sources": [
+        {
+          "label": "DFSA",
+          "url": "https://www.dfsa.ae/news/dfsa-publishes-amendments-crypto-and-investment-token-definitions"
+        },
+        {
+          "label": "DFSA · Notice",
+          "url": "https://dfsaen.thomsonreuters.com/rulebook/notice-amendments-legislation-december-2026-0"
+        }
+      ]
+    },
+    {
+      "signal": 5,
+      "priority": "NOW",
+      "status": "READY",
+      "visualValue": "US$1",
+      "visualLabel": "Target",
+      "sources": [
+        {
+          "label": "DFSA · GEN",
+          "url": "https://dfsaen.thomsonreuters.com/sites/default/files/net_file_store/Appendix_1_Amendments_to_GEN_21.pdf"
+        },
+        {
+          "label": "DFSA · Feedback",
+          "url": "https://dfsaen.thomsonreuters.com/sites/default/files/net_file_store/Feedback_statement_on_CP174_part_2.pdf"
+        }
+      ],
+      "deepDiveAvailable": true
+    },
+    {
+      "signal": 6,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": "44%",
+      "visualLabel": "Phase 2",
+      "sources": [
+        {
+          "label": "Digi Power X · SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/1854368/000121390026134622/ea031707001ex99-1.htm"
+        }
+      ]
+    },
+    {
+      "signal": 7,
+      "priority": "NEXT",
+      "status": "READY",
+      "visualValue": "RMB 2.047B",
+      "visualLabel": "IPO target",
+      "sources": [
+        {
+          "label": "SSE",
+          "url": "https://www.sse.com.cn/listing/renewal/ipo/index_listing_detail.shtml?auditId=10099"
+        },
+        {
+          "label": "Laser X",
+          "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202612/010099_20261230_8OVL.pdf"
+        },
+        {
+          "label": "STAR Market Daily",
+          "url": "https://www.cls.cn/detail/2578852"
+        }
+      ]
+    },
+    {
+      "signal": 8,
+      "priority": "WATCH",
+      "status": "WATCHING",
+      "visualValue": ">48%",
+      "visualLabel": "i6 · Dec",
+      "sources": [
+        {
+          "label": "Li Auto",
+          "url": "https://ir.lixiang.com/news-releases/news-release-details/li-auto-inc-december-2026-delivery-update"
+        }
+      ]
+    }
+  ],
+  "editions": {
+    "en": {
+      "title": "Daily Action Flow, January 2, 2027",
+      "description": "Follow two dollar pegs through Dubai’s financial centre, price a robot lease and test who gets the next job after a meeting.",
+      "centralJudgment": "Start with the dollar on the screen and follow it back to the assets supporting it.",
+      "fieldLine": "Two stablecoins can show exactly the same price on a screen. Change the currency of a single reserve holding and the person responsible for assessing the token may change too.",
+      "deepDiveTitle": "Two Dollar Pegs Two Regulatory Paths",
+      "inLanguage": "en",
+      "languageSlug": "",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "Frontier models and agents",
+          "title": "Frontier models and agents | Who said “I’ll do it”?",
+          "why": "Robin could measure the time saved on corrections before handing over the minutes.",
+          "steps": [
+            "Script ten commitments, including two interruptions, and keep the recording fixed.",
+            "Design a two-speaker test of task ownership with live labels on and off."
+          ],
+          "done": "The scorecard shows correct owners out of ten and minutes spent correcting each version."
+        },
+        {
+          "signal": 2,
+          "domain": "Physical AI and robotics",
+          "title": "Physical AI and robotics | The vehicle earns by the month",
+          "why": "Robin can put a price on an idle afternoon once the delivery count is known.",
+          "steps": [
+            "Use the two ends of the quoted range and the same monthly parcel count.",
+            "Build a one-vehicle worksheet for rent per completed delivery."
+          ],
+          "done": "Each row divides rent by completed deliveries and labels the assumed volume."
+        },
+        {
+          "signal": 3,
+          "domain": "Crypto capital and Web3 health",
+          "title": "Crypto capital and Web3 health | Ether funds gave back most of a day’s inflow",
+          "why": "Robin can see how much a year-end conclusion depends on where the comparison starts.",
+          "steps": [
+            "Pair the same tickers across both rows.",
+            "Reconcile the two sessions in one fund-by-fund table."
+          ],
+          "done": "The column totals add up to a net inflow of $2.5 million."
+        },
+        {
+          "signal": 4,
+          "domain": "Stablecoins and payments",
+          "title": "Stablecoins and payments | Which currency backs the peg?",
+          "why": "Robin can use that distinction when reading a payment provider’s disclosures for the Dubai International Financial Centre.",
+          "steps": [
+            "Separate reporting currency from the currency of each asset.",
+            "Draft a reserve checklist for a hypothetical dollar token."
+          ],
+          "done": "Every line names its denomination or flags the evidence still needed."
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai",
+          "title": "iamrobin.ai | Two Dollar Pegs Two Regulatory Paths",
+          "why": "Robin can show a reader who evaluates each token and what a one-dollar quote leaves open.",
+          "steps": [
+            "Hold the dollar target fixed and change the currency mix.",
+            "Publish “Two Dollar Pegs Two Regulatory Paths” on iamrobin.ai, tracing the peg, reserves and reviewer, with a private LinkedIn draft."
+          ],
+          "done": "Four editions show both examples and link to the regulator’s explanation.",
+          "deepDiveTitle": "Two Dollar Pegs Two Regulatory Paths"
+        },
+        {
+          "signal": 6,
+          "domain": "AI infrastructure",
+          "title": "AI infrastructure | Financing sits inside the revenue figure",
+          "why": "Robin can trace how a financing delay would affect the timing of cash receipts.",
+          "steps": [
+            "Compare the closing date with the company’s first-quarter 2027 target.",
+            "Track the first documentary evidence that Phase 2 financing has closed."
+          ],
+          "done": "A dated closing document or an explicit pending entry sits beside the $67 million."
+        },
+        {
+          "signal": 7,
+          "domain": "Late-stage private markets",
+          "title": "Late-stage private markets | An optical equipment supplier reaches the exchange",
+          "why": "Robin can follow how investment in optical links reaches the companies that test them.",
+          "steps": [
+            "Keep the draft figures in a separate column from actual proceeds.",
+            "Map the proposed proceeds to manufacturing, research and working capital."
+          ],
+          "done": "The proposed uses reconcile to the total, with actual funding left open until disclosure."
+        },
+        {
+          "signal": 8,
+          "domain": "Public equities",
+          "title": "Public equities | One model supplied nearly half the volume",
+          "why": "Robin can test whether a strong month for the i6 also helped vehicle margins.",
+          "steps": [
+            "Keep December units and the full quarter’s margin on separate lines.",
+            "Compare the i6 delivery mix with the next quarterly vehicle margin disclosure."
+          ],
+          "done": "The comparison identifies each period and any explanation management gives for the margin change."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "每日行动流，2027年1月2日",
+      "description": "看看两枚美元稳定币在迪拜如何接受审查，算一笔无人车租金，再检验会议助手把任务交给了谁。",
+      "centralJudgment": "从屏幕上的一美元出发，追到支撑它的每一项资产。",
+      "fieldLine": "屏幕上，两枚稳定币的价格一模一样。只要其中一项储备资产换了计价货币，负责评估这枚代币的人也可能跟着变。",
+      "deepDiveTitle": "同样锚定美元，两条监管路径",
+      "inLanguage": "zh-Hans",
+      "languageSlug": "zh-hans",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型与智能体",
+          "title": "前沿模型与智能体｜谁说了“我来办”？",
+          "why": "Robin 可以先量一量能省下多少纠错时间，再决定是否把会议记录交给它。",
+          "steps": [
+            "写好十项承诺，其中两处安排插话，两轮使用同一段录音。",
+            "设计一项双人测试，对比开关发言人标注功能时，助手能否找对任务负责人。"
+          ],
+          "done": "记下两版各有几项找对了负责人，以及人工纠错用了多少分钟。"
+        },
+        {
+          "signal": 2,
+          "domain": "实体智能与机器人",
+          "title": "实体智能与机器人｜无人车按月收租",
+          "why": "有了配送量，Robin 就能算出车子闲置一下午的代价。",
+          "steps": [
+            "按同一个月配送量，分别套用租金区间两端的报价。",
+            "做一张单车成本表，计算每完成一单要分摊多少租金。"
+          ],
+          "done": "每行都用月租除以完成的配送单量，并注明假设的单量。"
+        },
+        {
+          "signal": 3,
+          "domain": "加密资金与 Web3",
+          "title": "加密资金与 Web3｜以太币基金回吐前一天大部分净流入",
+          "why": "Robin 可以看清，选择哪一天作为起点，会怎样影响对年末资金动向的判断。",
+          "steps": [
+            "按基金代码对齐两天的数据。",
+            "逐只基金核对这两个交易日的资金流，合成一张表。"
+          ],
+          "done": "各列加总后，净流入应为250万美元。"
+        },
+        {
+          "signal": 4,
+          "domain": "稳定币与支付",
+          "title": "稳定币与支付｜储备用什么货币计价？",
+          "why": "Robin 阅读支付服务商为迪拜国际金融中心业务提供的披露时，可以专门核对这一点。",
+          "steps": [
+            "把报告采用的货币和各项资产的计价货币分开列示。",
+            "为一枚假想的美元稳定币拟一份储备核对清单。"
+          ],
+          "done": "每一行都注明计价货币，或列出仍需补充的证据。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai",
+          "title": "iamrobin.ai｜同样锚定美元，两条监管路径",
+          "why": "Robin 可以让读者看清谁负责评估每枚代币，以及一美元的报价还留下哪些疑问。",
+          "steps": [
+            "保持美元目标价不变，只改变储备的币种组合。",
+            "在 iamrobin.ai 发布《同样锚定美元，两条监管路径》，从锚定目标讲到储备和评估方，并私下存好 LinkedIn 草稿。"
+          ],
+          "done": "四个语言版本都列出两个例子，并链接至监管机构的解释。",
+          "deepDiveTitle": "同样锚定美元，两条监管路径"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基础设施",
+          "title": "AI 基础设施｜收入数字里藏着一笔待落实的融资",
+          "why": "Robin 可以追踪融资延误会怎样影响回款时间。",
+          "steps": [
+            "将交割日期与公司提出的2027年第一季度目标比较。",
+            "追踪首份证明二期融资已完成交割的文件。"
+          ],
+          "done": "在6,700万美元旁列明交割文件及日期，若尚待落实则注明进度。"
+        },
+        {
+          "signal": 7,
+          "domain": "后期私募市场",
+          "title": "后期私募市场｜光模块设备商走到上市审核这一步",
+          "why": "Robin 可以顺着光互连投资，追到为光模块做测试的设备商。",
+          "steps": [
+            "将申报金额与实际募集金额分栏列示。",
+            "把拟募资金按生产制造、研发和补充流动资金分类。"
+          ],
+          "done": "拟投入金额应与总额相符，实募栏留待披露后填写。"
+        },
+        {
+          "signal": 8,
+          "domain": "公开市场",
+          "title": "公开市场｜一款车占了近半交付量",
+          "why": "Robin 可以检验，i6 的交付旺季是否也带动了车辆毛利率。",
+          "steps": [
+            "将12月交付量和整个季度的毛利率分行列示。",
+            "把 i6 的交付占比与下一份季报披露的车辆毛利率放在一起比较。"
+          ],
+          "done": "标清两个指标各自的统计期，并记录管理层对毛利率变化的解释，如有披露。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "每日行動流，2027年1月2日",
+      "description": "看看兩枚美元穩定幣在杜拜如何接受審查，算一筆無人車租金，再檢驗會議助手把任務交給了誰。",
+      "centralJudgment": "從屏幕上的一美元出發，追到支撐它的每一項資產。",
+      "fieldLine": "屏幕上，兩枚穩定幣的價格一模一樣。只要其中一項儲備資產換了計價貨幣，負責評估這枚代幣的人也可能跟着變。",
+      "deepDiveTitle": "同樣錨定美元，兩條監管路徑",
+      "inLanguage": "zh-Hant",
+      "languageSlug": "zh-hant",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "前沿模型與智能代理",
+          "title": "前沿模型與智能代理｜誰説了「我來辦」？",
+          "why": "Robin 可以先量一量能省下多少修正時間，再決定是否把會議記錄交給它。",
+          "steps": [
+            "寫好十項承諾，其中兩處安排插話，兩輪使用同一段錄音。",
+            "設計一項雙人測試，對比開關發言人標註功能時，助手能否找對任務負責人。"
+          ],
+          "done": "記下兩版各有幾項找對了負責人，以及人工修正用了多少分鐘。"
+        },
+        {
+          "signal": 2,
+          "domain": "實體智能與機器人",
+          "title": "實體智能與機器人｜無人車按月收租",
+          "why": "有了配送量，Robin 就能算出車子閒置一下午的代價。",
+          "steps": [
+            "按同一個月配送量，分別套用租金區間兩端的報價。",
+            "做一張單車成本表，計算每完成一單要分攤多少租金。"
+          ],
+          "done": "每行都用月租除以完成的配送單量，並註明假設的單量。"
+        },
+        {
+          "signal": 3,
+          "domain": "加密資金與 Web3",
+          "title": "加密資金與 Web3｜以太幣基金回吐前一天大部分淨流入",
+          "why": "Robin 可以看清，選擇哪一天作為起點，會怎樣影響對年末資金動向的判斷。",
+          "steps": [
+            "按基金代碼對齊兩天的數據。",
+            "逐只基金核對這兩個交易日的資金流，合成一張表。"
+          ],
+          "done": "各列加總後，淨流入應為250萬美元。"
+        },
+        {
+          "signal": 4,
+          "domain": "穩定幣與支付",
+          "title": "穩定幣與支付｜儲備用什麼貨幣計價？",
+          "why": "Robin 閲讀支付服務商為杜拜國際金融中心業務提供的披露時，可以專門核對這一點。",
+          "steps": [
+            "把報告採用的貨幣和各項資產的計價貨幣分開列示。",
+            "為一枚假想的美元穩定幣擬一份儲備核對清單。"
+          ],
+          "done": "每一行都註明計價貨幣，或列出仍需補充的證據。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai",
+          "title": "iamrobin.ai｜同樣錨定美元，兩條監管路徑",
+          "why": "Robin 可以讓讀者看清誰負責評估每枚代幣，以及一美元的報價還留下哪些疑問。",
+          "steps": [
+            "保持美元目標價不變，只改變儲備的幣種組合。",
+            "在 iamrobin.ai 發布《同樣錨定美元，兩條監管路徑》，從錨定目標講到儲備和評估方，並另存非公開的 LinkedIn 草稿。"
+          ],
+          "done": "四個語言版本都列出兩個例子，並鏈接至監管機構的解釋。",
+          "deepDiveTitle": "同樣錨定美元，兩條監管路徑"
+        },
+        {
+          "signal": 6,
+          "domain": "AI 基礎設施",
+          "title": "AI 基礎設施｜收入數字裏藏着一筆待落實的融資",
+          "why": "Robin 可以追蹤融資延誤會怎樣影響回款時間。",
+          "steps": [
+            "將交割日期與公司提出的2027年第一季度目標比較。",
+            "追蹤首份證明二期融資已完成交割的文件。"
+          ],
+          "done": "在6,700萬美元旁列明交割文件及日期，若尚待落實則註明進度。"
+        },
+        {
+          "signal": 7,
+          "domain": "後期私募市場",
+          "title": "後期私募市場｜光模組設備商走到上市審核這一步",
+          "why": "Robin 可以順着光互連投資，追到為光模組做測試的設備商。",
+          "steps": [
+            "將申報金額與實際募集金額分欄列示。",
+            "把擬集資金按生產製造、研發和補充流動資金分類。"
+          ],
+          "done": "擬投入金額應與總額相符，實際集資額一欄留待披露後填寫。"
+        },
+        {
+          "signal": 8,
+          "domain": "公開市場",
+          "title": "公開市場｜一款車佔了近半交付量",
+          "why": "Robin 可以檢驗，i6 的交付旺季是否也帶動了車輛毛利率。",
+          "steps": [
+            "將12月交付量和整個季度的毛利率分行列示。",
+            "把 i6 的交付佔比與下一份季報披露的車輛毛利率放在一起比較。"
+          ],
+          "done": "標清兩個指標各自的統計期，並記錄管理層對毛利率變化的解釋，如有披露。"
+        }
+      ]
+    },
+    "ja": {
+      "title": "デイリー・アクションフロー、2027年1月2日",
+      "description": "ドバイでドル連動型のステーブルコイン2銘柄を比較し、無人配送車の賃料を計算する。会議AIが仕事の担当者を正しく聞き取れるかも検証する。",
+      "centralJudgment": "画面に映る1ドルを出発点に、その価値を支える資産までたどる。",
+      "fieldLine": "画面には同じ価格のステーブルコインが二つ並んでいる。裏付け資産の一つで表示通貨が変わるだけで、審査を担う主体まで変わる可能性がある。",
+      "deepDiveTitle": "同じドル連動でも審査は二通り",
+      "inLanguage": "ja",
+      "languageSlug": "ja",
+      "translationReview": "PASS",
+      "actions": [
+        {
+          "signal": 1,
+          "domain": "最先端モデルとエージェント",
+          "title": "最先端モデルとエージェント｜「私がやります」と言ったのは誰か",
+          "why": "Robinは議事録を任せる前に、修正時間がどれだけ短くなるかを測れる。",
+          "steps": [
+            "担当を引き受ける発言を10件用意し、うち2件には別の人が割り込む。同じ録音を両方の条件で使う。",
+            "話者表示の有無で担当者の判定がどう変わるか、2人の会話を使ったテストを設計する。"
+          ],
+          "done": "各条件で10件中の正解数と、人が修正に費やした分数を記録する。"
+        },
+        {
+          "signal": 2,
+          "domain": "フィジカルAIとロボット",
+          "title": "フィジカルAIとロボット｜無人配送車の賃料は月単位",
+          "why": "配送件数が分かれば、Robinは車両が午後いっぱい遊んだ場合の負担を試算できる。",
+          "steps": [
+            "月間配送件数をそろえ、賃料の上限と下限の例を比べる。",
+            "車両1台について、配送完了1件当たりの賃料を計算する表を作る。"
+          ],
+          "done": "各行に想定件数を明記し、月額賃料を配送完了件数で割る。"
+        },
+        {
+          "signal": 3,
+          "domain": "暗号資産とWeb3",
+          "title": "暗号資産とWeb3｜イーサETF、前日の流入の大半が流出",
+          "why": "Robinは集計の起点を動かすと年末の資金動向がどう見えるかを確かめられる。",
+          "steps": [
+            "同じティッカーを両日で対応させる。",
+            "2営業日分の資金流出入を銘柄別に1枚の表で照合する。"
+          ],
+          "done": "各列を合計すると250万ドルの純流入になる。"
+        },
+        {
+          "signal": 4,
+          "domain": "ステーブルコインと決済",
+          "title": "ステーブルコインと決済｜裏付け資産は何通貨建てか",
+          "why": "Robinがドバイ国際金融センターで事業を展開する決済会社の開示を読む際に役立つ区別だ。",
+          "steps": [
+            "報告通貨と個々の資産の建値通貨を分けて記載する。",
+            "架空のドル連動トークンについて、準備資産の確認表を作る。"
+          ],
+          "done": "全項目に建値通貨か、追加で必要な資料を記す。"
+        },
+        {
+          "signal": 5,
+          "domain": "iamrobin.ai",
+          "title": "iamrobin.ai｜同じドル連動でも審査は二通り",
+          "why": "Robinは誰が各トークンを審査するのか、1ドルの表示から何が読み取れないのかを読者に示せる。",
+          "steps": [
+            "目標を1ドルに固定し、準備資産の通貨構成だけを変える。",
+            "連動先、準備資産、審査主体をたどる「同じドル連動でも審査は二通り」をiamrobin.aiで公開し、LinkedIn用の下書きを非公開で保存する。"
+          ],
+          "done": "4言語すべてに二つの事例と当局の説明へのリンクを載せる。",
+          "deepDiveTitle": "同じドル連動でも審査は二通り"
+        },
+        {
+          "signal": 6,
+          "domain": "AIインフラ",
+          "title": "AIインフラ｜売上高の見込みに含まれる資金調達の条件",
+          "why": "Robinは調達の遅れが入金時期にどう響くかを追える。",
+          "steps": [
+            "完了日を会社が目標とする2027年第1四半期と照らし合わせる。",
+            "第2期の資金調達完了を裏付ける最初の文書を追う。"
+          ],
+          "done": "6,700万ドルの横に日付入りの完了資料を示し、未確定ならその旨を記す。"
+        },
+        {
+          "signal": 7,
+          "domain": "上場前の成長企業",
+          "title": "上場前の成長企業｜光通信機器向けの装置メーカーが上場審査へ",
+          "why": "Robinは光接続への投資が検査装置メーカーにどう波及するかを追える。",
+          "steps": [
+            "申請時の金額と実際の調達額を別の欄に記す。",
+            "調達予定資金の使途を製造、研究開発、運転資金に分ける。"
+          ],
+          "done": "使途別の合計を予定総額と照合し、実績欄は開示まで空けておく。"
+        },
+        {
+          "signal": 8,
+          "domain": "上場株式",
+          "title": "上場株式｜1車種で納車台数の半分近くに",
+          "why": "Robinはi6の好調な納車が車両粗利益率にも寄与したかを検討できる。",
+          "steps": [
+            "12月の台数と四半期全体の粗利益率を別の行に記す。",
+            "i6の納車構成比と次の四半期決算で開示される車両粗利益率を比較する。"
+          ],
+          "done": "双方の対象期間を明示し、利益率の変動について経営陣から説明があれば添える。"
+        }
+      ]
+    }
+  }
+}
